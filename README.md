@@ -1,7 +1,7 @@
 # Árbol Genealógico de la Familia Mosquera
 
 > 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)  
-> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera)
+> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · ❓ **Preguntas frecuentes y parentescos detallados:** [FAQ.md](FAQ.md)
 
 > [!TIP]
 > **🤝 ¡Contribuciones y Pull Requests bienvenidas!**  
@@ -69,6 +69,7 @@ flowchart TD
 | [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, ascendencia hidalga **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (s. XV–XVIII), línea **López–Pérez–Gallego** (6 gen., s. XVII–XVIII), línea **Vega–Alonso** (Xares/Trives), citas documentales y auditoría de discrepancias. |
 | [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English), synchronized with the Spanish edition. |
 | [README.en.md](README.en.md) | Versión en inglés de este README. |
+| [FAQ.md](FAQ.md) · [FAQ.en.md](FAQ.en.md) | Preguntas frecuentes con tablas generacionales detalladas (Pazo de Bentraces, doble parentesco con Emilia Pardo Bazán, Virrey Gil de Taboada, Cuba 1919 y Batundeira). |
 | [data/mosquera.json](data/mosquera.json) | Conjunto de datos estructurado en JSON con todos los individuos, familias, eventos y fuentes documentadas. |
 | [data/mosquera.ged](data/mosquera.ged) | Archivo estándar GEDCOM 5.5.1 (UTF-8) listo para importar en Gramps, FamilySearch, Ancestry, Geneanet o MacFamilyTree. |
 | [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las versiones bilingües y los archivos de datos estructurados. |
@@ -136,7 +137,7 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 #### Parientes colaterales de relevancia histórica
 - **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 1809)* — **35.º Virrey del Perú (1790–1796)**, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina de España ([Wikipedia](https://es.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). Era **nieto de Beatriz Sarmiento Villamarín y Mosquera** (hermana de tu antepasada directa **Francisca Villamarín Sarmiento**), es decir, **primo segundo de Francisca González Toubes** (Gen 3). Su hermano **Benito Gil de Taboada** fue el **1.er Conde de Taboada**.
-- **Emilia Pardo Bazán** *(1851–1921)* y la casa del **Pazo de Bentraces (Barbadás) / Marquesado de Guimarei** — *(Vínculo colateral vía rama medieval secundaria)*: la célebre escritora gallega ([Wikipedia](https://es.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n)) desciende por su abuela paterna (*Joaquina Mosquera y Ribera*) de **Galaor Mosquera de Villar** —**hermano de Sancha Bella Mosquera**—, cuyos descendientes enlazaron a comienzos del siglo XVII con la **Casa/Pazo de Bentraces** (*Pedro López de Mosquera Pimentel* y *Luisa Sarmiento de Meira, Nóvoa y Ulloa*). *(Nota de rigor: parentesco colateral procedente de nobiliarios secundarios medievales; **sin vínculo probado** con la línea paterna directa de Vilar de Rei.)*
+- **Emilia Pardo Bazán** *(1851–1921)* y la casa del **Pazo de Bentraces (Barbadás) / Marquesado de Guimarei** — *(Vínculo colateral vía ramas medievales secundarias)*: doble parentesco lejano (primos 10.º grado con 4 gen. de diferencia vía **Juan Díaz de Cadórniga y María Sarmiento de Arellano** [c. 1500] y 11.º grado con 5 gen. vía **Villar de Payo Muñiz / Bentraces**; sin vínculo probado con la línea paterna de Vilar de Rei) — [Wikipedia](https://es.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n) · [**Ver tabla generacional completa en FAQ.md**](FAQ.md#2-cuál-es-la-relación-exacta-con-emilia-pardo-bazán-y-cuál-es-el-pariente-común-más-moderno).
 - **Felipe Antonio de Toubes Villamarín** y el **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(s. XVIII, Casa da Touza, Navío)* — Sobrinos de Doña Magdalena de Toubes: el primero protagonista de pleitos antiseñoriales frente al Monasterio de Melón, y el segundo doctor, **Canónigo Penitenciario y Arcediano**.
 - **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — Primo hermano de Ramón Mosquera López, **Inspector Jefe de la Brigada de Policía Judicial** en Ourense y autor del *Memorandum de Antecedentes Familiares* (2004), sin cuya investigación no existiría este archivo familiar.
 
@@ -156,7 +157,7 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 **Otros bienes patrimoniales clave (fichas externas):**
 - **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Conserva grabada la inscripción original *«AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER»* — [Ver ficha en Patrimonio Galego](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
 - **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* y **Pazo de Bergazos** *(Donsión, Lalín)*: Solar de **Don Diego Oxea Sarmiento Vilamarín** y **Doña Luisa Mosquera Nóvoa Puga** (padres de Francisca Villamarín Sarmiento y de Beatriz, cuya unión en 1696 con Francisco Gil Taboada enlazó ambos pazos y dio origen a la rama del virrey del Perú Francisco Gil de Taboada) — [Ficha del Pazo de Bergazos en Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
-- **Vilar de Paio Muñiz** *(A Merca, Ourense)* y **Pazo de Bentraces** *(Barbadás, Ourense — vínculo colateral)*: Señorío medieval (1336) de los padres de **Sancha Bella Mosquera** (*Afonso Vázquez de Vilar* y *Doña Mencía López Mosquera*); la rama colateral de su hermano **Galaor Mosquera de Villar** enlazó a principios del s. XVII con el **Pazo de Bentraces** y dio origen a la línea paterna Mosquera de **Emilia Pardo Bazán** *(compilaciones nobiliarias secundarias; sin vínculo probado con la línea paterna de Vilar de Rei)* — [Vilar de Paio Muñiz (Galipedia)](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces / Pazo de Bentraces (Galipedia)](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s).
+- **Vilar de Paio Muñiz** *(A Merca, Ourense)* y **Pazo de Bentraces** *(Barbadás, Ourense — vínculo colateral)*: Señorío medieval (1336) de los padres de **Sancha Bella Mosquera** y pazo unido en el s. XVII a la rama colateral de su hermano Galaor *(fuentes secundarias; sin enlace probado con Vilar de Rei)* — [Vilar de Paio Muñiz](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s) · [**Detalle completo en FAQ.md**](FAQ.md#1-está-relacionado-el-pazo-de-bentraces-barbadás-ourense-con-la-familia).
 
 ---
 
