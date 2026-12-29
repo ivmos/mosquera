@@ -1,0 +1,54 @@
+# Mosquera Family Tree
+
+> 🌐 **Language / Idioma:** English (current) · [Versión en español (README.md)](README.md)
+
+Genealogical repository for the **Mosquera** paternal lineage of **Iván Mosquera Paulo**, traced across **10 direct generations** from the 17th century in **San Miguel de Vilar de Rey (Cenlle, Ourense, Galicia)** through **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba**, and **La Batundeira / Velle (Ourense)** to the present day — and extended through Generation 3's maternal line (**Doña Magdalena de Toubes y Villamarín**) back to the **mid-16th century** via the Galician *hidalgo* lineages of **Toubes**, **Villamarín Sarmiento**, and **Mosquera Bahamonde y Puga**.
+
+## Primary Sources
+
+- [docs/mosquera.pdf](docs/mosquera.pdf) — *Memorandum de Antecedentes Familiares*, written starting in January 2004 by **Albino Sanjuán Mosquera** (1937–2022), first cousin of **Ramón Mosquera López** (son of his aunt Jesusa Mosquera Vega), including transcriptions and photocopies of 18th–20th century parish and civil registry records.
+- **Cross-referenced external historical & genealogical sources:**
+  - Carlos de la Peña Vidal, *«A liñaxe dos Toubes»*, in *Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, No. 3 (2004), pp. 47–72 (indexed in the `alvarez.page` archive), plus Galician historical studies on the **Casa / Pazo de Dés** (Soutolongo, Lalín) and **Pazo de Bergazos**.
+  - Independent Geneanet research tree (`seixalbo`, Juan Manuel Fernández López).
+  - Galician obituary and press archives (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`) and historical records on the **Encomienda de la Batundeira** (Military Order of Alcántara) and the collapse of **Banca Pedro Romero y Hermanos** (November 1921).
+
+## Direct Paternal Lineage (10 Generations)
+
+```mermaid
+flowchart TD
+    G1["Gen 1 · c. 1660s–bef. 1720<br/><b>Adrián (Pérez) Mosquera</b><br/>m. Isabel García de Retorta<br/><i>Vilar de Rey (Cenlle, Ourense)</i>"]
+    G2["Gen 2 · c. 1695–1765<br/><b>Antonio (Pérez) Mosquera García</b><br/>m. 1720 Micaela Sobreira López (1702–1769)<br/><i>Piñeiro, San Ciprián de Las</i>"]
+    G3["Gen 3 · c. 1720s–1801<br/><b>Manuel Mosquera Sobreira</b><br/>m. 1761 Francisca González Toubes (d. 1794)<br/><i>Piñeiro, San Ciprián de Las · Toubes link (16th c.)</i>"]
+    G4["Gen 4 · 1764–aft. 1826<br/><b>Joseph (José Antonio) Mosquera González</b><br/>m. 1789 Josefa Fernández González (d. 1818)<br/><i>Piñeiro, San Ciprián de Las</i>"]
+    G5["Gen 5 · 1795–c. 1868<br/><b>Ignacio Mosquera Fernández</b><br/>m. María Antonia López Pérez (1791–aft. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
+    G6["Gen 6 · 1823–bef. 1918<br/><b>Gabriel Mosquera López</b><br/>m. Benita Seijo Puga<br/><i>Santa Eugenia de Eiras (San Amaro)</i>"]
+    G7["Gen 7 · 1871–1948<br/><b>Jesús Mosquera Seijo</b><br/>m. Catalina Vega Alonso (1885–1963)<br/><i>Eiras → Cuba → La Batundeira (Velle, Ourense)</i>"]
+    G8["Gen 8 · 20th c.<br/><b>Antonio Mosquera Vega</b><br/>m. María López Pazos ('Maruja', c. 1921–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
+    G9["Gen 9 · 20th c.<br/><b>Ramón Mosquera López</b><br/>m. [Mother — Paulo]"]
+    G10["Gen 10<br/><b>Iván Mosquera Paulo</b>"]
+
+    G1 --> G2 --> G3 --> G4 --> G5 --> G6 --> G7 --> G8 --> G9 --> G10
+```
+
+## Repository Contents
+
+| File | Description |
+|---|---|
+| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, ascendencia Vega–Alonso y línea hidalga Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga hasta el siglo XVI. |
+| [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English) with siblings, collateral branches, Catalina Vega Alonso's Xares/Trives ancestry, the 16th-century Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga lines, citations, and verification notes. |
+| [README.md](README.md) | Spanish primary README. |
+| [data/mosquera.json](data/mosquera.json) | Structured JSON dataset of all documented individuals, family units, events, and source references. |
+| [data/mosquera.ged](data/mosquera.ged) | Standard GEDCOM 5.5.1 (UTF-8) file ready to import into Gramps, FamilySearch, Ancestry, Geneanet, or MacFamilyTree. |
+| [Agents.md](Agents.md) | Repository instructions ensuring bilingual files (`README.md`/`README.en.md`, `mosquera-tree_es.md`/`mosquera-tree_en.md`) and structured data stay synchronized. |
+| [docs/mosquera.pdf](docs/mosquera.pdf) | Scanned copy of Albino Sanjuán Mosquera's *Memorandum de Antecedentes Familiares* (90 pages). |
+
+## Key Verification & Research Highlights
+
+Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript scans and external archival/published sources uncovered major findings (all detailed in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes)):
+
+- **Extension back to the 16th century & a second noble Mosquera line:** Manuel Mosquera Sobreira's mother-in-law (**Doña Magdalena de Toubes y Villamarín**, d. 7 Jun 1765) links the tree to the **Casa da Touza** (San Fiz de Navío) and **Casa / Pazo de Dés** (Soutolongo, Lalín), adding five generations back to the mid-1500s—including **Doña Luisa Mosquera y Puga** and **Don Juan López Mosquera Bahamonde y Puga** (Laias, Maside).
+- **Compound surname *Pérez Mosquera*:** Original 1720 marriage scan (Anexo p. 60) and 1779 baptism (Anexo p. 63) show the early family used the compound surname *Pérez Mosquera* before standardizing on *Mosquera*.
+- **Bernardo Mosquera's placement:** Parish baptisms in Vilar de Rey (Anexos pp. 61–63) prove Bernardo Mosquera was the **son** of Antonio Mosquera & Micaela Sobreira (brother of Manuel), rather than Antonio's brother as summarized on Book p. 168.
+- **Identification of Joseph (José Antonio) Mosquera González:** Married in **1789** and still alive in **1826** (Book pp. 155 & 158; pp. 169 & 181 misprinted 1789 as his death year); independent Geneanet tree `seixalbo` identifies him with **José Antonio Mosquera González**, born **13 Jan 1764** in Piñeiro (marrying at age 25).
+- **Exact dates verified from original scans:** Antonio Mosquera died **16 Aug 1765** (Anexo p. 58, not 6 Aug); Micaela Sobreira's funeral was **17 Jan 1769** (Anexo p. 59); Catalina Vega Alonso was born **6 Dec 1885** (Anexo p. 7, not 13 Dec); Ignacio Mosquera was already deceased by Jan 1871 (Anexos pp. 5–6), pointing to **28 Jul 1868** (age 73).
+- **Modern records & historical context:** Maruja's obituary records her as **María López Pazos** (*"Viuda de Antonio Mosquera Vega"*, d. **23 Jul 2018**, age 97, Santa Marta de Velle); **Jesusa Mosquera Vega** died **24 Jan 2009** and **Albino Sanjuán Mosquera** died **15 Jul 2022**. Historical records also confirm that **A Batundeira** was the medieval Galician headquarters of the **Order of Alcántara's Encomienda de la Batundeira**, and that **Banca Pedro Romero y Hermanos** collapsed on **18–19 Nov 1921**, just one year after Jesús Mosquera Seijo withdrew his savings in 1920 to buy the estate.

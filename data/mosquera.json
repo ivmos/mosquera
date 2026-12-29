@@ -4,12 +4,36 @@
     "subject": "I010",
     "surname": "Mosquera",
     "generations": 10,
+    "extended_hidalguia_earliest_century": "16th century (early-mid 1500s)",
     "primary_source": {
       "file": "docs/mosquera.pdf",
       "title": "Memorandum de Antecedentes Familiares",
       "author": "Albino Sanjuán Mosquera",
       "date_started": "2004-01"
     },
+    "secondary_sources": [
+      {
+        "id": "S2",
+        "title": "A liñaxe dos Toubes (Estudios de Genealogía, Heráldica y Nobiliaria de Galicia, No. 3, pp. 47-72)",
+        "author": "Carlos de la Peña Vidal",
+        "year": 2004,
+        "indexed_at": "alvarez.page"
+      },
+      {
+        "id": "S3",
+        "title": "Geneanet tree 'seixalbo'",
+        "author": "Juan Manuel Fernández López",
+        "url": "https://www.geneanet.org"
+      },
+      {
+        "id": "S4",
+        "title": "Galician Obituary & Press Archives (esquelasdegalicia.es, deourense.com, laregion.es, farodevigo.es, lavozdegalicia.es)"
+      },
+      {
+        "id": "S5",
+        "title": "Galician Pazo & Hidalguía Studies (Casa / Pazo de Dés in Soutolongo, Lalín & Pazo de Bergazos)"
+      }
+    ],
     "last_updated": "2026-12-29"
   },
   "individuals": [
@@ -23,7 +47,7 @@
       "direct_line": true,
       "birth": { "date": null, "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
       "death": { "date": "BEF 1720-05-08", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
-      "notes": "Earliest documented Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino.",
+      "notes": "Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino.",
       "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 47 (Book p. 168)", "PDF p. 61 (Book p. 182)", "PDF p. 86 (Anexo p. 60)"]
     },
     {
@@ -49,8 +73,8 @@
       "birth": { "date": "BET 1695 AND 1705", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
       "death": { "date": "1765-08-16", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
       "burial": { "date": "1765-08-17", "place": "Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain" },
-      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765). Buried with 11 priests attending.",
-      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 48 (Book p. 169)", "PDF p. 83 (Anexo p. 58)", "PDF p. 86 (Anexo p. 60)"]
+      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests attending.",
+      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 48 (Book p. 169)", "PDF p. 83 (Anexo p. 58)", "PDF p. 86 (Anexo p. 60)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I002S",
@@ -112,8 +136,8 @@
       "direct_line": true,
       "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, San Amaro, Ourense, Spain" },
       "death": { "date": "1794-09-10", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "notes": "Parents: Diego González & Doña Magdalena Toubes of Alemparte.",
-      "sources": ["PDF pp. 37-38 (Book pp. 158-159)"]
+      "notes": "Parents: Diego González (c. 1704-1787) & Doña Magdalena de Toubes y Villamarín (d. 7 Jun 1765) of Alemparte. Sister of presbyter D. Andrés Antonio González Toubes.",
+      "sources": ["PDF pp. 37-38 (Book pp. 158-159)", "S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I003SF",
@@ -123,19 +147,223 @@
       "sex": "M",
       "generation": 2,
       "direct_line": true,
-      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF pp. 38-40 (Book pp. 159-161)"]
+      "birth": { "date": "ABT 1704", "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
+      "death": { "date": "1787-01-17", "place": "Alemparte / San Fiz de Navío, San Amaro, Ourense, Spain" },
+      "sources": ["PDF pp. 38-40 (Book pp. 159-161)", "S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I003SM",
-      "name": "Magdalena Toubes",
+      "name": "Doña Magdalena de Toubes y Villamarín",
       "given_name": "Magdalena",
-      "surname": "Toubes",
+      "surname": "de Toubes y Villamarín",
       "sex": "F",
       "generation": 2,
       "direct_line": true,
+      "birth": { "date": "AFT 1700", "place": "San Fiz de Navío, San Amaro, Ourense, Spain" },
+      "death": { "date": "1765-06-07", "place": "San Fiz de Navío, San Amaro, Ourense, Spain" },
+      "notes": "Recorded as 'Da. Magdalena Toubes' in 1761 marriage record (Book p. 159). Daughter of Antonio de Toubes & Francisca Villamarín Sarmiento.",
+      "sources": ["PDF pp. 38-41 (Book pp. 159-162)", "S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet seixalbo)"]
+    },
+    {
+      "id": "T001",
+      "name": "Antonio de Toubes",
+      "given_name": "Antonio",
+      "surname": "de Toubes",
+      "sex": "M",
+      "generation": 1,
+      "direct_line": true,
+      "baptism": { "date": "1673-11-18", "place": "San Fiz de Navío, San Amaro, Ourense, Spain" },
+      "notes": "Hidalgo of Casa da Touza (San Fiz de Navío). Dowry deed 14 Jun 1700; married Francisca Villamarín Sarmiento 30 Jun 1700 in Santa María de Soutolongo (Lalín).",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T001S",
+      "name": "Francisca Villamarín Sarmiento",
+      "given_name": "Francisca",
+      "surname": "Villamarín Sarmiento",
+      "sex": "F",
+      "generation": 1,
+      "direct_line": true,
+      "birth": { "date": null, "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain" },
+      "notes": "Daughter of Don Diego de Villamarín Sarmiento & Doña Luisa Mosquera y Puga, Lords of Casa / Pazo de Dés (Soutolongo, Lalín).",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S5 (Casa de Dés / Pazo de Bergazos)"]
+    },
+    {
+      "id": "T002",
+      "name": "Francisco de Toubes",
+      "given_name": "Francisco",
+      "surname": "de Toubes",
+      "sex": "M",
+      "generation": 0,
+      "direct_line": true,
+      "baptism": { "date": "1630-02-03", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "notes": "Established residence at Casa da Touza in San Fiz de Navío (San Amaro).",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T002S",
+      "name": "Francisca Vázquez de Toubes",
+      "given_name": "Francisca",
+      "surname": "Vázquez de Toubes",
+      "sex": "F",
+      "generation": 0,
+      "direct_line": true,
+      "baptism": { "date": "1644-01-18", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "notes": "Daughter of Juan Vázquez de Sabariz & Ana Vázquez de Toubes; active via power of attorney in Jan 1697.",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T002SF",
+      "name": "Juan Vázquez de Sabariz",
+      "given_name": "Juan",
+      "surname": "Vázquez de Sabariz",
+      "sex": "M",
+      "generation": -1,
+      "direct_line": true,
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T002SM",
+      "name": "Ana Vázquez de Toubes",
+      "given_name": "Ana",
+      "surname": "Vázquez de Toubes",
+      "sex": "F",
+      "generation": -1,
+      "direct_line": true,
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T003",
+      "name": "Capitán Francisco Vázquez de Toubes",
+      "given_name": "Francisco",
+      "surname": "Vázquez de Toubes",
+      "sex": "M",
+      "generation": -1,
+      "direct_line": true,
+      "baptism": { "date": "1572", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "notes": "Married María González Riobó(o) on 4 Jan 1623 in San Miguel de Osmo.",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet)"]
+    },
+    {
+      "id": "T003S",
+      "name": "María González Riobó",
+      "given_name": "María",
+      "surname": "González Riobó",
+      "sex": "F",
+      "generation": -1,
+      "direct_line": true,
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T004",
+      "name": "Álvaro Vázquez de Toubes",
+      "given_name": "Álvaro",
+      "surname": "Vázquez de Toubes",
+      "sex": "M",
+      "generation": -2,
+      "direct_line": true,
+      "birth": { "date": "ABT 1545", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "notes": "Son of Francisco Rodríguez & Catalina Vázquez (Osmo / Riobó).",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T004S",
+      "name": "María González de Alemparte",
+      "given_name": "María",
+      "surname": "González de Alemparte",
+      "sex": "F",
+      "generation": -2,
+      "direct_line": true,
+      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "notes": "Daughter of Juan González & Teresa González of Alemparte.",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T005",
+      "name": "Francisco Rodríguez",
+      "given_name": "Francisco",
+      "surname": "Rodríguez",
+      "sex": "M",
+      "generation": -3,
+      "direct_line": true,
+      "birth": { "date": "ABT 1520", "place": "San Miguel de Osmo / Riobó, Cenlle, Ourense, Spain" },
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T005S",
+      "name": "Catalina Vázquez",
+      "given_name": "Catalina",
+      "surname": "Vázquez",
+      "sex": "F",
+      "generation": -3,
+      "direct_line": true,
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T005MF",
+      "name": "Juan González",
+      "given_name": "Juan",
+      "surname": "González",
+      "sex": "M",
+      "generation": -3,
+      "direct_line": true,
       "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF pp. 38-41 (Book pp. 159-162)"]
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "T005MM",
+      "name": "Teresa González",
+      "given_name": "Teresa",
+      "surname": "González",
+      "sex": "F",
+      "generation": -3,
+      "direct_line": true,
+      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+    },
+    {
+      "id": "V001",
+      "name": "Don Diego de Villamarín Sarmiento",
+      "given_name": "Diego",
+      "surname": "de Villamarín Sarmiento",
+      "sex": "M",
+      "generation": 0,
+      "direct_line": true,
+      "notes": "Lord of Casa Grande / Pazo de Dés (Santa María de Soutolongo, Lalín, Pontevedra), with civil & criminal jurisdiction over Coto de Dés.",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S5 (Casa de Dés / Pazo de Bergazos)"]
+    },
+    {
+      "id": "V001S",
+      "name": "Doña Luisa Mosquera y Puga",
+      "given_name": "Luisa",
+      "surname": "Mosquera y Puga",
+      "sex": "F",
+      "generation": 0,
+      "direct_line": true,
+      "notes": "Lady of Casa / Pazo de Dés (Soutolongo, Lalín). Second noble Mosquera line in Iván's ancestry; daughter of Don Juan López Mosquera Bahamonde y Puga & Doña Catalina de Noboa Enríquez.",
+      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S5 (Casa de Dés / Pazo de Bergazos)"]
+    },
+    {
+      "id": "V002",
+      "name": "Don Juan López Mosquera Bahamonde y Puga",
+      "given_name": "Juan",
+      "surname": "López Mosquera Bahamonde y Puga",
+      "sex": "M",
+      "generation": -1,
+      "direct_line": true,
+      "notes": "Hidalgo of Laias (jurisdiction of Maside, Ourense).",
+      "sources": ["S5 (Casa de Dés / estudioshistoricos.com)"]
+    },
+    {
+      "id": "V002S",
+      "name": "Doña Catalina de Noboa Enríquez",
+      "given_name": "Catalina",
+      "surname": "de Noboa Enríquez",
+      "sex": "F",
+      "generation": -1,
+      "direct_line": true,
+      "notes": "First wife of Don Juan López Mosquera Bahamonde y Puga; vecinos of Laias (Maside, Ourense).",
+      "sources": ["S5 (Casa de Dés / estudioshistoricos.com)"]
     },
     {
       "id": "I003B1",
@@ -162,16 +390,17 @@
     },
     {
       "id": "I004",
-      "name": "Joseph Mosquera González",
-      "given_name": "Joseph",
+      "name": "Joseph (José Antonio) Mosquera González",
+      "given_name": "Joseph (José Antonio)",
       "surname": "Mosquera González",
       "sex": "M",
       "generation": 4,
       "direct_line": true,
-      "birth": { "date": "BET 1762 AND 1770", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "birth": { "date": "1764-01-13", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "baptism": { "date": "1764-01-18", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
       "death": { "date": "AFT 1826-09-11", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "notes": "Married 28 Nov 1789; still living in Sep 1826 per grandson Buenaventura's baptism (Book p. 155). Book pp. 169 & 181 misprinted 1789 as death year.",
-      "sources": ["PDF pp. 34, 37 (Book pp. 155, 158)"]
+      "notes": "Identified by Geneanet 'seixalbo' as identical to José Antonio Mosquera González (b. 13 Jan 1764, bapt. 18 Jan 1764, Book p. 161), marrying at age 25 on 28 Nov 1789. Still living 11 Sep 1826 per grandson Buenaventura's baptism (Book p. 155). Book pp. 169 & 181 misprinted 1789 as death year.",
+      "sources": ["PDF pp. 34, 37, 40 (Book pp. 155, 158, 161)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I004S",
@@ -206,18 +435,6 @@
       "generation": 3,
       "direct_line": true,
       "sources": ["PDF pp. 35-37 (Book pp. 156-158)"]
-    },
-    {
-      "id": "I004B1",
-      "name": "José Antonio Mosquera González",
-      "given_name": "José Antonio",
-      "surname": "Mosquera González",
-      "sex": "M",
-      "generation": 4,
-      "direct_line": false,
-      "birth": { "date": "1764-01-13", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "baptism": { "date": "1764-01-18", "place": "San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF p. 40 (Book p. 161)"]
     },
     {
       "id": "I004B2",
@@ -517,8 +734,8 @@
       "baptism": { "date": "1871-01-27", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
       "death": { "date": "1948-07-15", "place": "Ourense, Spain" },
       "burial": { "date": null, "place": "Panteón familiar, Velle, Ourense, Spain" },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in Cuban War; dairy farmer & café owner ('Hornos', Santiago de Cuba); bought Finca de la Batundeira (Velle, Ourense) in 1920.",
-      "sources": ["PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)", "PDF pp. 67-68 (Anexos pp. 5-6)"]
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in Cuban War; dairy farmer & café owner ('Hornos', Santiago de Cuba); withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
+      "sources": ["PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)", "PDF pp. 67-68 (Anexos pp. 5-6)", "S4"]
     },
     {
       "id": "I007S",
@@ -623,15 +840,18 @@
     },
     {
       "id": "I008S",
-      "name": "María López López",
+      "name": "María López Pazos",
       "given_name": "María",
-      "surname": "López López",
+      "surname": "López Pazos",
       "nickname": "Maruja",
       "sex": "F",
       "generation": 8,
       "direct_line": true,
-      "notes": "Paternal grandmother of Iván Mosquera Paulo. Pictured in Photos nº 3 (PDF p. 13) and nº 10 (PDF p. 29, taken in her home in La Batundeira in 2002).",
-      "sources": ["PDF pp. 13, 28-30 (Book pp. 10, 25-27)"]
+      "birth": { "date": "ABT 1921", "place": "Ourense, Spain" },
+      "death": { "date": "2018-07-23", "place": "Ourense, Spain" },
+      "burial": { "date": null, "place": "Santa Marta de Velle, Ourense, Spain" },
+      "notes": "Paternal grandmother of Iván Mosquera Paulo. Written 'María López López' in Albino's 2004 memoir; official obituary (esquelasdegalicia.es) records 'María López Pazos, Viuda de Antonio Mosquera Vega', died 23 Jul 2018 at age 97. Pictured in Photos nº 3 (PDF p. 13) and nº 10 (PDF p. 29).",
+      "sources": ["PDF pp. 13, 28-30 (Book pp. 10, 25-27)", "S4 (esquelasdegalicia.es)"]
     },
     {
       "id": "I008B1",
@@ -666,8 +886,9 @@
       "generation": 8,
       "direct_line": false,
       "birth": { "date": "1916-09-14", "place": "La Habana, Cuba" },
-      "notes": "Book p. 170 gives birth year 1914; Book p. 6 gives 14 Sep 1916. Married 1936 Albino Sanjuán Rodríguez (1911-1975). Mother of author Albino Sanjuán Mosquera (b. 1937) and María del Carmen ('Mary').",
-      "sources": ["PDF pp. 9-10, 28-29, 49 (Book pp. 6-7, 25-26, 170)"]
+      "death": { "date": "2009-01-24", "place": "Ourense, Spain" },
+      "notes": "Book p. 170 gives birth year 1914; Book p. 6 gives 14 Sep 1916. Died 24 Jan 2009 (Tanatorio Velle - Local Social). Married 1936 Albino Sanjuán Rodríguez (1911-1975). Mother of author Albino Sanjuán Mosquera (1937-2022) and María del Carmen ('Mary').",
+      "sources": ["PDF pp. 9-10, 28-29, 49 (Book pp. 6-7, 25-26, 170)", "S4 (esquelasdegalicia.es)"]
     },
     {
       "id": "I008B3S",
@@ -691,9 +912,10 @@
       "generation": 9,
       "direct_line": false,
       "birth": { "date": "1937-01-19", "place": "Velle, Ourense, Spain" },
-      "occupation": "Policía",
-      "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
-      "sources": ["PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)"]
+      "death": { "date": "2022-07-15", "place": "A Batundeira, Velle, Ourense, Spain" },
+      "occupation": "Inspector Jefe de la Brigada de Policía Judicial (Ourense)",
+      "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
+      "sources": ["PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)", "S4 (deourense.com, laregion.es, boe.es)"]
     },
     {
       "id": "I009C2",
@@ -820,6 +1042,62 @@
       "children": ["I003", "I003B1"]
     },
     {
+      "id": "FT005",
+      "husband": "T005",
+      "wife": "T005S",
+      "children": ["T004"]
+    },
+    {
+      "id": "FT005M",
+      "husband": "T005MF",
+      "wife": "T005MM",
+      "children": ["T004S"]
+    },
+    {
+      "id": "FT004",
+      "husband": "T004",
+      "wife": "T004S",
+      "children": ["T003"]
+    },
+    {
+      "id": "FT003",
+      "husband": "T003",
+      "wife": "T003S",
+      "marriage": { "date": "1623-01-04", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "children": ["T002"]
+    },
+    {
+      "id": "FT002S",
+      "husband": "T002SF",
+      "wife": "T002SM",
+      "children": ["T002S"]
+    },
+    {
+      "id": "FT002",
+      "husband": "T002",
+      "wife": "T002S",
+      "children": ["T001"]
+    },
+    {
+      "id": "FV002",
+      "husband": "V002",
+      "wife": "V002S",
+      "children": ["V001S"]
+    },
+    {
+      "id": "FV001",
+      "husband": "V001",
+      "wife": "V001S",
+      "children": ["T001S"]
+    },
+    {
+      "id": "FT001",
+      "husband": "T001",
+      "wife": "T001S",
+      "marriage": { "date": "1700-06-30", "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain" },
+      "children": ["I003SM"]
+    },
+    {
       "id": "F003P",
       "husband": "I003SF",
       "wife": "I003SM",
@@ -830,7 +1108,7 @@
       "husband": "I003",
       "wife": "I003S",
       "marriage": { "date": "1761-07-01", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "children": ["I004B1", "I004B2", "I004B3", "I004B4", "I004B5", "I004", "I004B6", "I004B7", "I004B8"]
+      "children": ["I004", "I004B2", "I004B3", "I004B4", "I004B5", "I004B6", "I004B7", "I004B8"]
     },
     {
       "id": "F003B1",
