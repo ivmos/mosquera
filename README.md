@@ -49,7 +49,7 @@ flowchart TD
     B7["<i>Rama Vega–Alonso (4 generaciones)</i><br/>Xares (A Veiga) y Sobrado de Trives<br/>hasta Benito Vega y Josefa Barrio (s. XVIII)"]
     G8["Gen 8 · s. XX<br/><b>Antonio Mosquera Vega</b><br/>c. María López Pazos ('Maruja', c. 1921–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
     G9["Gen 9 · s. XX<br/><b>Ramón Mosquera López</b><br/>c. [Madre — Paulo]"]
-    G10["Gen 10<br/><b>Iván Mosquera Paulo</b>"]
+    G10["Gen 10<br/><b>Iván Mosquera Paulo</b><br/><i>Barakaldo / Santurtzi (Bizkaia)</i>"]
 
     G1 --> G2 --> G3 --> G4 --> G5 --> G6 --> G7 --> G8 --> G9 --> G10
     B3 -.-> G3
@@ -196,7 +196,7 @@ xychart-beta
 
 ### 6. Mapa Geográfico Interactivo de Ubicaciones y Ruta Migratoria
 
-*(GitHub renderiza este mapa GeoJSON de forma interactiva: haz clic en cada pin para ver su vínculo con la familia y la línea azul muestra el recorrido directo de los Mosquera desde Vilar de Rei hasta Cuba y Velle.)*
+*(GitHub renderiza este mapa GeoJSON de forma interactiva: haz clic en cada pin para ver su vínculo con la familia y la línea azul muestra el recorrido directo de los Mosquera desde Vilar de Rei hasta Cuba, Velle y Bizkaia.)*
 
 ```geojson
 {
@@ -279,7 +279,17 @@ xychart-beta
     },
     {
       "type": "Feature",
-      "properties": { "name": "Ruta directa Mosquera (s. XVII – XX)", "stroke": "#2563eb", "stroke-width": 2.5 },
+      "properties": { "name": "Barakaldo (Bizkaia, País Vasco)", "era": "Generación 10", "detail": "Lugar de nacimiento de Iván Mosquera Paulo.", "marker-color": "#1e7e34" },
+      "geometry": { "type": "Point", "coordinates": [-2.9896, 43.2973] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santurtzi (Bizkaia, País Vasco)", "era": "Generación 10", "detail": "Lugar donde se crió Iván Mosquera Paulo.", "marker-color": "#1e7e34" },
+      "geometry": { "type": "Point", "coordinates": [-3.0320, 43.3284] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ruta directa Mosquera (s. XVII – XXI)", "stroke": "#2563eb", "stroke-width": 2.5 },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -288,7 +298,9 @@ xychart-beta
           [-8.0380, 42.3710],
           [-82.3666, 23.1136],
           [-75.8219, 20.0247],
-          [-7.8480, 42.3580]
+          [-7.8480, 42.3580],
+          [-2.9896, 43.2973],
+          [-3.0320, 43.3284]
         ]
       }
     }

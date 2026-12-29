@@ -50,7 +50,7 @@ flowchart TD
     A_SIBS["Siblings (Photo nº 3):<br/>Catalina ('Caty', m. Gonzalo),<br/>Antonio ('Toñito'), Jesús, Francisco"]
 
     %% Gen 10
-    IVAN["<b>Gen 10: Iván Mosquera Paulo</b>"]
+    IVAN["<b>Gen 10: Iván Mosquera Paulo</b><br/><i>Barakaldo / Santurtzi (Bizkaia)</i>"]
 
     ADRIAN --> ANTONIO1
     ANTONIO1 --> MANUEL
@@ -91,7 +91,8 @@ flowchart TD
 2. **1720 – c. 1810s:** **Lugar de Piñeiro, Parroquia de San Ciprián de Las** (San Amaro, Ourense; near the Iron Age *Castro de San Ciprián de Las*) — Antonio, Manuel, and Joseph Mosquera (4 generations living in Piñeiro).
 3. **c. 1814 – 1890s:** **Parroquia de Santa Eugenia de Eiras** (San Amaro, Ourense) — Ignacio, Gabriel, and Jesús Mosquera.
 4. **c. 1895 – 1918/1920:** **Cuba (La Habana & Santiago de Cuba)** — Jesús Mosquera Seijo (Spanish military service in the Cuban War, dairy farm, Café *"Hornos"*) & Catalina Vega Alonso; all four children (including Antonio Mosquera Vega) were born in Cuba.
-5. **1920 – present:** **Finca de la Batundeira, Parroquia de Velle (Ourense)** — purchased by Jesús Mosquera Seijo & Catalina Vega Alonso in 1920; Antonio Mosquera Vega & María López López ("Maruja") raised their five children there, later building a new house in *O Espadañal* after FENOSA acquired the lower estate for the Velle hydroelectric dam.
+5. **1920 – 20th c.:** **Finca de la Batundeira, Parroquia de Velle (Ourense)** — purchased by Jesús Mosquera Seijo & Catalina Vega Alonso in 1920; Antonio Mosquera Vega & María López Pazos ("Maruja") raised their five children there, later building a new house in *O Espadañal* after FENOSA acquired the lower estate for the Velle hydroelectric dam.
+6. **Generation 10 (present):** **Barakaldo & Santurtzi (Bizkaia, Basque Country)** — birthplace (Barakaldo) and hometown (Santurtzi) of Iván Mosquera Paulo.
 
 ---
 
@@ -281,6 +282,7 @@ flowchart TD
 
 - **Iván Mosquera Paulo**
   - **Father:** Ramón Mosquera López.
+  - **Birth / Upbringing:** Born in **Barakaldo (Bizkaia)** and raised in **Santurtzi (Bizkaia)**.
   - **Relationship to author Albino Sanjuán Mosquera:** First cousin once removed (Albino is the first cousin of Ramón Mosquera López; both share grandparents **Jesús Mosquera Seijo** and **Catalina Vega Alonso**).
 
 ---

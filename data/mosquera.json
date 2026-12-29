@@ -1599,6 +1599,11 @@
       "sex": "M",
       "generation": 10,
       "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Barakaldo, Bizkaia, Spain"
+      },
+      "notes": "Born in Barakaldo and raised in Santurtzi (Bizkaia, Spain).",
       "sources": [
         "User confirmation"
       ]

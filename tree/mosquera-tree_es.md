@@ -50,7 +50,7 @@ flowchart TD
     A_SIBS["Hermanos (Foto nº 3):<br/>Catalina ('Caty', c. Gonzalo),<br/>Antonio ('Toñito'), Jesús, Francisco"]
 
     %% Gen 10
-    IVAN["<b>Gen 10: Iván Mosquera Paulo</b>"]
+    IVAN["<b>Gen 10: Iván Mosquera Paulo</b><br/><i>Barakaldo / Santurtzi (Bizkaia)</i>"]
 
     ADRIAN --> ANTONIO1
     ANTONIO1 --> MANUEL
@@ -91,7 +91,8 @@ flowchart TD
 2. **1720 – c. década de 1810:** **Lugar de Piñeiro, Parroquia de San Ciprián de Las** (San Amaro, Ourense; junto al castro prerromano de *San Ciprián de Las*) — Antonio, Manuel y Joseph Mosquera (4 generaciones afincadas en Piñeiro).
 3. **c. 1814 – década de 1890:** **Parroquia de Santa Eugenia de Eiras** (San Amaro, Ourense) — Ignacio, Gabriel y Jesús Mosquera.
 4. **c. 1895 – 1918/1920:** **Cuba (La Habana y Santiago de Cuba)** — Jesús Mosquera Seijo (servicio militar en la Guerra de Cuba, quinta ganadera y cafetería *"Hornos"*) y Catalina Vega Alonso; sus cuatro hijos (incluido Antonio Mosquera Vega) nacieron en Cuba.
-5. **1920 – presente:** **Finca de la Batundeira, Parroquia de Velle (Ourense)** — adquirida por Jesús Mosquera Seijo y Catalina Vega Alonso en 1920; Antonio Mosquera Vega y María López López («Maruja») criaron allí a sus cinco hijos, construyendo más tarde una nueva vivienda en *O Espadañal* cuando FENOSA adquirió la parte baja de la finca para el salto hidroeléctrico de Velle.
+5. **1920 – s. XX:** **Finca de la Batundeira, Parroquia de Velle (Ourense)** — adquirida por Jesús Mosquera Seijo y Catalina Vega Alonso en 1920; Antonio Mosquera Vega y María López Pazos («Maruja») criaron allí a sus cinco hijos, construyendo más tarde una nueva vivienda en *O Espadañal* cuando FENOSA adquirió la parte baja de la finca para el salto hidroeléctrico de Velle.
+6. **Generación 10 (presente):** **Barakaldo y Santurtzi (Bizkaia, País Vasco)** — lugar de nacimiento (Barakaldo) y crianza (Santurtzi) de Iván Mosquera Paulo.
 
 ---
 
@@ -281,6 +282,7 @@ flowchart TD
 
 - **Iván Mosquera Paulo**
   - **Padre:** Ramón Mosquera López.
+  - **Nacimiento / Crianza:** Nacido en **Barakaldo (Bizkaia)** y criado en **Santurtzi (Bizkaia)**.
   - **Parentesco con el autor Albino Sanjuán Mosquera:** Primo segundo / sobrino segundo (Albino es primo hermano de Ramón Mosquera López; ambos comparten como abuelos a **Jesús Mosquera Seijo** y **Catalina Vega Alonso**).
 
 ---

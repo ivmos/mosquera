@@ -49,7 +49,7 @@ flowchart TD
     B7["<i>Vega–Alonso line (4 generations)</i><br/>Xares (A Veiga) & Sobrado de Trives<br/>back to Benito Vega & Josefa Barrio (18th c.)"]
     G8["Gen 8 · 20th c.<br/><b>Antonio Mosquera Vega</b><br/>m. María López Pazos ('Maruja', c. 1921–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
     G9["Gen 9 · 20th c.<br/><b>Ramón Mosquera López</b><br/>m. [Mother — Paulo]"]
-    G10["Gen 10<br/><b>Iván Mosquera Paulo</b>"]
+    G10["Gen 10<br/><b>Iván Mosquera Paulo</b><br/><i>Barakaldo / Santurtzi (Bizkaia)</i>"]
 
     G1 --> G2 --> G3 --> G4 --> G5 --> G6 --> G7 --> G8 --> G9 --> G10
     B3 -.-> G3
@@ -196,7 +196,7 @@ xychart-beta
 
 ### 6. Interactive Geographic Map of Locations & Migration Path
 
-*(GitHub renders this GeoJSON map interactively: click any pin for its family connection; the blue path traces the direct Mosquera migration from Vilar de Rei to Cuba and Velle.)*
+*(GitHub renders this GeoJSON map interactively: click any pin for its family connection; the blue path traces the direct Mosquera migration from Vilar de Rei to Cuba, Velle, and Bizkaia.)*
 
 ```geojson
 {
@@ -279,7 +279,17 @@ xychart-beta
     },
     {
       "type": "Feature",
-      "properties": { "name": "Direct Mosquera migration path (17th–20th c.)", "stroke": "#2563eb", "stroke-width": 2.5 },
+      "properties": { "name": "Barakaldo (Bizkaia, Basque Country)", "era": "Generation 10", "detail": "Birthplace of Iván Mosquera Paulo.", "marker-color": "#1e7e34" },
+      "geometry": { "type": "Point", "coordinates": [-2.9896, 43.2973] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santurtzi (Bizkaia, Basque Country)", "era": "Generation 10", "detail": "Hometown where Iván Mosquera Paulo grew up.", "marker-color": "#1e7e34" },
+      "geometry": { "type": "Point", "coordinates": [-3.0320, 43.3284] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Direct Mosquera migration path (17th–21st c.)", "stroke": "#2563eb", "stroke-width": 2.5 },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -288,7 +298,9 @@ xychart-beta
           [-8.0380, 42.3710],
           [-82.3666, 23.1136],
           [-75.8219, 20.0247],
-          [-7.8480, 42.3580]
+          [-7.8480, 42.3580],
+          [-2.9896, 43.2973],
+          [-3.0320, 43.3284]
         ]
       }
     }
