@@ -3,7 +3,7 @@
 **Subject:** Iván Mosquera Paulo  
 **Father:** Ramón Mosquera López  
 **Primary Source:** Albino Sanjuán Mosquera, *Memorandum de Antecedentes Familiares* (begun January 2004), [docs/mosquera.pdf](../docs/mosquera.pdf).  
-**Cross-Referenced Secondary Sources:** Carlos de la Peña Vidal, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, No. 3, 2004, pp. 47–72, indexed on `alvarez.page`); Geneanet tree `seixalbo` (Juan Manuel Fernández López); Galician historical & obituary archives (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`, `farodevigo.es`, `lavozdegalicia.es`).
+**Cross-Referenced Secondary Sources:** Carlos de la Peña Vidal, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, No. 3, 2004, pp. 47–72) and *«Avoengo dos Mosquera do Pazo de Vilariño»* (No. 10, 2012), indexed on `alvarez.page`; Geneanet cousin tree `seixalbo` (*«Las raíces genealógicas de Leo»*, by Juan Manuel Fernández López, descending from Antonio Mosquera López [b. 1832], brother of Gabriel Mosquera López); Galician historical & obituary archives (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`, `farodevigo.es`, `lavozdegalicia.es`).
 
 > **Citation convention:** Because `docs/mosquera.pdf` is a 90-page selection of Mosquera-related chapters and annexes from Albino Sanjuán Mosquera's larger bound volume, citations list both the **PDF page** (`PDF p. X`) and the **original printed book / annex page** (`Book p. Y` or `Anexo p. Z`), plus the underlying parish or civil archive reference when cited.
 
@@ -32,12 +32,12 @@ flowchart TD
     J_SIBS["Siblings:<br/>Rosa (1800), Benito"]
 
     %% Gen 6
-    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15 Mar 1823 – bef. 1918 · Eiras<br/>m. Benita Seijo Puga"]
-    I_SIBS["Siblings (Eiras):<br/>Benito Hilario (1815), Carlos María,<br/>Joseph (1820), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832)"]
+    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 Mar 1823 – bef. 1918 · Eiras<br/>m. Benita Seijo Puga (Beariz)"]
+    I_SIBS["Siblings (Eiras):<br/>Benito Hilario (1815), Castor/Carlos Mª (1818),<br/>José (1820), Mª Cayetana (1822), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832 → seixalbo)"]
 
     %% Gen 7
     JESUS["<b>Gen 7: Jesús Mosquera Seijo</b><br/>26/27 Jan 1871 – 15 Jul 1948<br/><i>Eiras → Cuba → La Batundeira (Velle)</i><br/>m. Catalina Vega Alonso (1885–1963)"]
-    G_SIBS["Siblings (Eiras):<br/>Domingo Antonio (1850, seixalbo), Gregoria (1854),<br/>Antonio (1858–1858), Ramón (1861, ganadero), Emilio"]
+    G_SIBS["Siblings (Eiras):<br/>Domingo Antonio (1850), Gregoria (1854),<br/>Antonio/a (1858–1858), Ramón (1861), Emilio (1864–1948)"]
 
     %% Gen 8
     ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>m. c. 1940s María López Pazos ('Maruja', c. 1921–2018)<br/><i>La Batundeira, Velle (Ourense)</i>"]
@@ -116,7 +116,7 @@ flowchart TD
 - **Antonio (Pérez) Mosquera García**
   - **Estimated birth:** c. 1695–1705, likely San Miguel de Vilar de Rey (`PDF p. 48, Book p. 169`).
   - **Marriage:** **8 May 1720**, Parroquia de San Ciprián de Las (Tomo 14.7.1, fol. 220; officiant Baltasar Soutullo; witnesses Carlos López, Rosa María Soutullo of Beariz, Blas García; `PDF pp. 44–45, Book pp. 165–166; PDF p. 86, Anexo p. 60`).
-  - **Death:** **16 August 1765**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, Defunciones; `PDF p. 83, Anexo p. 58`). Buried **17 August 1765** in the *Capilla mayor* of the church with 11 priests attending; left a spoken will (*testamento por escrito/verbo*). *(Book p. 165 prints `6-8-1765`, but the original manuscript scan clearly reads "diez y seis de Agosto".)*
+  - **Death:** **16 August 1765**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, Defunciones; `PDF p. 83, Anexo p. 58`; verbatim transcript in `seixalbo`). Buried **17 August 1765** in the *Capilla mayor* of the church with 11 priests attending; two funeral functions held **27 October 1765** with 8 priests (signed *Antonio Gómez de Joga*); left a will witnessed by Manuel Fernández, Vicente Vázquez, Francisco González (Piñeiro), Francisco Bermello, and Francisco Prieto (San Ciprián). *(Book p. 165 prints `6-8-1765`, but the original manuscript scan clearly reads "diez y seis de Agosto".)*
   - **Surname note:** In the 8 May 1720 marriage record (`Anexo p. 60`), the left margin writes *"Anto. Pérez con Michaela Sobreyra"*, the body writes *"Anto. Mosqra. hijo legmo. de Adrián Pérez Mosqra."*, and one week later (15 May 1720, next entry on the same folio) he and his wife appear as witnesses named *"Anto. Pérez, Michaela Sobreyra"*. This reflects the common Galician compound surname *Pérez Mosquera*.
 - **Spouse:** **Micaela Sobreira López**
   - **Baptism:** **26 March 1702**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 20v; godparents Jacinto Rivera of Santa Comba de Trevoedo and Micaela López of San Amaro de Montes; `PDF p. 44, Book p. 165`).
@@ -139,21 +139,21 @@ flowchart TD
 - **Manuel Mosquera Sobreira**
   - **Birth:** Date/place not located (likely Piñeiro, San Ciprián de Las, c. 1720s–1740s).
   - **Marriage:** **1 July 1761**, San Ciprián de Las (Tomo 14.7.1, fol. 245; officiant D. Agustín Hidalgo of Santa Eugenia de Eiras; witnesses Andrés and Josefa González; `PDF pp. 37–38, Book pp. 158–159`).
-  - **Death:** **27 March 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); buried 28 March 1801 inside the church with 9 priests attending (`PDF p. 38, Book p. 159`).
+  - **Death:** **27 March 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); buried 28 March 1801 inside the church with 9 priests attending — burial record signed by his brother-in-law, priest **Andrés González y Toubes** (*cura en vacante*; `PDF p. 38, Book p. 159`; `seixalbo`).
 - **Spouse:** **Francisca González Toubes**
   - **Origin:** Lugar de Alemparte, San Ciprián de Las.
-  - **Parents:** **Diego González** (b. c. **1704**, d. **17 January 1787**, Alemparte / San Fiz de Navío) and **Doña Magdalena de Toubes y Villamarín** (d. **7 June 1765**, San Fiz de Navío), vecinos of Alemparte (`PDF p. 38, Book p. 159`; Peña Vidal 2004; `alvarez.page`; Geneanet `seixalbo`). Her 1765 death also explains Albino's deduction (`Book p. 161`) that only grandfather Diego González served as godfather from 1767–1771 because Magdalena had already died. Francisca also had a brother, the presbyter **D. Andrés Antonio González Toubes** (`PDF p. 41, Book p. 162`), and sisters María Josefa, María Teresa (b. 1742), and María Antonia.
-  - *For Doña Magdalena de Toubes y Villamarín's extended ancestry back to the mid-1500s (including the Casa da Touza, Casa/Pazo de Dés, and Don Juan López Mosquera Bahamonde y Puga), see [Connected Hidalguía Ancestry: Toubes, Villamarín Sarmiento & Mosquera Bahamonde y Puga Lines](#connected-hidalguía-ancestry-toubes-villamarín-sarmiento--mosquera-bahamonde-y-puga-lines-16th18th-c) below.*
+  - **Parents:** **Diego González** (b. **1704**, d. **17 January 1787**, Alemparte, age 83) and **Doña Magdalena de Toubes y Villamarín** (d. **7 June 1765**, San Fiz de Navío), vecinos of Alemparte (`PDF p. 38, Book p. 159`; Peña Vidal 2004; `alvarez.page`; Geneanet `seixalbo`). Diego González's **Catastro de Ensenada (1752)** entry (transcribed in `seixalbo`) lists 5 houses, ~18 land parcels in Alemparte, *foros* paid to the Conde de Ribadavia and Cabildo de Santiago, 2 cows + calf, 3 oxen, 5 beehives, and 3 pigs. Magdalena's 1765 death also explains Albino's deduction (`Book p. 161`) that only grandfather Diego served as godfather from 1767–1771. Their **7 documented children** (`seixalbo`) were: **María Josefa** (b. 29 Jun 1738), **Francisco Antonio** (b. 15 Oct 1740), **María Teresa** (b. 26 Jul 1742), **Andrés Antonio** (b. 6 Feb 1745), **María Antonia** (bapt. 27 Nov 1746), **Andrés González Toubes** (b. 13 Sep 1749, bapt. 30 Sep 1749 — presbyter / *cura en vacante* of San Ciprián de Las), and **Francisca González Toubes**.
+  - *For Doña Magdalena de Toubes y Villamarín's extended ancestry back to the 15th–16th centuries (Casa da Touza, Casa/Pazo de Dés, Don Juan López Mosquera Bahamonde y Puga, and the medieval Toubes/Villamarín/Puga–Mosquera lines), see [Connected Hidalguía Ancestry: Toubes, Villamarín Sarmiento & Mosquera Bahamonde y Puga Lines](#connected-hidalguía-ancestry-toubes-villamarín-sarmiento--mosquera-bahamonde-y-puga-lines-15th18th-c) below.*
   - **Death:** **10 September 1794**, San Ciprián de Las (Tomo 14.7.1, fol. 425; `PDF p. 38, Book p. 159`).
-- **Known Children** *(all born in Piñeiro, San Ciprián de Las, Tomo 14.7.1)*:
-  1. **Joseph (José Antonio) Mosquera González** *(direct line — see Generation 4)* — b. **13 Jan 1764**, bapt. **18 Jan 1764** (fol. 92v; godfather Diego González; `PDF p. 40, Book p. 161`). Independent Geneanet research (`seixalbo`) identifies *Joseph* (married 28 Nov 1789, whose separate baptism Albino never found) as the same person as *José Antonio* (b. 1764, marrying at age 25).
-  2. **Andrea Francisca Mosquera González** — b. 18 Feb 1767, bapt. 25 Feb 1767 (fol. 92v; margin notes *"murió"* — died in infancy; `PDF p. 40, Book p. 161`).
-  3. **Francisco Ramón Mosquera González** — b. 1 Jan 1768, bapt. 9 Jan 1768 (fol. 99v; godfather Diego González; `PDF p. 39, Book p. 160`).
-  4. **Jacinta Juliana Mosquera González** — bapt. 19 Jun 1769 (fol. 110; `PDF pp. 40–41, Book pp. 161–162`). Married **30 Sep 1805** **Andrés González Pérez** (son of Juan González & Marina Pérez, Piñeiro; fol. 273v–274). Children: natural daughter **Antonia** (b. 26 Jun 1803, fol. 161v), and twins **Agustín** and **Pablo** (b. 20 May, bapt. 29 May 1806, fol. 182v; `PDF p. 81, Anexo p. 56`).
-  5. **Juan Benito Mosquera González** — b. 15 Oct 1771, bapt. 20 Oct 1771 (fol. 105; `PDF pp. 39–40, Book pp. 160–161`). Married **Rosa de Puga** (godparents of Benito Hilario in Eiras in 1815). Children: **Teresa Marina** (b. 2 Oct 1799, fol. 13v), **Andrés María** (fol. 17), and **Juan** (b. 7 Oct 1815, Eiras Tomo 14.5.3, fol. 32v).
-  6. **Andrés Mosquera González** — birth record not found; godfather of nephew Ignacio in 1795. Married (1st) **15 Dec 1788** **Benita Fernández González** (dau. of Bartolomé Fernández & Inés González — sister of Joseph's wife Josefa! fol. 258; `PDF pp. 35–36, Book pp. 156–157`); Benita died 14 Nov 1800 (fol. 431). Had a natural son **Ventura** (b. 1 May 1803, fol. 161v) with Juana Pérez. Married (2nd) **30 Oct 1820** **María/Benita Fernández** (dau. of Francisco Fernández & Rosa do Viso of Santa María de Salamonde; `PDF p. 42, Book p. 163; PDF p. 82, Anexo p. 57`).
-  7. **Micaela Mosquera González** — named among the children on `PDF p. 38, Book p. 159`.
-  8. **Teresa Mosquera González** — est. b. 1781–1785; married **Andrés González** → son **Andrés** bapt. 26 Jan 1807 (fol. 185v; `PDF p. 43, Book p. 164`).
+- **Known Children** *(all born in Piñeiro, San Ciprián de Las, Tomo 14.7.1 & `seixalbo`)*:
+  1. **María Micaela Mosquera González** — b. **8 May 1760**, Piñeiro (`seixalbo`; named *Micaela* on `PDF p. 38, Book p. 159`).
+  2. **Joseph (José Antonio) Mosquera González** *(direct line — see Generation 4)* — b. **13 Jan 1764**, bapt. **18 Jan 1764** (fol. 92v; godfather Diego González; `PDF p. 40, Book p. 161`). Independent Geneanet research (`seixalbo`) identifies *Joseph* (married 28 Nov 1789, whose separate baptism Albino never found) as the same person as *José Antonio* (b. 1764, marrying at age 25).
+  3. **Andrés Bruno Mosquera González** — b. **6 Oct 1765**, Piñeiro (`seixalbo`); godfather of nephew Ignacio in 1795. Married (1st) **15 Dec 1788** **Benita Fernández González** (dau. of Bartolomé Fernández González & Inés González González — sister of Joseph's wife Josefa! fol. 258; `PDF pp. 35–36, Book pp. 156–157`); Benita died 14 Nov 1800 (fol. 431). Had a natural son **Ventura** (b. 1 May 1803, fol. 161v) with Juana Pérez. Married (2nd) **30 Oct 1820** **María/Benita Fernández** (dau. of Francisco Fernández & Rosa do Viso of Santa María de Salamonde; `PDF p. 42, Book p. 163; PDF p. 82, Anexo p. 57`).
+  4. **Andrea Francisca Mosquera González** — b. 18 Feb 1767, bapt. 25 Feb 1767 (fol. 92v; margin notes *"murió"* — died in infancy; `PDF p. 40, Book p. 161`).
+  5. **Francisco Ramón Mosquera González** — b. 1 Jan 1768, bapt. 9 Jan 1768 (fol. 99v; godfather Diego González; `PDF p. 39, Book p. 160`).
+  6. **Jacinta Juliana Mosquera González** — bapt. 19 Jun 1769 (fol. 110; `PDF pp. 40–41, Book pp. 161–162`; `seixalbo` prints 19 Jun 1774). Married **30 Sep 1805** **Andrés González Pérez** (son of Juan González & Marina Pérez, Piñeiro; fol. 273v–274). Children: natural daughter **Antonia** (b. 26 Jun 1803, fol. 161v), and twins **Agustín** and **Pablo** (b. 20 May, bapt. 29 May 1806, fol. 182v; `PDF p. 81, Anexo p. 56`).
+  7. **Juan Benito Mosquera González** — b. 15 Oct 1771, bapt. 20 Oct 1771 (fol. 105; `PDF pp. 39–40, Book pp. 160–161`). Married **Rosa de Puga Pérez** of Santa Eugenia de Eiras (godparents of Benito Hilario in Eiras in 1815). Children: **Teresa Marina** (b. 2 Oct 1799, fol. 13v), **Andrés María** (fol. 17), and **Juan** (b. 7 Oct 1815, Eiras Tomo 14.5.3, fol. 32v).
+  8. **Teresa Mosquera González** — est. b. 1781–1785; married **Andrés González** (per `Book p. 164`, son Andrés bapt. 26 Jan 1807, fol. 185v; `seixalbo` lists husband as **Juan González Fernández** of Figueiroá, Amoeiro).
 
 ---
 
@@ -165,34 +165,37 @@ flowchart TD
   - **Death:** **After 11 September 1826** — he is explicitly listed as alive (*"vecino de la de San Ciprián de Las"*, whereas his wife is *"ya difunta"*) in the 11 Sep 1826 baptism of his grandson Buenaventura (`PDF p. 34, Book p. 155`). *(Albino's synthesis on Book pp. 169 & 181 inadvertently wrote `falleció en 1789` and `hijo de Manuel y Micaela` — 1789 was his marriage year and his mother was Francisca González.)*
 - **Spouse:** **Josefa Fernández González**
   - **Origin:** Lugar de Piñeiro, San Ciprián de Las.
-  - **Parents:** **Bartolomé Fernández González** (d. before Dec 1788) and **Inés González González**, vecinos of Piñeiro — married **28 December 1743** in Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Book pp. 157–158`; Geneanet `seixalbo`). *(Her sister Benita married Joseph's brother Andrés.)*
+  - **Parents:** **Bartolomé Fernández González** (*sastre* / tailor, b. c. 1726, d. before Dec 1788 — son of **José Fernández** & **Rufina González**, Piñeiro) and **Inés González González** (b. **12 February 1724**, bapt. **21 February 1724**, Piñeiro, officiant D. Baltasar Soutullo — daughter of **Pedro González** & **Manuela González**, Piñeiro), married **28 December 1743** in Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Book pp. 157–158`; Geneanet `seixalbo`). *(Note: `seixalbo`'s header displays 1720 for Inés, but its own verbatim baptismal transcription explicitly reads 1724. Her sister Benita married Joseph's brother Andrés Bruno.)*
   - **Death:** **9 August 1818**, San Ciprián de Las (Tomo 14.7.1, Defunciones, fol. 416v; `PDF p. 37, Book p. 158`).
 - **Known Children:**
-  1. **Ignacio Mosquera Fernández** *(direct line — see Generation 5)* — b. **30 July 1795**, bapt. 3 Aug 1795.
-  2. **Rosa Mosquera Fernández** — b. 24 Feb 1800, bapt. 30 Mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v; mother mis-entered as "Josefa Pérez"; `PDF p. 36, Book p. 157`).
-  3. **Benito Mosquera Fernández** — named on `PDF p. 37, Book p. 158`.
+  1. **Gabriela Mosquera Fernández** — b. **1793**, Piñeiro (`seixalbo`).
+  2. **Ignacio Mosquera Fernández («Sacristán»)** *(direct line — see Generation 5)* — b. **30 July 1795**, bapt. 3 Aug 1795.
+  3. **Rosa Mosquera Fernández** — b. 24 Feb 1800, bapt. 30 Mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v; mother mis-entered as "Josefa Pérez"; `PDF p. 36, Book p. 157`).
+  4. **Benito Mosquera Fernández** — named on `PDF p. 37, Book p. 158`.
 
 ---
 
 ### Generation 5 — 1795 – c. 1868 (3rd Great-Grandparents of Iván)
 
-- **Ignacio Mosquera Fernández**
-  - **Birth / Baptism:** Born **30 July 1795**, baptized **3 August 1795**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 144; officiant D. Jacobo González Novelle; godfather his uncle Andrés Mosquera; `PDF p. 35, Book p. 156`).
-  - **Migration:** Moved from Piñeiro (San Ciprián de Las) to neighboring **Santa Eugenia de Eiras** (San Amaro, Ourense), his wife's parish.
+- **Ignacio Mosquera Fernández («Sacristán»)**
+  - **Birth / Baptism:** Born **30 July 1795**, baptized **3 August 1795**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 144; officiant D. Jacobo González Lobelle/Novelle; signed Manuel Antonio Siota; godfather his uncle Andrés Mosquera; `PDF p. 35, Book p. 156`; `seixalbo`).
+  - **Migration / Role:** Moved from Piñeiro (San Ciprián de Las) to neighboring **Santa Eugenia de Eiras** (San Amaro, Ourense), his wife's parish; recorded with the byname *«Sacristán»* in `seixalbo`.
   - **Death:** Book p. 158 (`PDF p. 37`) cites Eiras Tomo 14.5.5 (Defunciones) as **28 July 1878 at age 73**. However, grandson Jesús's civil birth record on **28 January 1871** (`PDF pp. 67–68, Anexos pp. 5–6`) explicitly records Ignacio as **already deceased (*"ya difunto"*)** and María Antonia as a widow (*"viuda"*). Combined with born 30 Jul 1795 + age 73, **28 July 1868** (1-digit transcription slip `1868` → `1878`) fits both the age and the 1871 record.
 - **Spouse:** **María Antonia López Pérez**
-  - **Birth / Baptism:** Born **9 December 1791**, baptized **11 December 1791**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 1; `PDF p. 33, Book p. 154`).
-  - **Parents:** **José López** and **Juana Pérez**, vecinos of Santa Eugenia de Eiras (both deceased before Sep 1826).
+  - **Birth / Baptism:** Born **9 December 1791**, baptized **11/13 December 1791**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 1; signed D. Blas Penín; `PDF p. 33, Book p. 154`; `seixalbo`). Sibling: **Manuel López Pérez**.
+  - **Parents:** **José López Rodríguez** and **Juana Pérez Gallego** (married **14 April 1785**, Eiras), vecinos of Santa Eugenia de Eiras (both deceased before Sep 1826).
+  - *For María Antonia López Pérez's 6-generation ancestry back to the mid-17th century in Eiras, San Ciprián de Las, and Santa María de Freás (Punxín), see [Connected Maternal Ancestry: López–Pérez–Gallego Line](#connected-maternal-ancestry-lópezperezgallego-line-17th18th-c) below.*
   - **Death:** After 28 January 1871 (living widow when grandson Jesús was born — the only grandparent Jesús ever knew, `PDF p. 12, Book p. 9; Anexos pp. 5–6`).
-- **Known Children** *(all in Santa Eugenia de Eiras, Tomo 14.5.3; `PDF pp. 33–35, Book pp. 154–156`)*:
-  1. **Benito Hilario Mosquera López** — bapt. **14 Feb 1815** (fol. 32; book p. 155 has typo *"mil novecientos quince"* for *ochocientos*; godparents Juan Benito Mosquera & Rosa Puga).
-  2. **Carlos María (or Castor María) Mosquera López** — (fol. 36, c. 1817–1818; recorded in Geneanet `seixalbo` as *Castor María*, married **Juana López Bello** [b. 1818, Eiras] → son **José María Mosquera López** [b. 1845, Eiras]).
-  3. **Joseph Mosquera López** — b. 7 Mar 1820 (fol. 39v); lived in Ginzo-Eiras; married **Josefa Fernández** (dau. of Bartolomé Fernández & María López) → daughter **María Antonia** (San Ciprián de Las, Tomo 14.7.1, fol. 123v).
-  4. **Gabriel Mosquera López** *(direct line — see Generation 6)* — b. **15 March 1823**, bapt. 16 Mar 1823 (fol. 44v).
-  5. **Buenaventura Mosquera López** — b. 8 Sep 1826, bapt. 11 Sep 1826 (fol. 42v; godfather Buenaventura Mosquera of San Ciprián).
-  6. **Pascua Mosquera López** — b. 1829 (fol. 58; died in infancy).
-  7. **Manuel Mosquera López** — b. 1831 (fol. 61).
-  8. **Antonio Mosquera López** — b. 1832 (fol. 66); married **Juana Álvarez**; godparents of Gabriel's son Ramón (1861) and Antonio was godfather of Jesús (1871).
+- **Known Children** *(all in Santa Eugenia de Eiras, Tomo 14.5.3 & `seixalbo`; `PDF pp. 33–35, Book pp. 154–156`)*:
+  1. **Benito Hilario Mosquera López** — bapt. **14 Feb 1815** (fol. 32; book p. 155 has typo *"mil novecientos quince"* for *ochocientos*; godparents Juan Benito Mosquera & Rosa Puga); married **19 Aug 1837** (San Ciprián de Las) **Josefa Rodríguez Vázquez** of Figueiroá, Amoeiro (`seixalbo`).
+  2. **Castor María (or Carlos María) Mosquera López** — b. **8 Jan 1818**, Eiras (fol. 36; recorded in `seixalbo` as *Castor María*, married **Juana López Bello** [b. 1818, Eiras] → children Dominga [1843–1843], José María [b. 1845], Vicente [b. 1850, m. 31 Dec 1908 María del Pilar González]).
+  3. **José (Joseph) Mosquera López** — b. **7/9 Mar 1820** (fol. 39v); lived in Ginzo-Eiras; married **Josefa Fernández López** (dau. of Bartolomé Fernández & María López) → 9 children b. 1850–1867 in Xinzo/Eiras (incl. María Antonia, San Ciprián de Las Tomo 14.7.1, fol. 123v).
+  4. **María Cayetana Mosquera López** — b. **29 Mar 1822**, d. **12 Apr 1822**, Eiras (14 days old; `seixalbo`).
+  5. **Gabriel Mosquera López** *(direct line — see Generation 6)* — b. **15 March 1823**, bapt. **16 Mar 1823** (fol. 44v).
+  6. **Buenaventura Mosquera López** — b. **8 Sep 1826**, bapt. 11 Sep 1826 (fol. 42v; godfather Buenaventura Mosquera of San Ciprián); married **Gabriela López Bello** → children Domingo (1857–1857) & Manuela (b. 1860; `seixalbo`).
+  7. **Pascua Mosquera López** — b. **17 May 1829**, Eiras (fol. 58; died in infancy).
+  8. **Manuel Mosquera López** — b. **15 Jan 1831**, Eiras (fol. 61).
+  9. **Antonio Mosquera López («Sacristán»)** — b. **3 Nov 1832**, bapt. **4 Nov 1832**, Eiras (fol. 66, Abad Sebastián Sampaio); married **Juana Magdalena Álvarez de Seijo** (b. 20 Jul 1835, Reguenga, Eiras); godparents of Gabriel's son Ramón (1861) and Antonio was godfather of Jesús (1871). Parents of 7 children, including **Florinda Mosquera Álvarez** (1868–1944) — **direct ancestor of Geneanet researcher `seixalbo` (Juan Manuel Fernández López)**!
   - *(Note: Albino's summary on Book p. 169 accidentally adds "Rosa" to Ignacio's children, conflating her with Ignacio's sister Rosa b. 1800.)*
 
 ---
@@ -208,11 +211,11 @@ flowchart TD
   - **Parents:** **José Seijo** and **María de Puga**, labradores of Santa Eugenia de Eiras (both deceased before Feb 1861).
   - **Death:** Before son Ramón's trip to Cuba.
 - **Known Children** *(Santa Eugenia de Eiras, Tomo 14.5.5 & Geneanet `seixalbo`; `PDF pp. 15, 32–33, Book pp. 12, 153–154`)*:
-  1. **Domingo Antonio Mosquera Seijo** — b. **1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; born prior to the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino).
+  1. **Domingo Antonio Mosquera Seijo** — b. **3 Dec 1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; born prior to the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino).
   2. **Gregoria Mosquera Seijo** — b. 26 Oct 1854, bapt. 29 Oct 1854 (fol. 10v).
-  3. **Antonio Mosquera Seijo** — b. 13 Apr 1858, d. 13 Sep 1858 (fol. 27; referred to as *"Antonia"* in summaries on Book pp. 154 & 169).
+  3. **Antonio (or Antonia) Mosquera Seijo** — b. 12/13 Apr 1858, d. 13/14 Sep 1858 (fol. 27; referred to as *"Antonia"* in summaries on Book pp. 154, 169 and `seixalbo`).
   4. **Ramón Mosquera Seijo** — b. 26 Feb 1861 (9 PM), bapt. 28 Feb 1861 (fol. 28v; godparents uncle Antonio Mosquera & Juana Álvarez). Livestock dealer (*ganadero*) who traded meat with Cuba and visited his brother Jesús in Santiago de Cuba.
-  5. **Emilio Mosquera Seijo** — farmer (*labrador*) in Eiras (baptism not located). Sold Jesús's inherited lands in Eiras under power of attorney, though the proceeds were never remitted (`PDF p. 15, Book p. 12`).
+  5. **Emilio Mosquera Seijo** — b. **6 Dec 1864**, d. **22 Oct 1948**, Santa Eugenia de Eiras (age 83 — just 3 months after brother Jesús! Married **1916** **Dolores Vázquez**; `seixalbo`). Farmer (*labrador*) in Eiras; sold Jesús's inherited lands in Eiras under power of attorney, though the proceeds were never remitted (`PDF p. 15, Book p. 12`).
   6. **Jesús Mosquera Seijo** *(direct line — see Generation 7)* — b. **26/27 January 1871**.
 
 ---
@@ -282,35 +285,41 @@ flowchart TD
 
 ---
 
-## Connected Hidalguía Ancestry: Toubes, Villamarín Sarmiento & Mosquera Bahamonde y Puga Lines (16th–18th c.)
+## Connected Hidalguía Ancestry: Toubes, Villamarín Sarmiento & Mosquera Bahamonde y Puga Lines (15th–18th c.)
 
-Through **Francisca González Toubes** (d. 1794, wife of Generation 3 ancestor **Manuel Mosquera Sobreira**), the honorific **"Doña Magdalena Toubes"** recorded in the 1761 parish marriage (`PDF p. 38, Book p. 159`) connects directly to peer-reviewed Galician genealogical research—principally **Carlos de la Peña Vidal**, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, No. 3, 2004, pp. 47–72, indexed on `alvarez.page`), Geneanet (`seixalbo`), and regional pazo studies on the **Casa / Pazo de Dés** (Soutolongo, Lalín). This extends Iván's documented ancestry **five additional generations back to the mid-1500s** and reveals a **second noble Mosquera lineage** (*Mosquera Bahamonde y Puga* of Laias, Maside):
+Through **Francisca González Toubes** (d. 1794, wife of Generation 3 ancestor **Manuel Mosquera Sobreira**), the honorific **"Doña Magdalena Toubes"** recorded in the 1761 parish marriage (`PDF p. 38, Book p. 159`) connects directly to peer-reviewed Galician genealogical research—principally **Carlos de la Peña Vidal**, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, No. 3, 2004, pp. 47–72) and *«Avoengo dos Mosquera do Pazo de Vilariño»* (No. 10, 2012), indexed on `alvarez.page`, cousin Geneanet tree `seixalbo`, and regional pazo studies on the **Casa / Pazo de Dés** (Soutolongo, Lalín).
+
+Notable verified historical highlights along this branch:
+- **Don Juan López Mosquera Bahamonde y Puga** (*vecino* of **Santa Baia de Laias, Cenlle**): **built the stone *cruceiro* of the church of Laias at his own expense in 1661** alongside his second wife Isabel de Losada y Quiroga; left a **will dated 14 September 1669** (`alvarez.page`, Peña Vidal 2012, `seixalbo`).
+- **Pedigree collapse in Osmo/Eiras:** **Francisco II Vázquez de Toubes** (*Escribano de su Majestad*, bapt. 1630) and his wife **Francisca Vázquez de Toubes** (bapt. 1644, Eiras) were first cousins once removed, both descending from **Álvaro Vázquez de Toubes** & **María González de Alemparte** and from **Alonso de Riobó** & **María González**.
 
 ```mermaid
 flowchart TD
     %% Early-mid 1500s
-    FRODR["<b>Francisco Rodríguez</b> & <b>Catalina Vázquez</b><br/><i>San Miguel de Osmo / Riobó (Cenlle) · early–mid 1500s</i>"]
+    FRODR["<b>Francisco Rodríguez</b> & <b>Catalina Vázquez de Toubes</b><br/><i>San Miguel de Osmo / Riobó (Cenlle) · early–mid 1500s</i>"]
     JGONZ["<b>Juan González</b> & <b>Teresa González</b><br/><i>Alemparte, San Cibrao de Las · early–mid 1500s</i>"]
 
     %% Mid-late 1500s
-    AVT["<b>Álvaro Vázquez de Toubes</b><br/>m. <b>María González de Alemparte</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
+    AVT["<b>Álvaro Vázquez de Toubes</b> (d. 21 Dec 1612, Osmo)<br/>m. <b>María González de Alemparte</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
 
     %% Late 1500s - Early 1600s
-    CFVT["<b>Capitán Francisco Vázquez de Toubes</b> (bapt. 1572, Osmo)<br/>m. 4 Jan 1623 <b>María González Riobó(o)</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
-    JVS["<b>Juan Vázquez de Sabariz</b> & <b>Ana Vázquez de Toubes</b><br/><i>Eiras (San Amaro)</i>"]
+    CFVT["<b>Capitán Francisco I Vázquez de Toubes</b> (bapt. 1572, d. 6 Jan 1653, Osmo)<br/>m. 4 Jan 1623 <b>María Antonia González de Riobó</b> (d. 26 Mar 1643, Osmo)"]
+    JVS["<b>Juan Vázquez de Sabariz y Castro</b> (d. 1651)<br/>m. 17 Nov 1636 (Osmo) <b>Ana Vázquez de Toubes</b> (d. 26 Feb 1696, Eiras)<br/><i>(dau. of Pedro Vázquez de Toubes y Eiré [1589–1660] & Lucía González de Riobó)</i>"]
 
     %% Mid 1600s
-    FTOUB["<b>Francisco de Toubes</b> (bapt. 3 Feb 1630, Osmo)<br/><i>Casa da Touza, San Fiz de Navío (San Amaro)</i><br/>m. <b>Francisca Vázquez de Toubes</b> (bapt. 18 Jan 1644, Eiras)"]
+    FTOUB["<b>Francisco II Vázquez de Toubes</b> (bapt. 3 Feb 1630, Osmo)<br/><i>Escribano de S.M. · Casa da Touza, San Fiz de Navío</i><br/>m. <b>Francisca Vázquez de Toubes</b> (bapt. 18 Jan 1644, Eiras)"]
 
-    JLMOSQ["<b>Don Juan López Mosquera Bahamonde y Puga</b><br/>m. <b>Doña Catalina de Noboa Enríquez</b><br/><i>Laias (Maside, Ourense) · 17th c.</i>"]
+    JLMOSQ["<b>Don Juan López Mosquera Bahamonde y Puga</b> (will 14 Sep 1669)<br/><i>Santa Baia de Laias (Cenlle) · Built Laias church cruceiro (1661)</i><br/>m. (1) <b>Doña Catalina de Noboa Enríquez</b>"]
 
-    DVILL["<b>Don Diego de Villamarín Sarmiento</b><br/>m. <b>Doña Luisa Mosquera y Puga</b><br/><i>Lords of Casa / Pazo de Dés (Soutolongo, Lalín)</i><br/><i>(Also parents of Beatriz, m. 1696 Francisco Gil Taboada → Pazo de Bergazos)</i>"]
+    AOXEA["<b>Alonso II Oxea Nieto de Temes y Vaamonde Sarmiento</b><br/>m. <b>Beatriz Gundín Sánchez Somoza</b><br/><i>(→ Isabel de Vaamonde → Violante de Puga y Mosquera → 15th c.)</i>"]
+
+    DVILL["<b>Don Diego Oxea Sarmiento Vilamarín</b> (b. 16 Jul 1644, Soutolongo; d. >1714)<br/>m. c. 1666 <b>Doña Luisa Mosquera Nóvoa Puga</b> (d. >1699)<br/><i>Lords of Casa / Pazo de Dés (Soutolongo, Lalín)</i><br/><i>(Also parents of Beatriz, m. 1696 Francisco Gil Taboada → Pazo de Bergazos)</i>"]
 
     %% Late 1600s - Early 1700s
-    ATOUB["<b>Antonio de Toubes</b> (bapt. 18 Nov 1673, San Fiz de Navío)<br/><i>Hidalgo of Casa da Touza · Dowry 14 Jun 1700</i><br/>m. 30 Jun 1700 (Soutolongo, Lalín) <b>Francisca Villamarín Sarmiento</b><br/><i>(Also parents of Francisco de Toubes, b. 1702, & Juana María)</i>"]
+    ATOUB["<b>Antonio de Toubes y Toubes</b> (bapt. 18 Nov 1673, San Fiz de Navío)<br/><i>Hidalgo of Casa da Touza · Dowry 14 Jun 1700</i><br/>m. 30 Jun 1700 (Soutolongo, Lalín) <b>Francisca Villamarín Sarmiento</b><br/><i>(Also parents of Francisco Antonio [1702–1780] & Juana María)</i>"]
 
     %% Early-mid 1700s
-    MTOUB["<b>Doña Magdalena de Toubes y Villamarín</b> (d. 7 Jun 1765, Navío)<br/>m. <b>Diego González</b> (c. 1704 – 17 Jan 1787, Alemparte)<br/><i>Children incl. Francisca, D. Andrés Antonio (presbyter), Mª Josefa, Mª Teresa (1742), Mª Antonia</i>"]
+    MTOUB["<b>Doña Magdalena de Toubes y Villamarín</b> (d. 7 Jun 1765, Navío)<br/>m. <b>Diego González</b> (1704 – 17 Jan 1787, Alemparte; Catastro 1752)<br/><i>7 children incl. Francisca & D. Andrés González Toubes (b. 1749, priest)</i>"]
 
     %% Gen 3 connection
     FGONZ["<b>Francisca González Toubes</b> (d. 10 Sep 1794)<br/>m. 1 Jul 1761 <b>Manuel Mosquera Sobreira</b> (Gen 3)"]
@@ -321,6 +330,7 @@ flowchart TD
     CFVT --> FTOUB
     JVS --> FTOUB
     FTOUB --> ATOUB
+    AOXEA --> DVILL
     JLMOSQ --> DVILL
     DVILL --> ATOUB
     ATOUB --> MTOUB
@@ -329,6 +339,66 @@ flowchart TD
     style JLMOSQ fill:#eef4fb,stroke:#2c5282,stroke-width:2px
     style DVILL fill:#eef4fb,stroke:#2c5282,stroke-width:2px
     style FGONZ fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+```
+
+### Extended Medieval Hidalguía Lines (15th–16th c. — Secondary Compilations)
+
+> **Sourcing note:** Unlike Generations 1–9 above (which rest on direct parish and civil registry records), the deeper 15th–16th century medieval extensions below derive from secondary Galician nobiliary compilations indexed in `seixalbo` and Carlos de la Peña Vidal's monographs and are preserved separately for historical context.
+
+- **Vaamonde / Vilamarín / Puga–Mosquera line (through Diego Oxea Sarmiento Vilamarín):**
+  - **Alonso II Oxea Nieto de Temes** (son of **Alonso Suárez Nieto de Temes** & **Isabel de Vaamonde Sarmiento y Vilamarín Sotomayor** [c. 1580–1630]) & **Beatriz Gundín Sánchez Somoza** (dau. of **Cristóbal Alonso Gundín Salgado** & **María Sánchez da Somoza y Traspenas**, Goiás/Cercio, Lalín).
+  - Isabel de Vaamonde was the daughter of **Juan Alonso López de Vaamonde y Sarmiento** (b. <1565, d. >1596) & **Ana de Vilamarín y Zúñiga** → paternal grandparents **Alonso López de Vaamonde y Mosquera** & **Beatriz de Cadórniga Losada y Sarmiento** → **Lope García Varela Vaamonde** & **Violante de Puga y Mosquera** → **Pedro IV Vázquez de Puga** (Roucos, Pena, Cenlle; d. >1516, buried at Santo Domingo de Ribadavia) & **Sancha Bella Mosquera** (d. >1516, Santo Domingo de Ribadavia — a **third historical Mosquera connection**!).
+  - Other documented 15th-century ancestors in this cluster include **García II Díaz de Cadórniga y Castro** (1440–c. 1495, buried at Montederramo) & **Mayor Álvarez de Losada** (d. 1516); **Pedro Sarmiento de Villandrando** & **Aldonza de Arellano**; **Luis III de Vilamarín y Bolaño** (d. c. 1570) & **Inés de Zúñiga y Sotomayor** (d. >1578), back to **Luis I de Villamarín** & **Violante de Noguerol y Montenegro** and **Álvaro II González de Ribadeneira** (d. <1522) & **María de Miranda y Bolaño** (d. 1527).
+- **Toubes / Taboada / Deza line (through Catalina Vázquez de Toubes):**
+  - **Catalina Vázquez de Toubes** → **Manuel I de Toubes Taboada y Temes** & **Teresa Sánchez de Soutolongo** → **Alonso II Núñez de Taboada y Deza** & **Leonor Vázquez de Temes Sotelo** → **Alonso I Núñez de Taboada** & **Clara Rodríguez de Deza Churruchao**, and **Juan Vázquez de Temes** & **Leonor Sotelo**; **Pedro II López Gundín de Soutolongo** & **Inés Vázquez Varela y Ulloa**.
+
+---
+
+## Connected Maternal Ancestry: López–Pérez–Gallego Line (17th–18th c.)
+
+Through **María Antonia López Pérez** (b. 9 Dec 1791, Santa Eugenia de Eiras; wife of Generation 5 ancestor **Ignacio Mosquera Fernández**), verbatim parish transcriptions in cousin tree `seixalbo` extend her ancestry **six generations back to the mid-17th century** across **Santa Eugenia de Eiras**, **San Ciprián de Las**, and **Santa María de Freás (Punxín, Ourense)**:
+
+```mermaid
+flowchart TD
+    %% Gen 6 (mid-1600s)
+    FGALL["<b>Francisco Gallego</b> & <b>Catalina Pérez</b><br/><i>Santa María de Freás (Punxín) · mid-1600s</i>"]
+
+    %% Gen 5 (late 1600s)
+    SLOP["<b>Sebastián López</b> & <b>Tomasa López</b><br/><i>San Cibrao de Las</i>"]
+    BST["<b>Bartolomé de Santo Tomé</b> & <b>María Rodríguez</b><br/><i>m. 27 Sep 1699 · Eiras</i>"]
+    MFON["<b>Manuel de Fontes</b> & <b>María González</b><br/><i>Eiras</i>"]
+    LGALL["<b>Lorenzo Gallego Pérez</b> (b. 2 Aug 1682, Freás)<br/>& <b>María Rodríguez</b>"]
+
+    %% Gen 4 (early 1700s)
+    BLOP["<b>Benito López López</b> (Las)<br/>& <b>Benita de Santo Tomé Rodríguez</b> (Eiras)"]
+    BROD["<b>Bartolomé Rodríguez</b> & <b>María Fernández</b><br/><i>Eiras</i>"]
+    JPER["<b>Jacinto Pérez</b> & <b>Bernarda González</b><br/><i>Eiras</i>"]
+    BGALL["<b>Bartolomé Gallego Rodríguez</b> (b. 20 Oct 1715, Freás)<br/>& <b>Ana María Araújo</b> (Freás)"]
+
+    %% Gen 3 (mid 1700s)
+    JBLOP["<b>Juan Benito López de Santo Tomé</b> (Eiras)<br/>m. 2 Nov 1758 (Eiras) <b>Teresa Rodríguez Fernández</b>"]
+    BPER["<b>Benito Pérez González</b> (Eiras)<br/>m. 8 Mar 1762 (Las) <b>Lucía Escolástica Gallego Araújo</b> (b. 19 Dec 1746, Freás)"]
+
+    %% Gen 2 (late 1700s)
+    JLOP["<b>José López Rodríguez</b> (Eiras)<br/>m. 14 Apr 1785 (Eiras) <b>Juana Pérez Gallego</b>"]
+
+    %% Gen 1 (Gen 5 of Mosquera tree)
+    MALOP["<b>María Antonia López Pérez</b> (b. 9 Dec 1791, Eiras)<br/>m. <b>Ignacio Mosquera Fernández ('Sacristán')</b> (Gen 5)"]
+
+    FGALL --> LGALL
+    SLOP --> BLOP
+    BST --> BLOP
+    MFON --> JPER
+    LGALL --> BGALL
+    BLOP --> JBLOP
+    BROD --> JBLOP
+    JPER --> BPER
+    BGALL --> BPER
+    JBLOP --> JLOP
+    BPER --> JLOP
+    JLOP --> MALOP
+
+    style MALOP fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
 ```
 
 ---
@@ -387,7 +457,8 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 | 12 | **Juana (dau. of Blas de la Iglesia & Teresa Mosquera)** | `Book p. 167` transcribes *"mil ochocientos diecinueve"* (1819) | Original scan (`Anexo p. 64`) margin reads **1810** and text reads *"mil ochocientos diez"* | **16 December 1810** (bapt. 19 Dec 1810). |
 | 13 | **Joseph vs. José Antonio Mosquera González** | `Book pp. 158, 161` list *José Antonio* (b. 13 Jan 1764) and *Joseph* (m. 28 Nov 1789, birth not found) separately | Independent Geneanet research (`seixalbo`, Juan Manuel Fernández López) identifies them as the **same individual** (marrying at age 25) | Unified as **Joseph (José Antonio) Mosquera González** (b. 13 Jan 1764) with attribution to `seixalbo`. |
 | 14 | **María López ("Maruja") second surname** | Albino's 2004 memoir (`Book pp. 10, 25`) writes **María López López** | Official obituary (`esquelasdegalicia.es`) records her as **María López Pazos**, *"Viuda de Antonio Mosquera Vega"*, d. **23 Jul 2018** at age 97 (Santa Marta de Velle) | Updated to **María López Pazos ("Maruja")**, retaining the memoir variant transparently. |
-| 15 | **Date slips in Geneanet `seixalbo`** | `seixalbo` lists Micaela Sobreira's death as `16 Aug 1765` (her husband's date) and Gabriel Mosquera López's birth as `1871` (his son Jesús's year) | Primary parish records in `docs/mosquera.pdf` prove Micaela's funeral was **17 Jan 1769** (`Anexo p. 59`) and Gabriel was born **15 Mar 1823** (`Book p. 154`, Eiras fol. 44v) | Primary parish dates from `docs/mosquera.pdf` retained; `seixalbo` slips flagged to avoid copying into `ivmosquera`. |
+| 15 | **Date slips in Geneanet `seixalbo`** | `seixalbo` lists Micaela Sobreira's death as `16 Aug 1765` (her husband's date) and duplicates Gabriel Mosquera López with `1871` (his son Jesús's birth) alongside `16 Mar 1823` | Primary parish records in `docs/mosquera.pdf` prove Micaela's funeral was **17 Jan 1769** (`Anexo p. 59`) and Gabriel was born **15 Mar 1823** (`Book p. 154`, Eiras fol. 44v) | Primary parish dates from `docs/mosquera.pdf` retained; `seixalbo` slips flagged to avoid copying into `ivmosquera`. |
+| 16 | **Inés González González birth year** | `seixalbo` profile header displays `12 Feb 1720` | `seixalbo`'s own verbatim parish baptism transcription (signed *D. Balthasar Soutullo*) explicitly reads *"En 21 de febrero de 724 [1724] ... nació el día 12 de dicho mes"* | Recorded as **12 February 1724** (bapt. 21 Feb 1724), matching the verbatim parish record. |
 
 ---
 

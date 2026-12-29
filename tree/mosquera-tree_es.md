@@ -3,7 +3,7 @@
 **Titular:** Iván Mosquera Paulo  
 **Padre:** Ramón Mosquera López  
 **Fuente principal:** Albino Sanjuán Mosquera, *Memorandum de Antecedentes Familiares* (iniciado en enero de 2004), [docs/mosquera.pdf](../docs/mosquera.pdf).  
-**Fuentes secundarias contrastadas:** Carlos de la Peña Vidal, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72, indexado en `alvarez.page`); árbol de Geneanet `seixalbo` (Juan Manuel Fernández López); hemeroteca y archivos necrológicos de Galicia (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`, `farodevigo.es`, `lavozdegalicia.es`).
+**Fuentes secundarias contrastadas:** Carlos de la Peña Vidal, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72) y *«Avoengo dos Mosquera do Pazo de Vilariño»* (n.º 10, 2012), indexados en `alvarez.page`; árbol primo en Geneanet `seixalbo` (*«Las raíces genealógicas de Leo»*, de Juan Manuel Fernández López, descendiente de Antonio Mosquera López [nac. 1832], hermano de Gabriel Mosquera López); hemeroteca y archivos necrológicos de Galicia (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`, `farodevigo.es`, `lavozdegalicia.es`).
 
 > **Convención de citas:** Dado que `docs/mosquera.pdf` es una selección de 90 páginas con los capítulos y anexos relativos a los Mosquera procedentes del volumen encuadernado más amplio de Albino Sanjuán Mosquera, las citas indican tanto la **página del PDF** (`PDF p. X`) como la **página impresa original del libro o anexo** (`Libro p. Y` o `Anexo p. Z`), además de la referencia parroquial o del Registro Civil cuando consta.
 
@@ -32,12 +32,12 @@ flowchart TD
     J_SIBS["Hermanos:<br/>Rosa (1800), Benito"]
 
     %% Gen 6
-    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15 mar 1823 – ant. 1918 · Eiras<br/>c. Benita Seijo Puga"]
-    I_SIBS["Hermanos (Eiras):<br/>Benito Hilario (1815), Carlos María,<br/>Joseph (1820), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832)"]
+    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 mar 1823 – ant. 1918 · Eiras<br/>c. Benita Seijo Puga (Beariz)"]
+    I_SIBS["Hermanos (Eiras):<br/>Benito Hilario (1815), Castor/Carlos Mª (1818),<br/>José (1820), Mª Cayetana (1822), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832 → seixalbo)"]
 
     %% Gen 7
     JESUS["<b>Gen 7: Jesús Mosquera Seijo</b><br/>26/27 ene 1871 – 15 jul 1948<br/><i>Eiras → Cuba → La Batundeira (Velle)</i><br/>c. Catalina Vega Alonso (1885–1963)"]
-    G_SIBS["Hermanos (Eiras):<br/>Domingo Antonio (1850, seixalbo), Gregoria (1854),<br/>Antonio (1858–1858), Ramón (1861, ganadero), Emilio"]
+    G_SIBS["Hermanos (Eiras):<br/>Domingo Antonio (1850), Gregoria (1854),<br/>Antonio/a (1858–1858), Ramón (1861), Emilio (1864–1948)"]
 
     %% Gen 8
     ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>c. ca. 1940s María López Pazos ('Maruja', c. 1921–2018)<br/><i>La Batundeira, Velle (Ourense)</i>"]
@@ -116,7 +116,7 @@ flowchart TD
 - **Antonio (Pérez) Mosquera García**
   - **Nacimiento estimado:** c. 1695–1705, probablemente en San Miguel de Vilar de Rey (`PDF p. 48, Libro p. 169`).
   - **Matrimonio:** **8 de mayo de 1720**, Parroquia de San Ciprián de Las (Tomo 14.7.1, fol. 220; oficiante Baltasar Soutullo; testigos Carlos López, Rosa María Soutullo de Beariz y Blas García; `PDF pp. 44–45, Libro pp. 165–166; PDF p. 86, Anexo p. 60`).
-  - **Defunción:** **16 de agosto de 1765**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, Defunciones; `PDF p. 83, Anexo p. 58`). Sepultado el **17 de agosto de 1765** en la *Capilla mayor* de la iglesia con asistencia de 11 sacerdotes; otorgó testamento verbal ante testigos. *(La Libro p. 165 indica `6-8-1765`, pero el original manuscrito dice con claridad «diez y seis de Agosto».)*
+  - **Defunción:** **16 de agosto de 1765**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, Defunciones; `PDF p. 83, Anexo p. 58`; transcripción literal en `seixalbo`). Sepultado el **17 de agosto de 1765** en la *Capilla mayor* de la iglesia con asistencia de 11 sacerdotes; dos funciones funerales el **27 de octubre de 1765** con 8 sacerdotes (firmado *Antonio Gómez de Joga*); otorgó testamento ante testigos: Manuel Fernández, Vicente Vázquez, Francisco González (Piñeiro), Francisco Bermello y Francisco Prieto (San Ciprián). *(La Libro p. 165 indica `6-8-1765`, pero el original manuscrito dice con claridad «diez y seis de Agosto».)*
   - **Nota sobre el apellido:** En el acta matrimonial del 8 de mayo de 1720 (`Anexo p. 60`), el margen izquierdo escribe *«Anto. Pérez con Michaela Sobreyra»*, el cuerpo reza *«Anto. Mosqra. hijo legmo. de Adrián Pérez Mosqra.»*, y una semana después (15 de mayo de 1720, asiento siguiente en el mismo folio) él y su esposa firman como testigos llamados *«Anto. Pérez, Michaela Sobreyra»*. Esto refleja el apellido compuesto gallego habitual *Pérez Mosquera*.
 - **Cónyuge:** **Micaela Sobreira López**
   - **Bautismo:** **26 de marzo de 1702**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 20v; padrinos Jacinto Rivera de Santa Comba de Trevoedo y Micaela López de San Amaro de Montes; `PDF p. 44, Libro p. 165`).
@@ -139,21 +139,21 @@ flowchart TD
 - **Manuel Mosquera Sobreira**
   - **Nacimiento:** Fecha y lugar no localizados (probablemente Piñeiro, San Ciprián de Las, c. 1720–1740).
   - **Matrimonio:** **1 de julio de 1761**, San Ciprián de Las (Tomo 14.7.1, fol. 245; oficiante D. Agustín Hidalgo de Santa Eugenia de Eiras; testigos Andrés y Josefa González; `PDF pp. 37–38, Libro pp. 158–159`).
-  - **Defunción:** **27 de marzo de 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); sepultado el 28 de marzo de 1801 en el cuerpo de la iglesia con asistencia de 9 sacerdotes (`PDF p. 38, Libro p. 159`).
+  - **Defunción:** **27 de marzo de 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); sepultado el 28 de marzo de 1801 en el cuerpo de la iglesia con asistencia de 9 sacerdotes — acta firmada por su cuñado, el presbítero **Andrés González y Toubes** (*cura en vacante*; `PDF p. 38, Libro p. 159`; `seixalbo`).
 - **Cónyuge:** **Francisca González Toubes**
   - **Origen:** Lugar de Alemparte, San Ciprián de Las.
-  - **Padres:** **Diego González** (nac. c. **1704**, f. **17 de enero de 1787**, Alemparte / San Fiz de Navío) y **Doña Magdalena de Toubes y Villamarín** (f. **7 de junio de 1765**, San Fiz de Navío), vecinos de Alemparte (`PDF p. 38, Libro p. 159`; Peña Vidal 2004; `alvarez.page`; Geneanet `seixalbo`). Su defunción en 1765 explica además la deducción de Albino (`Libro p. 161`) de que entre 1767 y 1771 solo actuase como padrino el abuelo Diego González por haber fallecido ya la abuela materna. Francisca tuvo además un hermano presbítero, **D. Andrés Antonio González Toubes** (`PDF p. 41, Libro p. 162`), y hermanas María Josefa, María Teresa (nac. 1742) y María Antonia.
-  - *Para la ascendencia documentada de Doña Magdalena de Toubes y Villamarín hasta mediados del siglo XVI (incluyendo la Casa da Touza, la Casa/Pazo de Dés y Don Juan López Mosquera Bahamonde y Puga), véase [Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga](#ascendencia-hidalga-conectada-líneas-toubes-villamarín-sarmiento-y-mosquera-bahamonde-y-puga-siglos-xvixviii) más abajo.*
+  - **Padres:** **Diego González** (nac. **1704**, f. **17 de enero de 1787**, Alemparte, 83 años) y **Doña Magdalena de Toubes y Villamarín** (f. **7 de junio de 1765**, San Fiz de Navío), vecinos de Alemparte (`PDF p. 38, Libro p. 159`; Peña Vidal 2004; `alvarez.page`; Geneanet `seixalbo`). El asiento de Diego González en el **Catastro de Ensenada (1752)** (transcrito en `seixalbo`) detalla 5 casas, ~18 fincas en Alemparte, foros pagados al Conde de Ribadavia y al Cabildo de Santiago, 2 vacas con cría, 3 bueyes, 5 colmenas y 3 cerdos. La defunción de Magdalena en 1765 explica además la deducción de Albino (`Libro p. 161`) de que entre 1767 y 1771 solo actuase como padrino el abuelo Diego. Sus **7 hijos documentados** (`seixalbo`) fueron: **María Josefa** (nac. 29 jun 1738), **Francisco Antonio** (nac. 15 oct 1740), **María Teresa** (nac. 26 jul 1742), **Andrés Antonio** (nac. 6 feb 1745), **María Antonia** (baut. 27 nov 1746), **Andrés González Toubes** (nac. 13 sep 1749, baut. 30 sep 1749 — presbítero / *cura en vacante* de San Ciprián de Las) y **Francisca González Toubes**.
+  - *Para la ascendencia documentada de Doña Magdalena de Toubes y Villamarín hasta los siglos XV–XVI (Casa da Touza, Casa/Pazo de Dés, Don Juan López Mosquera Bahamonde y Puga y líneas medievales Toubes/Villamarín/Puga–Mosquera), véase [Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga](#ascendencia-hidalga-conectada-líneas-toubes-villamarín-sarmiento-y-mosquera-bahamonde-y-puga-siglos-xvxviii) más abajo.*
   - **Defunción:** **10 de septiembre de 1794**, San Ciprián de Las (Tomo 14.7.1, fol. 425; `PDF p. 38, Libro p. 159`).
-- **Hijos documentados** *(todos en Piñeiro, San Ciprián de Las, Tomo 14.7.1)*:
-  1. **Joseph (José Antonio) Mosquera González** *(línea directa — véase Generación 4)* — nac. **13 ene 1764**, baut. **18 ene 1764** (fol. 92v; padrino Diego González; `PDF p. 40, Libro p. 161`). La investigación independiente en Geneanet (`seixalbo`) identifica a *Joseph* (casado el 28 nov 1789, cuyo bautismo separado Albino no halló) con *José Antonio* (nac. 1764, casado con 25 años).
-  2. **Andrea Francisca Mosquera González** — nac. 18 feb 1767, baut. 25 feb 1767 (fol. 92v; nota marginal *«murió»* — fallecida en la infancia; `PDF p. 40, Libro p. 161`).
-  3. **Francisco Ramón Mosquera González** — nac. 1 ene 1768, baut. 9 ene 1768 (fol. 99v; padrino Diego González; `PDF p. 39, Libro p. 160`).
-  4. **Jacinta Juliana Mosquera González** — baut. 19 jun 1769 (fol. 110; `PDF pp. 40–41, Libro pp. 161–162`). Casada el **30 sep 1805** con **Andrés González Pérez** (hijo de Juan González y Marina Pérez, Piñeiro; fol. 273v–274). Hijos: hija natural **Antonia** (nac. 26 jun 1803, fol. 161v) y los gemelos **Agustín** y **Pablo** (nac. 20 may, baut. 29 may 1806, fol. 182v; `PDF p. 81, Anexo p. 56`).
-  5. **Juan Benito Mosquera González** — nac. 15 oct 1771, baut. 20 oct 1771 (fol. 105; `PDF pp. 39–40, Libro pp. 160–161`). Casado con **Rosa de Puga** (padrinos de Benito Hilario en Eiras en 1815). Hijos: **Teresa Marina** (nac. 2 oct 1799, fol. 13v), **Andrés María** (fol. 17) y **Juan** (nac. 7 oct 1815, Eiras Tomo 14.5.3, fol. 32v).
-  6. **Andrés Mosquera González** — acta de nacimiento no localizada; padrino de su sobrino Ignacio en 1795. Casado en 1.as nupcias el **15 dic 1788** con **Benita Fernández González** (hija de Bartolomé Fernández e Inés González — hermana de Josefa, la esposa de Joseph; fol. 258; `PDF pp. 35–36, Libro pp. 156–157`); Benita falleció el 14 nov 1800 (fol. 431). Tuvo un hijo natural llamado **Ventura** (nac. 1 may 1803, fol. 161v) con Juana Pérez. Casado en 2.as nupcias el **30 oct 1820** con **María/Benita Fernández** (hija de Francisco Fernández y Rosa do Viso, de Santa María de Salamonde; `PDF p. 42, Libro p. 163; PDF p. 82, Anexo p. 57`).
-  7. **Micaela Mosquera González** — mencionada entre los hijos en `PDF p. 38, Libro p. 159`.
-  8. **Teresa Mosquera González** — nac. est. 1781–1785; casada con **Andrés González** → hijo **Andrés** baut. 26 ene 1807 (fol. 185v; `PDF p. 43, Libro p. 164`).
+- **Hijos documentados** *(todos en Piñeiro, San Ciprián de Las, Tomo 14.7.1 y `seixalbo`)*:
+  1. **María Micaela Mosquera González** — nac. **8 may 1760**, Piñeiro (`seixalbo`; citada como *Micaela* en `PDF p. 38, Libro p. 159`).
+  2. **Joseph (José Antonio) Mosquera González** *(línea directa — véase Generación 4)* — nac. **13 ene 1764**, baut. **18 ene 1764** (fol. 92v; padrino Diego González; `PDF p. 40, Libro p. 161`). La investigación independiente en Geneanet (`seixalbo`) identifica a *Joseph* (casado el 28 nov 1789, cuyo bautismo separado Albino no halló) con *José Antonio* (nac. 1764, casado con 25 años).
+  3. **Andrés Bruno Mosquera González** — nac. **6 oct 1765**, Piñeiro (`seixalbo`); padrino de su sobrino Ignacio en 1795. Casado en 1.as nupcias el **15 dic 1788** con **Benita Fernández González** (hija de Bartolomé Fernández González e Inés González González — hermana de Josefa, la esposa de Joseph; fol. 258; `PDF pp. 35–36, Libro pp. 156–157`); Benita falleció el 14 nov 1800 (fol. 431). Tuvo un hijo natural llamado **Ventura** (nac. 1 may 1803, fol. 161v) con Juana Pérez. Casado en 2.as nupcias el **30 oct 1820** con **María/Benita Fernández** (hija de Francisco Fernández y Rosa do Viso, de Santa María de Salamonde; `PDF p. 42, Libro p. 163; PDF p. 82, Anexo p. 57`).
+  4. **Andrea Francisca Mosquera González** — nac. 18 feb 1767, baut. 25 feb 1767 (fol. 92v; nota marginal *«murió»* — fallecida en la infancia; `PDF p. 40, Libro p. 161`).
+  5. **Francisco Ramón Mosquera González** — nac. 1 ene 1768, baut. 9 ene 1768 (fol. 99v; padrino Diego González; `PDF p. 39, Libro p. 160`).
+  6. **Jacinta Juliana Mosquera González** — baut. 19 jun 1769 (fol. 110; `PDF pp. 40–41, Libro pp. 161–162`; `seixalbo` indica 19 jun 1774). Casada el **30 sep 1805** con **Andrés González Pérez** (hijo de Juan González y Marina Pérez, Piñeiro; fol. 273v–274). Hijos: hija natural **Antonia** (nac. 26 jun 1803, fol. 161v) y los gemelos **Agustín** y **Pablo** (nac. 20 may, baut. 29 may 1806, fol. 182v; `PDF p. 81, Anexo p. 56`).
+  7. **Juan Benito Mosquera González** — nac. 15 oct 1771, baut. 20 oct 1771 (fol. 105; `PDF pp. 39–40, Libro pp. 160–161`). Casado con **Rosa de Puga Pérez** de Santa Eugenia de Eiras (padrinos de Benito Hilario en Eiras en 1815). Hijos: **Teresa Marina** (nac. 2 oct 1799, fol. 13v), **Andrés María** (fol. 17) y **Juan** (nac. 7 oct 1815, Eiras Tomo 14.5.3, fol. 32v).
+  8. **Teresa Mosquera González** — nac. est. 1781–1785; casada con **Andrés González** (según `Libro p. 164`, hijo Andrés baut. 26 ene 1807, fol. 185v; `seixalbo` consigna como marido a **Juan González Fernández** de Figueiroá, Amoeiro).
 
 ---
 
@@ -165,34 +165,37 @@ flowchart TD
   - **Defunción:** **Posterior al 11 de septiembre de 1826** — consta explícitamente como vivo (*«vecino de la de San Ciprián de Las»*, mientras su esposa consta *«ya difunta»*) en el bautismo de su nieto Buenaventura del 11 sep 1826 (`PDF p. 34, Libro p. 155`). *(La síntesis de Albino en Libro pp. 169 y 181 escribió por descuido `falleció en 1789` e `hijo de Manuel y Micaela`: 1789 fue su año de matrimonio y su madre era Francisca González.)*
 - **Cónyuge:** **Josefa Fernández González**
   - **Origen:** Lugar de Piñeiro, San Ciprián de Las.
-  - **Padres:** **Bartolomé Fernández González** (f. antes de dic 1788) e **Inés González González**, vecinos de Piñeiro — casados el **28 de diciembre de 1743** en Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Libro pp. 157–158`; Geneanet `seixalbo`). *(Su hermana Benita casó con Andrés, hermano de Joseph.)*
+  - **Padres:** **Bartolomé Fernández González** (*sastre*, nac. c. 1726, f. antes de dic 1788 — hijo de **José Fernández** y **Rufina González**, Piñeiro) e **Inés González González** (nac. **12 de febrero de 1724**, baut. **21 de febrero de 1724**, Piñeiro, oficiante D. Baltasar Soutullo — hija de **Pedro González** y **Manuela González**, Piñeiro), casados el **28 de diciembre de 1743** en Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Libro pp. 157–158`; Geneanet `seixalbo`). *(Nota: la cabecera de `seixalbo` muestra 1720 para Inés, pero su propia transcripción literal del bautismo indica expresamente 1724. Su hermana Benita casó con Andrés Bruno, hermano de Joseph.)*
   - **Defunción:** **9 de agosto de 1818**, San Ciprián de Las (Tomo 14.7.1, Defunciones, fol. 416v; `PDF p. 37, Libro p. 158`).
 - **Hijos documentados:**
-  1. **Ignacio Mosquera Fernández** *(línea directa — véase Generación 5)* — nac. **30 de julio de 1795**, baut. 3 ago 1795.
-  2. **Rosa Mosquera Fernández** — nac. 24 feb 1800, baut. 30 mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v; la madre figura por error como «Josefa Pérez»; `PDF p. 36, Libro p. 157`).
-  3. **Benito Mosquera Fernández** — mencionado en `PDF p. 37, Libro p. 158`.
+  1. **Gabriela Mosquera Fernández** — nac. **1793**, Piñeiro (`seixalbo`).
+  2. **Ignacio Mosquera Fernández («Sacristán»)** *(línea directa — véase Generación 5)* — nac. **30 de julio de 1795**, baut. 3 ago 1795.
+  3. **Rosa Mosquera Fernández** — nac. 24 feb 1800, baut. 30 mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v; la madre figura por error como «Josefa Pérez»; `PDF p. 36, Libro p. 157`).
+  4. **Benito Mosquera Fernández** — mencionado en `PDF p. 37, Libro p. 158`.
 
 ---
 
 ### Generación 5 — 1795 – c. 1868 (3.ºs Tatarabuelos de Iván)
 
-- **Ignacio Mosquera Fernández**
-  - **Nacimiento / Bautismo:** Nacido el **30 de julio de 1795**, bautizado el **3 de agosto de 1795**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 144; oficiante D. Jacobo González Novelle; padrino su tío Andrés Mosquera; `PDF p. 35, Libro p. 156`).
-  - **Traslado:** Se trasladó desde Piñeiro (San Ciprián de Las) a la vecina parroquia de **Santa Eugenia de Eiras** (San Amaro, Ourense), de donde era natural su esposa.
+- **Ignacio Mosquera Fernández («Sacristán»)**
+  - **Nacimiento / Bautismo:** Nacido el **30 de julio de 1795**, bautizado el **3 de agosto de 1795**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 144; oficiante D. Jacobo González Lobelle/Novelle; firmado Manuel Antonio Siota; padrino su tío Andrés Mosquera; `PDF p. 35, Libro p. 156`; `seixalbo`).
+  - **Traslado / Apodo:** Se trasladó desde Piñeiro (San Ciprián de Las) a la vecina parroquia de **Santa Eugenia de Eiras** (San Amaro, Ourense), de donde era natural su esposa; registrado con el apodo *«Sacristán»* en `seixalbo`.
   - **Defunción:** La Libro p. 158 (`PDF p. 37`) cita el Tomo 14.5.5 de Defunciones de Eiras con fecha **28 de julio de 1878 a la edad de 73 años**. Sin embargo, la partida civil de nacimiento de su nieto Jesús del **28 de enero de 1871** (`PDF pp. 67–68, Anexos pp. 5–6`) declara expresamente a Ignacio **ya difunto** y a María Antonia como *viuda*. Combinado con su nacimiento el 30 jul 1795 y la edad de 73 años, el **28 de julio de 1868** (error de un dígito `1868` → `1878`) encaja exactamente con ambos datos.
 - **Cónyuge:** **María Antonia López Pérez**
-  - **Nacimiento / Bautismo:** Nacida el **9 de diciembre de 1791**, bautizada el **11 de diciembre de 1791**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 1; `PDF p. 33, Libro p. 154`).
-  - **Padres:** **José López** y **Juana Pérez**, vecinos de Santa Eugenia de Eiras (ambos fallecidos antes de sep 1826).
+  - **Nacimiento / Bautismo:** Nacida el **9 de diciembre de 1791**, bautizada el **11/13 de diciembre de 1791**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 1; firmado D. Blas Penín; `PDF p. 33, Libro p. 154`; `seixalbo`). Hermano: **Manuel López Pérez**.
+  - **Padres:** **José López Rodríguez** y **Juana Pérez Gallego** (casados el **14 de abril de 1785**, Eiras), vecinos de Santa Eugenia de Eiras (ambos fallecidos antes de sep 1826).
+  - *Para la ascendencia de 6 generaciones de María Antonia López Pérez hasta mediados del siglo XVII en Eiras, San Ciprián de Las y Santa María de Freás (Punxín), véase [Ascendencia Materna Conectada: Línea López–Pérez–Gallego](#ascendencia-materna-conectada-línea-lópezperezgallego-siglos-xviixviii) más abajo.*
   - **Defunción:** Posterior al 28 de enero de 1871 (vivía viuda al nacer su nieto Jesús — fue la única abuela a la que Jesús llegó a conocer, `PDF p. 12, Libro p. 9; Anexos pp. 5–6`).
-- **Hijos documentados** *(todos en Santa Eugenia de Eiras, Tomo 14.5.3; `PDF pp. 33–35, Libro pp. 154–156`)*:
-  1. **Benito Hilario Mosquera López** — baut. **14 feb 1815** (fol. 32; la Libro p. 155 tiene la errata *«mil novecientos quince»* por *ochocientos*; padrinos Juan Benito Mosquera y Rosa Puga).
-  2. **Carlos María (o Castor María) Mosquera López** — (fol. 36, c. 1817–1818; registrado en Geneanet `seixalbo` como *Castor María*, casado con **Juana López Bello** [nac. 1818, Eiras] → hijo **José María Mosquera López** [nac. 1845, Eiras]).
-  3. **Joseph Mosquera López** — nac. 7 mar 1820 (fol. 39v); vecino de Ginzo-Eiras; casado con **Josefa Fernández** (hija de Bartolomé Fernández y María López) → hija **María Antonia** (San Ciprián de Las, Tomo 14.7.1, fol. 123v).
-  4. **Gabriel Mosquera López** *(línea directa — véase Generación 6)* — nac. **15 de marzo de 1823**, baut. 16 mar 1823 (fol. 44v).
-  5. **Buenaventura Mosquera López** — nac. 8 sep 1826, baut. 11 sep 1826 (fol. 42v; padrino Buenaventura Mosquera de San Ciprián).
-  6. **Pascua Mosquera López** — nac. 1829 (fol. 58; falleció siendo párvula).
-  7. **Manuel Mosquera López** — nac. 1831 (fol. 61).
-  8. **Antonio Mosquera López** — nac. 1832 (fol. 66); casado con **Juana Álvarez**; padrinos de Ramón (1861) y Antonio padrino de Jesús (1871), hijos de Gabriel.
+- **Hijos documentados** *(todos en Santa Eugenia de Eiras, Tomo 14.5.3 y `seixalbo`; `PDF pp. 33–35, Libro pp. 154–156`)*:
+  1. **Benito Hilario Mosquera López** — baut. **14 feb 1815** (fol. 32; la Libro p. 155 tiene la errata *«mil novecientos quince»* por *ochocientos*; padrinos Juan Benito Mosquera y Rosa Puga); casado el **19 ago 1837** (San Ciprián de Las) con **Josefa Rodríguez Vázquez** de Figueiroá, Amoeiro (`seixalbo`).
+  2. **Castor María (o Carlos María) Mosquera López** — nac. **8 ene 1818**, Eiras (fol. 36; registrado en `seixalbo` como *Castor María*, casado con **Juana López Bello** [nac. 1818, Eiras] → hijos Dominga [1843–1843], José María [nac. 1845] y Vicente [nac. 1850, c. 31 dic 1908 María del Pilar González]).
+  3. **José (Joseph) Mosquera López** — nac. **7/9 mar 1820** (fol. 39v); vecino de Ginzo-Eiras; casado con **Josefa Fernández López** (hija de Bartolomé Fernández y María López) → 9 hijos nac. 1850–1867 en Xinzo/Eiras (incl. María Antonia, San Ciprián de Las Tomo 14.7.1, fol. 123v).
+  4. **María Cayetana Mosquera López** — nac. **29 mar 1822**, f. **12 abr 1822**, Eiras (14 días; `seixalbo`).
+  5. **Gabriel Mosquera López** *(línea directa — véase Generación 6)* — nac. **15 de marzo de 1823**, baut. **16 mar 1823** (fol. 44v).
+  6. **Buenaventura Mosquera López** — nac. **8 sep 1826**, baut. 11 sep 1826 (fol. 42v; padrino Buenaventura Mosquera de San Ciprián); casado con **Gabriela López Bello** → hijos Domingo (1857–1857) y Manuela (nac. 1860; `seixalbo`).
+  7. **Pascua Mosquera López** — nac. **17 may 1829**, Eiras (fol. 58; falleció siendo párvula).
+  8. **Manuel Mosquera López** — nac. **15 ene 1831**, Eiras (fol. 61).
+  9. **Antonio Mosquera López («Sacristán»)** — nac. **3 nov 1832**, baut. **4 nov 1832**, Eiras (fol. 66, Abad Sebastián Sampaio); casado con **Juana Magdalena Álvarez de Seijo** (nac. 20 jul 1835, Reguenga, Eiras); padrinos de Ramón (1861) y Antonio padrino de Jesús (1871), hijos de Gabriel. Padres de 7 hijos, entre ellos **Florinda Mosquera Álvarez** (1868–1944) — **línea directa del investigador de Geneanet `seixalbo` (Juan Manuel Fernández López)**!
   - *(Nota: El resumen de Albino en Libro p. 169 añade por error a «Rosa» entre los hijos de Ignacio, confundiéndola con su hermana Rosa nacida en 1800.)*
 
 ---
@@ -208,11 +211,11 @@ flowchart TD
   - **Padres:** **José Seijo** y **María de Puga**, labradores de Santa Eugenia de Eiras (ambos difuntos antes de feb 1861).
   - **Defunción:** Anterior al viaje de su hijo Ramón a Cuba.
 - **Hijos documentados** *(Santa Eugenia de Eiras, Tomo 14.5.5 y Geneanet `seixalbo`; `PDF pp. 15, 32–33, Libro pp. 12, 153–154`)*:
-  1. **Domingo Antonio Mosquera Seijo** — nac. **1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; nacido antes del corte de 1853 del Tomo 14.5.5 de Eiras consultado por Albino).
+  1. **Domingo Antonio Mosquera Seijo** — nac. **3 dic 1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; nacido antes del corte de 1853 del Tomo 14.5.5 de Eiras consultado por Albino).
   2. **Gregoria Mosquera Seijo** — nac. 26 oct 1854, baut. 29 oct 1854 (fol. 10v).
-  3. **Antonio Mosquera Seijo** — nac. 13 abr 1858, f. 13 sep 1858 (fol. 27; citado como *«Antonia»* en los resúmenes de Libro pp. 154 y 169).
+  3. **Antonio (o Antonia) Mosquera Seijo** — nac. 12/13 abr 1858, f. 13/14 sep 1858 (fol. 27; citado como *«Antonia»* en los resúmenes de Libro pp. 154, 169 y en `seixalbo`).
   4. **Ramón Mosquera Seijo** — nac. 26 feb 1861 (9 de la noche), baut. 28 feb 1861 (fol. 28v; padrinos sus tíos paternos Antonio Mosquera y Juana Álvarez). Ganadero que comerciaba carne con Cuba y visitó a su hermano Jesús en Santiago de Cuba.
-  5. **Emilio Mosquera Seijo** — labrador en Eiras (bautismo no localizado). Vendió las tierras heredadas por Jesús en Eiras mediante poder notarial, aunque nunca le remitió el importe (`PDF p. 15, Libro p. 12`).
+  5. **Emilio Mosquera Seijo** — nac. **6 dic 1864**, f. **22 oct 1948**, Santa Eugenia de Eiras (83 años — ¡falleció apenas 3 meses después que su hermano Jesús! Casado en **1916** con **Dolores Vázquez**; `seixalbo`). Labrador en Eiras; vendió las tierras heredadas por Jesús en Eiras mediante poder notarial, aunque nunca le remitió el importe (`PDF p. 15, Libro p. 12`).
   6. **Jesús Mosquera Seijo** *(línea directa — véase Generación 7)* — nac. **26/27 de enero de 1871**.
 
 ---
@@ -282,35 +285,41 @@ flowchart TD
 
 ---
 
-## Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga (Siglos XVI–XVIII)
+## Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga (Siglos XV–XVIII)
 
-A través de **Francisca González Toubes** (f. 1794, esposa del antepasado de 3.ª generación **Manuel Mosquera Sobreira**), la mención con tratamiento honorífico de **«Doña Magdalena Toubes»** en el acta matrimonial de 1761 (`PDF p. 38, Libro p. 159`) enlaza directamente con investigaciones genealógicas gallegas publicadas —especialmente **Carlos de la Peña Vidal**, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72, indexado en `alvarez.page`), Geneanet (`seixalbo`) y estudios sobre la **Casa / Pazo de Dés** (Soutolongo, Lalín). Esto amplía la genealogía documentada de Iván **cinco generaciones adicionales hasta mediados del siglo XVI** e incorpora un **segundo linaje hidalgo Mosquera** (*Mosquera Bahamonde y Puga* de Laias, Maside):
+A través de **Francisca González Toubes** (f. 1794, esposa del antepasado de 3.ª generación **Manuel Mosquera Sobreira**), la mención con tratamiento honorífico de **«Doña Magdalena Toubes»** en el acta matrimonial de 1761 (`PDF p. 38, Libro p. 159`) enlaza directamente con investigaciones genealógicas gallegas publicadas —especialmente **Carlos de la Peña Vidal**, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72) y *«Avoengo dos Mosquera do Pazo de Vilariño»* (n.º 10, 2012), indexados en `alvarez.page`, el árbol primo `seixalbo` en Geneanet y estudios sobre la **Casa / Pazo de Dés** (Soutolongo, Lalín).
+
+Hitos históricos verificados en esta rama:
+- **Don Juan López Mosquera Bahamonde y Puga** (vecino de **Santa Baia de Laias, Cenlle**): **en 1661 construyó a su costa el cruceiro de la iglesia de Laias** junto con su segunda esposa Isabel de Losada y Quiroga; otorgó **testamento el 14 de septiembre de 1669** (`alvarez.page`, Peña Vidal 2012, `seixalbo`).
+- **Implección en Osmo/Eiras:** **Francisco II Vázquez de Toubes** (*Escribano de su Majestad*, baut. 1630) y su esposa **Francisca Vázquez de Toubes** (baut. 1644, Eiras) eran parientes consanguíneos, descendiendo ambos de **Álvaro Vázquez de Toubes** y **María González de Alemparte**, así como de **Alonso de Riobó** y **María González**.
 
 ```mermaid
 flowchart TD
     %% Principios-mediados del s. XVI
-    FRODR["<b>Francisco Rodríguez</b> y <b>Catalina Vázquez</b><br/><i>San Miguel de Osmo / Riobó (Cenlle) · 1.ª mitad s. XVI</i>"]
+    FRODR["<b>Francisco Rodríguez</b> y <b>Catalina Vázquez de Toubes</b><br/><i>San Miguel de Osmo / Riobó (Cenlle) · 1.ª mitad s. XVI</i>"]
     JGONZ["<b>Juan González</b> y <b>Teresa González</b><br/><i>Alemparte, San Cibrao de Las · 1.ª mitad s. XVI</i>"]
 
     %% Mediados-finales del s. XVI
-    AVT["<b>Álvaro Vázquez de Toubes</b><br/>c. <b>María González de Alemparte</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
+    AVT["<b>Álvaro Vázquez de Toubes</b> (f. 21 dic 1612, Osmo)<br/>c. <b>María González de Alemparte</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
 
     %% Finales s. XVI - principios s. XVII
-    CFVT["<b>Capitán Francisco Vázquez de Toubes</b> (baut. 1572, Osmo)<br/>c. 4 ene 1623 <b>María González Riobó(o)</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
-    JVS["<b>Juan Vázquez de Sabariz</b> y <b>Ana Vázquez de Toubes</b><br/><i>Eiras (San Amaro)</i>"]
+    CFVT["<b>Capitán Francisco I Vázquez de Toubes</b> (baut. 1572, f. 6 ene 1653, Osmo)<br/>c. 4 ene 1623 <b>María Antonia González de Riobó</b> (f. 26 mar 1643, Osmo)"]
+    JVS["<b>Juan Vázquez de Sabariz y Castro</b> (f. 1651)<br/>c. 17 nov 1636 (Osmo) <b>Ana Vázquez de Toubes</b> (f. 26 feb 1696, Eiras)<br/><i>(hija de Pedro Vázquez de Toubes y Eiré [1589–1660] y Lucía González de Riobó)</i>"]
 
     %% Mediados s. XVII
-    FTOUB["<b>Francisco de Toubes</b> (baut. 3 feb 1630, Osmo)<br/><i>Casa da Touza, San Fiz de Navío (San Amaro)</i><br/>c. <b>Francisca Vázquez de Toubes</b> (baut. 18 ene 1644, Eiras)"]
+    FTOUB["<b>Francisco II Vázquez de Toubes</b> (baut. 3 feb 1630, Osmo)<br/><i>Escribano de S.M. · Casa da Touza, San Fiz de Navío</i><br/>c. <b>Francisca Vázquez de Toubes</b> (baut. 18 ene 1644, Eiras)"]
 
-    JLMOSQ["<b>Don Juan López Mosquera Bahamonde y Puga</b><br/>c. <b>Doña Catalina de Noboa Enríquez</b><br/><i>Laias (Maside, Ourense) · s. XVII</i>"]
+    JLMOSQ["<b>Don Juan López Mosquera Bahamonde y Puga</b> (test. 14 sep 1669)<br/><i>Santa Baia de Laias (Cenlle) · Construyó el cruceiro de Laias (1661)</i><br/>c. (1) <b>Doña Catalina de Noboa Enríquez</b>"]
 
-    DVILL["<b>Don Diego de Villamarín Sarmiento</b><br/>c. <b>Doña Luisa Mosquera y Puga</b><br/><i>Señores de la Casa / Pazo de Dés (Soutolongo, Lalín)</i><br/><i>(También padres de Beatriz, c. 1696 Francisco Gil Taboada → Pazo de Bergazos)</i>"]
+    AOXEA["<b>Alonso II Oxea Nieto de Temes y Vaamonde Sarmiento</b><br/>c. <b>Beatriz Gundín Sánchez Somoza</b><br/><i>(→ Isabel de Vaamonde → Violante de Puga y Mosquera → s. XV)</i>"]
+
+    DVILL["<b>Don Diego Oxea Sarmiento Vilamarín</b> (nac. 16 jul 1644, Soutolongo; f. >1714)<br/>c. ca. 1666 <b>Doña Luisa Mosquera Nóvoa Puga</b> (f. >1699)<br/><i>Señores de la Casa / Pazo de Dés (Soutolongo, Lalín)</i><br/><i>(También padres de Beatriz, c. 1696 Francisco Gil Taboada → Pazo de Bergazos)</i>"]
 
     %% Finales s. XVII - inicios s. XVIII
-    ATOUB["<b>Antonio de Toubes</b> (baut. 18 nov 1673, San Fiz de Navío)<br/><i>Hidalgo de la Casa da Touza · Dote 14 jun 1700</i><br/>c. 30 jun 1700 (Soutolongo, Lalín) <b>Francisca Villamarín Sarmiento</b><br/><i>(También padres de Francisco de Toubes, n. 1702, y Juana María)</i>"]
+    ATOUB["<b>Antonio de Toubes y Toubes</b> (baut. 18 nov 1673, San Fiz de Navío)<br/><i>Hidalgo de la Casa da Touza · Dote 14 jun 1700</i><br/>c. 30 jun 1700 (Soutolongo, Lalín) <b>Francisca Villamarín Sarmiento</b><br/><i>(También padres de Francisco Antonio [1702–1780] y Juana María)</i>"]
 
     %% Primera mitad s. XVIII
-    MTOUB["<b>Doña Magdalena de Toubes y Villamarín</b> (f. 7 jun 1765, Navío)<br/>c. <b>Diego González</b> (c. 1704 – 17 ene 1787, Alemparte)<br/><i>Hijos incl. Francisca, D. Andrés Antonio (presbítero), Mª Josefa, Mª Teresa (1742), Mª Antonia</i>"]
+    MTOUB["<b>Doña Magdalena de Toubes y Villamarín</b> (f. 7 jun 1765, Navío)<br/>c. <b>Diego González</b> (1704 – 17 ene 1787, Alemparte; Catastro 1752)<br/><i>7 hijos incl. Francisca y D. Andrés González Toubes (n. 1749, presbítero)</i>"]
 
     %% Enlace Gen 3
     FGONZ["<b>Francisca González Toubes</b> (f. 10 sep 1794)<br/>c. 1 jul 1761 <b>Manuel Mosquera Sobreira</b> (Gen 3)"]
@@ -321,6 +330,7 @@ flowchart TD
     CFVT --> FTOUB
     JVS --> FTOUB
     FTOUB --> ATOUB
+    AOXEA --> DVILL
     JLMOSQ --> DVILL
     DVILL --> ATOUB
     ATOUB --> MTOUB
@@ -329,6 +339,66 @@ flowchart TD
     style JLMOSQ fill:#eef4fb,stroke:#2c5282,stroke-width:2px
     style DVILL fill:#eef4fb,stroke:#2c5282,stroke-width:2px
     style FGONZ fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+```
+
+### Extensión Medieval de Líneas Hidalgas (Siglos XV–XVI — Compilaciones Secundarias)
+
+> **Nota sobre fuentes:** A diferencia de las Generaciones 1–9 (basadas en partidas parroquiales y civiles directas), estas generaciones medievales de los siglos XV–XVI proceden de compilaciones nobiliarias secundarias recogidas en `seixalbo` y en monografías de Carlos de la Peña Vidal, por lo que se documentan aparte para mayor rigor histórico.
+
+- **Línea Vaamonde / Vilamarín / Puga–Mosquera (por Diego Oxea Sarmiento Vilamarín):**
+  - **Alonso II Oxea Nieto de Temes** (hijo de **Alonso Suárez Nieto de Temes** e **Isabel de Vaamonde Sarmiento y Vilamarín Sotomayor** [c. 1580–1630]) y **Beatriz Gundín Sánchez Somoza** (hija de **Cristóbal Alonso Gundín Salgado** y **María Sánchez da Somoza y Traspenas**, Goiás/Cercio, Lalín).
+  - Isabel de Vaamonde era hija de **Juan Alonso López de Vaamonde y Sarmiento** (n. <1565, f. >1596) y **Ana de Vilamarín y Zúñiga** → abuelos paternos **Alonso López de Vaamonde y Mosquera** y **Beatriz de Cadórniga Losada y Sarmiento** → **Lope García Varela Vaamonde** y **Violante de Puga y Mosquera** → **Pedro IV Vázquez de Puga** (Roucos, Pena, Cenlle; f. >1516, sepultado en Santo Domingo de Ribadavia) y **Sancha Bella Mosquera** (f. >1516, Santo Domingo de Ribadavia — ¡un **tercer enlace histórico** con el linaje Mosquera!).
+  - Otros antepasados documentados del siglo XV en esta rama incluyen a **García II Díaz de Cadórniga y Castro** (1440–c. 1495, sepultado en Montederramo) y **Mayor Álvarez de Losada** (f. 1516); **Pedro Sarmiento de Villandrando** y **Aldonza de Arellano**; **Luis III de Vilamarín y Bolaño** (f. c. 1570) e **Inés de Zúñiga y Sotomayor** (f. >1578), remontando hasta **Luis I de Villamarín** y **Violante de Noguerol y Montenegro** y **Álvaro II González de Ribadeneira** (f. <1522) y **María de Miranda y Bolaño** (f. 1527).
+- **Línea Toubes / Taboada / Deza (por Catalina Vázquez de Toubes):**
+  - **Catalina Vázquez de Toubes** → **Manuel I de Toubes Taboada y Temes** y **Teresa Sánchez de Soutolongo** → **Alonso II Núñez de Taboada y Deza** y **Leonor Vázquez de Temes Sotelo** → **Alonso I Núñez de Taboada** y **Clara Rodríguez de Deza Churruchao**, y **Juan Vázquez de Temes** y **Leonor Sotelo**; **Pedro II López Gundín de Soutolongo** e **Inés Vázquez Varela y Ulloa**.
+
+---
+
+## Ascendencia Materna Conectada: Línea López–Pérez–Gallego (Siglos XVII–XVIII)
+
+A través de **María Antonia López Pérez** (nac. 9 dic 1791, Santa Eugenia de Eiras; esposa del antepasado de 5.ª generación **Ignacio Mosquera Fernández**), las transcripciones parroquiales literales del árbol primo `seixalbo` amplían su ascendencia **seis generaciones hasta mediados del siglo XVII** entre **Santa Eugenia de Eiras**, **San Ciprián de Las** y **Santa María de Freás (Punxín, Ourense)**:
+
+```mermaid
+flowchart TD
+    %% Gen 6 (mediados s. XVII)
+    FGALL["<b>Francisco Gallego</b> y <b>Catalina Pérez</b><br/><i>Santa María de Freás (Punxín) · mediados s. XVII</i>"]
+
+    %% Gen 5 (finales s. XVII)
+    SLOP["<b>Sebastián López</b> y <b>Tomasa López</b><br/><i>San Cibrao de Las</i>"]
+    BST["<b>Bartolomé de Santo Tomé</b> y <b>María Rodríguez</b><br/><i>c. 27 sep 1699 · Eiras</i>"]
+    MFON["<b>Manuel de Fontes</b> y <b>María González</b><br/><i>Eiras</i>"]
+    LGALL["<b>Lorenzo Gallego Pérez</b> (nac. 2 ago 1682, Freás)<br/>y <b>María Rodríguez</b>"]
+
+    %% Gen 4 (inicios s. XVIII)
+    BLOP["<b>Benito López López</b> (Las)<br/>y <b>Benita de Santo Tomé Rodríguez</b> (Eiras)"]
+    BROD["<b>Bartolomé Rodríguez</b> y <b>María Fernández</b><br/><i>Eiras</i>"]
+    JPER["<b>Jacinto Pérez</b> y <b>Bernarda González</b><br/><i>Eiras</i>"]
+    BGALL["<b>Bartolomé Gallego Rodríguez</b> (nac. 20 oct 1715, Freás)<br/>y <b>Ana María Araújo</b> (Freás)"]
+
+    %% Gen 3 (mediados s. XVIII)
+    JBLOP["<b>Juan Benito López de Santo Tomé</b> (Eiras)<br/>c. 2 nov 1758 (Eiras) <b>Teresa Rodríguez Fernández</b>"]
+    BPER["<b>Benito Pérez González</b> (Eiras)<br/>c. 8 mar 1762 (Las) <b>Lucía Escolástica Gallego Araújo</b> (nac. 19 dic 1746, Freás)"]
+
+    %% Gen 2 (finales s. XVIII)
+    JLOP["<b>José López Rodríguez</b> (Eiras)<br/>c. 14 abr 1785 (Eiras) <b>Juana Pérez Gallego</b>"]
+
+    %% Gen 1 (Gen 5 árbol Mosquera)
+    MALOP["<b>María Antonia López Pérez</b> (nac. 9 dic 1791, Eiras)<br/>c. <b>Ignacio Mosquera Fernández ('Sacristán')</b> (Gen 5)"]
+
+    FGALL --> LGALL
+    SLOP --> BLOP
+    BST --> BLOP
+    MFON --> JPER
+    LGALL --> BGALL
+    BLOP --> JBLOP
+    BROD --> JBLOP
+    JPER --> BPER
+    BGALL --> BPER
+    JBLOP --> JLOP
+    BPER --> JLOP
+    JLOP --> MALOP
+
+    style MALOP fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
 ```
 
 ---
@@ -387,7 +457,8 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 | 12 | **Juana (hija de Blas de la Iglesia y Teresa Mosquera)** | `Libro p. 167` transcribe *«mil ochocientos diecinueve»* (1819) | La copia original (`Anexo p. 64`) indica **1810** al margen y *«mil ochocientos diez»* en el cuerpo | **16 de diciembre de 1810** (baut. 19 dic 1810). |
 | 13 | **Joseph vs. José Antonio Mosquera González** | `Libro pp. 158, 161` enumeran por separado a *José Antonio* (nac. 13 ene 1764) y a *Joseph* (casado el 28 nov 1789, bautismo no hallado) | La investigación independiente en Geneanet (`seixalbo`, Juan Manuel Fernández López) los identifica como la **misma persona** (casado con 25 años) | Unificado como **Joseph (José Antonio) Mosquera González** (nac. 13 ene 1764), con atribución a `seixalbo`. |
 | 14 | **Segundo apellido de María López («Maruja»)** | Las memorias de Albino de 2004 (`Libro pp. 10, 25`) escriben **María López López** | Su esquela oficial (`esquelasdegalicia.es`) la registra como **María López Pazos**, *«Viuda de Antonio Mosquera Vega»*, f. **23 jul 2018** con 97 años (Santa Marta de Velle) | Actualizado a **María López Pazos («Maruja»)**, conservando de forma transparente la variante de las memorias. |
-| 15 | **Erratas de fecha en Geneanet `seixalbo`** | `seixalbo` asigna a Micaela Sobreira la defunción `16 ago 1765` (la de su marido) y a Gabriel Mosquera López el nacimiento `1871` (el año de su hijo Jesús) | Las partidas parroquiales de `docs/mosquera.pdf` prueban funerales de Micaela el **17 ene 1769** (`Anexo p. 59`) y nacimiento de Gabriel el **15 mar 1823** (`Libro p. 154`, fol. 44v de Eiras) | Se mantienen las fechas primarias de `docs/mosquera.pdf`; erratas de `seixalbo` documentadas para no copiarlas en `ivmosquera`. |
+| 15 | **Erratas de fecha en Geneanet `seixalbo`** | `seixalbo` asigna a Micaela Sobreira la defunción `16 ago 1765` (la de su marido) y duplica a Gabriel Mosquera López con `1871` (el nacimiento de su hijo Jesús) junto a `16 mar 1823` | Las partidas parroquiales de `docs/mosquera.pdf` prueban funerales de Micaela el **17 ene 1769** (`Anexo p. 59`) y nacimiento de Gabriel el **15 mar 1823** (`Libro p. 154`, fol. 44v de Eiras) | Se mantienen las fechas primarias de `docs/mosquera.pdf`; erratas de `seixalbo` documentadas para no copiarlas en `ivmosquera`. |
+| 16 | **Año de nacimiento de Inés González González** | La cabecera de `seixalbo` muestra `12 feb 1720` | La propia transcripción literal del bautismo en `seixalbo` (firmada por *D. Balthasar Soutullo*) dice expresamente *«En 21 de febrero de 724 [1724] ... nació el día 12 de dicho mes»* | Consignado como **12 de febrero de 1724** (baut. 21 feb 1724), conforme a la partida literal. |
 
 ---
 

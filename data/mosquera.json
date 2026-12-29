@@ -4,7 +4,7 @@
     "subject": "I010",
     "surname": "Mosquera",
     "generations": 10,
-    "extended_hidalguia_earliest_century": "16th century (early-mid 1500s)",
+    "extended_hidalguia_earliest_century": "15th century (c. 1440, secondary nobiliary compilations)",
     "primary_source": {
       "file": "docs/mosquera.pdf",
       "title": "Memorandum de Antecedentes Familiares",
@@ -14,14 +14,14 @@
     "secondary_sources": [
       {
         "id": "S2",
-        "title": "A liñaxe dos Toubes (Estudios de Genealogía, Heráldica y Nobiliaria de Galicia, No. 3, pp. 47-72)",
+        "title": "A liñaxe dos Toubes (No. 3, 2004, pp. 47-72) & Avoengo dos Mosquera do Pazo de Vilariño (No. 10, 2012), Estudios de Genealogía, Heráldica y Nobiliaria de Galicia",
         "author": "Carlos de la Peña Vidal",
         "year": 2004,
         "indexed_at": "alvarez.page"
       },
       {
         "id": "S3",
-        "title": "Geneanet tree 'seixalbo'",
+        "title": "Geneanet cousin tree 'seixalbo' (Las raíces genealógicas de Leo; descends from Antonio Mosquera López, b. 1832)",
         "author": "Juan Manuel Fernández López",
         "url": "https://www.geneanet.org"
       },
@@ -45,10 +45,21 @@
       "sex": "M",
       "generation": 1,
       "direct_line": true,
-      "birth": { "date": null, "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
-      "death": { "date": "BEF 1720-05-08", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
+      "birth": {
+        "date": null,
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "death": {
+        "date": "BEF 1720-05-08",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
       "notes": "Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino.",
-      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 47 (Book p. 168)", "PDF p. 61 (Book p. 182)", "PDF p. 86 (Anexo p. 60)"]
+      "sources": [
+        "PDF p. 44 (Book p. 165)",
+        "PDF p. 47 (Book p. 168)",
+        "PDF p. 61 (Book p. 182)",
+        "PDF p. 86 (Anexo p. 60)"
+      ]
     },
     {
       "id": "I001S",
@@ -58,9 +69,18 @@
       "sex": "F",
       "generation": 1,
       "direct_line": true,
-      "birth": { "date": null, "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
-      "death": { "date": "BEF 1720-05-08", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
-      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 86 (Anexo p. 60)"]
+      "birth": {
+        "date": null,
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "death": {
+        "date": "BEF 1720-05-08",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 44 (Book p. 165)",
+        "PDF p. 86 (Anexo p. 60)"
+      ]
     },
     {
       "id": "I002",
@@ -70,11 +90,26 @@
       "sex": "M",
       "generation": 2,
       "direct_line": true,
-      "birth": { "date": "BET 1695 AND 1705", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
-      "death": { "date": "1765-08-16", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "burial": { "date": "1765-08-17", "place": "Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain" },
+      "birth": {
+        "date": "BET 1695 AND 1705",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "death": {
+        "date": "1765-08-16",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "burial": {
+        "date": "1765-08-17",
+        "place": "Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain"
+      },
       "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests attending.",
-      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 48 (Book p. 169)", "PDF p. 83 (Anexo p. 58)", "PDF p. 86 (Anexo p. 60)", "S3 (Geneanet seixalbo)"]
+      "sources": [
+        "PDF p. 44 (Book p. 165)",
+        "PDF p. 48 (Book p. 169)",
+        "PDF p. 83 (Anexo p. 58)",
+        "PDF p. 86 (Anexo p. 60)",
+        "S3 (Geneanet seixalbo)"
+      ]
     },
     {
       "id": "I002S",
@@ -84,11 +119,23 @@
       "sex": "F",
       "generation": 2,
       "direct_line": true,
-      "baptism": { "date": "1702-03-26", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "death": { "date": "BEF 1769-01-17", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "burial": { "date": "BEF 1769-01-17", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
+      "baptism": {
+        "date": "1702-03-26",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "BEF 1769-01-17",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "burial": {
+        "date": "BEF 1769-01-17",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
       "notes": "Funeral celebrated 17 Jan 1769 in San Ciprián de Las (Anexo p. 59); buried in San Miguel de Vilar de Rey. Parents: Manuel Sobreira & Juana Rosa López.",
-      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 84 (Anexo p. 59)"]
+      "sources": [
+        "PDF p. 44 (Book p. 165)",
+        "PDF p. 84 (Anexo p. 59)"
+      ]
     },
     {
       "id": "I002SF",
@@ -98,8 +145,13 @@
       "sex": "M",
       "generation": 1,
       "direct_line": true,
-      "death": { "date": "BEF 1720-05-08", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF p. 44 (Book p. 165)"]
+      "death": {
+        "date": "BEF 1720-05-08",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 44 (Book p. 165)"
+      ]
     },
     {
       "id": "I002SM",
@@ -109,8 +161,14 @@
       "sex": "F",
       "generation": 1,
       "direct_line": true,
-      "death": { "date": "AFT 1720-05-08", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF p. 44 (Book p. 165)", "PDF p. 86 (Anexo p. 60)"]
+      "death": {
+        "date": "AFT 1720-05-08",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 44 (Book p. 165)",
+        "PDF p. 86 (Anexo p. 60)"
+      ]
     },
     {
       "id": "I003",
@@ -120,11 +178,23 @@
       "sex": "M",
       "generation": 3,
       "direct_line": true,
-      "birth": { "date": "ABT 1730", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "death": { "date": "1801-03-27", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "burial": { "date": "1801-03-28", "place": "Iglesia de San Ciprián de Las, Ourense, Spain" },
+      "birth": {
+        "date": "ABT 1730",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1801-03-27",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "burial": {
+        "date": "1801-03-28",
+        "place": "Iglesia de San Ciprián de Las, Ourense, Spain"
+      },
       "notes": "Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v).",
-      "sources": ["PDF pp. 37-38 (Book pp. 158-159)", "PDF p. 48 (Book p. 169)"]
+      "sources": [
+        "PDF pp. 37-38 (Book pp. 158-159)",
+        "PDF p. 48 (Book p. 169)"
+      ]
     },
     {
       "id": "I003S",
@@ -134,10 +204,20 @@
       "sex": "F",
       "generation": 3,
       "direct_line": true,
-      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "death": { "date": "1794-09-10", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": null,
+        "place": "Alemparte, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1794-09-10",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
       "notes": "Parents: Diego González (c. 1704-1787) & Doña Magdalena de Toubes y Villamarín (d. 7 Jun 1765) of Alemparte. Sister of presbyter D. Andrés Antonio González Toubes.",
-      "sources": ["PDF pp. 37-38 (Book pp. 158-159)", "S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet seixalbo)"]
+      "sources": [
+        "PDF pp. 37-38 (Book pp. 158-159)",
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S3 (Geneanet seixalbo)"
+      ]
     },
     {
       "id": "I003SF",
@@ -147,9 +227,20 @@
       "sex": "M",
       "generation": 2,
       "direct_line": true,
-      "birth": { "date": "ABT 1704", "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
-      "death": { "date": "1787-01-17", "place": "Alemparte / San Fiz de Navío, San Amaro, Ourense, Spain" },
-      "sources": ["PDF pp. 38-40 (Book pp. 159-161)", "S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet seixalbo)"]
+      "birth": {
+        "date": "1704",
+        "place": "Alemparte, San Ciprián de Las, Ourense, Spain"
+      },
+      "death": {
+        "date": "1787-01-17",
+        "place": "Alemparte / San Fiz de Navío, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 38-40 (Book pp. 159-161)",
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S3 (Geneanet seixalbo)"
+      ],
+      "notes": "Catastro de Ensenada (1752) lists 5 houses, ~18 parcels in Alemparte, foros to Conde de Ribadavia & Cabildo de Santiago, 2 cows + calf, 3 oxen, 5 beehives, 3 pigs (seixalbo). 7 children with Magdalena."
     },
     {
       "id": "I003SM",
@@ -159,10 +250,20 @@
       "sex": "F",
       "generation": 2,
       "direct_line": true,
-      "birth": { "date": "AFT 1700", "place": "San Fiz de Navío, San Amaro, Ourense, Spain" },
-      "death": { "date": "1765-06-07", "place": "San Fiz de Navío, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "AFT 1700",
+        "place": "San Fiz de Navío, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1765-06-07",
+        "place": "San Fiz de Navío, San Amaro, Ourense, Spain"
+      },
       "notes": "Recorded as 'Da. Magdalena Toubes' in 1761 marriage record (Book p. 159). Daughter of Antonio de Toubes & Francisca Villamarín Sarmiento.",
-      "sources": ["PDF pp. 38-41 (Book pp. 159-162)", "S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet seixalbo)"]
+      "sources": [
+        "PDF pp. 38-41 (Book pp. 159-162)",
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S3 (Geneanet seixalbo)"
+      ]
     },
     {
       "id": "T001",
@@ -172,9 +273,14 @@
       "sex": "M",
       "generation": 1,
       "direct_line": true,
-      "baptism": { "date": "1673-11-18", "place": "San Fiz de Navío, San Amaro, Ourense, Spain" },
+      "baptism": {
+        "date": "1673-11-18",
+        "place": "San Fiz de Navío, San Amaro, Ourense, Spain"
+      },
       "notes": "Hidalgo of Casa da Touza (San Fiz de Navío). Dowry deed 14 Jun 1700; married Francisca Villamarín Sarmiento 30 Jun 1700 in Santa María de Soutolongo (Lalín).",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "T001S",
@@ -184,21 +290,33 @@
       "sex": "F",
       "generation": 1,
       "direct_line": true,
-      "birth": { "date": null, "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain" },
+      "birth": {
+        "date": null,
+        "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain"
+      },
       "notes": "Daughter of Don Diego de Villamarín Sarmiento & Doña Luisa Mosquera y Puga, Lords of Casa / Pazo de Dés (Soutolongo, Lalín).",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S5 (Casa de Dés / Pazo de Bergazos)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S5 (Casa de Dés / Pazo de Bergazos)"
+      ]
     },
     {
       "id": "T002",
-      "name": "Francisco de Toubes",
+      "name": "Francisco II Vázquez de Toubes",
       "given_name": "Francisco",
       "surname": "de Toubes",
       "sex": "M",
       "generation": 0,
       "direct_line": true,
-      "baptism": { "date": "1630-02-03", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "baptism": {
+        "date": "1630-02-03",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      },
       "notes": "Established residence at Casa da Touza in San Fiz de Navío (San Amaro).",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ],
+      "occupation": "Escribano de su Majestad"
     },
     {
       "id": "T002S",
@@ -208,19 +326,30 @@
       "sex": "F",
       "generation": 0,
       "direct_line": true,
-      "baptism": { "date": "1644-01-18", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "baptism": {
+        "date": "1644-01-18",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Daughter of Juan Vázquez de Sabariz & Ana Vázquez de Toubes; active via power of attorney in Jan 1697.",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "T002SF",
-      "name": "Juan Vázquez de Sabariz",
+      "name": "Juan Vázquez de Sabariz y Castro",
       "given_name": "Juan",
       "surname": "Vázquez de Sabariz",
       "sex": "M",
       "generation": -1,
       "direct_line": true,
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ],
+      "death": {
+        "date": "1651",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      }
     },
     {
       "id": "T002SM",
@@ -230,29 +359,51 @@
       "sex": "F",
       "generation": -1,
       "direct_line": true,
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ],
+      "death": {
+        "date": "1696-02-26",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      }
     },
     {
       "id": "T003",
-      "name": "Capitán Francisco Vázquez de Toubes",
+      "name": "Capitán Francisco I Vázquez de Toubes",
       "given_name": "Francisco",
       "surname": "Vázquez de Toubes",
       "sex": "M",
       "generation": -1,
       "direct_line": true,
-      "baptism": { "date": "1572", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "baptism": {
+        "date": "1572",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      },
       "notes": "Married María González Riobó(o) on 4 Jan 1623 in San Miguel de Osmo.",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S3 (Geneanet)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S3 (Geneanet)"
+      ],
+      "death": {
+        "date": "1653-01-06",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      }
     },
     {
       "id": "T003S",
-      "name": "María González Riobó",
+      "name": "María Antonia González de Riobó",
       "given_name": "María",
       "surname": "González Riobó",
       "sex": "F",
       "generation": -1,
       "direct_line": true,
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ],
+      "death": {
+        "date": "1643-03-26",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      }
     },
     {
       "id": "T004",
@@ -262,9 +413,18 @@
       "sex": "M",
       "generation": -2,
       "direct_line": true,
-      "birth": { "date": "ABT 1545", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
+      "birth": {
+        "date": "ABT 1545",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      },
       "notes": "Son of Francisco Rodríguez & Catalina Vázquez (Osmo / Riobó).",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ],
+      "death": {
+        "date": "1612-12-21",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      }
     },
     {
       "id": "T004S",
@@ -274,9 +434,14 @@
       "sex": "F",
       "generation": -2,
       "direct_line": true,
-      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": null,
+        "place": "Alemparte, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
       "notes": "Daughter of Juan González & Teresa González of Alemparte.",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "T005",
@@ -286,18 +451,25 @@
       "sex": "M",
       "generation": -3,
       "direct_line": true,
-      "birth": { "date": "ABT 1520", "place": "San Miguel de Osmo / Riobó, Cenlle, Ourense, Spain" },
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "birth": {
+        "date": "ABT 1520",
+        "place": "San Miguel de Osmo / Riobó, Cenlle, Ourense, Spain"
+      },
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "T005S",
-      "name": "Catalina Vázquez",
+      "name": "Catalina Vázquez de Toubes",
       "given_name": "Catalina",
       "surname": "Vázquez",
       "sex": "F",
       "generation": -3,
       "direct_line": true,
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "T005MF",
@@ -307,8 +479,13 @@
       "sex": "M",
       "generation": -3,
       "direct_line": true,
-      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "birth": {
+        "date": null,
+        "place": "Alemparte, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "T005MM",
@@ -318,30 +495,53 @@
       "sex": "F",
       "generation": -3,
       "direct_line": true,
-      "birth": { "date": null, "place": "Alemparte, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)"]
+      "birth": {
+        "date": null,
+        "place": "Alemparte, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)"
+      ]
     },
     {
       "id": "V001",
-      "name": "Don Diego de Villamarín Sarmiento",
+      "name": "Don Diego Oxea Sarmiento Vilamarín",
       "given_name": "Diego",
       "surname": "de Villamarín Sarmiento",
       "sex": "M",
       "generation": 0,
       "direct_line": true,
       "notes": "Lord of Casa Grande / Pazo de Dés (Santa María de Soutolongo, Lalín, Pontevedra), with civil & criminal jurisdiction over Coto de Dés.",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S5 (Casa de Dés / Pazo de Bergazos)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S5 (Casa de Dés / Pazo de Bergazos)"
+      ],
+      "birth": {
+        "date": "1644-07-16",
+        "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain"
+      },
+      "death": {
+        "date": "AFT 1714",
+        "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain"
+      }
     },
     {
       "id": "V001S",
-      "name": "Doña Luisa Mosquera y Puga",
+      "name": "Doña Luisa Mosquera Nóvoa Puga",
       "given_name": "Luisa",
       "surname": "Mosquera y Puga",
       "sex": "F",
       "generation": 0,
       "direct_line": true,
       "notes": "Lady of Casa / Pazo de Dés (Soutolongo, Lalín). Second noble Mosquera line in Iván's ancestry; daughter of Don Juan López Mosquera Bahamonde y Puga & Doña Catalina de Noboa Enríquez.",
-      "sources": ["S2 (Peña Vidal 2004 / alvarez.page)", "S5 (Casa de Dés / Pazo de Bergazos)"]
+      "sources": [
+        "S2 (Peña Vidal 2004 / alvarez.page)",
+        "S5 (Casa de Dés / Pazo de Bergazos)"
+      ],
+      "death": {
+        "date": "AFT 1699",
+        "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain"
+      }
     },
     {
       "id": "V002",
@@ -351,8 +551,10 @@
       "sex": "M",
       "generation": -1,
       "direct_line": true,
-      "notes": "Hidalgo of Laias (jurisdiction of Maside, Ourense).",
-      "sources": ["S5 (Casa de Dés / estudioshistoricos.com)"]
+      "notes": "Hidalgo of Santa Baia de Laias (Cenlle, Ourense). Built the stone cruceiro of Laias church at his own expense in 1661 with his 2nd wife Isabel de Losada y Quiroga; will dated 14 Sep 1669.",
+      "sources": [
+        "S5 (Casa de Dés / estudioshistoricos.com)"
+      ]
     },
     {
       "id": "V002S",
@@ -363,7 +565,9 @@
       "generation": -1,
       "direct_line": true,
       "notes": "First wife of Don Juan López Mosquera Bahamonde y Puga; vecinos of Laias (Maside, Ourense).",
-      "sources": ["S5 (Casa de Dés / estudioshistoricos.com)"]
+      "sources": [
+        "S5 (Casa de Dés / estudioshistoricos.com)"
+      ]
     },
     {
       "id": "I003B1",
@@ -373,9 +577,15 @@
       "sex": "M",
       "generation": 3,
       "direct_line": false,
-      "birth": { "date": null, "place": "San Ciprián de Las / San Miguel de Vilar de Rey, Ourense, Spain" },
+      "birth": {
+        "date": null,
+        "place": "San Ciprián de Las / San Miguel de Vilar de Rey, Ourense, Spain"
+      },
       "notes": "Proved by Anexos pp. 61-63 to be son of Antonio Mosquera & Micaela Sobreira (brother of Manuel), correcting Book p. 168.",
-      "sources": ["PDF pp. 45-47 (Book pp. 166-168)", "PDF pp. 85, 87-90 (Anexos pp. 61-65)"]
+      "sources": [
+        "PDF pp. 45-47 (Book pp. 166-168)",
+        "PDF pp. 85, 87-90 (Anexos pp. 61-65)"
+      ]
     },
     {
       "id": "I003B1S",
@@ -386,7 +596,9 @@
       "generation": 3,
       "direct_line": false,
       "notes": "Daughter of Pantaleón Rodríguez & Juana Pérez of Vilar de Rey.",
-      "sources": ["PDF pp. 45-47 (Book pp. 166-168)"]
+      "sources": [
+        "PDF pp. 45-47 (Book pp. 166-168)"
+      ]
     },
     {
       "id": "I004",
@@ -396,11 +608,23 @@
       "sex": "M",
       "generation": 4,
       "direct_line": true,
-      "birth": { "date": "1764-01-13", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1764-01-18", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "death": { "date": "AFT 1826-09-11", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1764-01-13",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1764-01-18",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "AFT 1826-09-11",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
       "notes": "Identified by Geneanet 'seixalbo' as identical to José Antonio Mosquera González (b. 13 Jan 1764, bapt. 18 Jan 1764, Book p. 161), marrying at age 25 on 28 Nov 1789. Still living 11 Sep 1826 per grandson Buenaventura's baptism (Book p. 155). Book pp. 169 & 181 misprinted 1789 as death year.",
-      "sources": ["PDF pp. 34, 37, 40 (Book pp. 155, 158, 161)", "S3 (Geneanet seixalbo)"]
+      "sources": [
+        "PDF pp. 34, 37, 40 (Book pp. 155, 158, 161)",
+        "S3 (Geneanet seixalbo)"
+      ]
     },
     {
       "id": "I004S",
@@ -410,10 +634,18 @@
       "sex": "F",
       "generation": 4,
       "direct_line": true,
-      "birth": { "date": null, "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "death": { "date": "1818-08-09", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": null,
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1818-08-09",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
       "notes": "Parents: Bartolomé Fernández (d. bef. Dec 1788) & Inés González of Piñeiro.",
-      "sources": ["PDF p. 37 (Book p. 158)"]
+      "sources": [
+        "PDF p. 37 (Book p. 158)"
+      ]
     },
     {
       "id": "I004SF",
@@ -423,8 +655,19 @@
       "sex": "M",
       "generation": 3,
       "direct_line": true,
-      "death": { "date": "BEF 1788-12-15", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF pp. 35-37 (Book pp. 156-158)", "S3 (Geneanet seixalbo)"]
+      "death": {
+        "date": "BEF 1788-12-15",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 35-37 (Book pp. 156-158)",
+        "S3 (Geneanet seixalbo)"
+      ],
+      "birth": {
+        "date": "ABT 1726",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "occupation": "Sastre (tailor)"
     },
     {
       "id": "I004SM",
@@ -434,7 +677,19 @@
       "sex": "F",
       "generation": 3,
       "direct_line": true,
-      "sources": ["PDF pp. 35-37 (Book pp. 156-158)", "S3 (Geneanet seixalbo)"]
+      "sources": [
+        "PDF pp. 35-37 (Book pp. 156-158)",
+        "S3 (Geneanet seixalbo)"
+      ],
+      "birth": {
+        "date": "1724-02-12",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1724-02-21",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
+      "notes": "Verbatim baptismal note in seixalbo (D. Baltasar Soutullo) reads 12/21 Feb 1724 (header has slip 1720)."
     },
     {
       "id": "I004B2",
@@ -444,10 +699,18 @@
       "sex": "F",
       "generation": 4,
       "direct_line": false,
-      "birth": { "date": "1767-02-18", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "baptism": { "date": "1767-02-25", "place": "San Ciprián de Las, Ourense, Spain" },
+      "birth": {
+        "date": "1767-02-18",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1767-02-25",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
       "notes": "Died in infancy (marginal note 'murió').",
-      "sources": ["PDF p. 40 (Book p. 161)"]
+      "sources": [
+        "PDF p. 40 (Book p. 161)"
+      ]
     },
     {
       "id": "I004B3",
@@ -457,9 +720,17 @@
       "sex": "M",
       "generation": 4,
       "direct_line": false,
-      "birth": { "date": "1768-01-01", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "baptism": { "date": "1768-01-09", "place": "San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF p. 39 (Book p. 160)"]
+      "birth": {
+        "date": "1768-01-01",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1768-01-09",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 39 (Book p. 160)"
+      ]
     },
     {
       "id": "I004B4",
@@ -469,9 +740,15 @@
       "sex": "F",
       "generation": 4,
       "direct_line": false,
-      "baptism": { "date": "1769-06-19", "place": "San Ciprián de Las, Ourense, Spain" },
+      "baptism": {
+        "date": "1769-06-19",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
       "notes": "Married 30 Sep 1805 Andrés González Pérez; children Antonia (1803), twins Agustín & Pablo (1806).",
-      "sources": ["PDF pp. 40-41 (Book pp. 161-162)", "PDF p. 81 (Anexo p. 56)"]
+      "sources": [
+        "PDF pp. 40-41 (Book pp. 161-162)",
+        "PDF p. 81 (Anexo p. 56)"
+      ]
     },
     {
       "id": "I004B5",
@@ -481,31 +758,52 @@
       "sex": "M",
       "generation": 4,
       "direct_line": false,
-      "birth": { "date": "1771-10-15", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "baptism": { "date": "1771-10-20", "place": "San Ciprián de Las, Ourense, Spain" },
+      "birth": {
+        "date": "1771-10-15",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1771-10-20",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
       "notes": "Married Rosa de Puga; children Teresa Marina (1799), Andrés María, Juan (1815).",
-      "sources": ["PDF pp. 39-40 (Book pp. 160-161)"]
+      "sources": [
+        "PDF pp. 39-40 (Book pp. 160-161)"
+      ]
     },
     {
       "id": "I004B6",
-      "name": "Andrés Mosquera González",
-      "given_name": "Andrés",
+      "name": "Andrés Bruno Mosquera González",
+      "given_name": "Andrés Bruno",
       "surname": "Mosquera González",
       "sex": "M",
       "generation": 4,
       "direct_line": false,
       "notes": "Married (1) 15 Dec 1788 Benita Fernández González (d. 14 Nov 1800); natural son Ventura (1803) with Juana Pérez; married (2) 30 Oct 1820 María/Benita Fernández of Salamonde.",
-      "sources": ["PDF pp. 35-36, 41-42 (Book pp. 156-157, 162-163)", "PDF p. 82 (Anexo p. 57)"]
+      "sources": [
+        "PDF pp. 35-36, 41-42 (Book pp. 156-157, 162-163)",
+        "PDF p. 82 (Anexo p. 57)"
+      ],
+      "birth": {
+        "date": "1765-10-06",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      }
     },
     {
       "id": "I004B7",
-      "name": "Micaela Mosquera González",
-      "given_name": "Micaela",
+      "name": "María Micaela Mosquera González",
+      "given_name": "María Micaela",
       "surname": "Mosquera González",
       "sex": "F",
       "generation": 4,
       "direct_line": false,
-      "sources": ["PDF p. 38 (Book p. 159)"]
+      "sources": [
+        "PDF p. 38 (Book p. 159)"
+      ],
+      "birth": {
+        "date": "1760-05-08",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      }
     },
     {
       "id": "I004B8",
@@ -515,9 +813,14 @@
       "sex": "F",
       "generation": 4,
       "direct_line": false,
-      "birth": { "date": "BET 1781 AND 1785", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
+      "birth": {
+        "date": "BET 1781 AND 1785",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
       "notes": "Married Andrés González; son Andrés bapt. 26 Jan 1807.",
-      "sources": ["PDF p. 43 (Book p. 164)"]
+      "sources": [
+        "PDF p. 43 (Book p. 164)"
+      ]
     },
     {
       "id": "I005",
@@ -527,11 +830,24 @@
       "sex": "M",
       "generation": 5,
       "direct_line": true,
-      "birth": { "date": "1795-07-30", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1795-08-03", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "death": { "date": "ABT 1868-07-28", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1795-07-30",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1795-08-03",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "ABT 1868-07-28",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Book p. 158 prints death as 28-7-1878 at age 73, but Anexo pp. 5-6 (28 Jan 1871) already lists him as deceased; born 30 Jul 1795 + age 73 points to 28 Jul 1868.",
-      "sources": ["PDF pp. 35, 37 (Book pp. 156, 158)", "PDF pp. 67-68 (Anexos pp. 5-6)"]
+      "sources": [
+        "PDF pp. 35, 37 (Book pp. 156, 158)",
+        "PDF pp. 67-68 (Anexos pp. 5-6)"
+      ],
+      "nickname": "Sacristán"
     },
     {
       "id": "I005S",
@@ -541,33 +857,55 @@
       "sex": "F",
       "generation": 5,
       "direct_line": true,
-      "birth": { "date": "1791-12-09", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1791-12-11", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "death": { "date": "AFT 1871-01-28", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1791-12-09",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1791-12-11",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "AFT 1871-01-28",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Parents: José López & Juana Pérez of Eiras. Living widow on 28 Jan 1871.",
-      "sources": ["PDF pp. 12, 33 (Book pp. 9, 154)", "PDF pp. 67-68 (Anexos pp. 5-6)"]
+      "sources": [
+        "PDF pp. 12, 33 (Book pp. 9, 154)",
+        "PDF pp. 67-68 (Anexos pp. 5-6)"
+      ]
     },
     {
       "id": "I005SF",
-      "name": "José López",
+      "name": "José López Rodríguez",
       "given_name": "José",
-      "surname": "López",
+      "surname": "López Rodríguez",
       "sex": "M",
       "generation": 4,
       "direct_line": true,
-      "death": { "date": "BEF 1826-09-11", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF pp. 33-34 (Book pp. 154-155)"]
+      "death": {
+        "date": "BEF 1826-09-11",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 33-34 (Book pp. 154-155)"
+      ]
     },
     {
       "id": "I005SM",
-      "name": "Juana Pérez",
+      "name": "Juana Pérez Gallego",
       "given_name": "Juana",
-      "surname": "Pérez",
+      "surname": "Pérez Gallego",
       "sex": "F",
       "generation": 4,
       "direct_line": true,
-      "death": { "date": "BEF 1826-09-11", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF pp. 33-34 (Book pp. 154-155)"]
+      "death": {
+        "date": "BEF 1826-09-11",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 33-34 (Book pp. 154-155)"
+      ]
     },
     {
       "id": "I005B1",
@@ -577,9 +915,17 @@
       "sex": "F",
       "generation": 5,
       "direct_line": false,
-      "birth": { "date": "1800-02-24", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "baptism": { "date": "1800-03-30", "place": "San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF p. 36 (Book p. 157)"]
+      "birth": {
+        "date": "1800-02-24",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1800-03-30",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 36 (Book p. 157)"
+      ]
     },
     {
       "id": "I005B2",
@@ -589,7 +935,9 @@
       "sex": "M",
       "generation": 5,
       "direct_line": false,
-      "sources": ["PDF p. 37 (Book p. 158)"]
+      "sources": [
+        "PDF p. 37 (Book p. 158)"
+      ]
     },
     {
       "id": "I006",
@@ -599,11 +947,22 @@
       "sex": "M",
       "generation": 6,
       "direct_line": true,
-      "birth": { "date": "1823-03-15", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1823-03-16", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "death": { "date": "BEF 1918", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1823-03-15",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1823-03-16",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "BEF 1918",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "occupation": "Labrador (farmer)",
-      "sources": ["PDF pp. 12, 33, 48 (Book pp. 9, 154, 169)"]
+      "sources": [
+        "PDF pp. 12, 33, 48 (Book pp. 9, 154, 169)"
+      ]
     },
     {
       "id": "I006S",
@@ -613,10 +972,18 @@
       "sex": "F",
       "generation": 6,
       "direct_line": true,
-      "birth": { "date": null, "place": "Santa Eugenia de Eiras / San Martín de Beariz, Ourense, Spain" },
-      "death": { "date": "BEF 1918", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": null,
+        "place": "San Martín de Beariz, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "BEF 1918",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga.",
-      "sources": ["PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)"]
+      "sources": [
+        "PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)"
+      ]
     },
     {
       "id": "I006SF",
@@ -626,8 +993,13 @@
       "sex": "M",
       "generation": 5,
       "direct_line": true,
-      "death": { "date": "BEF 1861-02-28", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF pp. 12, 32 (Book pp. 9, 153)"]
+      "death": {
+        "date": "BEF 1861-02-28",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 12, 32 (Book pp. 9, 153)"
+      ]
     },
     {
       "id": "I006SM",
@@ -637,8 +1009,13 @@
       "sex": "F",
       "generation": 5,
       "direct_line": true,
-      "death": { "date": "BEF 1861-02-28", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF pp. 12, 32 (Book pp. 9, 153)"]
+      "death": {
+        "date": "BEF 1861-02-28",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 12, 32 (Book pp. 9, 153)"
+      ]
     },
     {
       "id": "I006B1",
@@ -648,9 +1025,14 @@
       "sex": "M",
       "generation": 6,
       "direct_line": false,
-      "baptism": { "date": "1815-02-14", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "notes": "Book p. 155 has typo 'mil novecientos quince' for 1815.",
-      "sources": ["PDF p. 34 (Book p. 155)"]
+      "baptism": {
+        "date": "1815-02-14",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "notes": "Book p. 155 has typo 'mil novecientos quince' for 1815; married 19 Aug 1837 Josefa Rodríguez Vázquez (seixalbo).",
+      "sources": [
+        "PDF p. 34 (Book p. 155)"
+      ]
     },
     {
       "id": "I006B2",
@@ -660,9 +1042,15 @@
       "sex": "M",
       "generation": 6,
       "direct_line": false,
-      "birth": { "date": "ABT 1817", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1818-01-08",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Recorded in Geneanet 'seixalbo' as Castor María Mosquera López, married Juana López Bello (b. 1818, Eiras) with son José María Mosquera López (b. 1845, Eiras).",
-      "sources": ["PDF p. 34 (Book p. 155)", "S3 (Geneanet seixalbo)"]
+      "sources": [
+        "PDF p. 34 (Book p. 155)",
+        "S3 (Geneanet seixalbo)"
+      ]
     },
     {
       "id": "I006B3",
@@ -672,9 +1060,14 @@
       "sex": "M",
       "generation": 6,
       "direct_line": false,
-      "birth": { "date": "1820-03-07", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1820-03-07",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Lived in Ginzo-Eiras; married Josefa Fernández; daughter María Antonia.",
-      "sources": ["PDF p. 34 (Book p. 155)"]
+      "sources": [
+        "PDF p. 34 (Book p. 155)"
+      ]
     },
     {
       "id": "I006B4",
@@ -684,9 +1077,17 @@
       "sex": "M",
       "generation": 6,
       "direct_line": false,
-      "birth": { "date": "1826-09-08", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1826-09-11", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF pp. 34-35 (Book pp. 155-156)"]
+      "birth": {
+        "date": "1826-09-08",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1826-09-11",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 34-35 (Book pp. 155-156)"
+      ]
     },
     {
       "id": "I006B5",
@@ -696,9 +1097,14 @@
       "sex": "F",
       "generation": 6,
       "direct_line": false,
-      "birth": { "date": "1829", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1829-05-17",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Died in infancy.",
-      "sources": ["PDF p. 35 (Book p. 156)"]
+      "sources": [
+        "PDF p. 35 (Book p. 156)"
+      ]
     },
     {
       "id": "I006B6",
@@ -708,8 +1114,13 @@
       "sex": "M",
       "generation": 6,
       "direct_line": false,
-      "birth": { "date": "1831", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF p. 35 (Book p. 156)"]
+      "birth": {
+        "date": "1831-01-15",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 35 (Book p. 156)"
+      ]
     },
     {
       "id": "I006B7",
@@ -719,9 +1130,19 @@
       "sex": "M",
       "generation": 6,
       "direct_line": false,
-      "birth": { "date": "1832", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "notes": "Married Juana Álvarez; godfather of nephews Ramón (1861) and Jesús (1871).",
-      "sources": ["PDF pp. 32-33, 35 (Book pp. 153-154, 156)"]
+      "birth": {
+        "date": "1832-11-03",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "notes": "Married Juana Magdalena Álvarez de Seijo (b. 20 Jul 1835, Reguenga, Eiras); 7 children incl. Florinda Mosquera Álvarez (1868-1944), direct ancestor of Geneanet researcher 'seixalbo' (Juan Manuel Fernández López).",
+      "sources": [
+        "PDF pp. 32-33, 35 (Book pp. 153-154, 156)"
+      ],
+      "baptism": {
+        "date": "1832-11-04",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "nickname": "Sacristán"
     },
     {
       "id": "I007",
@@ -731,12 +1152,28 @@
       "sex": "M",
       "generation": 7,
       "direct_line": true,
-      "birth": { "date": "1871-01-27", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1871-01-27", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "death": { "date": "1948-07-15", "place": "Ourense, Spain" },
-      "burial": { "date": null, "place": "Panteón familiar, Velle, Ourense, Spain" },
+      "birth": {
+        "date": "1871-01-27",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1871-01-27",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1948-07-15",
+        "place": "Ourense, Spain"
+      },
+      "burial": {
+        "date": null,
+        "place": "Panteón familiar, Velle, Ourense, Spain"
+      },
       "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in Cuban War; dairy farmer & café owner ('Hornos', Santiago de Cuba); withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
-      "sources": ["PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)", "PDF pp. 67-68 (Anexos pp. 5-6)", "S4"]
+      "sources": [
+        "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
+        "PDF pp. 67-68 (Anexos pp. 5-6)",
+        "S4"
+      ]
     },
     {
       "id": "I007S",
@@ -746,11 +1183,23 @@
       "sex": "F",
       "generation": 7,
       "direct_line": true,
-      "birth": { "date": "1885-12-06", "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain" },
-      "death": { "date": "1963-08-21", "place": "Ourense, Spain" },
-      "burial": { "date": null, "place": "Panteón familiar, Velle, Ourense, Spain" },
+      "birth": {
+        "date": "1885-12-06",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "death": {
+        "date": "1963-08-21",
+        "place": "Ourense, Spain"
+      },
+      "burial": {
+        "date": null,
+        "place": "Panteón familiar, Velle, Ourense, Spain"
+      },
       "notes": "Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847).",
-      "sources": ["PDF pp. 13-15, 58 (Book pp. 10-12, 179)", "PDF pp. 69-70 (Anexos pp. 7-8)"]
+      "sources": [
+        "PDF pp. 13-15, 58 (Book pp. 10-12, 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
     },
     {
       "id": "I007SF",
@@ -760,10 +1209,15 @@
       "sex": "M",
       "generation": 6,
       "direct_line": true,
-      "birth": { "date": "1846-10-14", "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain" },
+      "birth": {
+        "date": "1846-10-14",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
       "occupation": "Carpintero y Sacristán de Xares",
       "notes": "Parents: Juan Inocencio Vega Fernández (1820-1872) & Teresa Pérez Rodríguez. Grandparents: Juan Antonio Vega Barrio (c. 1771-1852) & Vicenta Fernández Diéguez; Tirso Pérez & Dorotea Rodríguez. Great-grandparents: Benito Vega (Sobrado de Trives) & Josefa Barrio; Pedro & Águeda Diéguez.",
-      "sources": ["PDF pp. 13, 49-59 (Book pp. 10, 170-180)"]
+      "sources": [
+        "PDF pp. 13, 49-59 (Book pp. 10, 170-180)"
+      ]
     },
     {
       "id": "I007SM",
@@ -773,9 +1227,14 @@
       "sex": "F",
       "generation": 6,
       "direct_line": true,
-      "birth": { "date": "1847-11-28", "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain" },
+      "birth": {
+        "date": "1847-11-28",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
       "notes": "Parents: Pedro Alonso Fernández & Cecilia Vázquez López. Grandparents: Domingo Alonso & Sebastiana Fernández; Felipe Vázquez & Josefa López (Edreira-La Vega).",
-      "sources": ["PDF pp. 13, 58 (Book pp. 10, 179)"]
+      "sources": [
+        "PDF pp. 13, 58 (Book pp. 10, 179)"
+      ]
     },
     {
       "id": "I007B0",
@@ -785,9 +1244,14 @@
       "sex": "M",
       "generation": 7,
       "direct_line": false,
-      "birth": { "date": "1850", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1850-12-03",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "notes": "Born prior to the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino.",
-      "sources": ["S3 (Geneanet seixalbo)"]
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
     },
     {
       "id": "I007B1",
@@ -797,9 +1261,17 @@
       "sex": "F",
       "generation": 7,
       "direct_line": false,
-      "birth": { "date": "1854-10-26", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1854-10-29", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF p. 32 (Book p. 153)"]
+      "birth": {
+        "date": "1854-10-26",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1854-10-29",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 32 (Book p. 153)"
+      ]
     },
     {
       "id": "I007B2",
@@ -809,9 +1281,17 @@
       "sex": "M",
       "generation": 7,
       "direct_line": false,
-      "birth": { "date": "1858-04-13", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "death": { "date": "1858-09-13", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF p. 32 (Book p. 153)"]
+      "birth": {
+        "date": "1858-04-13",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1858-09-13",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF p. 32 (Book p. 153)"
+      ]
     },
     {
       "id": "I007B3",
@@ -821,11 +1301,19 @@
       "sex": "M",
       "generation": 7,
       "direct_line": false,
-      "birth": { "date": "1861-02-26", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "baptism": { "date": "1861-02-28", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "birth": {
+        "date": "1861-02-26",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1861-02-28",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
       "occupation": "Ganadero (livestock dealer)",
       "notes": "Visited brother Jesús in Santiago de Cuba.",
-      "sources": ["PDF pp. 15, 32-33 (Book pp. 12, 153-154)"]
+      "sources": [
+        "PDF pp. 15, 32-33 (Book pp. 12, 153-154)"
+      ]
     },
     {
       "id": "I007B4",
@@ -836,7 +1324,18 @@
       "generation": 7,
       "direct_line": false,
       "occupation": "Labrador (farmer)",
-      "sources": ["PDF pp. 15, 33 (Book pp. 12, 154)"]
+      "sources": [
+        "PDF pp. 15, 33 (Book pp. 12, 154)"
+      ],
+      "birth": {
+        "date": "1864-12-06",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1948-10-22",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "notes": "Died age 83 (3 months after brother Jesús); married 1916 Dolores Vázquez (seixalbo)."
     },
     {
       "id": "I008",
@@ -846,10 +1345,18 @@
       "sex": "M",
       "generation": 8,
       "direct_line": true,
-      "birth": { "date": "ABT 1910", "place": "Cuba" },
-      "death": { "date": "BEF 2004", "place": "Ourense, Spain" },
+      "birth": {
+        "date": "ABT 1910",
+        "place": "Cuba"
+      },
+      "death": {
+        "date": "BEF 2004",
+        "place": "Ourense, Spain"
+      },
       "notes": "Paternal grandfather of Iván Mosquera Paulo. Lived in La Batundeira / O Espadañal (Velle, Ourense). Pictured in Photo nº 3 (PDF p. 13).",
-      "sources": ["PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)"]
+      "sources": [
+        "PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)"
+      ]
     },
     {
       "id": "I008S",
@@ -860,11 +1367,23 @@
       "sex": "F",
       "generation": 8,
       "direct_line": true,
-      "birth": { "date": "ABT 1921", "place": "Ourense, Spain" },
-      "death": { "date": "2018-07-23", "place": "Ourense, Spain" },
-      "burial": { "date": null, "place": "Santa Marta de Velle, Ourense, Spain" },
+      "birth": {
+        "date": "ABT 1921",
+        "place": "Ourense, Spain"
+      },
+      "death": {
+        "date": "2018-07-23",
+        "place": "Ourense, Spain"
+      },
+      "burial": {
+        "date": null,
+        "place": "Santa Marta de Velle, Ourense, Spain"
+      },
       "notes": "Paternal grandmother of Iván Mosquera Paulo. Written 'María López López' in Albino's 2004 memoir; official obituary (esquelasdegalicia.es) records 'María López Pazos, Viuda de Antonio Mosquera Vega', died 23 Jul 2018 at age 97. Pictured in Photos nº 3 (PDF p. 13) and nº 10 (PDF p. 29).",
-      "sources": ["PDF pp. 13, 28-30 (Book pp. 10, 25-27)", "S4 (esquelasdegalicia.es)"]
+      "sources": [
+        "PDF pp. 13, 28-30 (Book pp. 10, 25-27)",
+        "S4 (esquelasdegalicia.es)"
+      ]
     },
     {
       "id": "I008B1",
@@ -876,7 +1395,9 @@
       "direct_line": false,
       "occupation": "Ebanista (cabinetmaker)",
       "notes": "Worked in La Lonia; married a woman from Cebollino; had a daughter who died young; Ramón also died young.",
-      "sources": ["PDF pp. 13, 27-28, 49 (Book pp. 10, 24-25, 170)"]
+      "sources": [
+        "PDF pp. 13, 27-28, 49 (Book pp. 10, 24-25, 170)"
+      ]
     },
     {
       "id": "I008B2",
@@ -886,9 +1407,14 @@
       "sex": "F",
       "generation": 8,
       "direct_line": false,
-      "death": { "date": "BEF 2004", "place": "Argentina" },
+      "death": {
+        "date": "BEF 2004",
+        "place": "Argentina"
+      },
       "notes": "Married Juan Cid Prado; emigrated to Buenos Aires, Argentina. Son: Juan 'Chicho' Cid Mosquera.",
-      "sources": ["PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)"]
+      "sources": [
+        "PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)"
+      ]
     },
     {
       "id": "I008B3",
@@ -898,10 +1424,19 @@
       "sex": "F",
       "generation": 8,
       "direct_line": false,
-      "birth": { "date": "1916-09-14", "place": "La Habana, Cuba" },
-      "death": { "date": "2009-01-24", "place": "Ourense, Spain" },
+      "birth": {
+        "date": "1916-09-14",
+        "place": "La Habana, Cuba"
+      },
+      "death": {
+        "date": "2009-01-24",
+        "place": "Ourense, Spain"
+      },
       "notes": "Book p. 170 gives birth year 1914; Book p. 6 gives 14 Sep 1916. Died 24 Jan 2009 (Tanatorio Velle - Local Social). Married 1936 Albino Sanjuán Rodríguez (1911-1975). Mother of author Albino Sanjuán Mosquera (1937-2022) and María del Carmen ('Mary').",
-      "sources": ["PDF pp. 9-10, 28-29, 49 (Book pp. 6-7, 25-26, 170)", "S4 (esquelasdegalicia.es)"]
+      "sources": [
+        "PDF pp. 9-10, 28-29, 49 (Book pp. 6-7, 25-26, 170)",
+        "S4 (esquelasdegalicia.es)"
+      ]
     },
     {
       "id": "I008B3S",
@@ -911,10 +1446,18 @@
       "sex": "M",
       "generation": 8,
       "direct_line": false,
-      "birth": { "date": "1911-09-15", "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain" },
-      "death": { "date": "1975-01-05", "place": "Ourense, Spain" },
+      "birth": {
+        "date": "1911-09-15",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "death": {
+        "date": "1975-01-05",
+        "place": "Ourense, Spain"
+      },
       "occupation": "Maestro (schoolteacher)",
-      "sources": ["PDF pp. 9, 28, 49 (Book pp. 6, 25, 170)"]
+      "sources": [
+        "PDF pp. 9, 28, 49 (Book pp. 6, 25, 170)"
+      ]
     },
     {
       "id": "I009C1",
@@ -924,11 +1467,20 @@
       "sex": "M",
       "generation": 9,
       "direct_line": false,
-      "birth": { "date": "1937-01-19", "place": "Velle, Ourense, Spain" },
-      "death": { "date": "2022-07-15", "place": "A Batundeira, Velle, Ourense, Spain" },
+      "birth": {
+        "date": "1937-01-19",
+        "place": "Velle, Ourense, Spain"
+      },
+      "death": {
+        "date": "2022-07-15",
+        "place": "A Batundeira, Velle, Ourense, Spain"
+      },
       "occupation": "Inspector Jefe de la Brigada de Policía Judicial (Ourense)",
       "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
-      "sources": ["PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)", "S4 (deourense.com, laregion.es, boe.es)"]
+      "sources": [
+        "PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)",
+        "S4 (deourense.com, laregion.es, boe.es)"
+      ]
     },
     {
       "id": "I009C2",
@@ -939,7 +1491,9 @@
       "sex": "F",
       "generation": 9,
       "direct_line": false,
-      "sources": ["PDF pp. 13, 29, 49 (Book pp. 10, 26, 170)"]
+      "sources": [
+        "PDF pp. 13, 29, 49 (Book pp. 10, 26, 170)"
+      ]
     },
     {
       "id": "I009C3",
@@ -951,7 +1505,9 @@
       "generation": 9,
       "direct_line": false,
       "notes": "Lived in Argentina; visited La Batundeira with his wife in 2002 (Photo nº 10).",
-      "sources": ["PDF pp. 28-29 (Book pp. 25-26)"]
+      "sources": [
+        "PDF pp. 28-29 (Book pp. 25-26)"
+      ]
     },
     {
       "id": "I009",
@@ -962,7 +1518,11 @@
       "generation": 9,
       "direct_line": true,
       "notes": "Father of Iván Mosquera Paulo. Pictured as a child in Photo nº 3 (PDF p. 13, Book p. 10).",
-      "sources": ["PDF p. 13 (Book p. 10)", "PDF p. 28 (Book p. 25)", "User confirmation"]
+      "sources": [
+        "PDF p. 13 (Book p. 10)",
+        "PDF p. 28 (Book p. 25)",
+        "User confirmation"
+      ]
     },
     {
       "id": "I009S",
@@ -973,7 +1533,9 @@
       "generation": 9,
       "direct_line": true,
       "notes": "Mother of Iván Mosquera Paulo; given name and second surname to be completed.",
-      "sources": ["Inferred from user's full name 'Iván Mosquera Paulo'"]
+      "sources": [
+        "Inferred from user's full name 'Iván Mosquera Paulo'"
+      ]
     },
     {
       "id": "I009B1",
@@ -985,7 +1547,9 @@
       "generation": 9,
       "direct_line": false,
       "notes": "Married Gonzalo (deceased before 2004). Pictured in Photos nº 3 and nº 10.",
-      "sources": ["PDF pp. 8, 13, 28-29 (Book pp. 5, 10, 25-26)"]
+      "sources": [
+        "PDF pp. 8, 13, 28-29 (Book pp. 5, 10, 25-26)"
+      ]
     },
     {
       "id": "I009B2",
@@ -997,7 +1561,9 @@
       "generation": 9,
       "direct_line": false,
       "notes": "Pictured in Photo nº 3.",
-      "sources": ["PDF pp. 13, 28 (Book pp. 10, 25)"]
+      "sources": [
+        "PDF pp. 13, 28 (Book pp. 10, 25)"
+      ]
     },
     {
       "id": "I009B3",
@@ -1008,7 +1574,9 @@
       "generation": 9,
       "direct_line": false,
       "notes": "Pictured in Photo nº 3.",
-      "sources": ["PDF pp. 13, 28 (Book pp. 10, 25)"]
+      "sources": [
+        "PDF pp. 13, 28 (Book pp. 10, 25)"
+      ]
     },
     {
       "id": "I009B4",
@@ -1019,7 +1587,9 @@
       "generation": 9,
       "direct_line": false,
       "notes": "Pictured in Photo nº 3.",
-      "sources": ["PDF pp. 13, 28 (Book pp. 10, 25)"]
+      "sources": [
+        "PDF pp. 13, 28 (Book pp. 10, 25)"
+      ]
     },
     {
       "id": "I010",
@@ -1029,7 +1599,674 @@
       "sex": "M",
       "generation": 10,
       "direct_line": true,
-      "sources": ["User confirmation"]
+      "sources": [
+        "User confirmation"
+      ]
+    },
+    {
+      "id": "I005B0",
+      "name": "Gabriela Mosquera Fernández",
+      "given_name": "Gabriela",
+      "surname": "Mosquera Fernández",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1793",
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "I006B3B",
+      "name": "María Cayetana Mosquera López",
+      "given_name": "María Cayetana",
+      "surname": "Mosquera López",
+      "sex": "F",
+      "generation": 6,
+      "direct_line": false,
+      "birth": {
+        "date": "1822-03-29",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "death": {
+        "date": "1822-04-12",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "notes": "Died aged 14 days.",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "BF01",
+      "name": "José Fernández",
+      "given_name": "José",
+      "surname": "Fernández",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "BF02",
+      "name": "Rufina González",
+      "given_name": "Rufina",
+      "surname": "González",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "IG01",
+      "name": "Pedro González",
+      "given_name": "Pedro",
+      "surname": "González",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "IG02",
+      "name": "Manuela González",
+      "given_name": "Manuela",
+      "surname": "González",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP01",
+      "name": "Juan Benito López de Santo Tomé",
+      "given_name": "Juan Benito",
+      "surname": "López de Santo Tomé",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP02",
+      "name": "Teresa Rodríguez Fernández",
+      "given_name": "Teresa",
+      "surname": "Rodríguez Fernández",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP03",
+      "name": "Benito Pérez González",
+      "given_name": "Benito",
+      "surname": "Pérez González",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP04",
+      "name": "Lucía Escolástica Gallego Araújo",
+      "given_name": "Lucía Escolástica",
+      "surname": "Gallego Araújo",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": true,
+      "birth": {
+        "date": "1746-12-19",
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP05",
+      "name": "Benito López López",
+      "given_name": "Benito",
+      "surname": "López López",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP06",
+      "name": "Benita de Santo Tomé Rodríguez",
+      "given_name": "Benita",
+      "surname": "de Santo Tomé Rodríguez",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP07",
+      "name": "Bartolomé Rodríguez",
+      "given_name": "Bartolomé",
+      "surname": "Rodríguez",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP08",
+      "name": "María Fernández",
+      "given_name": "María",
+      "surname": "Fernández",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP09",
+      "name": "Jacinto Pérez",
+      "given_name": "Jacinto",
+      "surname": "Pérez",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP10",
+      "name": "Bernarda González",
+      "given_name": "Bernarda",
+      "surname": "González",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP11",
+      "name": "Bartolomé Gallego Rodríguez",
+      "given_name": "Bartolomé",
+      "surname": "Gallego Rodríguez",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": "1715-10-20",
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP12",
+      "name": "Ana María Araújo",
+      "given_name": "Ana María",
+      "surname": "Araújo",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP13",
+      "name": "Sebastián López",
+      "given_name": "Sebastián",
+      "surname": "López",
+      "sex": "M",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP14",
+      "name": "Tomasa López",
+      "given_name": "Tomasa",
+      "surname": "López",
+      "sex": "F",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP15",
+      "name": "Bartolomé de Santo Tomé",
+      "given_name": "Bartolomé",
+      "surname": "de Santo Tomé",
+      "sex": "M",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP16",
+      "name": "María Rodríguez",
+      "given_name": "María",
+      "surname": "Rodríguez",
+      "sex": "F",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP17",
+      "name": "Manuel de Fontes",
+      "given_name": "Manuel",
+      "surname": "de Fontes",
+      "sex": "M",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP18",
+      "name": "María González",
+      "given_name": "María",
+      "surname": "González",
+      "sex": "F",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP19",
+      "name": "Lorenzo Gallego Pérez",
+      "given_name": "Lorenzo",
+      "surname": "Gallego Pérez",
+      "sex": "M",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": "1682-08-02",
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP20",
+      "name": "María Rodríguez (de Freás)",
+      "given_name": "María",
+      "surname": "Rodríguez",
+      "sex": "F",
+      "generation": 1,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP21",
+      "name": "Francisco Gallego",
+      "given_name": "Francisco",
+      "surname": "Gallego",
+      "sex": "M",
+      "generation": 0,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "LP22",
+      "name": "Catalina Pérez",
+      "given_name": "Catalina",
+      "surname": "Pérez",
+      "sex": "F",
+      "generation": 0,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Santa María de Freás, Punxín, Ourense, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M001",
+      "name": "Alonso II Oxea Nieto de Temes y Vaamonde Sarmiento Vilamarín",
+      "given_name": "Alonso II",
+      "surname": "Oxea Nieto de Temes y Vaamonde Sarmiento Vilamarín",
+      "sex": "M",
+      "generation": -1,
+      "direct_line": true,
+      "notes": "Secondary nobiliary compilation (seixalbo).",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M002",
+      "name": "Beatriz Gundín Sánchez Somoza",
+      "given_name": "Beatriz",
+      "surname": "Gundín Sánchez Somoza",
+      "sex": "F",
+      "generation": -1,
+      "direct_line": true,
+      "notes": "Daughter of Cristóbal Alonso Gundín Salgado & María Sánchez da Somoza y Traspenas.",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M003",
+      "name": "Alonso Suárez Nieto de Temes",
+      "given_name": "Alonso",
+      "surname": "Suárez Nieto de Temes",
+      "sex": "M",
+      "generation": -2,
+      "direct_line": true,
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M004",
+      "name": "Isabel de Vaamonde Sarmiento y Vilamarín Sotomayor",
+      "given_name": "Isabel",
+      "surname": "de Vaamonde Sarmiento y Vilamarín Sotomayor",
+      "sex": "F",
+      "generation": -2,
+      "direct_line": true,
+      "birth": {
+        "date": "ABT 1580",
+        "place": "Galicia, Spain"
+      },
+      "death": {
+        "date": "1630",
+        "place": "Galicia, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M005",
+      "name": "Juan Alonso López de Vaamonde y Sarmiento",
+      "given_name": "Juan Alonso",
+      "surname": "López de Vaamonde y Sarmiento",
+      "sex": "M",
+      "generation": -3,
+      "direct_line": true,
+      "birth": {
+        "date": "BEF 1565",
+        "place": "Galicia, Spain"
+      },
+      "death": {
+        "date": "AFT 1596",
+        "place": "Galicia, Spain"
+      },
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M006",
+      "name": "Ana de Vilamarín y Zúñiga",
+      "given_name": "Ana",
+      "surname": "de Vilamarín y Zúñiga",
+      "sex": "F",
+      "generation": -3,
+      "direct_line": true,
+      "notes": "Daughter of Luis III de Vilamarín y Bolaño (d. c. 1570) & Inés de Zúñiga y Sotomayor (d. >1578).",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M007",
+      "name": "Alonso López de Vaamonde y Mosquera",
+      "given_name": "Alonso",
+      "surname": "López de Vaamonde y Mosquera",
+      "sex": "M",
+      "generation": -4,
+      "direct_line": true,
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M008",
+      "name": "Beatriz de Cadórniga Losada y Sarmiento",
+      "given_name": "Beatriz",
+      "surname": "de Cadórniga Losada y Sarmiento",
+      "sex": "F",
+      "generation": -4,
+      "direct_line": true,
+      "notes": "Daughter of Juan Díaz de Cadórniga y Losada (son of García II Díaz de Cadórniga y Castro, 1440-c. 1495, bur. Montederramo) & María Francisca Sarmiento Arellano.",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M009",
+      "name": "Lope García Varela Vaamonde",
+      "given_name": "Lope García",
+      "surname": "Varela Vaamonde",
+      "sex": "M",
+      "generation": -5,
+      "direct_line": true,
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M010",
+      "name": "Violante de Puga y Mosquera",
+      "given_name": "Violante",
+      "surname": "de Puga y Mosquera",
+      "sex": "F",
+      "generation": -5,
+      "direct_line": true,
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M011",
+      "name": "Pedro IV Vázquez de Puga",
+      "given_name": "Pedro IV",
+      "surname": "Vázquez de Puga",
+      "sex": "M",
+      "generation": -6,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Roucos, Pena, Cenlle, Ourense, Spain"
+      },
+      "death": {
+        "date": "AFT 1516",
+        "place": "Ribadavia, Ourense, Spain"
+      },
+      "burial": {
+        "date": null,
+        "place": "Convento de Santo Domingo, Ribadavia, Ourense, Spain"
+      },
+      "notes": "Secondary nobiliary compilation (seixalbo).",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M012",
+      "name": "Sancha Bella Mosquera",
+      "given_name": "Sancha Bella",
+      "surname": "Mosquera",
+      "sex": "F",
+      "generation": -6,
+      "direct_line": true,
+      "death": {
+        "date": "AFT 1516",
+        "place": "Ribadavia, Ourense, Spain"
+      },
+      "burial": {
+        "date": null,
+        "place": "Convento de Santo Domingo, Ribadavia, Ourense, Spain"
+      },
+      "notes": "Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo).",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M013",
+      "name": "Manuel I de Toubes Taboada y Temes",
+      "given_name": "Manuel I",
+      "surname": "de Toubes Taboada y Temes",
+      "sex": "M",
+      "generation": -4,
+      "direct_line": true,
+      "notes": "Son of Alonso II Núñez de Taboada y Deza & Leonor Vázquez de Temes Sotelo (secondary compilation in seixalbo).",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M014",
+      "name": "Teresa Sánchez de Soutolongo",
+      "given_name": "Teresa",
+      "surname": "Sánchez de Soutolongo",
+      "sex": "F",
+      "generation": -4,
+      "direct_line": true,
+      "notes": "Daughter of Pedro II López Gundín de Soutolongo & Inés Vázquez Varela y Ulloa.",
+      "sources": [
+        "S3 (Geneanet seixalbo)"
+      ]
     }
   ],
   "families": [
@@ -1037,178 +2274,488 @@
       "id": "F001",
       "husband": "I001",
       "wife": "I001S",
-      "marriage": { "date": null, "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
-      "children": ["I002"]
+      "marriage": {
+        "date": null,
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "children": [
+        "I002"
+      ]
     },
     {
       "id": "F002P",
       "husband": "I002SF",
       "wife": "I002SM",
-      "marriage": { "date": "BEF 1697", "place": "San Ciprián de Las, Ourense, Spain" },
-      "children": ["I002S"]
+      "marriage": {
+        "date": "BEF 1697",
+        "place": "San Ciprián de Las, Ourense, Spain"
+      },
+      "children": [
+        "I002S"
+      ]
     },
     {
       "id": "F002",
       "husband": "I002",
       "wife": "I002S",
-      "marriage": { "date": "1720-05-08", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "children": ["I003", "I003B1"]
+      "marriage": {
+        "date": "1720-05-08",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I003",
+        "I003B1"
+      ]
     },
     {
       "id": "FT005",
       "husband": "T005",
       "wife": "T005S",
-      "children": ["T004"]
+      "children": [
+        "T004"
+      ]
     },
     {
       "id": "FT005M",
       "husband": "T005MF",
       "wife": "T005MM",
-      "children": ["T004S"]
+      "children": [
+        "T004S"
+      ]
     },
     {
       "id": "FT004",
       "husband": "T004",
       "wife": "T004S",
-      "children": ["T003"]
+      "children": [
+        "T003"
+      ]
     },
     {
       "id": "FT003",
       "husband": "T003",
       "wife": "T003S",
-      "marriage": { "date": "1623-01-04", "place": "San Miguel de Osmo, Cenlle, Ourense, Spain" },
-      "children": ["T002"]
+      "marriage": {
+        "date": "1623-01-04",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      },
+      "children": [
+        "T002"
+      ]
     },
     {
       "id": "FT002S",
       "husband": "T002SF",
       "wife": "T002SM",
-      "children": ["T002S"]
+      "children": [
+        "T002S"
+      ],
+      "marriage": {
+        "date": "1636-11-17",
+        "place": "San Miguel de Osmo, Cenlle, Ourense, Spain"
+      }
     },
     {
       "id": "FT002",
       "husband": "T002",
       "wife": "T002S",
-      "children": ["T001"]
+      "children": [
+        "T001"
+      ]
     },
     {
       "id": "FV002",
       "husband": "V002",
       "wife": "V002S",
-      "children": ["V001S"]
+      "children": [
+        "V001S"
+      ]
     },
     {
       "id": "FV001",
       "husband": "V001",
       "wife": "V001S",
-      "children": ["T001S"]
+      "children": [
+        "T001S"
+      ],
+      "marriage": {
+        "date": "ABT 1666",
+        "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain"
+      }
     },
     {
       "id": "FT001",
       "husband": "T001",
       "wife": "T001S",
-      "marriage": { "date": "1700-06-30", "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain" },
-      "children": ["I003SM"]
+      "marriage": {
+        "date": "1700-06-30",
+        "place": "Santa María de Soutolongo, Lalín, Pontevedra, Spain"
+      },
+      "children": [
+        "I003SM"
+      ]
     },
     {
       "id": "F003P",
       "husband": "I003SF",
       "wife": "I003SM",
-      "children": ["I003S"]
+      "children": [
+        "I003S"
+      ]
     },
     {
       "id": "F003",
       "husband": "I003",
       "wife": "I003S",
-      "marriage": { "date": "1761-07-01", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "children": ["I004", "I004B2", "I004B3", "I004B4", "I004B5", "I004B6", "I004B7", "I004B8"]
+      "marriage": {
+        "date": "1761-07-01",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I004",
+        "I004B2",
+        "I004B3",
+        "I004B4",
+        "I004B5",
+        "I004B6",
+        "I004B7",
+        "I004B8"
+      ]
     },
     {
       "id": "F003B1",
       "husband": "I003B1",
       "wife": "I003B1S",
-      "marriage": { "date": "BEF 1771", "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain" },
+      "marriage": {
+        "date": "BEF 1771",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
       "children": []
     },
     {
       "id": "F004P",
       "husband": "I004SF",
       "wife": "I004SM",
-      "marriage": { "date": "1743-12-28", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "children": ["I004S"]
+      "marriage": {
+        "date": "1743-12-28",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I004S"
+      ]
     },
     {
       "id": "F004",
       "husband": "I004",
       "wife": "I004S",
-      "marriage": { "date": "1789-11-28", "place": "San Ciprián de Las, San Amaro, Ourense, Spain" },
-      "children": ["I005", "I005B1", "I005B2"]
+      "marriage": {
+        "date": "1789-11-28",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I005B0",
+        "I005",
+        "I005B1",
+        "I005B2"
+      ]
     },
     {
       "id": "F005P",
       "husband": "I005SF",
       "wife": "I005SM",
-      "children": ["I005S"]
+      "children": [
+        "I005S"
+      ],
+      "marriage": {
+        "date": "1785-04-14",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      }
     },
     {
       "id": "F005",
       "husband": "I005",
       "wife": "I005S",
-      "marriage": { "date": "BEF 1815-02", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "children": ["I006B1", "I006B2", "I006B3", "I006", "I006B4", "I006B5", "I006B6", "I006B7"]
+      "marriage": {
+        "date": "BEF 1815-02",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I006B1",
+        "I006B2",
+        "I006B3",
+        "I006B3B",
+        "I006",
+        "I006B4",
+        "I006B5",
+        "I006B6",
+        "I006B7"
+      ]
     },
     {
       "id": "F006P",
       "husband": "I006SF",
       "wife": "I006SM",
-      "children": ["I006S"]
+      "children": [
+        "I006S"
+      ]
     },
     {
       "id": "F006",
       "husband": "I006",
       "wife": "I006S",
-      "marriage": { "date": "BEF 1850", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "children": ["I007B0", "I007B1", "I007B2", "I007B3", "I007B4", "I007"]
+      "marriage": {
+        "date": "BEF 1850",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I007B0",
+        "I007B1",
+        "I007B2",
+        "I007B3",
+        "I007B4",
+        "I007"
+      ]
     },
     {
       "id": "F007P",
       "husband": "I007SF",
       "wife": "I007SM",
-      "children": ["I007S"]
+      "children": [
+        "I007S"
+      ]
     },
     {
       "id": "F007",
       "husband": "I007",
       "wife": "I007S",
-      "marriage": { "date": "ABT 1905", "place": "Cuba" },
-      "children": ["I008B1", "I008", "I008B2", "I008B3"]
+      "marriage": {
+        "date": "ABT 1905",
+        "place": "Cuba"
+      },
+      "children": [
+        "I008B1",
+        "I008",
+        "I008B2",
+        "I008B3"
+      ]
     },
     {
       "id": "F008",
       "husband": "I008",
       "wife": "I008S",
-      "marriage": { "date": "ABT 1940", "place": "Ourense, Spain" },
-      "children": ["I009B1", "I009B2", "I009", "I009B3", "I009B4"]
+      "marriage": {
+        "date": "ABT 1940",
+        "place": "Ourense, Spain"
+      },
+      "children": [
+        "I009B1",
+        "I009B2",
+        "I009",
+        "I009B3",
+        "I009B4"
+      ]
     },
     {
       "id": "F008B3",
       "husband": "I008B3S",
       "wife": "I008B3",
-      "marriage": { "date": "1936", "place": "Ourense, Spain" },
-      "children": ["I009C1", "I009C2"]
+      "marriage": {
+        "date": "1936",
+        "place": "Ourense, Spain"
+      },
+      "children": [
+        "I009C1",
+        "I009C2"
+      ]
     },
     {
       "id": "F008B2",
       "husband": null,
       "wife": "I008B2",
       "notes": "Husband: Juan Cid Prado (emigrated to Buenos Aires, Argentina).",
-      "children": ["I009C3"]
+      "children": [
+        "I009C3"
+      ]
     },
     {
       "id": "F009",
       "husband": "I009",
       "wife": "I009S",
-      "children": ["I010"]
+      "children": [
+        "I010"
+      ]
+    },
+    {
+      "id": "FBF",
+      "husband": "BF01",
+      "wife": "BF02",
+      "children": [
+        "I004SF"
+      ]
+    },
+    {
+      "id": "FIG",
+      "husband": "IG01",
+      "wife": "IG02",
+      "children": [
+        "I004SM"
+      ]
+    },
+    {
+      "id": "FLP1",
+      "husband": "LP01",
+      "wife": "LP02",
+      "marriage": {
+        "date": "1758-11-02",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I005SF"
+      ]
+    },
+    {
+      "id": "FLP2",
+      "husband": "LP03",
+      "wife": "LP04",
+      "marriage": {
+        "date": "1762-03-08",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "I005SM"
+      ]
+    },
+    {
+      "id": "FLP3",
+      "husband": "LP05",
+      "wife": "LP06",
+      "children": [
+        "LP01"
+      ]
+    },
+    {
+      "id": "FLP4",
+      "husband": "LP07",
+      "wife": "LP08",
+      "children": [
+        "LP02"
+      ]
+    },
+    {
+      "id": "FLP5",
+      "husband": "LP09",
+      "wife": "LP10",
+      "children": [
+        "LP03"
+      ]
+    },
+    {
+      "id": "FLP6",
+      "husband": "LP11",
+      "wife": "LP12",
+      "children": [
+        "LP04"
+      ]
+    },
+    {
+      "id": "FLP7",
+      "husband": "LP13",
+      "wife": "LP14",
+      "children": [
+        "LP05"
+      ]
+    },
+    {
+      "id": "FLP8",
+      "husband": "LP15",
+      "wife": "LP16",
+      "marriage": {
+        "date": "1699-09-27",
+        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "children": [
+        "LP06"
+      ]
+    },
+    {
+      "id": "FLP9",
+      "husband": "LP17",
+      "wife": "LP18",
+      "children": [
+        "LP10"
+      ]
+    },
+    {
+      "id": "FLP10",
+      "husband": "LP19",
+      "wife": "LP20",
+      "children": [
+        "LP11"
+      ]
+    },
+    {
+      "id": "FLP11",
+      "husband": "LP21",
+      "wife": "LP22",
+      "children": [
+        "LP19"
+      ]
+    },
+    {
+      "id": "FM01",
+      "husband": "M001",
+      "wife": "M002",
+      "children": [
+        "V001"
+      ]
+    },
+    {
+      "id": "FM02",
+      "husband": "M003",
+      "wife": "M004",
+      "children": [
+        "M001"
+      ]
+    },
+    {
+      "id": "FM03",
+      "husband": "M005",
+      "wife": "M006",
+      "children": [
+        "M004"
+      ]
+    },
+    {
+      "id": "FM04",
+      "husband": "M007",
+      "wife": "M008",
+      "children": [
+        "M005"
+      ]
+    },
+    {
+      "id": "FM05",
+      "husband": "M009",
+      "wife": "M010",
+      "children": [
+        "M007"
+      ]
+    },
+    {
+      "id": "FM06",
+      "husband": "M011",
+      "wife": "M012",
+      "children": [
+        "M010"
+      ]
+    },
+    {
+      "id": "FM07",
+      "husband": "M013",
+      "wife": "M014",
+      "children": [
+        "T005S"
+      ]
     }
   ]
 }
