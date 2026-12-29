@@ -337,6 +337,7 @@ xychart-beta
 ```
 
 > **Top 5 miembros más longevos documentados:** **María López Pazos («Maruja»)** (97 años, c. 1921–2018), **Jesusa Mosquera Vega** (92 años, 1916–2009), **Albino Sanjuán Mosquera** (85 años, 1937–2022), **Diego González** (83 años, 1704–1787) y **Emilio Mosquera Seijo** (83 años, 1864–1948) — seguidos por **Capitán Francisco I Vázquez de Toubes** (81 años, 1572–1653) y **Juan Antonio Vega Barrio** (81 años, c. 1771–1852).
+
 ---
 
 ## 🔭 Próximos Pasos y Trabajo Futuro

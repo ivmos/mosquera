@@ -337,6 +337,7 @@ xychart-beta
 ```
 
 > **Top 5 longest-lived documented family members:** **María López Pazos ("Maruja")** (97 yrs, c. 1921–2018), **Jesusa Mosquera Vega** (92 yrs, 1916–2009), **Albino Sanjuán Mosquera** (85 yrs, 1937–2022), **Diego González** (83 yrs, 1704–1787), and **Emilio Mosquera Seijo** (83 yrs, 1864–1948) — followed closely by **Capitán Francisco I Vázquez de Toubes** (81 yrs, 1572–1653) and **Juan Antonio Vega Barrio** (81 yrs, c. 1771–1852).
+
 ---
 
 ## 🔭 Next Steps & Future Research
