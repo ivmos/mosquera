@@ -2,6 +2,22 @@
 
 > 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)
 
+---
+
+## 🙏 En Agradecimiento y Memoria de Albino Sanjuán Mosquera (1937–2022)
+
+> [!IMPORTANT]
+> **Este proyecto existe gracias a la extraordinaria labor de investigación, rigor y cariño de [Albino Sanjuán Mosquera](docs/mosquera.pdf) (Velle, 1937 – A Batundeira, 2022).**
+>
+> A partir de enero de 2004, Albino dedicó años de paciente trabajo en archivos diocesanos, registros parroquiales, registros civiles y memorias familiares para redactar su ***Memorandum de Antecedentes Familiares*** ([docs/mosquera.pdf](docs/mosquera.pdf)), rescatando del olvido siglos de historia familiar, fotografías, testimonios y manuscritos originales desde el siglo XVII hasta nuestra generación.
+>
+> En la dedicatoria inicial de su obra escribió:
+> *«Dedicado a mis nietos y demás familiares, con mi más sincero cariño, y la esperanza de que en alguna ocasión otros puedan continuarlo en el tiempo y de esta manera no olvidar a nuestros antepasados.»*
+>
+> **Gracias de todo corazón, Albino.** Este repositorio recoge tu testigo con gratitud y respeto para conservar, digitalizar y continuar el legado que con tanto esfuerzo construiste.
+
+---
+
 Repositorio genealógico de la línea paterna **Mosquera** de **Iván Mosquera Paulo**, documentada a lo largo de **10 generaciones directas** desde el siglo XVII en **San Miguel de Vilar de Rey (Cenlle, Ourense)** pasando por **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba** y **La Batundeira / Velle (Ourense)** hasta la actualidad — y enlazada por vía materna de 6.ª generación (**Doña Magdalena de Toubes y Villamarín**) hasta mediados del **siglo XVI** con los linajes hidalgos de **Toubes**, **Villamarín Sarmiento** y **Mosquera Bahamonde y Puga**.
 
 ## Fuentes Principales

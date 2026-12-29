@@ -2,6 +2,22 @@
 
 > 🌐 **Language / Idioma:** English (current) · [Versión en español (README.md)](README.md)
 
+---
+
+## 🙏 In Gratitude and Memory of Albino Sanjuán Mosquera (1937–2022)
+
+> [!IMPORTANT]
+> **This project exists thanks to the extraordinary research, rigor, and love of [Albino Sanjuán Mosquera](docs/mosquera.pdf) (Velle, 1937 – A Batundeira, 2022).**
+>
+> Beginning in January 2004, Albino devoted years of painstaking archival work across diocesan archives, parish books, civil registries, and family memories to write his ***Memorandum de Antecedentes Familiares*** ([docs/mosquera.pdf](docs/mosquera.pdf)), rescuing centuries of family history, photographs, testimonies, and original manuscripts from the 17th century down to our generation.
+>
+> In the opening dedication of his work, he wrote:
+> *“Dedicated to my grandchildren and other relatives, with my sincerest affection, and the hope that someday others may continue it over time so that our ancestors are never forgotten.”*
+>
+> **Thank you from the bottom of our hearts, Albino.** This repository picks up the torch you lit—preserving, digitizing, and continuing the legacy you built with such dedication.
+
+---
+
 Genealogical repository for the **Mosquera** paternal lineage of **Iván Mosquera Paulo**, traced across **10 direct generations** from the 17th century in **San Miguel de Vilar de Rey (Cenlle, Ourense, Galicia)** through **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba**, and **La Batundeira / Velle (Ourense)** to the present day — and extended through Generation 3's maternal line (**Doña Magdalena de Toubes y Villamarín**) back to the **mid-16th century** via the Galician *hidalgo* lineages of **Toubes**, **Villamarín Sarmiento**, and **Mosquera Bahamonde y Puga**.
 
 ## Primary Sources
