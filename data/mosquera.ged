@@ -27,6 +27,10 @@
 0 @S5@ SOUR
 1 TITL Galician Pazo & Hidalguía Studies (Casa / Pazo de Dés & Pazo de Bergazos)
 1 PUBL Soutolongo, Lalín / estudioshistoricos.com
+0 @S6@ SOUR
+1 TITL Galician Nobiliary Studies (Villar de Payo Muñiz, Pazo de Bentraces & Guimarei)
+1 AUTH Ernesto Iglesias Almeida, Dalmiro de la Válgoma, Carlos Odriozola y Rico-Avello, Carlos de la Peña Vidal
+1 PUBL Secondary published Galician nobiliary monographs
 0 @I1@ INDI
 1 NAME Adrián /Pérez Mosquera/
 1 SEX M
@@ -1256,9 +1260,10 @@
 2 PLAC Ribadavia, Ourense, Spain
 1 BURI
 2 PLAC Convento de Santo Domingo, Ribadavia, Ourense, Spain
-1 NOTE Secondary nobiliary compilation (seixalbo).
+1 NOTE Regidor of Ribadavia and Alcaide of the Castle of Roucos; buried in the Gospel apse chapel of Santo Domingo de Ribadavia with blazoned tombs (Puga, Mosquera, Vaamonde, Sandoval). Secondary nobiliary compilation (seixalbo / Galician monographs).
 1 FAMS @F46@
 1 SOUR @S3@
+1 SOUR @S6@
 0 @I123@ INDI
 1 NAME Sancha Bella /Mosquera/
 1 SEX F
@@ -1267,9 +1272,11 @@
 2 PLAC Ribadavia, Ourense, Spain
 1 BURI
 2 PLAC Convento de Santo Domingo, Ribadavia, Ourense, Spain
-1 NOTE Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo).
+1 NOTE Also Sancha Vella Mosquera. Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation). Daughter of Afonso Vázquez de Vilar (Señor of Villar de Payo Muñiz) and Doña Mencía López Mosquera; sister of Galaor Mosquera de Villar, whose later descendants married into Pazo de Bentraces (Barbadás) and gave rise to Emilia Pardo Bazán's paternal Mosquera line (collateral link; no proven link to Vilar de Rei direct paternal line).
+1 FAMC @F50@
 1 FAMS @F46@
 1 SOUR @S3@
+1 SOUR @S6@
 0 @I124@ INDI
 1 NAME Manuel I /de Toubes Taboada y Temes/
 1 SEX M
@@ -1328,6 +1335,30 @@
 1 FAMS @F26@
 1 SOUR @S1@
 2 PAGE PDF pp. 28-30 (Book pp. 25-27)
+0 @I131@ INDI
+1 NAME Afonso (Alonso) /Vázquez de Vilar/
+1 SEX M
+1 BIRT
+2 PLAC Vilar de Paio Muñiz, A Merca, Ourense, Spain
+1 NOTE Escudero, Señor of Villar de Payo Muñiz (A Merca, Ourense), descended from Rui Lorenzo de Villar (1336 grant by Infante Don Felipe). Secondary Galician nobiliary compilations.
+1 FAMS @F50@
+1 SOUR @S3@
+1 SOUR @S6@
+0 @I132@ INDI
+1 NAME Doña Mencía /López Mosquera/
+1 SEX F
+1 NOTE Wife of Afonso Vázquez de Vilar; through her the Mosquera surname entered the House of Villar de Payo Muñiz. Secondary Galician nobiliary compilations.
+1 FAMS @F50@
+1 SOUR @S3@
+1 SOUR @S6@
+0 @I133@ INDI
+1 NAME Galaor /Mosquera de Villar/
+1 SEX M
+1 BIRT
+2 PLAC Vilar de Paio Muñiz, A Merca, Ourense, Spain
+1 NOTE Collateral brother of Sancha Bella Mosquera; continuator of Señores of Villar de Payo Muñiz. His later descendant Pedro López de Mosquera Pimentel married Luisa Sarmiento de Meira, Nóvoa y Ulloa (early 17th c.), uniting Villar de Payo Muñiz, Guimarei (Marquisate 1716), and Pazo de Bentraces (Barbadás); Emilia Pardo Bazán descends from this collateral branch. Secondary nobiliary compilations; no proven link to Vilar de Rei direct paternal line.
+1 FAMC @F50@
+1 SOUR @S6@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1617,4 +1648,11 @@
 1 HUSB @I128@
 1 WIFE @I129@
 1 CHIL @I126@
+0 @F50@ FAM
+1 HUSB @I131@
+1 WIFE @I132@
+1 CHIL @I123@
+1 CHIL @I133@
+1 NOTE House of Villar de Payo Muñiz (A Merca, Ourense), 15th c. Secondary Galician nobiliary compilation.
+1 SOUR @S6@
 0 TRLR

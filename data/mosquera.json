@@ -2221,7 +2221,7 @@
         "date": null,
         "place": "Convento de Santo Domingo, Ribadavia, Ourense, Spain"
       },
-      "notes": "Secondary nobiliary compilation (seixalbo).",
+      "notes": "Regidor of Ribadavia and Alcaide of the Castle of Roucos; buried with his wife Sancha Bella Mosquera in the Gospel apse chapel of Convento de Santo Domingo de Ribadavia (blazoned tombs with arms of Puga, Mosquera, Vaamonde, and Sandoval). Secondary nobiliary compilation (seixalbo; Galician nobiliary monographs).",
       "sources": [
         "S3 (Geneanet seixalbo)"
       ]
@@ -2242,7 +2242,7 @@
         "date": null,
         "place": "Convento de Santo Domingo, Ribadavia, Ourense, Spain"
       },
-      "notes": "Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo).",
+      "notes": "Also Sancha Vella Mosquera. Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo and Galician nobiliary monographs). Daughter of Afonso (Alonso) Vázquez de Vilar (Señor of Villar de Payo Muñiz, A Merca) and Doña Mencía López Mosquera; sister of Galaor Mosquera de Villar, whose later descendants married into Casa/Pazo de Bentraces (Barbadás) in the early 17th c. and gave rise to Emilia Pardo Bazán's paternal Mosquera line (collateral link; no proven link to the direct paternal Vilar de Rei Mosquera line).",
       "sources": [
         "S3 (Geneanet seixalbo)"
       ]
@@ -2271,6 +2271,55 @@
       "notes": "Daughter of Pedro II López Gundín de Soutolongo & Inés Vázquez Varela y Ulloa.",
       "sources": [
         "S3 (Geneanet seixalbo)"
+      ]
+    },
+    {
+      "id": "M015",
+      "name": "Afonso (Alonso) Vázquez de Vilar",
+      "given_name": "Afonso (Alonso)",
+      "surname": "Vázquez de Vilar",
+      "sex": "M",
+      "generation": -7,
+      "direct_line": true,
+      "birth": {
+        "date": null,
+        "place": "Vilar de Paio Muñiz, A Merca, Ourense, Spain"
+      },
+      "notes": "Escudero, Señor of Villar de Payo Muñiz (A Merca, Ourense), descended from Rui Lorenzo de Villar (granted the lordship in 1336 by Infante Don Felipe, son of King Sancho IV). Secondary Galician nobiliary compilations (Iglesias Almeida, Válgoma, Odriozola, Peña Vidal).",
+      "sources": [
+        "S3 (Geneanet seixalbo)",
+        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
+      ]
+    },
+    {
+      "id": "M016",
+      "name": "Doña Mencía López Mosquera",
+      "given_name": "Doña Mencía",
+      "surname": "López Mosquera",
+      "sex": "F",
+      "generation": -7,
+      "direct_line": true,
+      "notes": "Wife of Afonso (Alonso) Vázquez de Vilar; through her the Mosquera surname entered the House of Villar de Payo Muñiz. Secondary Galician nobiliary compilations.",
+      "sources": [
+        "S3 (Geneanet seixalbo)",
+        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
+      ]
+    },
+    {
+      "id": "M017",
+      "name": "Galaor Mosquera de Villar",
+      "given_name": "Galaor",
+      "surname": "Mosquera de Villar",
+      "sex": "M",
+      "generation": -6,
+      "direct_line": false,
+      "birth": {
+        "date": null,
+        "place": "Vilar de Paio Muñiz, A Merca, Ourense, Spain"
+      },
+      "notes": "Collateral brother of Sancha Bella Mosquera; continuator of the Señores of Villar de Payo Muñiz. His later descendant Pedro López de Mosquera Pimentel married Luisa Sarmiento de Meira, Nóvoa y Ulloa (early 17th c.), uniting Villar de Payo Muñiz, Guimarei (Marquisate of Guimarei, 1716), and Casa/Pazo de Bentraces (Barbadás, Ourense); Emilia Pardo Bazán (1851-1921) descends from this collateral branch. Secondary nobiliary compilations; no proven link to direct Vilar de Rei Mosquera line.",
+      "sources": [
+        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
       ]
     }
   ],
@@ -2761,6 +2810,16 @@
       "children": [
         "T005S"
       ]
+    },
+    {
+      "id": "FM08",
+      "husband": "M015",
+      "wife": "M016",
+      "children": [
+        "M012",
+        "M017"
+      ],
+      "notes": "House of Villar de Payo Muñiz (A Merca, Ourense), 15th c. Secondary nobiliary compilation."
     }
   ]
 }

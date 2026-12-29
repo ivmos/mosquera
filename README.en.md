@@ -95,14 +95,14 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 
 | Metric | Value |
 |---|---|
-| **Documented individuals** | **125** in [data/mosquera.json](data/mosquera.json) · **130** in [data/mosquera.ged](data/mosquera.ged) |
-| **Family units** | **47** families (JSON) · **49** families (GEDCOM) |
+| **Documented individuals** | **128** in [data/mosquera.json](data/mosquera.json) · **133** in [data/mosquera.ged](data/mosquera.ged) |
+| **Family units** | **48** families (JSON) · **50** families (GEDCOM) |
 | **Direct paternal generations (Mosquera line)** | **10 unbroken generations** (17th c. – present) |
-| **Total historical time span** | **~580 years** (from c. 1440 via secondary nobiliary lines; from 1661/1682 via direct records) |
+| **Total historical time span** | **~580 years** (from c. 1440 —and the 1336 Villar de Payo Muñiz grant— via secondary nobiliary lines; from 1661/1682 via direct records) |
 | **Average father-to-son gap (direct Mosquera line)** | **35.0 years** (range: 28–48 yrs; Gabriel was 47/48 when Jesús was born) |
 | **Countries of documented residence** | **3** (Spain/Galicia, Cuba, and Argentina) |
 | **Most frequent given names** | María (12), Francisco (7), Juan (7), Antonio (6), Manuel (5), Catalina (5), Teresa (4), Bartolomé (4), Benito (4) |
-| **Most frequent surnames** | Mosquera (49), López (27), González (24), Pérez (11), Rodríguez (10), Toubes (9), Fernández (9), Vázquez (8), Seijo (8) |
+| **Most frequent surnames** | Mosquera (51), López (28), González (24), Pérez (11), Rodríguez (10), Toubes (9), Vázquez (9), Fernández (9), Seijo (8) |
 
 ---
 
@@ -168,10 +168,11 @@ xychart-beta
 - **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* & **Francisco II Vázquez de Toubes** *(b. 1630, Casa da Touza, San Fiz de Navío)* — Captain and *Escribano de Su Majestad* (Royal Notary), central figures of the *hidalgo* House of Toubes in O Ribeiro.
 - **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarch of the San Cibrao de Lás line, whose burial inside the **Capilla Mayor** of the church with **11 priests** attending (17 Aug 1765) reflects his prominent local standing.
 - **Jesús Mosquera Seijo** *(1871–1948)* & **Catalina Vega Alonso** *(1885–1963)* — *Indiano* entrepreneurs (Cuban War veteran and owners of *Café "Hornos"* in Santiago de Cuba) who rescued their savings just ahead of the **1921 Banca Romero crash** and acquired the historic **Finca de la Batundeira** (former *Order of Alcántara Encomienda*) in 1920.
-- **Pedro IV Vázquez de Puga**, **Sancha Bella Mosquera** *(d. >1516, buried at Santo Domingo de Ribadavia)* & **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, buried at the Monastery of Montederramo)* — *(Secondary medieval line in `seixalbo`)*: late-medieval Galician nobility.
+- **Pedro IV Vázquez de Puga** (*regidor of Ribadavia* & *alcaide of Roucos Castle*), **Sancha Bella Mosquera** *(daughter of Afonso Vázquez de Vilar, Lord of **Villar de Payo Muñiz** [1336 grant], and Doña Mencía López Mosquera; both d. >1516, buried in the Gospel apse chapel of Santo Domingo de Ribadavia)* & **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, buried at the Monastery of Montederramo)* — *(Secondary medieval line in `seixalbo` & Galician nobiliary studies)*: late-medieval Galician nobility.
 
 #### Historic Collateral Relatives
 - **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 1809)* — **35th Viceroy of Peru (1790–1796)**, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy ([Wikipedia](https://en.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). He was the **grandson of Beatriz Sarmiento Villamarín y Mosquera** (sister of direct ancestor **Francisca Villamarín Sarmiento**), making him **second cousin to Francisca González Toubes** (Gen 3). His brother **Benito Gil de Taboada** became the **1st Count of Taboada**.
+- **Emilia Pardo Bazán** *(1851–1921)* & the House of **Pazo de Bentraces (Barbadás) / Marquisate of Guimarei** — *(Collateral link via secondary medieval line)*: the celebrated Galician author ([Wikipedia](https://en.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n)) descends through her paternal grandmother (*Joaquina Mosquera y Ribera*) from **Galaor Mosquera de Villar**—**brother of Sancha Bella Mosquera**—whose descendants married into **Casa/Pazo de Bentraces** in the early 17th century (*Pedro López de Mosquera Pimentel* & *Luisa Sarmiento de Meira, Nóvoa y Ulloa*). *(Rigor note: collateral kinship from secondary medieval nobiliary compilations; **no proven link** to the direct paternal Vilar de Rei line.)*
 - **Felipe Antonio de Toubes Villamarín** & **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(18th c., Casa da Touza, Navío)* — Nephews of Doña Magdalena de Toubes: the former led well-known anti-seigneurial lawsuits against the Monastery of Melón; the latter was a doctor of theology/canon law, **Canon Penitentiary, and Archdeacon**.
 - **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — First cousin of Ramón Mosquera López, **Chief Inspector of the Judicial Police Brigade** in Ourense, and author of *Memorandum de Antecedentes Familiares* (2004), the archival cornerstone of this entire repository.
 
@@ -181,7 +182,7 @@ xychart-beta
 
 | Era / Year | Family Milestone & Historical Context |
 |---|---|
-| **c. 1440 – 1516** | Medieval/Renaissance era of connected secondary lines: **García II Díaz de Cadórniga** (Montederramo) and **Pedro IV Vázquez de Puga** & **Sancha Bella Mosquera** (d. >1516, Santo Domingo de Ribadavia). |
+| **1336 / c. 1440 – 1516** | Medieval/Renaissance era of connected secondary lines: 1336 grant of **Villar de Payo Muñiz** (Rui Lorenzo de Villar → parents of Sancha Bella Mosquera), **García II Díaz de Cadórniga** (Montederramo), and **Pedro IV Vázquez de Puga** (*regidor of Ribadavia, alcaide of Roucos*) & **Sancha Bella Mosquera** (d. >1516, Santo Domingo de Ribadavia). |
 | **1572 – 1630** | Baptism of **Capitán Francisco I Vázquez de Toubes** (1572, Osmo), his 1623 marriage to María Antonia González de Riobó, and birth of **Francisco II Vázquez de Toubes** (1630, *Escribano de S.M.*, Casa da Touza in Navío). |
 | **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** commissions the **stone *cruceiro* of Santa Baia de Laias (1661)** with his second wife Isabel de Losada and signs his will (14 Sep 1669). His daughter **Doña Luisa Mosquera Nóvoa Puga** marries c. 1666 **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
 | **c. 1660 – 1700** | Earliest documented direct paternal ancestors live in **San Miguel de Vilar de Rei (Cenlle)**: **Adrián (Pérez) Mosquera** & **Isabel García de Retorta**. **Lorenzo Gallego Pérez** is born in Freás (Punxín, 1682), and **Antonio de Toubes** marries **Francisca Villamarín Sarmiento** in Soutolongo (1700). |
@@ -245,8 +246,18 @@ xychart-beta
     },
     {
       "type": "Feature",
-      "properties": { "name": "Convento de Santo Domingo (Ribadavia)", "era": "15th–16th c.", "detail": "Burial site of Pedro IV Vázquez de Puga & Sancha Bella Mosquera (d. >1516, secondary medieval line).", "marker-color": "#2c5282" },
+      "properties": { "name": "Convento de Santo Domingo (Ribadavia)", "era": "15th–16th c.", "detail": "Blazoned burial site of Pedro IV Vázquez de Puga (regidor of Ribadavia & alcaide of Roucos) and Sancha Bella Mosquera (d. >1516, secondary medieval line).", "marker-color": "#2c5282" },
       "geometry": { "type": "Point", "coordinates": [-8.1440, 42.2880] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Vilar de Paio Muñiz (A Merca, Ourense)", "era": "14th–15th c.", "detail": "Medieval lordship (1336) of Afonso Vázquez de Vilar & Doña Mencía López Mosquera, parents of Sancha Bella Mosquera (secondary medieval line).", "marker-color": "#6b7280" },
+      "geometry": { "type": "Point", "coordinates": [-7.8950, 42.2280] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Pazo de Bentraces (Barbadás, Ourense)", "era": "17th c. (collateral)", "detail": "Collateral link via Galaor Mosquera de Villar (brother of Sancha Bella Mosquera) -> Pedro López de Mosquera Pimentel & Luisa Sarmiento; Emilia Pardo Bazán's branch. No proven link to Vilar de Rei.", "marker-color": "#6b7280" },
+      "geometry": { "type": "Point", "coordinates": [-7.9031, 42.2810] }
     },
     {
       "type": "Feature",
@@ -325,6 +336,7 @@ xychart-beta
 **Additional Key Heritage Sites (external catalog entries):**
 - **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Still preserves the original stone inscription *“AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER”* — [Patrimonio Galego entry](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
 - **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* & **Pazo de Bergazos** *(Donsión, Lalín)*: Lordship of **Don Diego Oxea Sarmiento Vilamarín** and **Doña Luisa Mosquera Nóvoa Puga** (parents of Francisca Villamarín Sarmiento and of Beatriz, whose 1696 marriage to Francisco Gil Taboada united both pazos and produced Viceroy of Peru Francisco Gil de Taboada) — [Pazo de Bergazos entry on Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
+- **Vilar de Paio Muñiz** *(A Merca, Ourense)* & **Pazo de Bentraces** *(Barbadás, Ourense — collateral link)*: Medieval lordship (1336) of **Sancha Bella Mosquera**'s parents (*Afonso Vázquez de Vilar* & *Doña Mencía López Mosquera*); the collateral branch of her brother **Galaor Mosquera de Villar** married into **Pazo de Bentraces** in the early 17th century and produced **Emilia Pardo Bazán**'s paternal Mosquera line *(secondary nobiliary compilations; no proven link to the direct Vilar de Rei line)* — [Vilar de Paio Muñiz (Galipedia)](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces / Pazo de Bentraces (Galipedia)](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s).
 
 ---
 
@@ -341,4 +353,4 @@ The following research tracks remain open (if you have documentary evidence for 
    - Search civil/parish archives in **Havana & Santiago de Cuba**, passenger lists, and **Cuban Commercial Directories (1905–1920)** to confirm the wedding date of Jesús Mosquera Seijo & Catalina Vega Alonso, their children's birth records, and the exact location of **Café "Hornos"** *(open lead: historic **Calle Hornos** exists in Centro Habana—the city where Jesusa Mosquera Vega was born in 1916—contrasting with the oral recollection of Santiago de Cuba; unconfirmed hypothesis)*.
    - **Mention in the *Gaceta Oficial de la República de Cuba* (8 March 1919, p. 2878 — [local copy in `docs/`](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** A court summons from the *Juzgado de Instrucción de Santiago de Cuba* (dated 3 Mar 1919, entry `3437`, case No. 1117 of 1918 for theft/*hurto*, Audiencia de Oriente, Saco alta No. 12) calls **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to give testimony. **Reliability: low–medium (unconfirmed):** the exact city (*Santiago de Cuba*), name, and departure window (1918–1919, typical of public summons when a witness or injured party had already left) match closely, but **the second surname (*Seijo*) is missing** and his procedural role is unspecified, so a homonym cannot be ruled out and it is not recorded as proven fact.
 4. **Primary verification of medieval branches:**
-   - Cross-check the secondary 15th–16th century nobiliary lines (*Toubes / Taboada / Puga–Mosquera*, sourced from `seixalbo` and published genealogies) against primary records in PARES and the Arquivo do Reino de Galicia.
+   - Cross-check the secondary 14th–16th century nobiliary lines (*Toubes / Taboada / Puga–Mosquera / Villar de Payo Muñiz*, sourced from `seixalbo` and published genealogies) against primary records in PARES and the Arquivo do Reino de Galicia.

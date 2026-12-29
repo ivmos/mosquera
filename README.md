@@ -95,14 +95,14 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 | Indicador | Valor |
 |---|---|
-| **Individuos documentados** | **125** en [data/mosquera.json](data/mosquera.json) · **130** en [data/mosquera.ged](data/mosquera.ged) |
-| **Unidades familiares** | **47** familias (JSON) · **49** familias (GEDCOM) |
+| **Individuos documentados** | **128** en [data/mosquera.json](data/mosquera.json) · **133** en [data/mosquera.ged](data/mosquera.ged) |
+| **Unidades familiares** | **48** familias (JSON) · **50** familias (GEDCOM) |
 | **Generaciones directas (línea Mosquera)** | **10 generaciones** ininterrumpidas (s. XVII – presente) |
-| **Profundidad histórica total** | **~580 años** (desde c. 1440 vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
+| **Profundidad histórica total** | **~580 años** (desde c. 1440 —y concesión de Villar de Payo Muñiz en 1336— vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
 | **Salto generacional medio (padre → hijo Mosquera)** | **35,0 años** (rango: 28 a 48 años; Gabriel tuvo a Jesús con 47/48 años) |
 | **Países de residencia documentados** | **3** (España/Galicia, Cuba y Argentina) |
 | **Nombres propios más repetidos** | María (12), Francisco (7), Juan (7), Antonio (6), Manuel (5), Catalina (5), Teresa (4), Bartolomé (4), Benito (4) |
-| **Apellidos más frecuentes** | Mosquera (49), López (27), González (24), Pérez (11), Rodríguez (10), Toubes (9), Fernández (9), Vázquez (8), Seijo (8) |
+| **Apellidos más frecuentes** | Mosquera (51), López (28), González (24), Pérez (11), Rodríguez (10), Toubes (9), Vázquez (9), Fernández (9), Seijo (8) |
 
 ---
 
@@ -168,10 +168,11 @@ xychart-beta
 - **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* y **Francisco II Vázquez de Toubes** *(nac. 1630, Casa da Touza, San Fiz de Navío)* — Capitán y *Escribano de Su Majestad* (notario real), figuras centrales de la casa hidalga de los Toubes en O Ribeiro.
 - **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarca de la línea en San Cibrao de Lás; su sepultura en la **Capilla Mayor** de la iglesia con asistencia de **11 sacerdotes** (17 ago 1765) refleja su notable relevancia vecinal y económica.
 - **Jesús Mosquera Seijo** *(1871–1948)* y **Catalina Vega Alonso** *(1885–1963)* — Emprendedores indianos (veterano de la Guerra de Cuba y fundadores de la *Cafetería «Hornos»* en Santiago de Cuba) que rescataron sus ahorros justo antes de la quiebra de la **Banca Romero (1921)** y adquirieron en 1920 la histórica **Finca de la Batundeira** (antigua *Encomienda de la Orden de Alcántara*).
-- **Pedro IV Vázquez de Puga**, **Sancha Bella Mosquera** *(† >1516, sepultados en Santo Domingo de Ribadavia)* y **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, sepultado en el Monasterio de Montederramo)* — *(Rama medieval secundaria en `seixalbo`)*: figuras de la nobleza gallega bajomedieval.
+- **Pedro IV Vázquez de Puga** (*regidor de Ribadavia* y *alcaide del castillo de Roucos*), **Sancha Bella Mosquera** *(hija de Afonso Vázquez de Vilar, Señor de **Villar de Payo Muñiz** [concesión de 1336], y Doña Mencía López Mosquera; ambos † >1516, sepultados en la capilla del Evangelio de Santo Domingo de Ribadavia)* y **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, sepultado en el Monasterio de Montederramo)* — *(Rama medieval secundaria en `seixalbo` y nobiliarios gallegos)*: figuras de la nobleza gallega bajomedieval.
 
 #### Parientes colaterales de relevancia histórica
 - **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 1809)* — **35.º Virrey del Perú (1790–1796)**, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina de España ([Wikipedia](https://es.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). Era **nieto de Beatriz Sarmiento Villamarín y Mosquera** (hermana de tu antepasada directa **Francisca Villamarín Sarmiento**), es decir, **primo segundo de Francisca González Toubes** (Gen 3). Su hermano **Benito Gil de Taboada** fue el **1.er Conde de Taboada**.
+- **Emilia Pardo Bazán** *(1851–1921)* y la casa del **Pazo de Bentraces (Barbadás) / Marquesado de Guimarei** — *(Vínculo colateral vía rama medieval secundaria)*: la célebre escritora gallega ([Wikipedia](https://es.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n)) desciende por su abuela paterna (*Joaquina Mosquera y Ribera*) de **Galaor Mosquera de Villar** —**hermano de Sancha Bella Mosquera**—, cuyos descendientes enlazaron a comienzos del siglo XVII con la **Casa/Pazo de Bentraces** (*Pedro López de Mosquera Pimentel* y *Luisa Sarmiento de Meira, Nóvoa y Ulloa*). *(Nota de rigor: parentesco colateral procedente de nobiliarios secundarios medievales; **sin vínculo probado** con la línea paterna directa de Vilar de Rei.)*
 - **Felipe Antonio de Toubes Villamarín** y el **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(s. XVIII, Casa da Touza, Navío)* — Sobrinos de Doña Magdalena de Toubes: el primero protagonista de pleitos antiseñoriales frente al Monasterio de Melón, y el segundo doctor, **Canónigo Penitenciario y Arcediano**.
 - **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — Primo hermano de Ramón Mosquera López, **Inspector Jefe de la Brigada de Policía Judicial** en Ourense y autor del *Memorandum de Antecedentes Familiares* (2004), sin cuya investigación no existiría este archivo familiar.
 
@@ -181,7 +182,7 @@ xychart-beta
 
 | Época / Año | Hito Familiar y Contexto Histórico |
 |---|---|
-| **c. 1440 – 1516** | Época medieval/renacentista de las líneas secundarias conectadas: **García II Díaz de Cadórniga** (Montederramo) y **Pedro IV Vázquez de Puga** con **Sancha Bella Mosquera** († >1516, Santo Domingo de Ribadavia). |
+| **1336 / c. 1440 – 1516** | Época medieval/renacentista de las líneas secundarias conectadas: concesión del señorío de **Villar de Payo Muñiz** (1336, Rui Lorenzo de Villar → padres de Sancha Bella Mosquera), **García II Díaz de Cadórniga** (Montederramo) y **Pedro IV Vázquez de Puga** (*regidor de Ribadavia, alcaide de Roucos*) con **Sancha Bella Mosquera** († >1516, Santo Domingo de Ribadavia). |
 | **1572 – 1630** | Bautismo del **Capitán Francisco I Vázquez de Toubes** (1572, Osmo), su boda en 1623 con María Antonia González de Riobó y nacimiento de **Francisco II Vázquez de Toubes** (1630, *Escribano de S.M.*, Casa da Touza en Navío). |
 | **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** costea el **cruceiro de Santa Baia de Laias (1661)** con su segunda mujer Isabel de Losada y otorga testamento (14 sep 1669). Su hija **Doña Luisa Mosquera Nóvoa Puga** casa c. 1666 con **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
 | **c. 1660 – 1700** | Viven en **San Miguel de Vilar de Rei (Cenlle)** los antepasados paternos más antiguos documentados: **Adrián (Pérez) Mosquera** e **Isabel García de Retorta**. En 1682 nace **Lorenzo Gallego Pérez** (Freás, Punxín) y en 1700 casan **Antonio de Toubes** y **Francisca Villamarín Sarmiento** en Soutolongo. |
@@ -245,8 +246,18 @@ xychart-beta
     },
     {
       "type": "Feature",
-      "properties": { "name": "Convento de Santo Domingo (Ribadavia)", "era": "s. XV – XVI", "detail": "Lugar de sepultura de Pedro IV Vázquez de Puga y Sancha Bella Mosquera († >1516, rama secundaria).", "marker-color": "#2c5282" },
+      "properties": { "name": "Convento de Santo Domingo (Ribadavia)", "era": "s. XV – XVI", "detail": "Sepultura blasonada de Pedro IV Vázquez de Puga (regidor de Ribadavia y alcaide de Roucos) y Sancha Bella Mosquera († >1516, rama secundaria).", "marker-color": "#2c5282" },
       "geometry": { "type": "Point", "coordinates": [-8.1440, 42.2880] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Vilar de Paio Muñiz (A Merca, Ourense)", "era": "s. XIV – XV", "detail": "Señorío medieval (1336) de Afonso Vázquez de Vilar y Doña Mencía López Mosquera, padres de Sancha Bella Mosquera (rama medieval secundaria).", "marker-color": "#6b7280" },
+      "geometry": { "type": "Point", "coordinates": [-7.8950, 42.2280] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Pazo de Bentraces (Barbadás, Ourense)", "era": "s. XVII (colateral)", "detail": "Vínculo colateral vía Galaor Mosquera de Villar (hermano de Sancha Bella Mosquera) -> Pedro López de Mosquera Pimentel y Luisa Sarmiento; rama de Emilia Pardo Bazán. Sin enlace probado con Vilar de Rei.", "marker-color": "#6b7280" },
+      "geometry": { "type": "Point", "coordinates": [-7.9031, 42.2810] }
     },
     {
       "type": "Feature",
@@ -325,6 +336,7 @@ xychart-beta
 **Otros bienes patrimoniales clave (fichas externas):**
 - **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Conserva grabada la inscripción original *«AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER»* — [Ver ficha en Patrimonio Galego](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
 - **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* y **Pazo de Bergazos** *(Donsión, Lalín)*: Solar de **Don Diego Oxea Sarmiento Vilamarín** y **Doña Luisa Mosquera Nóvoa Puga** (padres de Francisca Villamarín Sarmiento y de Beatriz, cuya unión en 1696 con Francisco Gil Taboada enlazó ambos pazos y dio origen a la rama del virrey del Perú Francisco Gil de Taboada) — [Ficha del Pazo de Bergazos en Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
+- **Vilar de Paio Muñiz** *(A Merca, Ourense)* y **Pazo de Bentraces** *(Barbadás, Ourense — vínculo colateral)*: Señorío medieval (1336) de los padres de **Sancha Bella Mosquera** (*Afonso Vázquez de Vilar* y *Doña Mencía López Mosquera*); la rama colateral de su hermano **Galaor Mosquera de Villar** enlazó a principios del s. XVII con el **Pazo de Bentraces** y dio origen a la línea paterna Mosquera de **Emilia Pardo Bazán** *(compilaciones nobiliarias secundarias; sin vínculo probado con la línea paterna de Vilar de Rei)* — [Vilar de Paio Muñiz (Galipedia)](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces / Pazo de Bentraces (Galipedia)](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s).
 
 ---
 
@@ -341,4 +353,4 @@ Las siguientes líneas de investigación siguen abiertas (si dispones de documen
    - Rastrear actas civiles/parroquiales de **La Habana y Santiago de Cuba**, listas de pasajeros y **Directorios Comerciales de Cuba (1905–1920)** para confirmar la fecha de boda de Jesús Mosquera Seijo y Catalina Vega Alonso, el nacimiento de sus hijos y la ubicación exacta de la **Cafetería «Hornos»** *(pista abierta: existe la histórica **Calle Hornos** en Centro Habana, ciudad donde nació Jesusa Mosquera Vega en 1916, frente al recuerdo oral de Santiago de Cuba — hipótesis sin confirmar)*.
    - **Mención en la *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878 — [copia local en `docs/`](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (fechado el 3 mar 1919, asiento `3437`, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, Saco alta n.º 12) cita a declarar a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*. **Fiabilidad baja–media (sin confirmar):** coinciden la ciudad exacta (*Santiago de Cuba*), el nombre y los años de regreso a España (1918–1919, típico de edictos cuando un testigo o perjudicado ya se ha ausentado), pero **falta el segundo apellido (*Seijo*)** y no consta su papel procesal, por lo que podría tratarse de un homónimo y no se da por probado.
 4. **Verificación primaria de ramas medievales:**
-   - Contrastar las líneas secundarias de los siglos XV–XVI (*Toubes / Taboada / Puga–Mosquera*, procedentes de `seixalbo` y bibliografía nobiliaria) con expedientes y protocolos primarios en PARES y el Arquivo do Reino de Galicia.
+   - Contrastar las líneas secundarias de los siglos XIV–XVI (*Toubes / Taboada / Puga–Mosquera / Villar de Payo Muñiz*, procedentes de `seixalbo` y bibliografía nobiliaria) con expedientes y protocolos primarios en PARES y el Arquivo do Reino de Galicia.
