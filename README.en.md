@@ -42,7 +42,7 @@ flowchart TD
     G2["Gen 2 · c. 1695–1765<br/><b>Antonio (Pérez) Mosquera García</b><br/>m. 1720 Micaela Sobreira López (1702–1769)<br/><i>Piñeiro, San Ciprián de Las</i>"]
     G3["Gen 3 · c. 1720s–1801<br/><b>Manuel Mosquera Sobreira</b><br/>m. 1761 Francisca González Toubes (d. 1794)<br/><i>Piñeiro, San Ciprián de Las</i>"]
     B3["<i>Hidalguía line: Toubes / Villamarín / Mosquera Puga</i><br/>Diego González (1704–1787) &<br/>D.ª Magdalena de Toubes (d. 1765) → Casa da Touza,<br/>Pazo de Dés, Laias cruceiro (1661) → 15th–16th c."]
-    G4["Gen 4 · 1764–aft. 1826<br/><b>Joseph (José Antonio) Mosquera González</b><br/>m. 1789 Josefa Fernández González (d. 1818)<br/><i>Piñeiro · In-laws: Bartolomé Fernández & Inés González (m. 1743)</i>"]
+    G4["Gen 4 · Piñeiro<br/><b>Joseph (José Antonio?) Mosquera González</b><br/>m. 1789 Josefa Fernández González (d. 1818)<br/><i>In-laws: Bartolomé Fernández & Inés González (m. 1743)</i>"]
     G5["Gen 5 · 1795–bef. 1871<br/><b>Ignacio Mosquera Fernández ('Sacristán')</b><br/>m. María Antonia López Pérez (1791–aft. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
     B5["<i>López–Pérez–Gallego line (6 generations)</i><br/>Eiras, San Ciprián de Las & Freás (Punxín)<br/>back to Francisco Gallego & Catalina Pérez (mid-1600s)"]
     G6["Gen 6 · 1823–bef. 1918<br/><b>Gabriel Mosquera López</b><br/>m. Benita Seijo Puga (Beariz)<br/><i>Santa Eugenia de Eiras · Brother Antonio (1832) → seixalbo branch</i>"]
@@ -88,7 +88,7 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 - **Cousin kinship with `seixalbo` & 6 generations of López–Pérez–Gallego (17th–18th c.):** Geneanet tree `seixalbo` proved to be a direct cousin branch through **Antonio Mosquera López («Sacristán», 1832)**, contributing an unchecked transcript of Diego González's **1752 Catastro de Ensenada** record in Alemparte, **all 4 parents** of Bartolomé Fernández González & Inés González González (Piñeiro, 1724/1743), exact sibling dates (including **Emilio Mosquera Seijo**, 1864–1948), and **6 generations** of **María Antonia López Pérez (1791)** back to the mid-1600s in Eiras and Santa María de Freás (Punxín).
 - **Compound surname *Pérez Mosquera*:** Original 1720 marriage scan (Anexo p. 60) and 1779 baptism (Anexo p. 63) show the early family used the compound surname *Pérez Mosquera* before standardizing on *Mosquera*.
 - **Bernardo Mosquera's placement:** Parish baptisms in Vilar de Rey (Anexos pp. 61–63) prove Bernardo Mosquera was the **son** of Antonio Mosquera & Micaela Sobreira (brother of Manuel), rather than Antonio's brother as summarized on Book p. 168.
-- **Identification of Joseph (José Antonio) Mosquera González:** Married in **1789** and still alive in **1826** (Book pp. 155 & 158; pp. 169 & 181 misprinted 1789 as his death year); independent Geneanet tree `seixalbo` identifies him with **José Antonio Mosquera González**, born **13 Jan 1764** in Piñeiro (marrying at age 25).
+- **Joseph Mosquera González** appears as “Josef” at Gabriel’s baptism (1823) and “Joseph” at Buenaventura’s (1826). His identification with José Antonio, born in 1764, is provisional. [Compare the transcriptions and manuscripts](docs/evidencias/README.en.md#piñeiro-and-eiras).
 - **Exact dates verified from original scans:** Antonio Mosquera died **16 Aug 1765** (Anexo p. 58, not 6 Aug); Micaela Sobreira's funeral was **17 Jan 1769** (Anexo p. 59); Catalina Vega Alonso was born **6 Dec 1885** (Anexo p. 7, not 13 Dec).
 - **Vilar de Rei and Cenlle.** The import files include Bernardo’s four documented children and three grandchildren. Manuel Antonio’s 1819 baptism identifies San Miguel de Villar de Rey as a dependent church of Santa María de Cenlle (`PDF p. 90, Anexo p. 65`).
 - **Xares and O Bolo.** Juan Antonio Vega’s burial entry mentions his will before Manuel Lucas Martínez. His daughter María Ángeles’s death record identifies the six Yáñez Vega siblings. See [the family’s records and leases](tree/mosquera-tree_en.md#three-generations-in-the-xares-registers) (`PDF pp. 75–77, Anexos pp. 44–46`).
@@ -105,14 +105,14 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 
 | Metric | Value |
 |---|---|
-| **Individuals recorded** | **189** in [data/mosquera.json](data/mosquera.json) · **189** in [data/mosquera.ged](data/mosquera.ged) |
-| **Family units** | **64** families (JSON) · **64** families (GEDCOM) |
+| **Individuals recorded** | **198** in [data/mosquera.json](data/mosquera.json) · **198** in [data/mosquera.ged](data/mosquera.ged) |
+| **Family units** | **68** families (JSON) · **68** families (GEDCOM) |
 | **Direct paternal generations (Mosquera line)** | **10 unbroken generations** (17th c. – present) |
 | **Total historical time span** | **~580 years** (from c. 1440 via secondary nobiliary lines; from 1661/1682 via direct records) |
-| **Average father-to-son gap (direct Mosquera line)** | **35.0 years** (range: 28–48 yrs; Gabriel was 47/48 when Jesús was born) |
+| **Father’s age at the birth of his son in the Mosquera line** | Ignacio was 27 when Gabriel was born and Gabriel was 47 when Jesús was born. These are the two pairs with complete dates and no provisional identification. |
 | **Countries of documented residence** | **3** (Spain/Galicia, Cuba, and Argentina) |
-| **Most frequent given names** | María (24), Antonio (16), Juan (12), Francisco (11), Benito (8), Teresa (8), Catalina (6), Manuel (6), Alonso (5), Benita (5), José (5), Josefa (5), Juana (5) |
-| **Most frequent surnames** | Mosquera (58), González (29), López (29), Rodríguez (25), Toubes (22), Vega (21), Fernández (17), Pérez (16), Vázquez (11), Seijo (8) |
+| **Most frequent given names** | María (24), Antonio (16), Juan (13), Francisco (11), Benito (8), Teresa (8), Benita (6), Catalina (6), Juana (6), Manuel (6), Alonso (5), José (5), Josefa (5) |
+| **Most frequent surnames** | Mosquera (61), González (34), López (29), Rodríguez (25), Toubes (22), Vega (21), Pérez (20), Fernández (18), Vázquez (11), Seijo (8) |
 
 Each component of a given name or surname counts once per person in the JSON, including compound names and variants in `given_name` and `surname`.
 
@@ -127,7 +127,7 @@ Each component of a given name or surname counts once per person in the JSON, in
 | **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** commissions the **stone *cruceiro* of Santa Baia de Laias (1661)** with his second wife Isabel de Losada and signs his will (14 Sep 1669). His daughter **Doña Luisa Mosquera Nóvoa Puga** marries c. 1666 **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
 | **c. 1660 – 1700** | Earliest documented direct paternal ancestors live in **San Miguel de Vilar de Rei (Cenlle)**: **Adrián (Pérez) Mosquera** & **Isabel García de Retorta**. **Lorenzo Gallego Pérez** is born in Freás (Punxín, 1682), and **Antonio de Toubes** marries **Francisca Villamarín Sarmiento** in Soutolongo (1700). |
 | **1720 – 1765** | **Antonio (Pérez) Mosquera García** marries **Micaela Sobreira López** (1702–1769) on **8 May 1720** in **Piñeiro, San Cibrao de Lás**. According to `seixalbo`, the **1752 Catastro de Ensenada** records **Diego González**'s estate in Alemparte (5 houses, ~18 parcels). Antonio dies **16 Aug 1765** and is buried in the *Capilla mayor* with 11 priests. |
-| **1761 – 1801** | **Manuel Mosquera Sobreira** marries **Francisca González Toubes** in 1761 (linking the Toubes/Pazo de Dés ancestry). Births of **Joseph (José Antonio) Mosquera González** (1764) and **Ignacio Mosquera Fernández** (1795). |
+| **1761 – 1801** | **Manuel Mosquera Sobreira** marries **Francisca González Toubes** in 1761 (linking the Toubes/Pazo de Dés ancestry). Brothers Andrés and Joseph marry sisters Benita and Josefa Fernández in 1788 and 1789. Ignacio, son of Joseph and Josefa, is born in 1795. |
 | **c. 1814 – 1871** | **Ignacio Mosquera ("Sacristán")** relocates to **Santa Ouxea de Eiras** after marrying **María Antonia López Pérez** (1791). Births of **Gabriel Mosquera López** (1823), **Antonio Mosquera López** (1832, ancestor of cousin tree `seixalbo`), and **Jesús Mosquera Seijo** (26/27 Jan 1871). |
 | **1852 – 1889** | Juan Antonio Vega’s burial entry in Xares mentions his will. His grandson Francisco witnesses the lease of *Corredoira* (1880) and borrows four tegas of rye (1889). |
 | **c. 1895 – 1920** | Jesús Mosquera Seijo travelled to Cuba as a soldier. Family tradition places Jesús and Catalina’s first meeting in Havana and their café “Hornos” in Santiago de Cuba. Albino places Jesusa’s birth in Havana. Antonio’s precise birthplace remains unverified. |
@@ -374,7 +374,8 @@ The following research tracks remain open (if you have documentary evidence for 
    - Complete exact birth/marriage/death dates and places for **Antonio Mosquera Vega**, his five children (**Caty, Toñito, Ramón, Jesús, and Francisco**), and the maternal **Paulo** branch.
    - Look for María López Pazos’s birth between **24 Jul 1920 and 23 Jul 1921**, inferred from her death notice. Check the burial announced for 24 Jul 2018 against the Santa Marta de Velle register.
    - Look for **Benita Mosquera Vega’s power of attorney** for drawing lots in the La Batundeira land partition (1949–1950) and the later deed selling her share of O Espadañal to Antonio. Albino distinguishes the land partition from the division of houses about two years later (`PDF pp. 29–30, Book pp. 26–27`). These documents may give an address and marital status.
-2. **Pushing back before 1700 in Galicia:**
+2. **Parish research in Galicia**
+   - At the [Ourense Diocesan Historical Archive](https://obispadodeourense.com/guiadiocesana/archivohistorico/), compare the January 1764 and February 1767 baptisms in San Ciprián de Las (vol. 14.7.1, both attributed to fol. 92v). Check the 1789 marriage (fol. 158 according to Albino) and search for Joseph’s death from 1826 to 1850, then earlier if needed. Look for age, spouse and parents to distinguish possible brothers.
    - To locate Antonio Mosquera and Micaela Sobreira’s household in Piñeiro, seek the **libros personales y reales de legos** for San Cibrao de Las at the Arquivo Histórico Provincial de Ourense. The Respuestas Generales in PARES provide context. The [partial Álvarez index](https://alvarez.page/research/census/) places a candidate named Antonio Mosquera (2 Nov 1752, book 1576, `CAT1576-EL02`) in **Labego**. A link to Piñeiro remains unproven.
    - For Adrián Pérez Mosquera and Isabel García de Retorta, check Santa María de Cenlle and pre-1720 notarial records in Cenlle, Ribadavia and Carballiño. Albino’s Vilar de Rei books start in 1771 (`PDF p. 45, Book p. 166`). Peña Vidal (Osmo II.B) names an **Antonio Mosquera** as godfather to Constanza Vázquez de Toubes on 4 Apr 1574 in Osmo. Kinship is unknown.
    - Compare unpublished notes with cousin tree **`seixalbo`** regarding earlier ancestors of **Manuel Sobreira**, **Diego González (1704)**, and **José Seijo / María de Puga**.

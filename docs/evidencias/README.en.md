@@ -40,6 +40,26 @@ The excerpts come from [Albino Sanjuán Mosquera’s *Memorandum de Antecedentes
 | Manuel Mosquera and Francisca González | [PDF p. 37, Book p. 158](memorandum-p37.jpg) · [PDF p. 38, Book p. 159](memorandum-p38.jpg) | Transcription of the marriage of 1 July 1761, fol. 245. The entry starts with the date and names Francisca’s parents, Diego and Magdalena Toubes, on the next page. |
 | Juan Benito | [PDF p. 39, Book p. 160](memorandum-p39.jpg) | Transcription of the baptism of 20 October 1771, fol. 105. Diego González appears as maternal grandfather and godfather. |
 
+## Piñeiro and Eiras
+
+These excerpts come from [Albino’s book](../mosquera.pdf). The book pages contain his transcriptions and commentary. The two annexes reproduce the handwritten entries.
+
+| Excerpt | What to look for |
+|---|---|
+| [PDF p. 40, Book p. 161](las-p40.jpg) | José Antonio was born on 13 Jan 1764. Albino infers the 18th from the context of “En el día sobredicho”. He also cites folio 92v for Andrea Francisca in 1767. |
+| [PDF p. 37, Book p. 158](las-p37.jpg) | The groom Joseph Mosquera, son of Manuel and Francisca, married Josefa Fernández on 28 Nov 1789. Witnesses include José López and D. Joseph Rafael. Albino dates Josefa’s death to 9 Aug 1818 (fol. 416v). |
+| [PDF p. 38, Book p. 159](las-p38.jpg) | Albino lists José Antonio among Manuel and Francisca’s children “además de Joseph Mosquera González” (in addition to Joseph). |
+| [PDF p. 48, Book p. 169](las-p48.jpg) | The summary again lists the names separately. It gives Joseph’s mother as Micaela and dates his death to 1789. |
+| [PDF p. 60, Book p. 181](las-p60.jpg) | The chart repeats the 1789 death date but shows Manuel and Francisca in the preceding generation. |
+| [PDF p. 35, Book p. 156](las-p35.jpg) | Ignacio was born in 1795. His baptism identifies Joseph and Josefa, all four grandparents and his uncle and godfather Andrés Mosquera (fol. 144). The top completes Buenaventura’s entry. |
+| [PDF p. 36, Book p. 157](las-p36.jpg) | Andrés and Benita married on 15 Dec 1788. Their parents match those of Joseph and Josefa, respectively. In 1800 Rosa has the same four grandparents as Ignacio, although her mother is listed as Josefa Pérez. |
+| [PDF p. 33, Book p. 154](las-p33.jpg) | Gabriel’s 1823 baptism in Eiras names “Josef Mosquera y Josefa Fernández” as paternal grandparents. |
+| [PDF p. 34, Book p. 155](las-p34.jpg) | Buenaventura’s baptism on 11 Sep 1826 names “Joseph Mosquera vecino de la de San Ciprián de Las y Josefa Fernández ya difunta”. The Joseph born in 1820 further up the page is another grandson. |
+| [PDF p. 41, Book p. 162](las-p41.jpg) | Jacinta named Andrés González as Antonia’s father in 1803. The marriage on 30 Sep 1805 names both sets of parents. Andrés Mosquera was a witness. |
+| [PDF p. 81, Anexo p. 56](las-anexo56.jpg) | Folio 182v. “Veinte y seis de Mayo” appears for both the birth and Pablo’s emergency baptism. The priest Andrés González y Toubes of Alemparte dates the entry to the 29th. |
+| [PDF p. 42, Book p. 163](las-p42.jpg) | Albino cites Benita’s death in 1800 (fol. 431) and Juana Pérez’s declaration in 1803 (fol. 161v). He transcribes the 1820 marriage and flags conflicting names. |
+| [PDF p. 82, Anexo p. 57](las-anexo57.jpg) | On 30 Oct 1820 Andrés is described as “viudo de Francisca Fernández”. The bride’s name appears to include María, but “Benita” also occurs. Look for the certificate of freedom to marry mentioned in the entry, from Santa María de Salamonde. |
+
 ## Galicia and Cuba
 
 | Source | What it establishes |

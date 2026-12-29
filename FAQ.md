@@ -59,7 +59,7 @@ Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. 
 | **6** | Gaspar Antonio Mosquera de Villar y Vera *(1674–1757, Bentraces)* | Francisca Villamarín Sarmiento *(c. 1700 Antonio de Toubes)* |
 | **7** | Manuel José Ignacio Mosquera y Aranda *(n. 1730, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(† 1765)* |
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
-| **9** | Joaquina Mosquera y Ribera *(1805–1848, abuela paterna de Emilia)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **9** | Joaquina Mosquera y Ribera *(1805–1848, abuela paterna de Emilia)* | Joseph Mosquera González *(casado en 1789)* |
 | **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871) |
 | **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(tatarabuelo)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
@@ -85,7 +85,7 @@ Desde esta pareja se cuentan **12 generaciones hasta Emilia y 17 hasta Iván**. 
 | **8** | Manuel José Ignacio Mosquera y Aranda *(n. 1730, Bentraces)* | Francisca Villamarín Sarmiento *(c. 1700 Antonio de Toubes)* |
 | **9** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(† 1765)* |
 | **10** | Joaquina Mosquera y Ribera *(1805–1848)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
-| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph Mosquera González *(casado en 1789)* |
 | **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871)** |
 | **13–17** | — | Gabriel (1823) → Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
@@ -143,5 +143,6 @@ El cotejo del *Memorandum* de Albino Sanjuán Mosquera (2004) con las reproducci
 - El acta matrimonial de 1720 nombra a **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). El bautismo de 1779 recoge **Bernardo Pérez Mosquera** y **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). En generaciones posteriores se abrevia el apellido a *Mosquera*.
 - **Antonio Mosquera** murió el **16 de agosto de 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** nació el **6 de diciembre de 1885** (`PDF p. 69, Anexo p. 7`). Los bautismos de los hijos de **Bernardo** identifican a Antonio Mosquera y Micaela Sobreira como padres de Bernardo (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
 - En `PDF p. 28, Libro p. 25` Albino llama a Maruja «María López López». Su [esquela](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) la identifica como **María López Pazos**, viuda de Antonio Mosquera Vega. Los 97 años declarados el 23 jul 2018 sitúan su nacimiento entre el 24 jul 1920 y el 23 jul 1921 si la edad es correcta. [Comparar la esquela con las dos menciones de Maruja en el libro](docs/evidencias/README.md).
+- **¿Por qué Joseph?** En la misma transcripción de la boda de 1789 aparecen el novio Joseph Mosquera y los testigos José López y D. Joseph Rafael. Los bautismos de dos nietos alternan «Josef» y «Joseph» para el abuelo. Estas grafías de José convivían en la familia. Queda por averiguar si el novio fue el niño bautizado como José Antonio en 1764. [Ver las tres transcripciones y el bautismo](docs/evidencias/README.md#piñeiro-y-eiras).
 
-Puedes consultar la **auditoría completa de las 24 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).
+Puedes consultar la **auditoría completa de las 27 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).

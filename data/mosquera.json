@@ -21,7 +21,20 @@
         "docs/evidencias/memorandum-p37.jpg",
         "docs/evidencias/memorandum-p38.jpg",
         "docs/evidencias/memorandum-p39.jpg",
-        "docs/evidencias/memorandum-p49.jpg"
+        "docs/evidencias/memorandum-p49.jpg",
+        "docs/evidencias/las-p33.jpg",
+        "docs/evidencias/las-p34.jpg",
+        "docs/evidencias/las-p35.jpg",
+        "docs/evidencias/las-p36.jpg",
+        "docs/evidencias/las-p37.jpg",
+        "docs/evidencias/las-p38.jpg",
+        "docs/evidencias/las-p40.jpg",
+        "docs/evidencias/las-p41.jpg",
+        "docs/evidencias/las-p42.jpg",
+        "docs/evidencias/las-p48.jpg",
+        "docs/evidencias/las-p60.jpg",
+        "docs/evidencias/las-anexo56.jpg",
+        "docs/evidencias/las-anexo57.jpg"
       ]
     },
     "secondary_sources": [
@@ -682,20 +695,23 @@
       "direct_line": true,
       "birth": {
         "date": "1764-01-13",
-        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain",
+        "certainty": "Provisional identification with José Antonio"
       },
       "baptism": {
         "date": "1764-01-18",
-        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain",
+        "certainty": "Provisional identification with José Antonio"
       },
       "death": {
-        "date": "AFT 1826-09-11",
-        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+        "date": null,
+        "place": null
       },
-      "notes": "Identified by Geneanet 'seixalbo' as identical to José Antonio Mosquera González (b. 13 Jan 1764, bapt. 18 Jan 1764, Book p. 161), marrying at age 25 on 28 Nov 1789. Still living 11 Sep 1826 per grandson Buenaventura's baptism (Book p. 155). Book pp. 169 & 181 misprinted 1789 as death year.",
+      "notes": "Joseph in the 1789 marriage, Josef in 1823 and Joseph in 1826. The 1764 baptism matches his parents and home in Piñeiro. Seixalbo links the two, but Albino lists them separately and the marriage gives no age. Albino inferred 18 Jan from preceding entries. Ignacio's baptism rules out death in 1789. On 11 Sep 1826 only Josefa is called deceased, suggesting Joseph may have been alive. No death date or place established.",
       "sources": [
         "PDF pp. 34, 37, 40 (Book pp. 155, 158, 161)",
-        "S3 (Geneanet seixalbo)"
+        "S3 (Geneanet seixalbo)",
+        "PDF pp. 33, 35, 38, 48, 60 (Book pp. 154, 156, 159, 169, 181)"
       ]
     },
     {
@@ -779,7 +795,7 @@
         "date": "1767-02-25",
         "place": "San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Died in infancy (marginal note 'murió').",
+      "notes": "The marginal note 'murió' gives no age or death date. Albino also cites fol. 92v for José Antonio in 1764. Check the original folios.",
       "sources": [
         "PDF p. 40 (Book p. 161)"
       ]
@@ -817,7 +833,7 @@
         "date": "1769-06-19",
         "place": "San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Married 30 Sep 1805 Andrés González Pérez; children Antonia (1803), twins Agustín & Pablo (1806).",
+      "notes": "Jacinta named Andrés González as Antonia's father in 1803. They married on 30 Sep 1805. The twins were born on 26 May 1806. Their maternal uncle Andrés Mosquera took part in the rites on 29 May.",
       "sources": [
         "PDF pp. 40-41 (Book pp. 161-162)",
         "PDF p. 81 (Anexo p. 56)"
@@ -852,10 +868,11 @@
       "sex": "M",
       "generation": 4,
       "direct_line": false,
-      "notes": "Married (1) 15 Dec 1788 Benita Fernández González (d. 14 Nov 1800); natural son Ventura (1803) with Juana Pérez; married (2) 30 Oct 1820 María/Benita Fernández of Salamonde.",
+      "notes": "Married Benita Fernández on 15 Dec 1788. Juana Pérez named the widower as Ventura's father in 1803. Recorded as a widowed uncle in 1806. On 30 Oct 1820 the groom is called widower of Francisca Fernández. The bride from Salamonde appears as María and Benita in Albino's transcription. The number of marriages remains uncertain.",
       "sources": [
         "PDF pp. 35-36, 41-42 (Book pp. 156-157, 162-163)",
-        "PDF p. 82 (Anexo p. 57)"
+        "PDF p. 82 (Anexo p. 57)",
+        "PDF p. 81 (Anexo p. 56)"
       ],
       "birth": {
         "date": "1765-10-06",
@@ -997,8 +1014,10 @@
         "place": "San Ciprián de Las, Ourense, Spain"
       },
       "sources": [
-        "PDF p. 36 (Book p. 157)"
-      ]
+        "PDF p. 36 (Book p. 157)",
+        "PDF p. 35 (Book p. 156)"
+      ],
+      "notes": "Fol. 155v calls her mother Josefa Pérez. The four grandparents match Ignacio's 1795 baptism, supporting Fernández. Godparents José González and Rosa Iglesias of Christimil."
     },
     {
       "id": "I005B2",
@@ -1160,7 +1179,8 @@
       },
       "sources": [
         "PDF pp. 34-35 (Book pp. 155-156)"
-      ]
+      ],
+      "notes": "Godparents Buenaventura Mosquera of Las and Rosa González, unmarried, of Eiras. His paternal grandparents are Joseph Mosquera of Las and Josefa Fernández, explicitly deceased."
     },
     {
       "id": "I006B5",
@@ -3430,6 +3450,161 @@
         "S2 (Peña Vidal 2004, Anexo I, IV.E)"
       ],
       "occupation": "Benedictino, prior de Baíñas"
+    },
+    {
+      "id": "LAS01",
+      "name": "Benita Fernández González",
+      "given_name": "Benita",
+      "surname": "Fernández González",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": false,
+      "death": {
+        "date": "1800-11-14",
+        "place": null
+      },
+      "notes": "Sister of Josefa. The 1788 marriage names both parents. Albino cites fol. 431 for her death as the wife of Andrés Mosquera.",
+      "sources": [
+        "PDF p. 36 (Book p. 157)",
+        "PDF p. 42 (Book p. 163)"
+      ]
+    },
+    {
+      "id": "LAS02",
+      "name": "Andrés González Pérez",
+      "given_name": "Andrés",
+      "surname": "González Pérez",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": false,
+      "notes": "Son of Juan González and Marina Pérez of Piñeiro. Named by Jacinta as the father of Antonia before their marriage.",
+      "sources": [
+        "PDF p. 41 (Book p. 162)",
+        "PDF p. 81 (Anexo p. 56)"
+      ]
+    },
+    {
+      "id": "LAS03",
+      "name": "Antonia Mosquera",
+      "given_name": "Antonia",
+      "surname": "Mosquera",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1803-06-26",
+        "place": null
+      },
+      "notes": "Born before the marriage. Jacinta named Andrés González as her father according to Albino, fol. 161v. Only her given name is quoted. The maternal surname is used for indexing.",
+      "sources": [
+        "PDF p. 41 (Book p. 162)"
+      ]
+    },
+    {
+      "id": "LAS04",
+      "name": "Agustín González Mosquera",
+      "given_name": "Agustín",
+      "surname": "González Mosquera",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1806-05-26",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1806-05-29",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "notes": "First twin. His uncle Andrés Mosquera, a widower, was his godfather. Surnames supplied from parents. Fol. 182v.",
+      "sources": [
+        "PDF p. 81 (Anexo p. 56)",
+        "PDF p. 41 (Book p. 162)"
+      ]
+    },
+    {
+      "id": "LAS05",
+      "name": "Pablo González Mosquera",
+      "given_name": "Pablo",
+      "surname": "González Mosquera",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1806-05-26",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1806-05-26",
+        "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "notes": "Second twin. Juana González administered emergency baptism on the day of birth. Uncle Andrés Mosquera held him for the rites on 29 May. Surnames supplied from parents. Fol. 182v.",
+      "sources": [
+        "PDF p. 81 (Anexo p. 56)",
+        "PDF p. 41 (Book p. 162)"
+      ]
+    },
+    {
+      "id": "LAS06",
+      "name": "Juan González",
+      "given_name": "Juan",
+      "surname": "González",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": false,
+      "death": {
+        "date": "BEF 1806-05-29",
+        "place": null
+      },
+      "notes": "Of Piñeiro. Named as deceased paternal grandfather of the twins in 1806.",
+      "sources": [
+        "PDF p. 41 (Book p. 162)",
+        "PDF p. 81 (Anexo p. 56)"
+      ]
+    },
+    {
+      "id": "LAS07",
+      "name": "Marina Pérez",
+      "given_name": "Marina",
+      "surname": "Pérez",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": false,
+      "notes": "Of Piñeiro. Named at the marriage of her son and as paternal grandmother of the twins.",
+      "sources": [
+        "PDF p. 41 (Book p. 162)",
+        "PDF p. 81 (Anexo p. 56)"
+      ]
+    },
+    {
+      "id": "LAS08",
+      "name": "Juana Pérez",
+      "given_name": "Juana",
+      "surname": "Pérez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": false,
+      "notes": "Mother of Ventura. Albino reports her declaration of paternity, fol. 161v.",
+      "sources": [
+        "PDF p. 42 (Book p. 163)"
+      ]
+    },
+    {
+      "id": "LAS09",
+      "name": "Ventura Pérez",
+      "given_name": "Ventura",
+      "surname": "Pérez",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1803-05-01",
+        "place": null
+      },
+      "notes": "Juana Pérez named the widower Andrés Mosquera as father, fol. 161v. Only the given name is quoted. The maternal surname is used for indexing.",
+      "sources": [
+        "PDF p. 42 (Book p. 163)"
+      ]
     }
   ],
   "families": [
@@ -3619,7 +3794,8 @@
         "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain"
       },
       "children": [
-        "I004S"
+        "I004S",
+        "LAS01"
       ]
     },
     {
@@ -4114,6 +4290,65 @@
         "TV03",
         "TV04",
         "TV05"
+      ]
+    },
+    {
+      "id": "FLAS01",
+      "husband": "I004B6",
+      "wife": "LAS01",
+      "children": [],
+      "notes": "Fol. 258. Brothers Andrés and Joseph married sisters Benita and Josefa.",
+      "sources": [
+        "PDF p. 36 (Book p. 157)",
+        "PDF p. 37 (Book p. 158)"
+      ],
+      "marriage": {
+        "date": "1788-12-15",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      }
+    },
+    {
+      "id": "FLAS02",
+      "husband": "LAS02",
+      "wife": "I004B4",
+      "children": [
+        "LAS03",
+        "LAS04",
+        "LAS05"
+      ],
+      "notes": "Fols. 273v-274. Paternity of Antonia is reported by Jacinta. The twins are named as children of both spouses.",
+      "sources": [
+        "PDF p. 41 (Book p. 162)",
+        "PDF p. 81 (Anexo p. 56)"
+      ],
+      "marriage": {
+        "date": "1805-09-30",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      }
+    },
+    {
+      "id": "FLAS03",
+      "husband": "LAS06",
+      "wife": "LAS07",
+      "children": [
+        "LAS02"
+      ],
+      "notes": "Parents of Andrés González of Piñeiro.",
+      "sources": [
+        "PDF p. 41 (Book p. 162)",
+        "PDF p. 81 (Anexo p. 56)"
+      ]
+    },
+    {
+      "id": "FLAS04",
+      "husband": "I004B6",
+      "wife": "LAS08",
+      "children": [
+        "LAS09"
+      ],
+      "notes": "Reported paternity only. No marriage inferred.",
+      "sources": [
+        "PDF p. 42 (Book p. 163)"
       ]
     }
   ]

@@ -42,7 +42,7 @@ flowchart TD
     G2["Gen 2 · c. 1695–1765<br/><b>Antonio (Pérez) Mosquera García</b><br/>c. 1720 Micaela Sobreira López (1702–1769)<br/><i>Piñeiro, San Ciprián de Las</i>"]
     G3["Gen 3 · c. 1720–1801<br/><b>Manuel Mosquera Sobreira</b><br/>c. 1761 Francisca González Toubes (f. 1794)<br/><i>Piñeiro, San Ciprián de Las</i>"]
     B3["<i>Rama hidalga Toubes / Villamarín / Mosquera Puga</i><br/>Diego González (1704–1787) y<br/>D.ª Magdalena de Toubes (f. 1765) → Casa da Touza,<br/>Pazo de Dés, cruceiro de Laias (1661) → s. XV–XVI"]
-    G4["Gen 4 · 1764–desp. 1826<br/><b>Joseph (José Antonio) Mosquera González</b><br/>c. 1789 Josefa Fernández González (f. 1818)<br/><i>Piñeiro · Suegros: Bartolomé Fernández e Inés González (c. 1743)</i>"]
+    G4["Gen 4 · Piñeiro<br/><b>Joseph (¿José Antonio?) Mosquera González</b><br/>c. 1789 Josefa Fernández González (f. 1818)<br/><i>Suegros: Bartolomé Fernández e Inés González (c. 1743)</i>"]
     G5["Gen 5 · 1795–ant. 1871<br/><b>Ignacio Mosquera Fernández ('Sacristán')</b><br/>c. María Antonia López Pérez (1791–desp. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
     B5["<i>Rama López–Pérez–Gallego (6 generaciones)</i><br/>Eiras, San Ciprián de Las y Freás (Punxín)<br/>hasta Francisco Gallego y Catalina Pérez (s. XVII)"]
     G6["Gen 6 · 1823–ant. 1918<br/><b>Gabriel Mosquera López</b><br/>c. Benita Seijo Puga (Beariz)<br/><i>Santa Eugenia de Eiras · Hermano Antonio (1832) → rama seixalbo</i>"]
@@ -88,7 +88,7 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 - **Parentesco con `seixalbo` y 6 generaciones de López–Pérez–Gallego (s. XVII–XVIII):** El árbol `seixalbo` resulta ser rama prima por **Antonio Mosquera López («Sacristán», 1832)**, aportando la transcripción sin cotejar del **Catastro de Ensenada (1752)** de Diego González en Alemparte, los **4 padres** de Bartolomé Fernández González e Inés González González (Piñeiro, 1724/1743), fechas exactas de los hermanos (como **Emilio Mosquera Seijo**, 1864–1948) y **6 generaciones** de **María Antonia López Pérez (1791)** hasta mediados del s. XVII en Eiras y Santa María de Freás (Punxín).
 - **Apellido compuesto *Pérez Mosquera*:** El acta matrimonial original de 1720 (Anexo p. 60) y el bautismo de 1779 (Anexo p. 63) demuestran el uso del apellido compuesto *Pérez Mosquera*, posteriormente simplificado en *Mosquera*.
 - **Ubicación correcta de Bernardo Mosquera:** Los bautismos de Vilar de Rey (Anexos pp. 61–63) prueban que Bernardo Mosquera era **hijo** de Antonio Mosquera y Micaela Sobreira (hermano de Manuel), y no hermano de Antonio como figuraba en el resumen de la Libro p. 168.
-- **Identificación de Joseph (José Antonio) Mosquera González:** Casado en **1789** y vivo aún en **1826** (Libro pp. 155 y 158; el resumen de pp. 169 y 181 confundió 1789 con su defunción); el árbol independiente `seixalbo` lo identifica con **José Antonio Mosquera González**, nacido el **13 ene 1764** en Piñeiro (casado con 25 años).
+- **Joseph Mosquera González** figura como «Josef» en el bautismo de Gabriel (1823) y «Joseph» en el de Buenaventura (1826). Su identificación con José Antonio, nacido en 1764, es provisional. [Comparar las transcripciones y los manuscritos](docs/evidencias/README.md#piñeiro-y-eiras).
 - **Fechas exactas y correcciones documentales:** Antonio Mosquera falleció el **16 ago 1765** (Anexo p. 58, no el 6 ago); funerales de Micaela Sobreira el **17 ene 1769** (Anexo p. 59); Catalina Vega Alonso nació el **6 dic 1885** (Anexo p. 7, no el 13 dic).
 - **Vilar de Rei y Cenlle.** Los archivos importables incluyen a los cuatro hijos y tres nietos documentados de Bernardo. El bautismo de Manuel Antonio de 1819 identifica San Miguel de Villar de Rey como anexo de Santa María de Cenlle (`PDF p. 90, Anexo p. 65`).
 - **Xares y O Bolo.** El asiento de sepultura de Juan Antonio Vega cita su testamento ante Manuel Lucas Martínez. El acta de su hija María Ángeles identifica a los seis hermanos Yáñez Vega. Véanse [las partidas y los arriendos de la familia](tree/mosquera-tree_es.md#tres-generaciones-en-los-libros-de-xares) (`PDF pp. 75–77, Anexos pp. 44–46`).
@@ -105,14 +105,14 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 | Indicador | Valor |
 |---|---|
-| **Individuos registrados** | **189** en [data/mosquera.json](data/mosquera.json) · **189** en [data/mosquera.ged](data/mosquera.ged) |
-| **Unidades familiares** | **64** familias (JSON) · **64** familias (GEDCOM) |
+| **Individuos registrados** | **198** en [data/mosquera.json](data/mosquera.json) · **198** en [data/mosquera.ged](data/mosquera.ged) |
+| **Unidades familiares** | **68** familias (JSON) · **68** familias (GEDCOM) |
 | **Generaciones directas (línea Mosquera)** | **10 generaciones** ininterrumpidas (s. XVII – presente) |
 | **Profundidad histórica total** | **~580 años** (desde c. 1440 vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
-| **Salto generacional medio (padre → hijo Mosquera)** | **35,0 años** (rango: 28 a 48 años; Gabriel tuvo a Jesús con 47/48 años) |
+| **Edad del padre al nacer el hijo en la línea Mosquera** | Ignacio tenía 27 años cuando nació Gabriel y Gabriel tenía 47 cuando nació Jesús. Son los dos pares con fechas completas sin identificación provisional. |
 | **Países de residencia documentados** | **3** (España/Galicia, Cuba y Argentina) |
-| **Nombres propios más repetidos** | María (24), Antonio (16), Juan (12), Francisco (11), Benito (8), Teresa (8), Catalina (6), Manuel (6), Alonso (5), Benita (5), José (5), Josefa (5), Juana (5) |
-| **Apellidos más frecuentes** | Mosquera (58), González (29), López (29), Rodríguez (25), Toubes (22), Vega (21), Fernández (17), Pérez (16), Vázquez (11), Seijo (8) |
+| **Nombres propios más repetidos** | María (24), Antonio (16), Juan (13), Francisco (11), Benito (8), Teresa (8), Benita (6), Catalina (6), Juana (6), Manuel (6), Alonso (5), José (5), Josefa (5) |
+| **Apellidos más frecuentes** | Mosquera (61), González (34), López (29), Rodríguez (25), Toubes (22), Vega (21), Pérez (20), Fernández (18), Vázquez (11), Seijo (8) |
 
 Cada componente de nombre o apellido cuenta una vez por persona en el JSON. Se incluyen nombres compuestos y variantes consignadas en `given_name` y `surname`.
 
@@ -127,7 +127,7 @@ Cada componente de nombre o apellido cuenta una vez por persona en el JSON. Se i
 | **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** costea el **cruceiro de Santa Baia de Laias (1661)** con su segunda mujer Isabel de Losada y otorga testamento (14 sep 1669). Su hija **Doña Luisa Mosquera Nóvoa Puga** casa c. 1666 con **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
 | **c. 1660 – 1700** | Viven en **San Miguel de Vilar de Rei (Cenlle)** los antepasados paternos más antiguos documentados: **Adrián (Pérez) Mosquera** e **Isabel García de Retorta**. En 1682 nace **Lorenzo Gallego Pérez** (Freás, Punxín) y en 1700 casan **Antonio de Toubes** y **Francisca Villamarín Sarmiento** en Soutolongo. |
 | **1720 – 1765** | **Antonio (Pérez) Mosquera García** casa el **8 may 1720** con **Micaela Sobreira López** (1702–1769) en **Piñeiro, San Cibrao de Lás**. Según `seixalbo`, el **Catastro de Ensenada de 1752** registra la hacienda de **Diego González** en Alemparte (5 casas, ~18 fincas). Antonio fallece el **16 ago 1765** y es sepultado en la capilla mayor con 11 sacerdotes. |
-| **1761 – 1801** | **Manuel Mosquera Sobreira** casa en 1761 con **Francisca González Toubes** (enlazando la rama Toubes/Pazo de Dés). Nacen **Joseph (José Antonio) Mosquera González** (1764) y su hijo **Ignacio Mosquera Fernández** (1795). |
+| **1761 – 1801** | **Manuel Mosquera Sobreira** casa en 1761 con **Francisca González Toubes** (enlazando la rama Toubes/Pazo de Dés). Los hermanos Andrés y Joseph se casan con las hermanas Benita y Josefa Fernández en 1788 y 1789. Ignacio, hijo de Joseph y Josefa, nace en 1795. |
 | **c. 1814 – 1871** | **Ignacio Mosquera («Sacristán»)** se traslada a **Santa Ouxea de Eiras** tras casar con **María Antonia López Pérez** (1791). Nacen **Gabriel Mosquera López** (1823), **Antonio Mosquera López** (1832, origen de la rama prima `seixalbo`) y **Jesús Mosquera Seijo** (26/27 ene 1871). |
 | **1852 – 1889** | La partida de sepultura de Juan Antonio Vega en Xares menciona su testamento. Su nieto Francisco firma como testigo del arriendo de *Corredoira* (1880) y recibe cuatro tegas de centeno en préstamo (1889). |
 | **c. 1895 – 1920** | Jesús Mosquera Seijo viajó a Cuba como soldado. Según la memoria familiar, Jesús y Catalina se conocieron en La Habana y regentaron la cafetería «Hornos» en Santiago de Cuba. Albino sitúa el nacimiento de Jesusa en La Habana. El municipio de nacimiento de Antonio sigue pendiente de verificación. |
@@ -374,7 +374,8 @@ Las siguientes líneas de investigación siguen abiertas (si dispones de documen
    - Completar fechas y lugares exactos de nacimiento/matrimonio/defunción de **Antonio Mosquera Vega**, sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**) y la rama materna **Paulo**.
    - Buscar el nacimiento de María López Pazos entre el **24 jul 1920 y el 23 jul 1921**, intervalo deducido de su esquela. Cotejar el sepelio anunciado para el 24 jul 2018 con el registro de Santa Marta de Velle.
    - Buscar el **poder notarial de Benita Mosquera Vega** para el sorteo de las fincas de La Batundeira (1949–1950) y la escritura posterior de venta de su parte de O Espadañal a Antonio. Albino distingue el reparto de tierras del de las viviendas, unos dos años después (`PDF pp. 29–30, Libro pp. 26–27`). Estos documentos podrían precisar domicilio y estado civil.
-2. **Remontar antes de 1700 en Galicia:**
+2. **Investigación parroquial en Galicia**
+   - En el [Archivo Histórico Diocesano de Ourense](https://obispadodeourense.com/guiadiocesana/archivohistorico/), cotejar los bautismos de enero de 1764 y febrero de 1767 en San Ciprián de Las (tomo 14.7.1, ambos atribuidos al fol. 92v). Revisar la boda de 1789 (fol. 158 según Albino) y buscar la defunción de Joseph desde 1826 hasta 1850. Si falta, ampliar hacia atrás. Buscar edad, cónyuge y padres para distinguir a posibles hermanos.
    - Para buscar el hogar de Antonio Mosquera y Micaela Sobreira en Piñeiro, localizar los **libros personales y reales de legos** de San Cibrao de Las en el Arquivo Histórico Provincial de Ourense. Las Respuestas Generales de PARES sirven de contexto. El [índice parcial de Álvarez](https://alvarez.page/research/census/) sitúa a otro candidato, «Antonio Mosquera» (2 nov 1752, libro 1576, `CAT1576-EL02`), en **Labego**. Falta un vínculo con Piñeiro.
    - Para Adrián Pérez Mosquera e Isabel García de Retorta, revisar Santa María de Cenlle y los protocolos de Cenlle, Ribadavia y Carballiño anteriores a 1720. Los libros de Vilar de Rei consultados por Albino empiezan en 1771 (`PDF p. 45, Libro p. 166`). Peña Vidal (Osmo II.B) cita a un **Antonio Mosquera** como padrino de Constanza Vázquez de Toubes el 4 abr 1574 en Osmo. Se desconoce si hubo parentesco.
    - Contrastar apuntes con el árbol primo **`seixalbo`** sobre posibles antepasados de **Manuel Sobreira**, **Diego González (1704)** y **José Seijo / María de Puga**.

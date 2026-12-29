@@ -40,6 +40,26 @@ Los recortes proceden del [*Memorandum de Antecedentes Familiares* de Albino San
 | Manuel Mosquera y Francisca González | [PDF p. 37, Libro p. 158](memorandum-p37.jpg) · [PDF p. 38, Libro p. 159](memorandum-p38.jpg) | Transcripción del matrimonio del 1 de julio de 1761, fol. 245. La fecha abre el asiento y los padres de Francisca, Diego y Magdalena Toubes, aparecen al pasar de página. |
 | Juan Benito | [PDF p. 39, Libro p. 160](memorandum-p39.jpg) | Transcripción del bautismo del 20 de octubre de 1771, fol. 105. Diego González figura como abuelo materno y padrino. |
 
+## Piñeiro y Eiras
+
+Los recortes proceden del [libro de Albino](../mosquera.pdf). Las páginas del libro contienen transcripciones y comentarios del autor. Los dos anexos reproducen las partidas manuscritas.
+
+| Recorte | Qué se puede comprobar |
+|---|---|
+| [PDF p. 40, Libro p. 161](las-p40.jpg) | José Antonio nació el 13 ene 1764. Albino deduce el día 18 del contexto de «En el día sobredicho». Cita el folio 92v también para Andrea Francisca en 1767. |
+| [PDF p. 37, Libro p. 158](las-p37.jpg) | El novio Joseph Mosquera, hijo de Manuel y Francisca, se casó con Josefa Fernández el 28 nov 1789. Figuran los testigos José López y D. Joseph Rafael. Albino fecha la muerte de Josefa el 9 ago 1818 (fol. 416v). |
+| [PDF p. 38, Libro p. 159](las-p38.jpg) | Albino enumera a José Antonio entre los hijos de Manuel y Francisca «además de Joseph Mosquera González». |
+| [PDF p. 48, Libro p. 169](las-p48.jpg) | El resumen vuelve a separar los nombres. Atribuye a Joseph una madre llamada Micaela y sitúa su muerte en 1789. |
+| [PDF p. 60, Libro p. 181](las-p60.jpg) | El cuadro repite la muerte en 1789, pero en la generación anterior sitúa a Manuel y Francisca. |
+| [PDF p. 35, Libro p. 156](las-p35.jpg) | Ignacio nació en 1795. Su bautismo identifica a Joseph y Josefa, a los cuatro abuelos y a su tío y padrino Andrés Mosquera (fol. 144). La parte superior completa la partida de Buenaventura. |
+| [PDF p. 36, Libro p. 157](las-p36.jpg) | Andrés y Benita se casaron el 15 dic 1788. Sus padres coinciden con los de Joseph y Josefa, respectivamente. En 1800, Rosa tiene los mismos cuatro abuelos que Ignacio, aunque su madre figura como Josefa Pérez. |
+| [PDF p. 33, Libro p. 154](las-p33.jpg) | El bautismo de Gabriel en Eiras en 1823 nombra a «Josef Mosquera y Josefa Fernández» como abuelos paternos. |
+| [PDF p. 34, Libro p. 155](las-p34.jpg) | El 11 sep 1826, en el bautismo de Buenaventura, figuran «Joseph Mosquera vecino de la de San Ciprián de Las y Josefa Fernández ya difunta». El Joseph nacido en 1820 que aparece más arriba es otro nieto. |
+| [PDF p. 41, Libro p. 162](las-p41.jpg) | Jacinta señaló a Andrés González como padre de Antonia en 1803. La boda del 30 sep 1805 nombra a los padres de ambos. Andrés Mosquera fue testigo. |
+| [PDF p. 81, Anexo p. 56](las-anexo56.jpg) | Folio 182v. «Veinte y seis de Mayo» aparece en el nacimiento y en el bautismo de necesidad de Pablo. El sacerdote Andrés González y Toubes, de Alemparte, fecha la partida el 29. |
+| [PDF p. 42, Libro p. 163](las-p42.jpg) | Albino cita la muerte de Benita en 1800 (fol. 431) y la declaración de Juana Pérez en 1803 (fol. 161v). Transcribe la boda de 1820 y advierte la contradicción entre los nombres. |
+| [PDF p. 82, Anexo p. 57](las-anexo57.jpg) | El 30 oct 1820 Andrés figura como «viudo de Francisca Fernández». El nombre de la novia parece incluir María, pero se lee también «Benita». Conviene buscar la certificación de libertad mencionada en la partida, en Santa María de Salamonde. |
+
 ## Galicia y Cuba
 
 | Fuente | Qué permite comprobar |

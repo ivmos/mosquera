@@ -59,7 +59,7 @@ Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In
 | **6** | Gaspar Antonio Mosquera de Villar y Vera *(1674–1757, Bentraces)* | Francisca Villamarín Sarmiento *(m. 1700 Antonio de Toubes)* |
 | **7** | Manuel José Ignacio Mosquera y Aranda *(b. 1730, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(d. 1765)* |
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
-| **9** | Joaquina Mosquera y Ribera *(1805–1848, Emilia's paternal grandmother)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **9** | Joaquina Mosquera y Ribera *(1805–1848, Emilia's paternal grandmother)* | Joseph Mosquera González *(married in 1789)* |
 | **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871) |
 | **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(great-great-grandfather)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
@@ -85,7 +85,7 @@ Counting from this couple gives **12 generations to Emilia and 17 to Iván**. In
 | **8** | Manuel José Ignacio Mosquera y Aranda *(b. 1730, Bentraces)* | Francisca Villamarín Sarmiento *(m. 1700 Antonio de Toubes)* |
 | **9** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(d. 1765)* |
 | **10** | Joaquina Mosquera y Ribera *(1805–1848)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
-| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph Mosquera González *(married in 1789)* |
 | **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871)** |
 | **13–17** | — | Gabriel (1823) → Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
@@ -143,5 +143,6 @@ Comparing Albino Sanjuán Mosquera’s 2004 *Memorandum* with the reproduced rec
 - The 1720 marriage entry names **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). The 1779 baptism names **Bernardo Pérez Mosquera** and **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). Later generations shortened the surname to *Mosquera*.
 - **Antonio Mosquera** died on **16 August 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** was born on **6 December 1885** (`PDF p. 69, Anexo p. 7`). The baptismal entries for **Bernardo’s** children identify Antonio Mosquera and Micaela Sobreira as Bernardo’s parents (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
 - In `PDF p. 28, Book p. 25` Albino calls Maruja “María López López”. Her [death notice](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) identifies her as **María López Pazos**, widow of Antonio Mosquera Vega. Her reported age of 97 on 23 Jul 2018 places her birth between 24 Jul 1920 and 23 Jul 1921 if accurate. [Compare the notice with both mentions of Maruja in the book](docs/evidencias/README.en.md).
+- **Why Joseph?** The same transcription of the 1789 marriage names the groom Joseph Mosquera and witnesses José López and D. Joseph Rafael. Two grandchildren’s baptisms use “Josef” and “Joseph” for their grandfather. These spellings of José coexisted in this family. Whether the groom was the boy baptised José Antonio in 1764 remains open. [See the three transcriptions and the baptism](docs/evidencias/README.en.md#piñeiro-and-eiras).
 
-See the **full 24-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).
+See the **full 27-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).
