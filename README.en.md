@@ -106,79 +106,7 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 
 ---
 
-### 2. Lifespan Statistics & Percentiles Across History
-
-Computed directly from the **22 documented individuals** with known birth/baptism and death years (shown both overall and for the **20 adults** who survived early childhood `≥ 5 years`):
-
-| Cohort | n | Min | P10 | P25 | Median (P50) | Mean | P75 | P90 | Max |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **All records** *(incl. 2 infant deaths)* | 22 | 0 | 50.1 | 66.2 | **72.0** | 67.5 | 81.0 | 84.8 | 97 |
-| **Adults (≥ 5 years)** | 20 | 50 | 61.8 | 69.2 | **75.0** | **74.3** | 81.5 | 85.7 | **97** |
-
-**Adult longevity by century of birth:**
-
-| Century of Birth | n | Mean (yrs) | Median (yrs) | Range (Min – Max) |
-|---|---:|---:|---:|---|
-| **16th–17th centuries** (1500–1699) | 5 | 67.8 | 70.0 | 50 – 81 |
-| **18th century** (1700–1799) | 6 | 75.3 | 75.5 | 66 – 83 |
-| **19th century** (1800–1899) | 5 | 71.6 | 77.0 | 51 – 83 |
-| **20th century** (1900–1999) | 4 | **84.2** | **88.5** | 63 – 97 |
-
-```mermaid
-xychart-beta
-    title "Adult mean & median lifespan (≥5 yrs) by century of birth"
-    x-axis ["16th-17th c.", "18th c.", "19th c.", "20th c."]
-    y-axis "Years lived" 50 --> 95
-    bar [67.8, 75.3, 71.6, 84.2]
-    line [70.0, 75.5, 77.0, 88.5]
-```
-
-> **Top 5 longest-lived documented family members:** **María López Pazos ("Maruja")** (97 yrs, c. 1921–2018), **Jesusa Mosquera Vega** (92 yrs, 1916–2009), **Albino Sanjuán Mosquera** (85 yrs, 1937–2022), **Diego González** (83 yrs, 1704–1787), and **Emilio Mosquera Seijo** (83 yrs, 1864–1948) — followed closely by **Capitán Francisco I Vázquez de Toubes** (81 yrs, 1572–1653) and **Juan Antonio Vega Barrio** (81 yrs, c. 1771–1852).
-
----
-
-### 3. Occupations, Trades & Career Statistics
-
-Across four centuries (17th–20th c.), **24 documented occupational roles** are recorded across **20 relatives** (several held multiple trades over their lifetimes, such as Francisco Vega Pérez—carpenter & sacristan—or Jesús Mosquera Seijo—soldier, dairy farmer & café owner), tracing the shift from Galician rural *hidalguía* and farming to Cuban entrepreneurship and 20th-century civil service:
-
-| Occupational Category | Roles | % of Roles | Documented Members & Trades |
-|---|---:|---:|---|
-| **Agriculture & livestock** | 7 | 29.2 % | Diego González (*rural landholder, 1752 Catastro*), Gabriel Mosquera López (*labrador* / farmer), José Seijo & María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero* / cattle trader with Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*dairy quinta* in Cuba & 14-ha La Batundeira estate). |
-| **Church & parish service** | 6 | 25.0 % | D. Andrés González Toubes (*presbyter / interim parish priest*, San Cibrao de Lás), Dr. Agustín Cayetano de Toubes (*Canon Penitentiary & Archdeacon*), Ignacio Mosquera Fernández (*"Sacristán"*), Antonio Mosquera López (*"Sacristán"*), Ángel Mosquera (*sacristan* of Eiras), Francisco Vega Pérez (*sacristan* of Xares from 1876). |
-| **Hidalguía, royal office & military** | 4 | 16.7 % | Capitán Francisco I Vázquez de Toubes (*Captain*, Osmo), Francisco II Vázquez de Toubes (*Escribano de Su Majestad* / Royal Notary, Navío), Don Diego Oxea Sarmiento Vilamarín (*Jurisdictional Lord* of Coto de Dés), Jesús Mosquera Seijo (*soldier* in the Cuban War). |
-| **Artisans (woodworking & tailoring)** | 3 | 12.5 % | Bartolomé Fernández González (*sastre* / tailor, Piñeiro), Francisco Vega Pérez (*carpenter*, Xares), Ramón Mosquera Vega (*ebanista* / master cabinetmaker in La Lonia). |
-| **Hospitality & commerce (Cuba)** | 2 | 8.3 % | Jesús Mosquera Seijo & Catalina Vega Alonso (*Havana hotel* & co-owners of *Café "Hornos"* in Santiago de Cuba). |
-| **Public service & education (20th c.)** | 2 | 8.3 % | Albino Sanjuán Rodríguez (*Maestro* / schoolteacher, Xares/Ourense) and Albino Sanjuán Mosquera (*Chief Inspector, Judicial Police Brigade*, Ourense). |
-
-```mermaid
-xychart-beta
-    title "Distribution of documented occupational roles (n = 24)"
-    x-axis ["Farm/Cattle", "Church/Sacr.", "Hidal./Mil.", "Artisan", "Hospitality", "Civil Serv."]
-    y-axis "Number of roles" 0 --> 8
-    bar [7, 6, 4, 3, 2, 2]
-```
-
----
-
-### 4. Notable & Historic Family Members
-
-#### Distinguished Direct Ancestors
-- **Don Juan López Mosquera Bahamonde y Puga** *(17th c., Santa Baia de Laias, Cenlle)* — Galician *hidalgo* who commissioned the **1661 stone *cruceiro* of Santa Baia de Laias**, still standing with his name carved in stone alongside his second wife Isabel de Losada (*will dated 14 Sep 1669*).
-- **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* & **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)* — Jurisdictional Lords of **Casa Grande / Pazo de Dés** (Santa María de Soutolongo, Lalín), exercising civil and criminal jurisdiction over the *Coto de Dés*.
-- **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* & **Francisco II Vázquez de Toubes** *(b. 1630, Casa da Touza, San Fiz de Navío)* — Captain and *Escribano de Su Majestad* (Royal Notary), central figures of the *hidalgo* House of Toubes in O Ribeiro.
-- **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarch of the San Cibrao de Lás line, whose burial inside the **Capilla Mayor** of the church with **11 priests** attending (17 Aug 1765) reflects his prominent local standing.
-- **Jesús Mosquera Seijo** *(1871–1948)* & **Catalina Vega Alonso** *(1885–1963)* — *Indiano* entrepreneurs (Cuban War veteran and owners of *Café "Hornos"* in Santiago de Cuba) who rescued their savings just ahead of the **1921 Banca Romero crash** and acquired the historic **Finca de la Batundeira** (former *Order of Alcántara Encomienda*) in 1920.
-- **Pedro IV Vázquez de Puga** (*regidor of Ribadavia* & *alcaide of Roucos Castle*), **Sancha Bella Mosquera** *(daughter of Afonso Vázquez de Vilar, Lord of **Villar de Payo Muñiz** [1336 grant], and Doña Mencía López Mosquera; both d. >1516, buried in the Gospel apse chapel of Santo Domingo de Ribadavia)* & **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, buried at the Monastery of Montederramo)* — *(Secondary medieval line in `seixalbo` & Galician nobiliary studies)*: late-medieval Galician nobility.
-
-#### Historic Collateral Relatives
-- **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 1809)* — **35th Viceroy of Peru (1790–1796)**, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy ([Wikipedia](https://en.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). He was the **grandson of Beatriz Sarmiento Villamarín y Mosquera** (sister of direct ancestor **Francisca Villamarín Sarmiento**), making him **second cousin to Francisca González Toubes** (Gen 3). His brother **Benito Gil de Taboada** became the **1st Count of Taboada**.
-- **Emilia Pardo Bazán** *(1851–1921)* & the House of **Pazo de Bentraces (Barbadás) / Marquisate of Guimarei** — *(Collateral link via secondary medieval line)*: the celebrated Galician author ([Wikipedia](https://en.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n)) descends through her paternal grandmother (*Joaquina Mosquera y Ribera*) from **Galaor Mosquera de Villar**—**brother of Sancha Bella Mosquera**—whose descendants married into **Casa/Pazo de Bentraces** in the early 17th century (*Pedro López de Mosquera Pimentel* & *Luisa Sarmiento de Meira, Nóvoa y Ulloa*). *(Rigor note: collateral kinship from secondary medieval nobiliary compilations; **no proven link** to the direct paternal Vilar de Rei line.)*
-- **Felipe Antonio de Toubes Villamarín** & **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(18th c., Casa da Touza, Navío)* — Nephews of Doña Magdalena de Toubes: the former led well-known anti-seigneurial lawsuits against the Monastery of Melón; the latter was a doctor of theology/canon law, **Canon Penitentiary, and Archdeacon**.
-- **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — First cousin of Ramón Mosquera López, **Chief Inspector of the Judicial Police Brigade** in Ourense, and author of *Memorandum de Antecedentes Familiares* (2004), the archival cornerstone of this entire repository.
-
----
-
-### 5. Historical Timeline (15th – 21st Centuries)
+### 2. Historical Timeline (15th – 21st Centuries)
 
 | Era / Year | Family Milestone & Historical Context |
 |---|---|
@@ -196,7 +124,43 @@ xychart-beta
 
 ---
 
-### 6. Interactive Geographic Map of Locations & Migration Path
+### 3. Notable & Historic Family Members
+
+#### Distinguished Direct Ancestors
+- **Don Juan López Mosquera Bahamonde y Puga** *(17th c., Santa Baia de Laias, Cenlle)* — Galician *hidalgo* who commissioned the **1661 stone *cruceiro* of Santa Baia de Laias**, still standing with his name carved in stone alongside his second wife Isabel de Losada (*will dated 14 Sep 1669*).
+- **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* & **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)* — Jurisdictional Lords of **Casa Grande / Pazo de Dés** (Santa María de Soutolongo, Lalín), exercising civil and criminal jurisdiction over the *Coto de Dés*.
+- **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* & **Francisco II Vázquez de Toubes** *(b. 1630, Casa da Touza, San Fiz de Navío)* — Captain and *Escribano de Su Majestad* (Royal Notary), central figures of the *hidalgo* House of Toubes in O Ribeiro.
+- **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarch of the San Cibrao de Lás line, whose burial inside the **Capilla Mayor** of the church with **11 priests** attending (17 Aug 1765) reflects his prominent local standing.
+- **Jesús Mosquera Seijo** *(1871–1948)* & **Catalina Vega Alonso** *(1885–1963)* — *Indiano* entrepreneurs (Cuban War veteran and owners of *Café "Hornos"* in Santiago de Cuba) who rescued their savings just ahead of the **1921 Banca Romero crash** and acquired the historic **Finca de la Batundeira** (former *Order of Alcántara Encomienda*) in 1920.
+- **Pedro IV Vázquez de Puga** (*regidor of Ribadavia* & *alcaide of Roucos Castle*), **Sancha Bella Mosquera** *(daughter of Afonso Vázquez de Vilar, Lord of **Villar de Payo Muñiz** [1336 grant], and Doña Mencía López Mosquera; both d. >1516, buried in the Gospel apse chapel of Santo Domingo de Ribadavia)* & **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, buried at the Monastery of Montederramo)* — *(Secondary medieval line in `seixalbo` & Galician nobiliary studies)*: late-medieval Galician nobility.
+
+#### Historic Collateral Relatives
+- **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 1809)* — **35th Viceroy of Peru (1790–1796)**, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy ([Wikipedia](https://en.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). He was the **grandson of Beatriz Sarmiento Villamarín y Mosquera** (sister of direct ancestor **Francisca Villamarín Sarmiento**), making him **second cousin to Francisca González Toubes** (Gen 3). His brother **Benito Gil de Taboada** became the **1st Count of Taboada**.
+- **Emilia Pardo Bazán** *(1851–1921)* & the House of **Pazo de Bentraces (Barbadás) / Marquisate of Guimarei** — *(Collateral link via secondary medieval line)*: the celebrated Galician author ([Wikipedia](https://en.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n)) descends through her paternal grandmother (*Joaquina Mosquera y Ribera*) from **Galaor Mosquera de Villar**—**brother of Sancha Bella Mosquera**—whose descendants married into **Casa/Pazo de Bentraces** in the early 17th century (*Pedro López de Mosquera Pimentel* & *Luisa Sarmiento de Meira, Nóvoa y Ulloa*). *(Rigor note: collateral kinship from secondary medieval nobiliary compilations; **no proven link** to the direct paternal Vilar de Rei line.)*
+- **Felipe Antonio de Toubes Villamarín** & **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(18th c., Casa da Touza, Navío)* — Nephews of Doña Magdalena de Toubes: the former led well-known anti-seigneurial lawsuits against the Monastery of Melón; the latter was a doctor of theology/canon law, **Canon Penitentiary, and Archdeacon**.
+- **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — First cousin of Ramón Mosquera López, **Chief Inspector of the Judicial Police Brigade** in Ourense, and author of *Memorandum de Antecedentes Familiares* (2004), the archival cornerstone of this entire repository.
+
+---
+
+### 4. Historic Places, Pazos & Monuments Tied to the Family
+
+| Place & Family Connection | Photo (Wikimedia Commons) | Links |
+|---|---|---|
+| **Castro de San Cibrao de Lás** *(San Amaro / Punxín)* — Adjacent to **Piñeiro**, home of 4 Mosquera generations (1720–1810s) and described by Albino in `Book pp. 159–160`. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-19._Castro_de_San_Cibrao_de_Las_-_Galiza-5.jpg?width=420" width="240" alt="Castro de San Cibrao de Las" /> | [Galipedia](https://gl.wikipedia.org/wiki/Castro_de_San_Cibrao_de_Las) · [Commons](https://commons.wikimedia.org/wiki/Category:Castro_de_San_Cibrao_de_Las) |
+| **Casa dos Toubes / Casa do Outeiro** *(San Miguel de Osmo, Cenlle)* — Ancestral manor of the **Toubes** lineage (today *Finca Pazo de Toubes*), tied to Álvaro & Capitán Francisco I Vázquez de Toubes (1572–1630). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_do_outeiro_cheminea.JPG?width=420" width="240" alt="Casa dos Toubes - Osmo" /> | [Galipedia](https://gl.wikipedia.org/wiki/Casa_dos_Toubes) · [Vilar de Rei](https://gl.wikipedia.org/wiki/Vilar_de_Rei,_Cenlle) · [Eiras](https://gl.wikipedia.org/wiki/Eiras,_San_Amaro) |
+| **Convento de Santo Domingo** *(Ribadavia, Ourense)* — Gothic convent church where **Pedro IV Vázquez de Puga** and **Sancha Bella Mosquera** were buried (d. >1516, secondary medieval line). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Convento_e_igrexa_de_Santo_Domingo,_Ribadavia.jpg?width=420" width="240" alt="Convento de Santo Domingo de Ribadavia" /> | [Commons](https://commons.wikimedia.org/wiki/Category:Convent_of_San_Domingos_de_Ribadavia) |
+| **Church of Santa Marta de Velle** *(Ourense)* — Parish of **La Batundeira** and the family pantheon of Jesús Mosquera Seijo, Catalina Vega Alonso, María López Pazos ("Maruja"), and the Sanjuán Mosquera branch. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg?width=420" width="240" alt="Church of Santa Marta de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg) |
+| **Velle Reservoir (Encoro de Velle)** *(Miño River, Ourense)* — Hydroelectric dam built by **FENOSA** on the lower grounds of **Finca de la Batundeira**, site of the ancient cork oak and former *Order of Alcántara Encomienda*. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Encoro_de_Velle,_Ourense,_Galiza.jpg?width=420" width="240" alt="Encoro de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Encoro_de_Velle,_Ourense,_Galiza.jpg) |
+| **Church of Santa María de Xares** *(A Veiga, Ourense)* — Home parish of **Catalina Vega Alonso** (b. 1885) and **Albino Sanjuán Rodríguez** (b. 1911), where **Francisco Vega Pérez** served as carpenter and sacristan. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_Xares,_A_Veiga_01.jpg?width=420" width="240" alt="Church of Santa Maria de Xares" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_Xares,_A_Veiga_01.jpg) |
+
+**Additional Key Heritage Sites (external catalog entries):**
+- **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Still preserves the original stone inscription *“AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER”* — [Patrimonio Galego entry](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
+- **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* & **Pazo de Bergazos** *(Donsión, Lalín)*: Lordship of **Don Diego Oxea Sarmiento Vilamarín** and **Doña Luisa Mosquera Nóvoa Puga** (parents of Francisca Villamarín Sarmiento and of Beatriz, whose 1696 marriage to Francisco Gil Taboada united both pazos and produced Viceroy of Peru Francisco Gil de Taboada) — [Pazo de Bergazos entry on Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
+- **Vilar de Paio Muñiz** *(A Merca, Ourense)* & **Pazo de Bentraces** *(Barbadás, Ourense — collateral link)*: Medieval lordship (1336) of **Sancha Bella Mosquera**'s parents (*Afonso Vázquez de Vilar* & *Doña Mencía López Mosquera*); the collateral branch of her brother **Galaor Mosquera de Villar** married into **Pazo de Bentraces** in the early 17th century and produced **Emilia Pardo Bazán**'s paternal Mosquera line *(secondary nobiliary compilations; no proven link to the direct Vilar de Rei line)* — [Vilar de Paio Muñiz (Galipedia)](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces / Pazo de Bentraces (Galipedia)](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s).
+
+---
+
+### 5. Interactive Geographic Map of Locations & Migration Path
 
 *(GitHub renders this GeoJSON map interactively: click any pin for its family connection; the blue path traces the direct Mosquera migration from Vilar de Rei to Cuba, Velle, and Bizkaia.)*
 
@@ -322,22 +286,57 @@ xychart-beta
 
 ---
 
-### 7. Historic Places, Pazos & Monuments Tied to the Family
+### 6. Occupations, Trades & Career Statistics
 
-| Place & Family Connection | Photo (Wikimedia Commons) | Links |
-|---|---|---|
-| **Castro de San Cibrao de Lás** *(San Amaro / Punxín)* — Adjacent to **Piñeiro**, home of 4 Mosquera generations (1720–1810s) and described by Albino in `Book pp. 159–160`. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-19._Castro_de_San_Cibrao_de_Las_-_Galiza-5.jpg?width=420" width="240" alt="Castro de San Cibrao de Las" /> | [Galipedia](https://gl.wikipedia.org/wiki/Castro_de_San_Cibrao_de_Las) · [Commons](https://commons.wikimedia.org/wiki/Category:Castro_de_San_Cibrao_de_Las) |
-| **Casa dos Toubes / Casa do Outeiro** *(San Miguel de Osmo, Cenlle)* — Ancestral manor of the **Toubes** lineage (today *Finca Pazo de Toubes*), tied to Álvaro & Capitán Francisco I Vázquez de Toubes (1572–1630). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_do_outeiro_cheminea.JPG?width=420" width="240" alt="Casa dos Toubes - Osmo" /> | [Galipedia](https://gl.wikipedia.org/wiki/Casa_dos_Toubes) · [Vilar de Rei](https://gl.wikipedia.org/wiki/Vilar_de_Rei,_Cenlle) · [Eiras](https://gl.wikipedia.org/wiki/Eiras,_San_Amaro) |
-| **Convento de Santo Domingo** *(Ribadavia, Ourense)* — Gothic convent church where **Pedro IV Vázquez de Puga** and **Sancha Bella Mosquera** were buried (d. >1516, secondary medieval line). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Convento_e_igrexa_de_Santo_Domingo,_Ribadavia.jpg?width=420" width="240" alt="Convento de Santo Domingo de Ribadavia" /> | [Commons](https://commons.wikimedia.org/wiki/Category:Convent_of_San_Domingos_de_Ribadavia) |
-| **Church of Santa Marta de Velle** *(Ourense)* — Parish of **La Batundeira** and the family pantheon of Jesús Mosquera Seijo, Catalina Vega Alonso, María López Pazos ("Maruja"), and the Sanjuán Mosquera branch. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg?width=420" width="240" alt="Church of Santa Marta de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg) |
-| **Velle Reservoir (Encoro de Velle)** *(Miño River, Ourense)* — Hydroelectric dam built by **FENOSA** on the lower grounds of **Finca de la Batundeira**, site of the ancient cork oak and former *Order of Alcántara Encomienda*. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Encoro_de_Velle,_Ourense,_Galiza.jpg?width=420" width="240" alt="Encoro de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Encoro_de_Velle,_Ourense,_Galiza.jpg) |
-| **Church of Santa María de Xares** *(A Veiga, Ourense)* — Home parish of **Catalina Vega Alonso** (b. 1885) and **Albino Sanjuán Rodríguez** (b. 1911), where **Francisco Vega Pérez** served as carpenter and sacristan. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_Xares,_A_Veiga_01.jpg?width=420" width="240" alt="Church of Santa Maria de Xares" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_Xares,_A_Veiga_01.jpg) |
+Across four centuries (17th–20th c.), **24 documented occupational roles** are recorded across **20 relatives** (several held multiple trades over their lifetimes, such as Francisco Vega Pérez—carpenter & sacristan—or Jesús Mosquera Seijo—soldier, dairy farmer & café owner), tracing the shift from Galician rural *hidalguía* and farming to Cuban entrepreneurship and 20th-century civil service:
 
-**Additional Key Heritage Sites (external catalog entries):**
-- **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Still preserves the original stone inscription *“AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER”* — [Patrimonio Galego entry](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
-- **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* & **Pazo de Bergazos** *(Donsión, Lalín)*: Lordship of **Don Diego Oxea Sarmiento Vilamarín** and **Doña Luisa Mosquera Nóvoa Puga** (parents of Francisca Villamarín Sarmiento and of Beatriz, whose 1696 marriage to Francisco Gil Taboada united both pazos and produced Viceroy of Peru Francisco Gil de Taboada) — [Pazo de Bergazos entry on Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
-- **Vilar de Paio Muñiz** *(A Merca, Ourense)* & **Pazo de Bentraces** *(Barbadás, Ourense — collateral link)*: Medieval lordship (1336) of **Sancha Bella Mosquera**'s parents (*Afonso Vázquez de Vilar* & *Doña Mencía López Mosquera*); the collateral branch of her brother **Galaor Mosquera de Villar** married into **Pazo de Bentraces** in the early 17th century and produced **Emilia Pardo Bazán**'s paternal Mosquera line *(secondary nobiliary compilations; no proven link to the direct Vilar de Rei line)* — [Vilar de Paio Muñiz (Galipedia)](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces / Pazo de Bentraces (Galipedia)](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s).
+| Occupational Category | Roles | % of Roles | Documented Members & Trades |
+|---|---:|---:|---|
+| **Agriculture & livestock** | 7 | 29.2 % | Diego González (*rural landholder, 1752 Catastro*), Gabriel Mosquera López (*labrador* / farmer), José Seijo & María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero* / cattle trader with Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*dairy quinta* in Cuba & 14-ha La Batundeira estate). |
+| **Church & parish service** | 6 | 25.0 % | D. Andrés González Toubes (*presbyter / interim parish priest*, San Cibrao de Lás), Dr. Agustín Cayetano de Toubes (*Canon Penitentiary & Archdeacon*), Ignacio Mosquera Fernández (*"Sacristán"*), Antonio Mosquera López (*"Sacristán"*), Ángel Mosquera (*sacristan* of Eiras), Francisco Vega Pérez (*sacristan* of Xares from 1876). |
+| **Hidalguía, royal office & military** | 4 | 16.7 % | Capitán Francisco I Vázquez de Toubes (*Captain*, Osmo), Francisco II Vázquez de Toubes (*Escribano de Su Majestad* / Royal Notary, Navío), Don Diego Oxea Sarmiento Vilamarín (*Jurisdictional Lord* of Coto de Dés), Jesús Mosquera Seijo (*soldier* in the Cuban War). |
+| **Artisans (woodworking & tailoring)** | 3 | 12.5 % | Bartolomé Fernández González (*sastre* / tailor, Piñeiro), Francisco Vega Pérez (*carpenter*, Xares), Ramón Mosquera Vega (*ebanista* / master cabinetmaker in La Lonia). |
+| **Hospitality & commerce (Cuba)** | 2 | 8.3 % | Jesús Mosquera Seijo & Catalina Vega Alonso (*Havana hotel* & co-owners of *Café "Hornos"* in Santiago de Cuba). |
+| **Public service & education (20th c.)** | 2 | 8.3 % | Albino Sanjuán Rodríguez (*Maestro* / schoolteacher, Xares/Ourense) and Albino Sanjuán Mosquera (*Chief Inspector, Judicial Police Brigade*, Ourense). |
 
+```mermaid
+xychart-beta
+    title "Distribution of documented occupational roles (n = 24)"
+    x-axis ["Farm/Cattle", "Church/Sacr.", "Hidal./Mil.", "Artisan", "Hospitality", "Civil Serv."]
+    y-axis "Number of roles" 0 --> 8
+    bar [7, 6, 4, 3, 2, 2]
+```
+
+---
+
+### 7. Lifespan Statistics & Percentiles Across History
+
+Computed directly from the **22 documented individuals** with known birth/baptism and death years (shown both overall and for the **20 adults** who survived early childhood `≥ 5 years`):
+
+| Cohort | n | Min | P10 | P25 | Median (P50) | Mean | P75 | P90 | Max |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **All records** *(incl. 2 infant deaths)* | 22 | 0 | 50.1 | 66.2 | **72.0** | 67.5 | 81.0 | 84.8 | 97 |
+| **Adults (≥ 5 years)** | 20 | 50 | 61.8 | 69.2 | **75.0** | **74.3** | 81.5 | 85.7 | **97** |
+
+**Adult longevity by century of birth:**
+
+| Century of Birth | n | Mean (yrs) | Median (yrs) | Range (Min – Max) |
+|---|---:|---:|---:|---|
+| **16th–17th centuries** (1500–1699) | 5 | 67.8 | 70.0 | 50 – 81 |
+| **18th century** (1700–1799) | 6 | 75.3 | 75.5 | 66 – 83 |
+| **19th century** (1800–1899) | 5 | 71.6 | 77.0 | 51 – 83 |
+| **20th century** (1900–1999) | 4 | **84.2** | **88.5** | 63 – 97 |
+
+```mermaid
+xychart-beta
+    title "Adult mean & median lifespan (≥5 yrs) by century of birth"
+    x-axis ["16th-17th c.", "18th c.", "19th c.", "20th c."]
+    y-axis "Years lived" 50 --> 95
+    bar [67.8, 75.3, 71.6, 84.2]
+    line [70.0, 75.5, 77.0, 88.5]
+```
+
+> **Top 5 longest-lived documented family members:** **María López Pazos ("Maruja")** (97 yrs, c. 1921–2018), **Jesusa Mosquera Vega** (92 yrs, 1916–2009), **Albino Sanjuán Mosquera** (85 yrs, 1937–2022), **Diego González** (83 yrs, 1704–1787), and **Emilio Mosquera Seijo** (83 yrs, 1864–1948) — followed closely by **Capitán Francisco I Vázquez de Toubes** (81 yrs, 1572–1653) and **Juan Antonio Vega Barrio** (81 yrs, c. 1771–1852).
 ---
 
 ## 🔭 Next Steps & Future Research
