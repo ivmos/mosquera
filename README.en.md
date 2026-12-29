@@ -136,7 +136,47 @@ xychart-beta
 
 ---
 
-### 3. Historical Timeline (15th – 21st Centuries)
+### 3. Occupations, Trades & Career Statistics
+
+Across four centuries (17th–20th c.), **24 documented occupational roles** are recorded across **20 relatives** (several held multiple trades over their lifetimes, such as Francisco Vega Pérez—carpenter & sacristan—or Jesús Mosquera Seijo—soldier, dairy farmer & café owner), tracing the shift from Galician rural *hidalguía* and farming to Cuban entrepreneurship and 20th-century civil service:
+
+| Occupational Category | Roles | % of Roles | Documented Members & Trades |
+|---|---:|---:|---|
+| **Agriculture & livestock** | 7 | 29.2 % | Diego González (*rural landholder, 1752 Catastro*), Gabriel Mosquera López (*labrador* / farmer), José Seijo & María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero* / cattle trader with Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*dairy quinta* in Cuba & 14-ha La Batundeira estate). |
+| **Church & parish service** | 6 | 25.0 % | D. Andrés González Toubes (*presbyter / interim parish priest*, San Cibrao de Lás), Dr. Agustín Cayetano de Toubes (*Canon Penitentiary & Archdeacon*), Ignacio Mosquera Fernández (*"Sacristán"*), Antonio Mosquera López (*"Sacristán"*), Ángel Mosquera (*sacristan* of Eiras), Francisco Vega Pérez (*sacristan* of Xares from 1876). |
+| **Hidalguía, royal office & military** | 4 | 16.7 % | Capitán Francisco I Vázquez de Toubes (*Captain*, Osmo), Francisco II Vázquez de Toubes (*Escribano de Su Majestad* / Royal Notary, Navío), Don Diego Oxea Sarmiento Vilamarín (*Jurisdictional Lord* of Coto de Dés), Jesús Mosquera Seijo (*soldier* in the Cuban War). |
+| **Artisans (woodworking & tailoring)** | 3 | 12.5 % | Bartolomé Fernández González (*sastre* / tailor, Piñeiro), Francisco Vega Pérez (*carpenter*, Xares), Ramón Mosquera Vega (*ebanista* / master cabinetmaker in La Lonia). |
+| **Hospitality & commerce (Cuba)** | 2 | 8.3 % | Jesús Mosquera Seijo & Catalina Vega Alonso (*Havana hotel* & co-owners of *Café "Hornos"* in Santiago de Cuba). |
+| **Public service & education (20th c.)** | 2 | 8.3 % | Albino Sanjuán Rodríguez (*Maestro* / schoolteacher, Xares/Ourense) and Albino Sanjuán Mosquera (*Chief Inspector, Judicial Police Brigade*, Ourense). |
+
+```mermaid
+xychart-beta
+    title "Distribution of documented occupational roles (n = 24)"
+    x-axis ["Farm/Cattle", "Church/Sacr.", "Hidal./Mil.", "Artisan", "Hospitality", "Civil Serv."]
+    y-axis "Number of roles" 0 --> 8
+    bar [7, 6, 4, 3, 2, 2]
+```
+
+---
+
+### 4. Notable & Historic Family Members
+
+#### Distinguished Direct Ancestors
+- **Don Juan López Mosquera Bahamonde y Puga** *(17th c., Santa Baia de Laias, Cenlle)* — Galician *hidalgo* who commissioned the **1661 stone *cruceiro* of Santa Baia de Laias**, still standing with his name carved in stone alongside his second wife Isabel de Losada (*will dated 14 Sep 1669*).
+- **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* & **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)* — Jurisdictional Lords of **Casa Grande / Pazo de Dés** (Santa María de Soutolongo, Lalín), exercising civil and criminal jurisdiction over the *Coto de Dés*.
+- **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* & **Francisco II Vázquez de Toubes** *(b. 1630, Casa da Touza, San Fiz de Navío)* — Captain and *Escribano de Su Majestad* (Royal Notary), central figures of the *hidalgo* House of Toubes in O Ribeiro.
+- **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarch of the San Cibrao de Lás line, whose burial inside the **Capilla Mayor** of the church with **11 priests** attending (17 Aug 1765) reflects his prominent local standing.
+- **Jesús Mosquera Seijo** *(1871–1948)* & **Catalina Vega Alonso** *(1885–1963)* — *Indiano* entrepreneurs (Cuban War veteran and owners of *Café "Hornos"* in Santiago de Cuba) who rescued their savings just ahead of the **1921 Banca Romero crash** and acquired the historic **Finca de la Batundeira** (former *Order of Alcántara Encomienda*) in 1920.
+- **Pedro IV Vázquez de Puga**, **Sancha Bella Mosquera** *(d. >1516, buried at Santo Domingo de Ribadavia)* & **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, buried at the Monastery of Montederramo)* — *(Secondary medieval line in `seixalbo`)*: late-medieval Galician nobility.
+
+#### Historic Collateral Relatives
+- **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 1809)* — **35th Viceroy of Peru (1790–1796)**, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy ([Wikipedia](https://en.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). He was the **grandson of Beatriz Sarmiento Villamarín y Mosquera** (sister of direct ancestor **Francisca Villamarín Sarmiento**), making him **second cousin to Francisca González Toubes** (Gen 3). His brother **Benito Gil de Taboada** became the **1st Count of Taboada**.
+- **Felipe Antonio de Toubes Villamarín** & **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(18th c., Casa da Touza, Navío)* — Nephews of Doña Magdalena de Toubes: the former led well-known anti-seigneurial lawsuits against the Monastery of Melón; the latter was a doctor of theology/canon law, **Canon Penitentiary, and Archdeacon**.
+- **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — First cousin of Ramón Mosquera López, **Chief Inspector of the Judicial Police Brigade** in Ourense, and author of *Memorandum de Antecedentes Familiares* (2004), the archival cornerstone of this entire repository.
+
+---
+
+### 5. Historical Timeline (15th – 21st Centuries)
 
 | Era / Year | Family Milestone & Historical Context |
 |---|---|
@@ -154,7 +194,7 @@ xychart-beta
 
 ---
 
-### 4. Interactive Geographic Map of Locations & Migration Path
+### 6. Interactive Geographic Map of Locations & Migration Path
 
 *(GitHub renders this GeoJSON map interactively: click any pin for its family connection; the blue path traces the direct Mosquera migration from Vilar de Rei to Cuba and Velle.)*
 
@@ -258,7 +298,7 @@ xychart-beta
 
 ---
 
-### 5. Historic Places, Pazos & Monuments Tied to the Family
+### 7. Historic Places, Pazos & Monuments Tied to the Family
 
 | Place & Family Connection | Photo (Wikimedia Commons) | Links |
 |---|---|---|

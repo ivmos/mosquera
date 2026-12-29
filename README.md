@@ -136,7 +136,47 @@ xychart-beta
 
 ---
 
-### 3. Cronología Histórica (Siglos XV – XXI)
+### 3. Oficios, Ocupaciones y Estadísticas Laborales
+
+A lo largo de cuatro siglos (s. XVII–XX) se han documentado **24 roles ocupacionales** repartidos entre **20 familiares** (varios ejercieron más de un oficio a lo largo de su vida, como Francisco Vega Pérez —carpintero y sacristán— o Jesús Mosquera Seijo —soldado, ganadero y hostelero—), reflejando la transición desde la hidalguía rural y la agricultura gallega hasta la emigración emprendedora en Cuba y la función pública del siglo XX:
+
+| Categoría profesional | Roles doc. | % de roles | Miembros y oficios documentados |
+|---|---:|---:|---|
+| **Agricultura y ganadería** | 7 | 29,2 % | Diego González (*propietario rural, Catastro 1752*), Gabriel Mosquera López (*labrador*), José Seijo y María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero*, comercio de carne con Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*quinta ganadera lechera* en Cuba y finca de La Batundeira). |
+| **Iglesia y servicio parroquial** | 6 | 25,0 % | D. Andrés González Toubes (*presbítero / cura en vacante*, San Cibrao de Lás), Dr. Agustín Cayetano de Toubes (*canónigo penitenciario y arcediano*), Ignacio Mosquera Fernández (*«Sacristán»*), Antonio Mosquera López (*«Sacristán»*), Ángel Mosquera (*sacristán* de Eiras), Francisco Vega Pérez (*sacristán* de Xares desde 1876). |
+| **Hidalguía, administración real y milicia** | 4 | 16,7 % | Capitán Francisco I Vázquez de Toubes (*capitán*, Osmo), Francisco II Vázquez de Toubes (*Escribano de Su Majestad*, Navío), Don Diego Oxea Sarmiento Vilamarín (*señor jurisdiccional* del Coto de Dés), Jesús Mosquera Seijo (*soldado* en la Guerra de Cuba). |
+| **Artesanía (madera y textil)** | 3 | 12,5 % | Bartolomé Fernández González (*sastre*, Piñeiro), Francisco Vega Pérez (*carpintero*, Xares), Ramón Mosquera Vega (*ebanista* en La Lonia, tallador de muebles). |
+| **Hostelería y comercio (emigración a Cuba)** | 2 | 8,3 % | Jesús Mosquera Seijo y Catalina Vega Alonso (*hotel en La Habana* y propietarios de la *Cafetería «Hornos»* en Santiago de Cuba). |
+| **Función pública y educación (s. XX)** | 2 | 8,3 % | Albino Sanjuán Rodríguez (*Maestro*, Xares/Ourense) y Albino Sanjuán Mosquera (*Inspector Jefe de la Brigada de Policía Judicial*, Ourense). |
+
+```mermaid
+xychart-beta
+    title "Distribución de roles y oficios documentados (n = 24)"
+    x-axis ["Agro/Ganad.", "Iglesia/Sacr.", "Hidal./Mil.", "Artesanía", "Hostelería", "Func. Púb."]
+    y-axis "Número de roles" 0 --> 8
+    bar [7, 6, 4, 3, 2, 2]
+```
+
+---
+
+### 4. Miembros Ilustres, Históricos y Figuras Singulares
+
+#### Antepasados directos destacados
+- **Don Juan López Mosquera Bahamonde y Puga** *(s. XVII, Santa Baia de Laias, Cenlle)* — Hidalgo promotor del **Cruceiro de Santa Baia de Laias (1661)**, que todavía conserva su nombre esculpido en la base de piedra junto a su segunda esposa Isabel de Losada (*testamento del 14 sep 1669*).
+- **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* y **Doña Luisa Mosquera Nóvoa Puga** *(† >1699)* — Señores jurisdiccionales de la **Casa Grande / Pazo de Dés** (Santa María de Soutolongo, Lalín), con jurisdicción civil y criminal sobre el *Coto de Dés*.
+- **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* y **Francisco II Vázquez de Toubes** *(nac. 1630, Casa da Touza, San Fiz de Navío)* — Capitán y *Escribano de Su Majestad* (notario real), figuras centrales de la casa hidalga de los Toubes en O Ribeiro.
+- **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarca de la línea en San Cibrao de Lás; su sepultura en la **Capilla Mayor** de la iglesia con asistencia de **11 sacerdotes** (17 ago 1765) refleja su notable relevancia vecinal y económica.
+- **Jesús Mosquera Seijo** *(1871–1948)* y **Catalina Vega Alonso** *(1885–1963)* — Emprendedores indianos (veterano de la Guerra de Cuba y fundadores de la *Cafetería «Hornos»* en Santiago de Cuba) que rescataron sus ahorros justo antes de la quiebra de la **Banca Romero (1921)** y adquirieron en 1920 la histórica **Finca de la Batundeira** (antigua *Encomienda de la Orden de Alcántara*).
+- **Pedro IV Vázquez de Puga**, **Sancha Bella Mosquera** *(† >1516, sepultados en Santo Domingo de Ribadavia)* y **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, sepultado en el Monasterio de Montederramo)* — *(Rama medieval secundaria en `seixalbo`)*: figuras de la nobleza gallega bajomedieval.
+
+#### Parientes colaterales de relevancia histórica
+- **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 1809)* — **35.º Virrey del Perú (1790–1796)**, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina de España ([Wikipedia](https://es.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). Era **nieto de Beatriz Sarmiento Villamarín y Mosquera** (hermana de tu antepasada directa **Francisca Villamarín Sarmiento**), es decir, **primo segundo de Francisca González Toubes** (Gen 3). Su hermano **Benito Gil de Taboada** fue el **1.er Conde de Taboada**.
+- **Felipe Antonio de Toubes Villamarín** y el **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(s. XVIII, Casa da Touza, Navío)* — Sobrinos de Doña Magdalena de Toubes: el primero protagonista de pleitos antiseñoriales frente al Monasterio de Melón, y el segundo doctor, **Canónigo Penitenciario y Arcediano**.
+- **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — Primo hermano de Ramón Mosquera López, **Inspector Jefe de la Brigada de Policía Judicial** en Ourense y autor del *Memorandum de Antecedentes Familiares* (2004), sin cuya investigación no existiría este archivo familiar.
+
+---
+
+### 5. Cronología Histórica (Siglos XV – XXI)
 
 | Época / Año | Hito Familiar y Contexto Histórico |
 |---|---|
@@ -154,7 +194,7 @@ xychart-beta
 
 ---
 
-### 4. Mapa Geográfico Interactivo de Ubicaciones y Ruta Migratoria
+### 6. Mapa Geográfico Interactivo de Ubicaciones y Ruta Migratoria
 
 *(GitHub renderiza este mapa GeoJSON de forma interactiva: haz clic en cada pin para ver su vínculo con la familia y la línea azul muestra el recorrido directo de los Mosquera desde Vilar de Rei hasta Cuba y Velle.)*
 
@@ -258,7 +298,7 @@ xychart-beta
 
 ---
 
-### 5. Lugares Históricos, Pazos y Monumentos Vinculados a la Familia
+### 7. Lugares Históricos, Pazos y Monumentos Vinculados a la Familia
 
 | Lugar y Vínculo Familiar | Fotografía (Wikimedia Commons) | Enlaces |
 |---|---|---|
