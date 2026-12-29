@@ -324,3 +324,20 @@ xychart-beta
 **Otros bienes patrimoniales clave (fichas externas):**
 - **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Conserva grabada la inscripción original *«AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER»* — [Ver ficha en Patrimonio Galego](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
 - **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* y **Pazo de Bergazos** *(Donsión, Lalín)*: Solar de **Don Diego Oxea Sarmiento Vilamarín** y **Doña Luisa Mosquera Nóvoa Puga** (padres de Francisca Villamarín Sarmiento y de Beatriz, cuya unión en 1696 con Francisco Gil Taboada enlazó ambos pazos y dio origen a la rama del virrey del Perú Francisco Gil de Taboada) — [Ficha del Pazo de Bergazos en Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
+
+---
+
+## 🔭 Próximos Pasos y Trabajo Futuro
+
+Las siguientes líneas de investigación siguen abiertas (si dispones de documentación sobre cualquiera de ellas, ¡una Pull Request o Issue será bienvenida!):
+
+1. **Generaciones modernas (Generaciones 8–10):**
+   - Completar fechas y lugares exactos de nacimiento/matrimonio/defunción de **Antonio Mosquera Vega**, sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**) y la rama materna **Paulo**.
+2. **Remontar antes de 1700 en Galicia:**
+   - Consultar el **Catastro de Ensenada (1752–1753)** en **PARES** y los **Protocolos Notariales** (Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) para buscar el hogar de **Antonio Mosquera** en Piñeiro y pistas anteriores sobre **Adrián Pérez Mosquera** e **Isabel García de Retorta** en **San Miguel de Vilar de Rei** (cuyos libros parroquiales anteriores a 1771 no se conservan).
+   - Contrastar apuntes con el árbol primo **`seixalbo`** sobre posibles antepasados de **Manuel Sobreira**, **Diego González (1704)** y **José Seijo / María de Puga**.
+3. **Etapa de Cuba (c. 1895 – 1920) — Pistas abiertas (sin confirmar):**
+   - Rastrear actas civiles/parroquiales de **La Habana y Santiago de Cuba**, listas de pasajeros y **Directorios Comerciales de Cuba (1905–1920)** para confirmar la fecha de boda de Jesús Mosquera Seijo y Catalina Vega Alonso, el nacimiento de sus hijos y la ubicación exacta de la **Cafetería «Hornos»** *(pista abierta: existe la histórica **Calle Hornos** en Centro Habana, ciudad donde nació Jesusa Mosquera Vega en 1916, frente al recuerdo oral de Santiago de Cuba — hipótesis sin confirmar)*.
+   - **Mención en la *Gaceta Oficial de la República de Cuba* (marzo de 1919, `archive.org`):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (sumario n.º 1117 de 1918 por hurto) cita a declarar a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*. **Fiabilidad baja–media (sin confirmar):** coinciden la ciudad exacta (*Santiago de Cuba*), el nombre y los años de regreso a España (1918–1919, típico de edictos cuando un testigo o perjudicado ya se ha ausentado), pero **falta el segundo apellido (*Seijo*)** y no consta su papel procesal, por lo que podría tratarse de un homónimo y no se da por probado.
+4. **Verificación primaria de ramas medievales:**
+   - Contrastar las líneas secundarias de los siglos XV–XVI (*Toubes / Taboada / Puga–Mosquera*, procedentes de `seixalbo` y bibliografía nobiliaria) con expedientes y protocolos primarios en PARES y el Arquivo do Reino de Galicia.

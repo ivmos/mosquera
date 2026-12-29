@@ -464,12 +464,18 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 
 ---
 
-## Próximos Pasos para Completar los Extremos Moderno y Antiguo
+## Próximos Pasos y Trabajo Futuro
 
 1. **Generaciones modernas (Generaciones 8–10):**
    - Añadir fechas y lugares de nacimiento, matrimonio y defunción de **Antonio Mosquera Vega** y sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**), así como la fecha exacta de nacimiento de **María López Pazos («Maruja»)**.
    - Añadir el nombre completo de tu madre (**Paulo**), sus padres, fecha de matrimonio y cualquier hermano, cónyuge o descendiente de tu generación.
    - Incorporar la descendencia de tus tíos (ramas Mosquera López) si deseas ampliar el árbol.
-2. **Retroceder más allá de 1700 (Generación 0):**
-   - Dado que no se conservan libros parroquiales de Vilar de Rey anteriores a 1771 en el Archivo Diocesano, consultar los **Protocolos Notariales** (Arquivo Histórico Provincial de Ourense — distritos de Cenlle / Ribadavia / Carballiño) y el **Catastro de Ensenada (1752–1753)** para **San Miguel de Vilar de Rey** y **San Ciprián de Las** (donde debería figurar con detalle el hogar de Antonio Mosquera en Piñeiro).
-   - Consultar los **registros civiles y parroquiales de Cuba** (La Habana / Santiago de Cuba, c. 1898–1920) para obtener la fecha exacta de matrimonio de Jesús Mosquera Seijo y Catalina Vega Alonso, así como las fechas de nacimiento de Ramón, Antonio, Benita y Jesusa.
+2. **Retroceder más allá de 1700 (Generación 0 y líneas gallegas abiertas):**
+   - Dado que no se conservan libros parroquiales de **San Miguel de Vilar de Rei** anteriores a 1771 en el Archivo Diocesano, consultar los **Protocolos Notariales** (Arquivo Histórico Provincial de Ourense — distritos de Cenlle / Ribadavia / Carballiño) y el **Catastro de Ensenada (1752–1753)** en **PARES** para **San Miguel de Vilar de Rei** y **San Ciprián de Las** (donde debería figurar el hogar de Antonio Mosquera en Piñeiro).
+   - Intercambiar notas con el investigador primo **`seixalbo`** (Juan Manuel Fernández López en Geneanet) sobre posibles apuntes sin publicar de **Adrián Pérez Mosquera**, **Manuel Sobreira**, **Diego González (1704)** y **José Seijo / María de Puga**.
+   - Contrastar con documentación primaria las ramas medievales secundarias de los siglos XV–XVI (líneas *Toubes / Taboada / Puga–Mosquera*).
+3. **Etapa de Cuba (c. 1895 – 1920) — Pistas abiertas pendientes de verificación:**
+   - Consultar los **registros civiles y parroquiales de Cuba** (La Habana y Santiago de Cuba, c. 1898–1920), listas de pasajeros España–Cuba y los **Directorios Comerciales de Cuba / *Diario de la Marina*** (dLOC / Biblioteca Nacional José Martí) para localizar la boda exacta de **Jesús Mosquera Seijo** y **Catalina Vega Alonso**, las partidas de nacimiento de sus hijos y la dirección real de la **Cafetería «Hornos»**.
+   - **Pista sin confirmar — *Gaceta Oficial de la República de Cuba* (marzo de 1919, `archive.org`):** Aparece un edicto del **Juzgado de Instrucción de Santiago de Cuba** (sumario n.º 1117 de 1918 por hurto) citando a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*, para prestar declaración.
+     - *Nivel de fiabilidad:* **Baja–media (hipótesis no confirmada, posible homonimia).** Aunque coinciden exactamente la ciudad (*Santiago de Cuba*), el nombre y las fechas de salida de Cuba (1918–1919, habitual cuando un juzgado cita por edicto a un testigo o perjudicado que ya ha partido), **no figura el segundo apellido (*Seijo*)** ni el papel procesal de la persona citada, por lo que **no se incorpora como hecho probado** al árbol principal hasta revisar el expediente completo.
+   - **Pista sin confirmar — Cafetería «Hornos» y *Calle Hornos* (La Habana):** No constan referencias indexadas de un café llamado «Hornos» en Santiago de Cuba, mientras que en **Centro Habana** (ciudad donde nació Jesusa Mosquera Vega en 1916 y donde se conocieron Jesús y Catalina) existe la histórica **Calle Hornos**. *Fiabilidad:* **Hipótesis abierta** pendiente de confirmar en directorios comerciales cubanos de 1905–1920.

@@ -464,12 +464,18 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 
 ---
 
-## Next Steps to Complete the Modern & Ancient Ends
+## Next Steps & Future Research
 
 1. **Modern generations (Generations 8–10):**
    - Add birth/marriage/death dates and places for **Antonio Mosquera Vega** and his five children (**Caty, Toñito, Ramón, Jesús, Francisco**), plus exact birth date for **María López Pazos ("Maruja")**.
    - Add your mother's full name (**Paulo**), parents, marriage date, and any siblings, spouses, or children in your generation.
    - Add any descendants of your aunts and uncles (Mosquera López branches) if you want a broader family tree.
-2. **Pushing further back (pre-1700, Generation 0):**
-   - Because Vilar de Rey parish books before 1771 are missing in the Diocesan Archive, check **notarial protocols** (*Protocolos Notariales* in the Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) and the **Catastro de Ensenada (1752–1753)** for **San Miguel de Vilar de Rey** and **San Ciprián de Las** (where Antonio Mosquera and his household in Piñeiro should appear in full detail!).
-   - Check **Cuban civil/parish records** (La Habana / Santiago de Cuba, c. 1898–1920) for the exact marriage date of Jesús Mosquera Seijo & Catalina Vega Alonso and the birth dates of Ramón, Antonio, Benita, and Jesusa.
+2. **Pushing further back (pre-1700, Generation 0 & open Galician lines):**
+   - Because **San Miguel de Vilar de Rei** parish books before 1771 are missing in the Diocesan Archive, check **notarial protocols** (*Protocolos Notariales* in the Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) and the **Catastro de Ensenada (1752–1753)** on **PARES** for **San Miguel de Vilar de Rei** and **San Ciprián de Las** (where Antonio Mosquera's household in Piñeiro should appear).
+   - Exchange notes with cousin researcher **`seixalbo`** (Juan Manuel Fernández López on Geneanet) regarding any unpublished leads on **Adrián Pérez Mosquera**, **Manuel Sobreira**, **Diego González (1704)**, and **José Seijo / María de Puga**.
+   - Cross-check the secondary 15th–16th century medieval extensions (*Toubes / Taboada / Puga–Mosquera*) against primary archival sources.
+3. **Cuban chapter (c. 1895 – 1920) — Open leads pending verification:**
+   - Search **Cuban civil/parish records** (Havana & Santiago de Cuba, c. 1898–1920), Spain–Cuba passenger lists, and **Cuban Commercial Directories / *Diario de la Marina*** (dLOC / Biblioteca Nacional José Martí) to locate the exact marriage of **Jesús Mosquera Seijo** & **Catalina Vega Alonso**, their children's birth entries, and the exact address of **Café "Hornos"**.
+   - **Unconfirmed lead — *Gaceta Oficial de la República de Cuba* (March 1919, `archive.org`):** A court summons issued by the *Juzgado de Instrucción de Santiago de Cuba* (case summary No. 1117 of 1918 for theft/*hurto*) orders **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to appear and give testimony.
+     - *Reliability rating:* **Low–medium (unconfirmed lead; homonym possible).** While the city (*Santiago de Cuba*), name, and departure timing (1918–1919—court notices were published in the *Gaceta* when a witness or injured party could no longer be reached at their local address) align closely, **the second surname (*Seijo*) is absent** and his procedural role (witness, victim, or party) is unspecified; therefore it is **not treated as a verified fact** in the main tree unless confirmed in the full record.
+   - **Unconfirmed lead — Café "Hornos" & *Calle Hornos* (Havana):** No indexed historical directory lists a Café "Hornos" in Santiago de Cuba, whereas **Centro Habana** (where Jesusa Mosquera Vega was born in 1916 and where Jesús and Catalina met) has a historic **Calle Hornos**. *Reliability:* **Open hypothesis** pending verification in 1905–1920 Cuban commercial directories.

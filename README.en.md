@@ -324,3 +324,20 @@ xychart-beta
 **Additional Key Heritage Sites (external catalog entries):**
 - **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Still preserves the original stone inscription *“AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER”* — [Patrimonio Galego entry](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
 - **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* & **Pazo de Bergazos** *(Donsión, Lalín)*: Lordship of **Don Diego Oxea Sarmiento Vilamarín** and **Doña Luisa Mosquera Nóvoa Puga** (parents of Francisca Villamarín Sarmiento and of Beatriz, whose 1696 marriage to Francisco Gil Taboada united both pazos and produced Viceroy of Peru Francisco Gil de Taboada) — [Pazo de Bergazos entry on Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
+
+---
+
+## 🔭 Next Steps & Future Research
+
+The following research tracks remain open (if you have documentary evidence for any of them, Pull Requests and Issues are warmly welcomed!):
+
+1. **Modern generations (Generations 8–10):**
+   - Complete exact birth/marriage/death dates and places for **Antonio Mosquera Vega**, his five children (**Caty, Toñito, Ramón, Jesús, and Francisco**), and the maternal **Paulo** branch.
+2. **Pushing back before 1700 in Galicia:**
+   - Check the **Catastro de Ensenada (1752–1753)** on **PARES** and **Notarial Protocols** (*Arquivo Histórico Provincial de Ourense* — Cenlle / Ribadavia / Carballiño) to locate **Antonio Mosquera**'s household in Piñeiro and earlier clues on **Adrián Pérez Mosquera** & **Isabel García de Retorta** in **San Miguel de Vilar de Rei** (whose parish books prior to 1771 are lost).
+   - Compare unpublished notes with cousin tree **`seixalbo`** regarding earlier ancestors of **Manuel Sobreira**, **Diego González (1704)**, and **José Seijo / María de Puga**.
+3. **Cuban chapter (c. 1895 – 1920) — Open unconfirmed leads:**
+   - Search civil/parish archives in **Havana & Santiago de Cuba**, passenger lists, and **Cuban Commercial Directories (1905–1920)** to confirm the wedding date of Jesús Mosquera Seijo & Catalina Vega Alonso, their children's birth records, and the exact location of **Café "Hornos"** *(open lead: historic **Calle Hornos** exists in Centro Habana—the city where Jesusa Mosquera Vega was born in 1916—contrasting with the oral recollection of Santiago de Cuba; unconfirmed hypothesis)*.
+   - **Mention in the *Gaceta Oficial de la República de Cuba* (March 1919, `archive.org`):** A court summons from the *Juzgado de Instrucción de Santiago de Cuba* (case summary No. 1117 of 1918 for theft/*hurto*) calls **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to give testimony. **Reliability: low–medium (unconfirmed):** the exact city (*Santiago de Cuba*), name, and departure window (1918–1919, typical of public summons when a witness or injured party had already left) match closely, but **the second surname (*Seijo*) is missing** and his procedural role is unspecified, so a homonym cannot be ruled out and it is not recorded as proven fact.
+4. **Primary verification of medieval branches:**
+   - Cross-check the secondary 15th–16th century nobiliary lines (*Toubes / Taboada / Puga–Mosquera*, sourced from `seixalbo` and published genealogies) against primary records in PARES and the Arquivo do Reino de Galicia.
