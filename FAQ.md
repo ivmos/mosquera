@@ -46,6 +46,8 @@ La pareja común más reciente de las dos reconstrucciones la forman **Juan Día
 
 Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. Según esta reconstrucción, Emilia y Gabriel Mosquera López (1823–antes de 1918), tatarabuelo de Iván, serían **primos décimos**, con cuatro generaciones más hasta Iván.
 
+> [Iglesias Almeida, pp. 408–409, nota 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) identifica a la esposa de Alonso López de Baamonde como **Beatriz Sarmiento**. No aporta su filiación. Para sostener esta vía hay que demostrar que era hija de la pareja de la fila 0. La pista concreta son los árboles del pleito de Regodeigón de 1763 (Fondo Curia del Archivo Histórico Diocesano de Tui-Vigo).
+
 | Gen. | Rama de Emilia Pardo Bazán *(por Pedro)* | Rama de Iván *(por Beatriz)* |
 |---:|---|---|
 | **0** | **Juan Díaz de Cadórniga y Losada** y **María Francisca Sarmiento de Arellano** *(c. 1480–1530)* | *(mismos antepasados comunes)* |
@@ -101,6 +103,8 @@ La fecha del enlace de Pedro y Luisa queda abierta. La datación anterior, a com
 
 El acta de matrimonio de Francisca González en 1761 menciona a su madre, **Doña Magdalena Toubes** (`PDF p. 38, Libro p. 159`). Para reconstruir las ramas de los pazos de Dés y Bergazos se recurre también a estudios genealógicos como *A liñaxe dos Toubes* (Carlos de la Peña Vidal, 2004, pp. 47–72).
 
+El [estudio de Peña Vidal](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES) (anexo I, III) añade un dato para comprobar este enlace. En la partición ante Gabriel de Castro del **22 dic 1710**, Antonio ya era viudo de Francisca Villamarín Sarmiento y tutor de Francisco, Juana María y Magdalena.
+
 - **Antepasados comunes (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* y **Doña Luisa Mosquera Nóvoa Puga** *(† >1699)*, Señores de la **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - Fueron padres de dos hermanas:
   1. **Francisca Villamarín Sarmiento** *(antepasada directa de Iván; casó el 30 jun 1700 en Soutolongo con Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(Gen 3 paterna)* → ... → **Iván Mosquera Paulo**.
@@ -114,6 +118,8 @@ El acta de matrimonio de Francisca González en 1761 menciona a su madre, **Doñ
 - Según el relato familiar, **Jesús Mosquera Seijo** (1871–1948) fue soldado en la Guerra de Cuba. Después adquirió una quinta y repartía leche en el hotel de **La Habana** donde conoció a **Catalina Vega Alonso** (1885–1963). Ya casados, vendieron la quinta y compraron la cafetería **«Hornos»**. Albino la sitúa en **Santiago de Cuba** al narrar la visita de Ramón, hermano de Jesús (`PDF pp. 14–15, Libro pp. 11–12`).
 - Albino sitúa el nacimiento de su madre, **Jesusa**, en **La Habana el 14 de septiembre de 1916** (`PDF p. 9, Libro p. 6`). El resumen da 1914 y enumera cuatro hijos, Ramón, Antonio, Benita y Jesusa (`PDF p. 49, Libro p. 170`). La mención de «cinco hijos» en `PDF p. 15, Libro p. 12` queda sin aclarar. El municipio de nacimiento de Antonio sigue por confirmar.
 - **Pista abierta sobre la ubicación («Calle Hornos»):** En **Centro Habana** existe la histórica **Calle Hornos** (en la misma ciudad donde nació Jesusa en 1916), frente al recuerdo oral que sitúa la cafetería en **Santiago de Cuba**. *Hipótesis sin confirmar* a contrastar en Directorios Comerciales de Cuba (1905–1920).
+- La búsqueda literal de «Hornos» y «Mosquera» en el texto digital de las guías turísticas *Standard Guide to Cuba* de [1905](https://archive.org/details/standardguideto00cogoog) y [1920](https://archive.org/details/standardguidecu00reyn) no dio coincidencias. Su cobertura y los errores de reconocimiento de texto limitan el resultado. Quedan por revisar los directorios comerciales de ambas ciudades por «Hornos», «Los Hornos» y los apellidos de los propietarios.
+- **Correos, La Habana.** La lista del 25 ene 1919 publicada en la *Gaceta* del 27 feb 1919 ([p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg)) recoge «Mosquera Antonio» en el n.º **732** entre las cartas detenidas por dirección insuficiente o ausente. Sin segundo apellido ni domicilio, el aviso no permite identificar al destinatario con Antonio Mosquera Vega ni localizar el café. En el [volumen digital](https://archive.org/details/gacetaoficialdel1919cuba) la numeración se repite en agosto. Compruébese la fecha del encabezado.
 - **Mención en la *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878):**
   - **Archivo conservado:** [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive (`gacetaoficialdel1919cuba`)](https://archive.org/details/gacetaoficialdel1919cuba).
   - **Contenido exacto (asiento `3437 I 8.`):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (fechado el 3 mar 1919, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, calle Saco alta n.º 12) cita a prestar declaración a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*.
@@ -136,5 +142,6 @@ El cotejo del *Memorandum* de Albino Sanjuán Mosquera (2004) con las reproducci
 
 - El acta matrimonial de 1720 nombra a **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). El bautismo de 1779 recoge **Bernardo Pérez Mosquera** y **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). En generaciones posteriores se abrevia el apellido a *Mosquera*.
 - **Antonio Mosquera** murió el **16 de agosto de 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** nació el **6 de diciembre de 1885** (`PDF p. 69, Anexo p. 7`). Los bautismos de los hijos de **Bernardo** identifican a Antonio Mosquera y Micaela Sobreira como padres de Bernardo (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
+- En `PDF p. 28, Libro p. 25` Albino llama a Maruja «María López López». Su [esquela](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) la identifica como **María López Pazos**, viuda de Antonio Mosquera Vega. Los 97 años declarados el 23 jul 2018 sitúan su nacimiento entre el 24 jul 1920 y el 23 jul 1921 si la edad es correcta.
 
-Puedes consultar la **auditoría completa de las 21 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).
+Puedes consultar la **auditoría completa de las 24 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).

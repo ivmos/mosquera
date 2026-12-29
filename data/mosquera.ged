@@ -17,6 +17,8 @@
 1 TITL A liñaxe dos Toubes (No. 3, 2004) & Avoengo dos Mosquera do Pazo de Vilariño (No. 10, 2012)
 1 AUTH Carlos de la Peña Vidal
 1 PUBL Estudios de Genealogía, Heráldica y Nobiliaria de Galicia (indexed on alvarez.page)
+1 NOTE https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES
+1 NOTE https://www.academia.edu/83871239/AVOENGO_DOS_MOSQUERA_DO_PAZO_DE_VILARI%C3%91O
 0 @S3@ SOUR
 1 TITL Geneanet cousin tree 'seixalbo' (Las raíces genealógicas de Leo)
 1 AUTH Juan Manuel Fernández López
@@ -24,6 +26,9 @@
 0 @S4@ SOUR
 1 TITL Galician Obituary & Press Archives
 1 PUBL esquelasdegalicia.es, deourense.com, laregion.es, farodevigo.es, lavozdegalicia.es
+1 NOTE https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS
+1 NOTE https://esquelasdegalicia.es/esquelas/3001/JESUSA-MOSQUERA-VEGA
+1 NOTE https://esquelasdegalicia.es/esquelas/12899/JESUSA-MOSQUERA-VEGA
 0 @S5@ SOUR
 1 TITL Galician Pazo & Hidalguía Studies (Casa / Pazo de Dés & Pazo de Bergazos)
 1 PUBL Soutolongo, Lalín / estudioshistoricos.com
@@ -40,6 +45,11 @@
 1 TITL Infante don Felipe
 1 PUBL Real Academia de la Historia, Historia Hispánica
 1 NOTE https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe
+0 @S9@ SOUR
+1 TITL La casa de Regodeigón, en tierras «do Ribeiro»
+1 AUTH Ernesto Iglesias Almeida
+1 NOTE https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2
+1 NOTE pp. 408-409, note 4. Secondary account citing the 1763 Regodeigón case, Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo.
 0 @I1@ INDI
 1 NAME Adrián /Pérez Mosquera/
 1 SEX M
@@ -156,13 +166,15 @@
 1 DEAT
 2 DATE 10 SEP 1794
 2 PLAC Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain
-1 NOTE Parents: Diego González (c. 1704-1787) & Doña Magdalena de Toubes y Villamarín (d. 7 Jun 1765) of Alemparte. Sister of presbyter D. Andrés Antonio González Toubes.
+1 NOTE The 1761 marriage identifies her parents Diego González and Magdalena Toubes. Peña Vidal lists five siblings but omits Francisca. The attribution of the priesthood to the youn
+2 CONC ger Andrés follows seixalbo. Witnesses Andrés and Josefa González of Alemparte are not identified as siblings in the entry.
 1 FAMC @F13@
 1 FAMS @F14@
 1 SOUR @S1@
 2 PAGE PDF pp. 37-38 (Book pp. 158-159)
-1 SOUR @S2@
 1 SOUR @S3@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C, siblings only)
 0 @I9@ INDI
 1 NAME Diego /González/
 1 SEX M
@@ -171,108 +183,130 @@
 2 PLAC Alemparte, San Ciprián de Las, Ourense, Spain
 1 DEAT
 2 DATE 17 JAN 1787
-2 PLAC Alemparte / San Fiz de Navío, San Amaro, Ourense, Spain
-1 NOTE Catastro de Ensenada (1752) lists 5 houses, ~18 parcels in Alemparte, foros to Conde de Ribadavia & Cabildo de Santiago, 2 cows + calf, 3 oxen, 5 beehives, 3 pigs (seixalbo). 7 children with Magdalena.
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 NOTE Death parish per Peña Vidal. The unverified 1752 Catastro extract in seixalbo lists 5 houses, ~18 parcels in Alemparte, foros to Conde de Ribadavia and Cabildo de Santiago
+2 CONC , 2 cows plus calf, 3 oxen, 5 beehives and 3 pigs.
 1 FAMS @F13@
 1 SOUR @S1@
 2 PAGE PDF pp. 38-40 (Book pp. 159-161)
-1 SOUR @S2@
 1 SOUR @S3@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C)
 0 @I10@ INDI
 1 NAME Magdalena /de Toubes y Villamarín/
 1 SEX F
 1 BIRT
-2 DATE AFT 1700
-2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+2 DATE BET 1700 AND 1710
 1 DEAT
 2 DATE 7 JUN 1765
 2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
-1 NOTE Recorded as 'Da. Magdalena Toubes' in 1761 marriage record (Book p. 159). Daughter of Antonio de Toubes & Francisca Villamarín Sarmiento.
+1 NOTE Recorded as 'Da. Magdalena Toubes' in 1761 marriage record (Book p. 159). Daughter of Antonio de Toubes & Francisca Villamarín Sarmiento. Estimated birth window from her paren
+2 CONC ts’ marriage and the partition of 22 Dec 1710. Baptism and birthplace unverified.
 1 FAMC @F12@
 1 FAMS @F13@
 1 SOUR @S1@
 2 PAGE PDF pp. 38-41 (Book pp. 159-162)
-1 SOUR @S2@
 1 SOUR @S3@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C)
 0 @I11@ INDI
 1 NAME Antonio /de Toubes/
 1 SEX M
 1 BAPM
 2 DATE 18 NOV 1673
 2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
-1 NOTE Hidalgo of Casa da Touza (San Fiz de Navío). Dowry deed 14 Jun 1700; married Francisca Villamarín Sarmiento 30 Jun 1700 in Santa María de Soutolongo (Lalín).
+1 NOTE Casa da Touza, Navío. Application for holy orders dated 18 May 1699 (AHDOU) names his paternal grandparents. Dowry on 14 Jun 1700 and partition on 22 Dec 1710 before Gabriel d
+2 CONC e Castro. Already widowed and guardian of Francisco, Juana María and Magdalena by the partition.
 1 FAMC @F9@
 1 FAMS @F12@
 1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, I and III)
 0 @I12@ INDI
 1 NAME Francisca /Villamarín Sarmiento/
 1 SEX F
 1 BIRT
 2 PLAC Santa María de Soutolongo, Lalín, Pontevedra, Spain
-1 NOTE Daughter of Don Diego de Villamarín Sarmiento & Doña Luisa Mosquera y Puga, Lords of Casa / Pazo de Dés (Soutolongo, Lalín).
+1 DEAT
+2 DATE BEF 22 DEC 1710
+1 NOTE Daughter of Don Diego de Villamarín Sarmiento & Doña Luisa Mosquera y Puga, Lords of Casa / Pazo de Dés (Soutolongo, Lalín). Her husband was already widowed at the partition o
+2 CONC f 22 Dec 1710 before Gabriel de Castro.
 1 FAMC @F11@
 1 FAMS @F12@
-1 SOUR @S2@
 1 SOUR @S5@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III)
 0 @I13@ INDI
 1 NAME Francisco /de Toubes/
 1 SEX M
 1 BAPM
 2 DATE 3 FEB 1630
 2 PLAC San Miguel de Osmo, Cenlle, Ourense, Spain
-1 OCCU Escribano de su Majestad
-1 NOTE Established residence at Casa da Touza in San Fiz de Navío (San Amaro).
+1 OCCU Capitán
+1 NOTE Established residence at Casa da Touza in San Fiz de Navío (San Amaro). Godparents Rosendo Vázquez de Sabariz and Lucía González. Peña Vidal calls him captain. The prior attri
+2 CONC bution of royal notary is unverified.
 1 FAMC @F7@
 1 FAMS @F9@
 1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, I.C and II, Anexo II, II.F)
 0 @I14@ INDI
 1 NAME Francisca /Vázquez de Toubes/
 1 SEX F
 1 BAPM
 2 DATE 18 JAN 1644
 2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
-1 NOTE Daughter of Juan Vázquez de Sabariz & Ana Vázquez de Toubes; active via power of attorney in Jan 1697.
+1 NOTE Daughter of Juan Vázquez de Sabariz and Ana Vázquez de Toubes. Godparents Diego de Puga and Catalina González de Toubes. A power of attorney of 8 Jan 1697 before Antonio Rodrí
+2 CONC guez concerning property held by her brother Jacinto identifies her marriage to the captain.
 1 FAMC @F8@
 1 FAMS @F9@
 1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo II, II.F)
 0 @I15@ INDI
 1 NAME Juan /Vázquez de Sabariz/
 1 SEX M
 1 DEAT
 2 DATE 1651
 2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
+1 NOTE Juan Vázquez de Sabariz in Anexo I, II and Juan Vázquez de Castro in Anexo II, II. Widower of Mariana Rodríguez de Camba. The settlement of 6 Aug 1654 before Amaro Sueiro de
+2 CONC l Corral distinguishes children of both marriages.
 1 FAMS @F8@
 1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, II and Anexo II, II)
 0 @I16@ INDI
 1 NAME Ana /Vázquez de Toubes/
 1 SEX F
 1 DEAT
-2 DATE 26 FEB 1696
+2 DATE ABT 26 FEB 1696
 2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
+1 NOTE Identification tentative. The Eiras death entry dated 26 Feb 1696 mentions a will before Bartolomé Rojo that Peña Vidal could not find in the surviving protocol. The date of t
+2 CONC he entry is exact, its attribution is uncertain.
 1 FAMS @F8@
 1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo II, II, note 27)
 0 @I17@ INDI
 1 NAME Francisco /Vázquez de Toubes/
 1 SEX M
-1 BAPM
-2 DATE 1572
-2 PLAC San Miguel de Osmo, Cenlle, Ourense, Spain
 1 DEAT
 2 DATE 6 JAN 1653
 2 PLAC San Miguel de Osmo, Cenlle, Ourense, Spain
-1 NOTE Married María González Riobó(o) on 4 Jan 1623 in San Miguel de Osmo.
+1 NOTE Married María González Riobó(o) on 4 Jan 1623 in San Miguel de Osmo. The child baptised in Osmo on 7 Aug 1572 may have been an older namesake. The groom’s baptism is unknown
+2 CONC . See the 1699 application by grandson Antonio.
 1 FAMC @F6@
+2 STAT challenged
 1 FAMS @F7@
-1 SOUR @S2@
 1 SOUR @S3@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Osmo II.A/H and Anexo I, I)
 0 @I18@ INDI
-1 NAME María /González Riobó/
+1 NAME María /González de Riobó/
 1 SEX F
 1 DEAT
 2 DATE 26 MAR 1643
 2 PLAC San Miguel de Osmo, Cenlle, Ourense, Spain
+1 NOTE María González de Riobó in Peña Vidal, previously María Antonia González de Riobó (Antonia unconfirmed). Will of 24 Mar 1643 before Gonzalo da Cervela, reported via the Santia
+2 CONC go file of Miguel Ramiro del Villar y Bermúdez (8934, 1729).
 1 FAMS @F7@
 1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, I, notes 13 and 18)
 0 @I19@ INDI
 1 NAME Álvaro /Vázquez de Toubes/
 1 SEX M
@@ -351,9 +385,13 @@
 0 @I27@ INDI
 1 NAME Juan /López Mosquera Bahamonde y Puga/
 1 SEX M
-1 NOTE Hidalgo of Santa Baia de Laias (Cenlle, Ourense). Built the stone cruceiro of Laias church at his own expense in 1661 with his 2nd wife Isabel de Losada y Quiroga; will dated 14 Sep 1669.
+1 NOTE Hidalgo of Santa Baia de Laias (Cenlle, Ourense). Built the stone cruceiro of Laias church at his own expense in 1661 with his 2nd wife Isabel de Losada y Quiroga; will date
+2 CONC d 14 Sep 1669. Will before Fernando Losada. Isabel exercised the power to entail property. Related deeds of 30 Apr and 1 Jul 1706 before Pedro de Oitabén Alemparte concern Alo
+2 CONC nso and Juan Antonio respectively.
 1 FAMS @F10@
 1 SOUR @S5@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2012, Isabel María Mosquera, passage at note 29)
 0 @I28@ INDI
 1 NAME Catalina /de Noboa Enríquez/
 1 SEX F
@@ -464,6 +502,7 @@
 1 BAPM
 2 DATE 9 JAN 1768
 2 PLAC San Ciprián de Las, Ourense, Spain
+1 NOTE Godfather Diego González of Alemparte. Albino infers that he was the maternal grandfather.
 1 FAMC @F14@
 1 SOUR @S1@
 2 PAGE PDF p. 39 (Book p. 160)
@@ -486,7 +525,7 @@
 1 BAPM
 2 DATE 20 OCT 1771
 2 PLAC San Ciprián de Las, Ourense, Spain
-1 NOTE Married Rosa de Puga; children Teresa Marina (1799), Andrés María, Juan (1815).
+1 NOTE Married Rosa de Puga; children Teresa Marina (1799), Andrés María, Juan (1815). Godfather Diego González of Alemparte. The baptism explicitly identifies him as maternal grandfather.
 1 FAMC @F14@
 1 SOUR @S1@
 2 PAGE PDF pp. 39-40 (Book pp. 160-161)
@@ -858,34 +897,34 @@
 1 NAME Antonio /Mosquera Vega/
 1 SEX M
 1 BIRT
-2 DATE ABT 1910
 2 PLAC Cuba
-1 DEAT
-2 DATE BEF 2004
-2 PLAC Ourense, Spain
-1 NOTE Paternal grandfather of Iván Mosquera Paulo. Lived in La Batundeira / O Espadañal (Velle, Ourense). Pictured in Photo nº 3 (PDF p. 13).
+1 DEAT Y
+1 NOTE Paternal grandfather of Iván Mosquera Paulo. Lived in La Batundeira / O Espadañal (Velle, Ourense). Pictured in Photo nº 3 (PDF p. 13). The family summary (PDF p. 49, Book p
+2 CONC . 170) lists Antonio among the four children without a birth year. The former 1910 estimate lacks confirmation. Already deceased when Albino wrote Book p. 10. The start of th
+2 CONC e memoir in January 2004 does not date this passage. Benita appointed a representative by power of attorney for the Batundeira land partition around 1949-1950 (PDF p. 29, Boo
+2 CONC k p. 26). Antonio bought Benita’s remaining share in O Espadañal after the FENOSA sale (PDF p. 30, Book p. 27). His widow’s notice in 2018 confirms his prior death.
 1 FAMC @F23@
 1 FAMS @F24@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)
+1 SOUR @S4@
+2 PAGE S4 (Esquelas de Galicia 188100, widow’s notice)
 0 @I69@ INDI
 1 NAME María /López Pazos/
 2 NICK Maruja
 1 SEX F
 1 BIRT
 2 DATE ABT 1921
-2 PLAC Ourense, Spain
 1 DEAT
 2 DATE 23 JUL 2018
 2 PLAC Ourense, Spain
-1 BURI
-2 PLAC Santa Marta de Velle, Ourense, Spain
-1 NOTE Paternal grandmother of Iván Mosquera Paulo. Written 'María López López' in Albino's 2004 memoir; official obituary (esquelasdegalicia.es) records 'María López Pazos, Viuda de Antonio Mosquera Vega', die
-2 CONC d 23 Jul 2018 at age 97. Pictured in Photos nº 3 (PDF p. 13) and nº 10 (PDF p. 29).
+1 NOTE Paternal grandmother of Iván Mosquera Paulo. María López López in Albino’s memoir (photos 3 and 10), María López Pazos, widow of Antonio Mosquera Vega, in the death notice. Ag
+2 CONC e 97 implies birth 24 Jul 1920 to 23 Jul 1921 if accurate. Funeral and burial announced for 24 Jul 2018 at 18:00 in Santa Marta de Velle. Burial not independently verified.
 1 FAMS @F24@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 28-30 (Book pp. 10, 25-27)
 1 SOUR @S4@
+2 PAGE S4 (Esquelas de Galicia 188100)
 0 @I70@ INDI
 1 NAME Ramón /Mosquera Vega/
 1 SEX M
@@ -898,9 +937,9 @@
 1 NAME Benita /Mosquera Vega/
 1 SEX F
 1 DEAT
-2 DATE BEF 2004
 2 PLAC Argentina
-1 NOTE Married Juan Cid Prado; emigrated to Buenos Aires, Argentina. Son: Juan 'Chicho' Cid Mosquera.
+1 NOTE Married Juan Cid Prado; emigrated to Buenos Aires, Argentina. Son: Juan 'Chicho' Cid Mosquera. Already deceased when Albino wrote Book p. 10. The start of the memoir in Januar
+2 CONC y 2004 does not date this passage. Benita appointed a representative by power of attorney for the Batundeira land partition around 1949-1950 (PDF p. 29, Book p. 26).
 1 FAMC @F23@
 1 FAMS @F26@
 1 SOUR @S1@
@@ -913,14 +952,14 @@
 2 PLAC La Habana, Cuba
 1 DEAT
 2 DATE 24 JAN 2009
-2 PLAC Ourense, Spain
-1 NOTE Book p. 170 gives birth year 1914; Book p. 6 gives 14 Sep 1916. Died 24 Jan 2009 (Tanatorio Velle - Local Social). Married 1936 Albino Sanjuán Rodríguez (1911-1975). Mother of author Albino Sanjuán Mosqu
-2 CONC era (1937-2022) and María del Carmen ('Mary').
+1 NOTE Book p. 170 gives birth year 1914; Book p. 6 gives 14 Sep 1916. Died 24 Jan 2009 (death notice as widow of Albino Sanjuán, 12899 is an anniversary notice). Married 1936 Albin
+2 CONC o Sanjuán Rodríguez (1911-1975). Mother of author Albino Sanjuán Mosquera (1937-2022) and María del Carmen ('Mary').
 1 FAMC @F23@
 1 FAMS @F25@
 1 SOUR @S1@
 2 PAGE PDF pp. 9-10, 28-29, 49 (Book pp. 6-7, 25-26, 170)
 1 SOUR @S4@
+2 PAGE S4 (Esquelas de Galicia 3001 and 12899)
 0 @I73@ INDI
 1 NAME Albino /Sanjuán Rodríguez/
 1 SEX M
@@ -968,7 +1007,8 @@
 0 @I77@ INDI
 1 NAME Ramón /Mosquera López/
 1 SEX M
-1 NOTE Father of Iván Mosquera Paulo. Pictured as a child in Photo nº 3 (PDF p. 13, Book p. 10).
+1 NOTE Father of Iván Mosquera Paulo. Pictured as a child in Photo nº 3 (PDF p. 13, Book p. 10). Albino lists this child fourth from the left in the second row in Photo 3 (PDF p. 13
+2 CONC , Book p. 10).
 1 FAMC @F24@
 1 FAMS @F27@
 1 SOUR @S1@
@@ -982,7 +1022,8 @@
 1 NAME Catalina /Mosquera López/
 2 NICK Caty
 1 SEX F
-1 NOTE Married Gonzalo (deceased before 2004). Pictured in Photos nº 3 and nº 10.
+1 NOTE Married Gonzalo (already deceased when Albino wrote Book p. 5). Pictured in Photos nº 3 and nº 10. Albino lists this child first from the left in the second row in Photo 3 (PD
+2 CONC F p. 13, Book p. 10).
 1 FAMC @F24@
 1 SOUR @S1@
 2 PAGE PDF pp. 8, 13, 28-29 (Book pp. 5, 10, 25-26)
@@ -990,21 +1031,21 @@
 1 NAME Antonio /Mosquera López/
 2 NICK Toñito
 1 SEX M
-1 NOTE Pictured in Photo nº 3.
+1 NOTE Pictured in Photo nº 3. Albino lists this child second from the left in the second row in Photo 3 (PDF p. 13, Book p. 10).
 1 FAMC @F24@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 28 (Book pp. 10, 25)
 0 @I81@ INDI
 1 NAME Jesús /Mosquera López/
 1 SEX M
-1 NOTE Pictured in Photo nº 3.
+1 NOTE Pictured in Photo nº 3. Albino lists this child third from the left in the front row in Photo 3 (PDF p. 13, Book p. 10).
 1 FAMC @F24@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 28 (Book pp. 10, 25)
 0 @I82@ INDI
 1 NAME Francisco /Mosquera López/
 1 SEX M
-1 NOTE Pictured in Photo nº 3.
+1 NOTE Pictured in Photo nº 3. Albino lists this child fourth from the left in the front row in Photo 3 (PDF p. 13, Book p. 10).
 1 FAMC @F24@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 28 (Book pp. 10, 25)
@@ -1247,6 +1288,8 @@
 1 SEX M
 1 FAMS @F42@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Alonso Suárez de Temes, family relationships only)
 0 @I115@ INDI
 1 NAME Isabel /de Vaamonde Sarmiento y Vilamarín Sotomayor/
 1 SEX F
@@ -1259,6 +1302,8 @@
 1 FAMC @F43@
 1 FAMS @F42@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Isabel de Baamonde, family relationships only)
 0 @I116@ INDI
 1 NAME Juan Alonso /López de Vaamonde y Sarmiento/
 1 SEX M
@@ -1271,35 +1316,48 @@
 1 FAMC @F44@
 1 FAMS @F43@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Juan López de Baamonde, family relationships only)
 0 @I117@ INDI
 1 NAME Ana /de Vilamarín y Zúñiga/
 1 SEX F
 1 NOTE Daughter of Luis III de Vilamarín y Bolaño (d. c. 1570) & Inés de Zúñiga y Sotomayor (d. >1578).
 1 FAMS @F43@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Ana de Villamarín, family relationships only)
 0 @I118@ INDI
 1 NAME Alonso /López de Vaamonde y Mosquera/
 1 SEX M
 1 FAMC @F45@
 1 FAMS @F44@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Alonso López de Baamonde, family relationships only)
 0 @I119@ INDI
 1 NAME Beatriz /de Cadórniga Losada y Sarmiento/
 1 SEX F
-1 NOTE Daughter of Juan Díaz de Cadórniga y Losada (son of García II Díaz de Cadórniga y Castro, 1440-c. 1495, bur. Montederramo) & María Francisca Sarmiento Arellano.
+1 NOTE Parentage according to seixalbo only. Daughter of Juan Díaz de Cadórniga y Losada (son of García II Díaz de Cadórniga y Castro, 1440-c. 1495, bur. Montederramo) & María Franci
+2 CONC sca Sarmiento Arellano. The 1763 case as summarised by Iglesias Almeida does not establish these parents.
 1 FAMS @F44@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Beatriz Sarmiento, family relationships only)
 0 @I120@ INDI
 1 NAME Lope García /Varela Vaamonde/
 1 SEX M
 1 FAMS @F45@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Lope García Baamonde, family relationships only)
 0 @I121@ INDI
 1 NAME Violante /de Puga y Mosquera/
 1 SEX F
 1 FAMC @F46@
 1 FAMS @F45@
 1 SOUR @S3@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Violante Mosquera, family relationships only)
 0 @I122@ INDI
 1 NAME Pedro IV /Vázquez de Puga/
 1 SEX M
@@ -1310,11 +1368,13 @@
 2 PLAC Ribadavia, Ourense, Spain
 1 BURI
 2 PLAC Convento de Santo Domingo, Ribadavia, Ourense, Spain
-1 NOTE Regidor of Ribadavia and Alcaide of the Castle of Roucos; buried in the Gospel apse chapel of Santo Domingo de Ribadavia with blazoned tombs (Puga, Mosquera, Vaamonde, Sandoval). Secondary nobiliary comp
-2 CONC ilation (seixalbo / Galician monographs).
+1 NOTE Regidor of Ribadavia and Alcaide of the Castle of Roucos; buried with his wife Sancha Bella Mosquera in the Gospel apse chapel of Convento de Santo Domingo de Ribadavia (blazo
+2 CONC ned tombs with arms of Puga, Mosquera, Vaamonde, and Sandoval). Secondary nobiliary compilation (seixalbo; Galician nobiliary monographs).
 1 FAMS @F46@
 1 SOUR @S3@
 1 SOUR @S6@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Pedro Vázquez de Puga, family relationships only)
 0 @I123@ INDI
 1 NAME Sancha Bella /Mosquera/
 1 SEX F
@@ -1323,14 +1383,16 @@
 2 PLAC Ribadavia, Ourense, Spain
 1 BURI
 2 PLAC Convento de Santo Domingo, Ribadavia, Ourense, Spain
-1 NOTE Also Sancha Vella Mosquera. Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo and Galician nobiliary monographs). Daughter of Afonso (Alonso) Vázq
-2 CONC uez de Vilar (Señor of Villar de Payo Muñiz, A Merca) and Doña Mencía López Mosquera; sister of Galaor Mosquera de Villar, whose later descendants married into Casa/Pazo de Bentraces (Barb
-2 CONC adás) and gave rise to Emilia Pardo Bazán's paternal Mosquera line (collateral link; no proven link to the direct paternal Vilar de Rei Mosquera line). The marriage date is uncertain. Check t
-2 CONC he reported 1589 baptism and parentage of Antonio de Mosquera y Pimentel (discrepancy 21).
+1 NOTE Also Sancha Vella Mosquera. Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo and Galician nobiliary monographs). Daughter of Afo
+2 CONC nso (Alonso) Vázquez de Vilar (Señor of Villar de Payo Muñiz, A Merca) and Doña Mencía López Mosquera; sister of Galaor Mosquera de Villar, whose later descendants married int
+2 CONC o Casa/Pazo de Bentraces (Barbadás) and gave rise to Emilia Pardo Bazán's paternal Mosquera line (collateral link; no proven link to the direct paternal Vilar de Rei Mosquer
+2 CONC a line). The marriage date is uncertain. Check the reported 1589 baptism and parentage of Antonio de Mosquera y Pimentel (discrepancy 21).
 1 FAMC @F50@
 1 FAMS @F46@
 1 SOUR @S3@
 1 SOUR @S6@
+1 SOUR @S9@
+2 PAGE S9 (pp. 408-409, Sancha Vella Mosquera, family relationships only)
 0 @I124@ INDI
 1 NAME Manuel I /de Toubes Taboada y Temes/
 1 SEX M
@@ -1358,7 +1420,8 @@
 1 BURI
 2 DATE 22 FEB 1872
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
-1 NOTE Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 records burial, age 50 (51 by baptism). Book p. 180 treats this as the death date. The priest later paid for the funeral.
+1 NOTE Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 records burial, age 50 (51 by baptism)
+2 CONC . Book p. 180 treats this as the death date. The priest later paid for the funeral.
 1 FAMC @F49@
 1 FAMS @F48@
 1 FAMS @F57@
@@ -1899,6 +1962,167 @@
 1 FAMC @F2@
 1 SOUR @S1@
 2 PAGE PDF p. 44 (Book p. 165)
+0 @I176@ INDI
+1 NAME Francisco /de Toubes/
+1 SEX M
+1 BAPM
+2 DATE 17 MAR 1702
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 DEAT
+2 DATE 23 MAR 1780
+2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+1 NOTE Previously called Francisco Antonio. His maternal grandfather Diego Sarmiento Villamarín was godfather. Betrothal deed at A Touza on 29 Feb 1724 before Andrés Fernández de God
+2 CONC ás. Will before Diego Vázquez de Parada on the day of death.
+1 FAMC @F12@
+1 FAMS @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.A and IV)
+0 @I177@ INDI
+1 NAME Juana María /de Toubes/
+1 SEX F
+1 BAPM
+2 DATE 27 JUN 1703
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 NOTE Godparents Francisco Gil and Rosa de Toubes.
+1 FAMC @F12@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.B)
+0 @I178@ INDI
+1 NAME María Josefa /González Toubes/
+1 SEX F
+1 BIRT
+2 DATE 29 JUN 1738
+1 BAPM
+2 DATE 6 JUL 1738
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 NOTE Godparents Andrés Gil Taboada and Isabel de Villarino.
+1 FAMC @F13@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C.1)
+0 @I179@ INDI
+1 NAME Francisco Antonio /González Toubes/
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1740
+1 NOTE Provisional. Reported by seixalbo only, absent from the five children listed by Peña Vidal.
+1 FAMC @F13@
+2 STAT challenged
+1 SOUR @S3@
+2 PAGE S3 (Geneanet seixalbo, unverified)
+0 @I180@ INDI
+1 NAME María Teresa /González Toubes/
+1 SEX F
+1 BIRT
+2 DATE 26 JUL 1742
+1 BAPM
+2 DATE 6 AUG 1742
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 NOTE Godparents Manuel de Araujo y Toubes and María de Toubes.
+1 FAMC @F13@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C.2)
+0 @I181@ INDI
+1 NAME Andrés Antonio /González Toubes/
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1745
+1 BAPM
+2 DATE 1 MAR 1745
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 NOTE Godfather Andrés Gil, priest in Partovia. Early death suggested by name reuse only.
+1 FAMC @F13@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C.3)
+0 @I182@ INDI
+1 NAME María Antonia /González Toubes/
+1 SEX F
+1 BAPM
+2 DATE 27 NOV 1746
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 NOTE Godfather Pedro Roubin.
+1 FAMC @F13@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C.4)
+0 @I183@ INDI
+1 NAME Andrés /González Toubes/
+1 SEX M
+1 BIRT
+2 DATE 13 SEP 1749
+1 BAPM
+2 DATE 30 SEP 1749
+2 PLAC San Cibrao de Las, San Amaro, Ourense, Spain
+1 OCCU Presbítero, cura en vacante (attributed by seixalbo)
+1 NOTE Godfather Andrés Gil, also godfather to his older brother. The attribution of the interim parish priesthood in Las follows seixalbo.
+1 FAMC @F13@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, III.C.5)
+1 SOUR @S3@
+2 PAGE S3 (Geneanet seixalbo, occupation only)
+0 @I184@ INDI
+1 NAME María /Rodríguez de Castro y Canda/
+1 SEX F
+1 BAPM
+2 DATE 19 JAN 1700
+2 PLAC Santa Baia de Banga, O Carballiño, Ourense, Spain
+1 DEAT
+2 DATE 17 NOV 1787
+2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+1 NOTE Called María in the marriage passage and María Antonia at death. Will before Joaquín Fernández on 29 Oct 1787 mentions her unmarried son Gregorio.
+1 FAMS @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, IV)
+0 @I185@ INDI
+1 NAME Felipe Antonio /de Toubes Villamarín/
+1 SEX M
+1 DEAT
+2 DATE 18 OCT 1782
+2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+1 NOTE Widower of Leonor María Ordóñez y Mosquera. Will before Diego Vázquez de Parada on the day he died.
+1 FAMC @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, IV.A and V)
+0 @I186@ INDI
+1 NAME Agustín Cayetano /de Toubes Villamarín Sarmiento/
+1 SEX M
+1 BAPM
+2 DATE 1 SEP 1728
+2 PLAC Santa Baia de Banga, O Carballiño, Ourense, Spain
+1 OCCU Canónigo y arcediano de O Salnés
+1 NOTE Doctor of canon law in 1756. Canon in Santiago and archdeacon of O Salnés.
+1 FAMC @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, IV.B)
+0 @I187@ INDI
+1 NAME Francisco Antonio /de Toubes/
+1 SEX M
+1 BAPM
+2 DATE 2 MAR 1732
+2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+1 NOTE Godfather Antonio Gil Taboada. Application for holy orders in 1752.
+1 FAMC @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, IV.C)
+0 @I188@ INDI
+1 NAME Gregorio /de Toubes/
+1 SEX M
+1 DEAT
+2 DATE 29 AUG 1831
+2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+1 NOTE Unmarried. Will before Baltasar Cernada.
+1 FAMC @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, IV.D)
+0 @I189@ INDI
+1 NAME Benito /de Toubes/
+1 SEX M
+1 DEAT
+2 DATE 25 MAY 1821
+2 PLAC San Fiz de Navío, San Amaro, Ourense, Spain
+1 OCCU Benedictino, prior de Baíñas
+1 NOTE Benedictine. Took the habit at San Martiño Pinario on 22 Jun 1754. Prior of Baíñas.
+1 FAMC @F64@
+1 SOUR @S2@
+2 PAGE S2 (Peña Vidal 2004, Anexo I, IV.E)
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -1933,6 +2157,7 @@
 1 HUSB @I19@
 1 WIFE @I20@
 1 CHIL @I17@
+1 NOTE Tentative link. Peña Vidal suggests a younger son with the same name as the child baptised in 1572. No separate baptism has been established.
 0 @F7@ FAM
 1 HUSB @I17@
 1 WIFE @I18@
@@ -1969,10 +2194,18 @@
 2 DATE 30 JUN 1700
 2 PLAC Santa María de Soutolongo, Lalín, Pontevedra, Spain
 1 CHIL @I10@
+1 CHIL @I176@
+1 CHIL @I177@
 0 @F13@ FAM
 1 HUSB @I9@
 1 WIFE @I10@
 1 CHIL @I8@
+1 CHIL @I178@
+1 CHIL @I179@
+1 CHIL @I180@
+1 CHIL @I181@
+1 CHIL @I182@
+1 CHIL @I183@
 0 @F14@ FAM
 1 HUSB @I7@
 1 WIFE @I8@
@@ -2060,23 +2293,26 @@
 1 HUSB @I59@
 1 WIFE @I60@
 1 MARR
-2 DATE ABT 1905
 2 PLAC Cuba
 1 CHIL @I70@
 1 CHIL @I68@
 1 CHIL @I71@
 1 CHIL @I72@
+1 NOTE The memoir places the wedding in Cuba but gives no year (PDF p. 49, Book p. 170). The former 1905 estimate is unverified.
+1 SOUR @S1@
+2 PAGE PDF p. 49 (Book p. 170)
 0 @F24@ FAM
 1 HUSB @I68@
 1 WIFE @I69@
-1 MARR
-2 DATE ABT 1940
-2 PLAC Ourense, Spain
+1 MARR Y
 1 CHIL @I79@
 1 CHIL @I80@
 1 CHIL @I77@
 1 CHIL @I81@
 1 CHIL @I82@
+1 NOTE “Allá por mediados de 1900” (PDF p. 28, Book p. 25). The memoir gives no precise date or wedding location. The former estimate of 1940 in Ourense remains unverified.
+1 SOUR @S1@
+2 PAGE PDF p. 28 (Book p. 25)
 0 @F25@ FAM
 1 HUSB @I73@
 1 WIFE @I72@
@@ -2283,4 +2519,17 @@
 1 WIFE @I170@
 1 CHIL @I173@
 1 CHIL @I174@
+0 @F64@ FAM
+1 HUSB @I176@
+1 WIFE @I184@
+1 MARR
+2 DATE 20 MAR 1724
+2 PLAC Santa Baia de Banga, O Carballiño, Ourense, Spain
+1 CHIL @I185@
+1 CHIL @I186@
+1 CHIL @I187@
+1 CHIL @I188@
+1 CHIL @I189@
+1 SOUR @S2@
+2 PAGE Peña Vidal 2004, Anexo I, IV
 0 TRLR

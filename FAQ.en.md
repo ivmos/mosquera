@@ -46,6 +46,8 @@ The more recent of the two proposed ancestral couples consists of **Juan Díaz d
 
 Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In this reconstruction, Emilia and Iván’s great-great-grandfather Gabriel Mosquera López (1823–before 1918) would be tenth cousins, making Emilia and Iván **10th cousins, 4 times removed**.
 
+> [Iglesias Almeida, pp. 408–409, note 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) names Alonso López de Baamonde’s wife as **Beatriz Sarmiento**. He gives no parentage for her. This route depends on showing that she was a daughter of the couple in row 0. The next records to examine are the pedigrees in the 1763 Regodeigón case (Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo).
+
 | Gen. | Emilia Pardo Bazán's branch *(via Pedro)* | Iván's branch *(via Beatriz)* |
 |---:|---|---|
 | **0** | **Juan Díaz de Cadórniga y Losada** & **María Francisca Sarmiento de Arellano** *(c. 1480–1530)* | *(same common ancestors)* |
@@ -101,6 +103,8 @@ Pedro and Luisa’s marriage date remains uncertain. The earlier estimate of the
 
 Francisca González’s 1761 marriage record names her mother, **Doña Magdalena Toubes** (`PDF p. 38, Book p. 159`). The reconstruction of the Dés and Bergazos branches also draws on genealogical studies such as *A liñaxe dos Toubes* (Carlos de la Peña Vidal, 2004, pp. 47–72).
 
+[Peña Vidal’s study](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES) (appendix I, III) offers a way to check this link. At the partition before Gabriel de Castro on **22 Dec 1710**, Antonio was already the widower of Francisca Villamarín Sarmiento and guardian of Francisco, Juana María and Magdalena.
+
 - **Common ancestors (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* and **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)*, Lords of **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - They were the parents of two sisters:
   1. **Francisca Villamarín Sarmiento** *(Iván's direct ancestor; m. 30 Jun 1700 in Soutolongo to Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(paternal Gen 3)* → ... → **Iván Mosquera Paulo**.
@@ -114,6 +118,8 @@ Francisca González’s 1761 marriage record names her mother, **Doña Magdalena
 - According to the family account, **Jesús Mosquera Seijo** (1871–1948) served in the Cuban War. He later bought a dairy farm and delivered milk to the **Havana** hotel where he met **Catalina Vega Alonso** (1885–1963). After marrying, they sold the farm and bought **Café "Hornos"**. Albino places it in **Santiago de Cuba** when describing a visit by Jesús’s brother Ramón (`PDF pp. 14–15, Book pp. 11–12`).
 - Albino places his mother **Jesusa’s** birth in **Havana on 14 September 1916** (`PDF p. 9, Book p. 6`). The summary gives 1914 and lists four children, Ramón, Antonio, Benita and Jesusa (`PDF p. 49, Book p. 170`). The reference to “five children” in `PDF p. 15, Book p. 12` remains unexplained. Antonio’s precise birthplace is still unknown.
 - **Open location lead ("Calle Hornos"):** Historic **Calle Hornos** exists in **Centro Habana** (the same city where Jesusa was born in 1916), contrasting with the oral recollection of **Santiago de Cuba**. *Unconfirmed hypothesis* to check against 1905–1920 Cuban Commercial Directories.
+- A literal search for “Hornos” and “Mosquera” in the digitised text of the *Standard Guide to Cuba* editions of [1905](https://archive.org/details/standardguideto00cogoog) and [1920](https://archive.org/details/standardguidecu00reyn) returned no matches. Tourist coverage and text recognition errors limit this result. Business directories in both cities still need checking for “Hornos”, “Los Hornos” and the owners’ surnames.
+- **Havana post office.** The list of 25 Jan 1919 published in the *Gaceta* on 27 Feb 1919 ([p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg)) gives “Mosquera Antonio” as entry **732** among letters held for missing or incomplete addresses. With no second surname or address, the notice cannot identify Antonio Mosquera Vega or locate the café. The [digital volume](https://archive.org/details/gacetaoficialdel1919cuba) repeats the page numbers in August. Check the date in the header.
 - **Mention in the *Gaceta Oficial de la República de Cuba* (8 March 1919, p. 2878):**
   - **Local archived scan:** [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive (`gacetaoficialdel1919cuba`)](https://archive.org/details/gacetaoficialdel1919cuba).
   - **Exact content (entry `3437 I 8.`):** A court summons from the *Juzgado de Instrucción de Santiago de Cuba* (dated 3 Mar 1919, case No. 1117 of 1918 for theft/*hurto*, Audiencia de Oriente, calle Saco alta No. 12) calls **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to give testimony.
@@ -136,5 +142,6 @@ Comparing Albino Sanjuán Mosquera’s 2004 *Memorandum* with the reproduced rec
 
 - The 1720 marriage entry names **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). The 1779 baptism names **Bernardo Pérez Mosquera** and **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). Later generations shortened the surname to *Mosquera*.
 - **Antonio Mosquera** died on **16 August 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** was born on **6 December 1885** (`PDF p. 69, Anexo p. 7`). The baptismal entries for **Bernardo’s** children identify Antonio Mosquera and Micaela Sobreira as Bernardo’s parents (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
+- In `PDF p. 28, Book p. 25` Albino calls Maruja “María López López”. Her [death notice](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) identifies her as **María López Pazos**, widow of Antonio Mosquera Vega. Her reported age of 97 on 23 Jul 2018 places her birth between 24 Jul 1920 and 23 Jul 1921 if accurate.
 
-See the **full 21-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).
+See the **full 24-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).
