@@ -76,6 +76,7 @@ flowchart TD
 | [data/censos.csv](data/censos.csv) | 87 registros de 10 municipios vinculados a la investigación, con denominaciones históricas, población, hogares y enlaces al INE (1842–1920). |
 | [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las versiones bilingües y los archivos de datos estructurados. |
 | [docs/mosquera.pdf](docs/mosquera.pdf) | Copia escaneada del *Memorandum de Antecedentes Familiares* de Albino Sanjuán Mosquera (90 páginas). |
+| [Evidencias documentales](docs/evidencias/README.md) | [Esquela de Maruja](docs/evidencias/maria-lopez-pazos-188100.png), esquelas de Jesusa, extractos del libro y fuentes de Galicia y Cuba. |
 | [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) | Copia de la página 2878 de la *Gaceta Oficial de la República de Cuba* (8 mar 1919, Internet Archive) con el edicto de Santiago de Cuba que cita a *Jesús Mosquera* (pista abierta sin confirmar). |
 | [*Gaceta*, p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Correos, 27 feb 1919. Procedencia [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba) ([n163](https://archive.org/download/gacetaoficialdel1919cuba/page/n163.jpg), [n167](https://archive.org/download/gacetaoficialdel1919cuba/page/n167.jpg)). |
 

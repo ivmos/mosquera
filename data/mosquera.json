@@ -9,7 +9,20 @@
       "file": "docs/mosquera.pdf",
       "title": "Memorandum de Antecedentes Familiares",
       "author": "Albino Sanjuán Mosquera",
-      "date_started": "2004-01"
+      "date_started": "2004-01",
+      "excerpts": [
+        "docs/evidencias/memorandum-p09.jpg",
+        "docs/evidencias/memorandum-p13.jpg",
+        "docs/evidencias/memorandum-p14.jpg",
+        "docs/evidencias/memorandum-p15.jpg",
+        "docs/evidencias/memorandum-p28.jpg",
+        "docs/evidencias/memorandum-p29.jpg",
+        "docs/evidencias/memorandum-p30.jpg",
+        "docs/evidencias/memorandum-p37.jpg",
+        "docs/evidencias/memorandum-p38.jpg",
+        "docs/evidencias/memorandum-p39.jpg",
+        "docs/evidencias/memorandum-p49.jpg"
+      ]
     },
     "secondary_sources": [
       {
@@ -36,6 +49,20 @@
           "https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS",
           "https://esquelasdegalicia.es/esquelas/3001/JESUSA-MOSQUERA-VEGA",
           "https://esquelasdegalicia.es/esquelas/12899/JESUSA-MOSQUERA-VEGA"
+        ],
+        "captures": [
+          {
+            "notice": "188100",
+            "file": "docs/evidencias/maria-lopez-pazos-188100.png"
+          },
+          {
+            "notice": "3001",
+            "file": "docs/evidencias/jesusa-mosquera-vega-3001.png"
+          },
+          {
+            "notice": "12899",
+            "file": "docs/evidencias/jesusa-mosquera-vega-12899.png"
+          }
         ]
       },
       {
@@ -59,7 +86,8 @@
         "title": "La casa de Regodeigón, en tierras «do Ribeiro»",
         "author": "Ernesto Iglesias Almeida",
         "url": "https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2",
-        "scope": "pp. 408-409, note 4. Secondary account citing the 1763 Regodeigón case, Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo."
+        "scope": "pp. 408-409, note 4. Secondary account citing the 1763 Regodeigón case, Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo.",
+        "excerpt": "docs/evidencias/regodeigon-p409.jpg"
       }
     ],
     "last_updated": "2026-12-29",

@@ -76,6 +76,7 @@ flowchart TD
 | [data/censos.csv](data/censos.csv) | 87 entries for 10 municipalities relevant to this research, with historical names, population, households and links to INE tables (1842–1920). |
 | [Agents.md](Agents.md) | Repository instructions ensuring bilingual files (`README.md`/`README.en.md`, `mosquera-tree_es.md`/`mosquera-tree_en.md`) and structured data stay synchronized. |
 | [docs/mosquera.pdf](docs/mosquera.pdf) | Scanned copy of Albino Sanjuán Mosquera's *Memorandum de Antecedentes Familiares* (90 pages). |
+| [Documentary evidence](docs/evidencias/README.en.md) | [Maruja’s death notice](docs/evidencias/maria-lopez-pazos-188100.png), Jesusa’s notices, book excerpts and sources for Galicia and Cuba. |
 | [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) | Scanned copy of page 2878 of the *Gaceta Oficial de la República de Cuba* (8 Mar 1919, Internet Archive) with the Santiago de Cuba summons naming *Jesús Mosquera* (unconfirmed lead). |
 | [*Gaceta*, p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Post office, 27 Feb 1919. Source [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba) ([n163](https://archive.org/download/gacetaoficialdel1919cuba/page/n163.jpg), [n167](https://archive.org/download/gacetaoficialdel1919cuba/page/n167.jpg)). |
 
