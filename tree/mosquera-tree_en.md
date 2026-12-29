@@ -1,0 +1,344 @@
+# Complete Mosquera Genealogy (17th Century – Present)
+
+**Subject:** Iván Mosquera Paulo  
+**Father:** Ramón Mosquera López  
+**Primary Source:** Albino Sanjuán Mosquera, *Memorandum de Antecedentes Familiares* (begun January 2004), [docs/mosquera.pdf](../docs/mosquera.pdf).
+
+> **Citation convention:** Because `docs/mosquera.pdf` is a 90-page selection of Mosquera-related chapters and annexes from Albino Sanjuán Mosquera's larger bound volume, citations list both the **PDF page** (`PDF p. X`) and the **original printed book / annex page** (`Book p. Y` or `Anexo p. Z`), plus the underlying parish or civil archive reference when cited.
+
+---
+
+## Visual Overview: Mosquera Tree & Collateral Branches
+
+```mermaid
+flowchart TD
+    %% Gen 1
+    ADRIAN["<b>Gen 1: Adrián (Pérez) Mosquera</b><br/>m. Isabel García de Retorta<br/><i>Vilar de Rey, Cenlle (d. bef. 1720)</i>"]
+
+    %% Gen 2
+    ANTONIO1["<b>Gen 2: Antonio (Pérez) Mosquera García</b><br/>c. 1695–16 Aug 1765 · Piñeiro, Las<br/>m. 8 May 1720 Micaela Sobreira López (1702–1769)"]
+
+    %% Gen 3
+    MANUEL["<b>Gen 3: Manuel Mosquera Sobreira</b><br/>d. 27 Mar 1801 · Piñeiro, Las<br/>m. 1 Jul 1761 Francisca González Toubes (d. 1794)"]
+    BERNARDO["Bernardo (Pérez) Mosquera Sobreira<br/><i>Vilar de Rey</i> · m. Rosa Rodríguez Pérez<br/>Children: Carolina (1771), Mª Teresa (1774),<br/>Mª Josefa (1776), Nicolás Antonio (1779)"]
+
+    %% Gen 4
+    JOSEPH["<b>Gen 4: Joseph Mosquera González</b><br/>m. 28 Nov 1789 Josefa Fernández González (d. 1818)<br/><i>Living 1826 · Piñeiro, Las</i>"]
+    M_SIBS["Siblings (Piñeiro, Las):<br/>José Antonio (1764), Andrea Francisca (1767),<br/>Francisco Ramón (1768), Jacinta Juliana (1769),<br/>Juan Benito (1771), Andrés (m. 1788 & 1820),<br/>Micaela, Teresa (c. 1781–85)"]
+
+    %% Gen 5
+    IGNACIO["<b>Gen 5: Ignacio Mosquera Fernández</b><br/>30 Jul 1795 – c. 28 Jul 1868 (bk: 1878)<br/><i>Piñeiro → Santa Eugenia de Eiras</i><br/>m. Mª Antonia López Pérez (1791–aft. 1871)"]
+    J_SIBS["Siblings:<br/>Rosa (1800), Benito"]
+
+    %% Gen 6
+    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15 Mar 1823 – bef. 1918 · Eiras<br/>m. Benita Seijo Puga"]
+    I_SIBS["Siblings (Eiras):<br/>Benito Hilario (1815), Carlos María,<br/>Joseph (1820), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832)"]
+
+    %% Gen 7
+    JESUS["<b>Gen 7: Jesús Mosquera Seijo</b><br/>26/27 Jan 1871 – 15 Jul 1948<br/><i>Eiras → Cuba → La Batundeira (Velle)</i><br/>m. Catalina Vega Alonso (1885–1963)"]
+    G_SIBS["Siblings (Eiras):<br/>Gregoria (1854), Antonio (1858–1858),<br/>Ramón (1861, ganadero), Emilio (labrador)"]
+
+    %% Gen 8
+    ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>m. c. 1940s María López López ('Maruja')<br/><i>La Batundeira, Velle (Ourense)</i>"]
+    RAMON_V["Ramón Mosquera Vega<br/><i>Ebanista (d. young)</i>"]
+    BENITA_V["Benita Mosquera Vega<br/>m. Juan Cid Prado → Buenos Aires<br/>Son: Juan 'Chicho' Cid Mosquera"]
+    JESUSA_V["Jesusa Mosquera Vega (1916–aft. 2004)<br/>m. 1936 Albino Sanjuán Rodríguez (1911–1975)<br/>Children: <b>Albino Sanjuán Mosquera</b> (1937, author)<br/>& Mª del Carmen ('Mary')"]
+
+    %% Gen 9
+    RAMON_L["<b>Gen 9: Ramón Mosquera López</b><br/>m. [Mother — Paulo]"]
+    A_SIBS["Siblings (Photo nº 3):<br/>Catalina ('Caty', m. Gonzalo),<br/>Antonio ('Toñito'), Jesús, Francisco"]
+
+    %% Gen 10
+    IVAN["<b>Gen 10: Iván Mosquera Paulo</b>"]
+
+    ADRIAN --> ANTONIO1
+    ANTONIO1 --> MANUEL
+    ANTONIO1 -.-> BERNARDO
+    MANUEL --> JOSEPH
+    MANUEL -.-> M_SIBS
+    JOSEPH --> IGNACIO
+    JOSEPH -.-> J_SIBS
+    IGNACIO --> GABRIEL
+    IGNACIO -.-> I_SIBS
+    GABRIEL --> JESUS
+    GABRIEL -.-> G_SIBS
+    JESUS --> ANTONIO2
+    JESUS -.-> RAMON_V
+    JESUS -.-> BENITA_V
+    JESUS -.-> JESUSA_V
+    ANTONIO2 --> RAMON_L
+    ANTONIO2 -.-> A_SIBS
+    RAMON_L --> IVAN
+
+    style ADRIAN fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style ANTONIO1 fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style MANUEL fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style JOSEPH fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style IGNACIO fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style GABRIEL fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style JESUS fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style ANTONIO2 fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style RAMON_L fill:#f5efe6,stroke:#8b5e3c,stroke-width:2px
+    style IVAN fill:#e6f4ea,stroke:#1e7e34,stroke-width:3px
+```
+
+---
+
+## Geographic Trajectory of the Mosquera Line
+
+1. **17th – early 18th century:** **San Miguel de Vilar de Rey** (Cenlle, Ourense) — Adrián (Pérez) Mosquera & Isabel García de Retorta.
+2. **1720 – c. 1810s:** **Lugar de Piñeiro, Parroquia de San Ciprián de Las** (San Amaro, Ourense; near the Iron Age *Castro de San Ciprián de Las*) — Antonio, Manuel, and Joseph Mosquera (4 generations living in Piñeiro).
+3. **c. 1814 – 1890s:** **Parroquia de Santa Eugenia de Eiras** (San Amaro, Ourense) — Ignacio, Gabriel, and Jesús Mosquera.
+4. **c. 1895 – 1918/1920:** **Cuba (La Habana & Santiago de Cuba)** — Jesús Mosquera Seijo (Spanish military service in the Cuban War, dairy farm, Café *"Hornos"*) & Catalina Vega Alonso; all four children (including Antonio Mosquera Vega) were born in Cuba.
+5. **1920 – present:** **Finca de la Batundeira, Parroquia de Velle (Ourense)** — purchased by Jesús Mosquera Seijo & Catalina Vega Alonso in 1920; Antonio Mosquera Vega & María López López ("Maruja") raised their five children there, later building a new house in *O Espadañal* after FENOSA acquired the lower estate for the Velle hydroelectric dam.
+
+---
+
+## Generation-by-Generation Record
+
+### Generation 1 — 17th Century (7th Great-Grandparents of Iván)
+
+- **Adrián (Pérez) Mosquera**
+  - **Recorded name:** *Adrián Pérez Mosquera* in the 1720 marriage record of his son Antonio (`PDF p. 44, Book p. 165; PDF p. 86, Anexo p. 60`); referred to by Albino as *Adrián Mosquera ¿Pérez?* (`PDF p. 47, Book p. 168; PDF p. 61, Book p. 182`).
+  - **Origin / Residence:** San Miguel de Vilar de Rey (Cenlle, Ourense).
+  - **Dates:** Birth/marriage/death records not preserved in Vilar de Rey (surviving parish books Tomos 14.17.2–14.17.4 begin in 1771). Both Adrián and Isabel were **already deceased by 8 May 1720**.
+- **Spouse:** **Isabel García de Retorta**
+  - Resident of San Miguel de Vilar de Rey; deceased before 8 May 1720 (`PDF p. 44, Book p. 165; PDF p. 86, Anexo p. 60`).
+- **Known Children:**
+  1. **Antonio (Pérez) Mosquera García** *(direct line — see Generation 2)*.
+  - *Note on Bernardo Mosquera:* Albino's summary on `Book p. 168` (`PDF p. 47–48`) lists Bernardo as a second son of Adrián, but all primary baptismal records (`Book pp. 166–167; Anexos pp. 61–63`) explicitly identify Bernardo Mosquera's parents as **Antonio Mosquera and Micaela Sobreira** — making Bernardo Adrián's **grandson**, not son.
+
+---
+
+### Generation 2 — Early 18th Century (6th Great-Grandparents of Iván)
+
+- **Antonio (Pérez) Mosquera García**
+  - **Estimated birth:** c. 1695–1705, likely San Miguel de Vilar de Rey (`PDF p. 48, Book p. 169`).
+  - **Marriage:** **8 May 1720**, Parroquia de San Ciprián de Las (Tomo 14.7.1, fol. 220; officiant Baltasar Soutullo; witnesses Carlos López, Rosa María Soutullo of Beariz, Blas García; `PDF pp. 44–45, Book pp. 165–166; PDF p. 86, Anexo p. 60`).
+  - **Death:** **16 August 1765**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, Defunciones; `PDF p. 83, Anexo p. 58`). Buried **17 August 1765** in the *Capilla mayor* of the church with 11 priests attending; left a spoken will (*testamento por escrito/verbo*). *(Book p. 165 prints `6-8-1765`, but the original manuscript scan clearly reads "diez y seis de Agosto".)*
+  - **Surname note:** In the 8 May 1720 marriage record (`Anexo p. 60`), the left margin writes *"Anto. Pérez con Michaela Sobreyra"*, the body writes *"Anto. Mosqra. hijo legmo. de Adrián Pérez Mosqra."*, and one week later (15 May 1720, next entry on the same folio) he and his wife appear as witnesses named *"Anto. Pérez, Michaela Sobreyra"*. This reflects the common Galician compound surname *Pérez Mosquera*.
+- **Spouse:** **Micaela Sobreira López**
+  - **Baptism:** **26 March 1702**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 20v; godparents Jacinto Rivera of Santa Comba de Trevoedo and Micaela López of San Amaro de Montes; `PDF p. 44, Book p. 165`).
+  - **Parents:** **Manuel Sobreira** (d. before 8 May 1720) and **Juana Rosa López** (married by 1697; also had son **José Francisco Sobreira**, bapt. 1699, fol. 19), vecinos of Piñeiro (`PDF p. 44, Book p. 165`).
+  - **Death / Funeral:** Funeral held **17 January 1769** in San Ciprián de Las (7 priests attending); **buried in San Miguel de Vilar de Rey** (`PDF p. 44, Book p. 165; PDF p. 84, Anexo p. 59`). *(Albino's summary chart on Book p. 182 mistakenly prints `+ 1720`, which was her marriage year.)*
+- **Known Children:**
+  1. **Manuel Mosquera Sobreira** *(direct line — see Generation 3)*.
+  2. **Bernardo (Pérez) Mosquera Sobreira** — settled in **San Miguel de Vilar de Rey** (Cenlle). Married **Rosa Rodríguez Pérez** (dau. of Pantaleón Rodríguez & Juana Pérez, vecinos of Vilar de Rey). Documented children & grandchildren (Vilar de Rey, Tomo 14.17.2):
+     - **Carolina Mosquera Rodríguez** — bapt. 27 Nov 1771 (3 days old; fol. 2; `PDF p. 45, Book p. 166; PDF p. 85, Anexo p. 61`).
+     - **María Teresa Mosquera Rodríguez** — bapt. 13 Mar 1774 (3 days old; fol. 5v; `PDF p. 46, Book p. 167; PDF p. 87, Anexo p. 62`). Married **Blas de la Iglesia** (son of Cayetano de la Iglesia & Manuela Fernández) → daughter **Juana** b. 16 Dec 1810, bapt. 19 Dec 1810 (`PDF p. 46–47, Book p. 167–168; PDF p. 89, Anexo p. 64` — note book p. 167 transcribed year as 1819, while original scan margin clearly reads `1810` and *"mil ochocientos diez"*).
+     - **María Josefa Mosquera Rodríguez** — bapt. 1776 (fol. 8; `PDF p. 46, Book p. 167`).
+     - **Nicolás Antonio (Pérez) Mosquera Rodríguez** — bapt. 21 Sep 1779 (3 days old; fol. 14v; `PDF p. 46, Book p. 167; PDF p. 88, Anexo p. 63`). Married **Benita Rodríguez** (dau. of Juan Rodríguez & María Monrero) → sons **Josef María** (bapt. 27 Jan 1811, 6 days old; `Anexo p. 64`) and **Manuel Antonio** (b. 17 Jun 1819, bapt. 21 Jun 1819, fol. 221; `Anexo p. 65`).
+
+*(Unconfirmed collateral record noted by Albino on `Book p. 164`: a Nov 1721 marriage of Joseph Mosquera — son of Antonio & Hermenegilda — with Micaela González, relationship not established.)*
+
+---
+
+### Generation 3 — Mid-18th Century (5th Great-Grandparents of Iván)
+
+- **Manuel Mosquera Sobreira**
+  - **Birth:** Date/place not located (likely Piñeiro, San Ciprián de Las, c. 1720s–1740s).
+  - **Marriage:** **1 July 1761**, San Ciprián de Las (Tomo 14.7.1, fol. 245; officiant D. Agustín Hidalgo of Santa Eugenia de Eiras; witnesses Andrés and Josefa González; `PDF pp. 37–38, Book pp. 158–159`).
+  - **Death:** **27 March 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); buried 28 March 1801 inside the church with 9 priests attending (`PDF p. 38, Book p. 159`).
+- **Spouse:** **Francisca González Toubes**
+  - **Origin:** Lugar de Alemparte, San Ciprián de Las.
+  - **Parents:** **Diego González** and **Doña Magdalena Toubes**, vecinos of Alemparte (`PDF p. 38, Book p. 159`). Francisca also had a brother, the presbyter **D. Andrés González Toubes** (`PDF p. 41, Book p. 162`).
+  - **Death:** **10 September 1794**, San Ciprián de Las (Tomo 14.7.1, fol. 425; `PDF p. 38, Book p. 159`).
+- **Known Children** *(all born in Piñeiro, San Ciprián de Las, Tomo 14.7.1)*:
+  1. **José Antonio Mosquera González** — b. 13 Jan 1764, bapt. 18 Jan 1764 (fol. 92v; godfather Diego González; `PDF p. 40, Book p. 161`).
+  2. **Andrea Francisca Mosquera González** — b. 18 Feb 1767, bapt. 25 Feb 1767 (fol. 92v; margin notes *"murió"* — died in infancy; `PDF p. 40, Book p. 161`).
+  3. **Francisco Ramón Mosquera González** — b. 1 Jan 1768, bapt. 9 Jan 1768 (fol. 99v; godfather Diego González; `PDF p. 39, Book p. 160`).
+  4. **Jacinta Juliana Mosquera González** — bapt. 19 Jun 1769 (fol. 110; `PDF pp. 40–41, Book pp. 161–162`). Married **30 Sep 1805** **Andrés González Pérez** (son of Juan González & Marina Pérez, Piñeiro; fol. 273v–274). Children: natural daughter **Antonia** (b. 26 Jun 1803, fol. 161v), and twins **Agustín** and **Pablo** (b. 20 May, bapt. 29 May 1806, fol. 182v; `PDF p. 81, Anexo p. 56`).
+  5. **Juan Benito Mosquera González** — b. 15 Oct 1771, bapt. 20 Oct 1771 (fol. 105; `PDF pp. 39–40, Book pp. 160–161`). Married **Rosa de Puga** (godparents of Benito Hilario in Eiras in 1815). Children: **Teresa Marina** (b. 2 Oct 1799, fol. 13v), **Andrés María** (fol. 17), and **Juan** (b. 7 Oct 1815, Eiras Tomo 14.5.3, fol. 32v).
+  6. **Joseph Mosquera González** *(direct line — see Generation 4)* — birth record not found; married 28 Nov 1789.
+  7. **Andrés Mosquera González** — birth record not found; godfather of nephew Ignacio in 1795. Married (1st) **15 Dec 1788** **Benita Fernández González** (dau. of Bartolomé Fernández & Inés González — sister of Joseph's wife Josefa! fol. 258; `PDF pp. 35–36, Book pp. 156–157`); Benita died 14 Nov 1800 (fol. 431). Had a natural son **Ventura** (b. 1 May 1803, fol. 161v) with Juana Pérez. Married (2nd) **30 Oct 1820** **María/Benita Fernández** (dau. of Francisco Fernández & Rosa do Viso of Santa María de Salamonde; `PDF p. 42, Book p. 163; PDF p. 82, Anexo p. 57`).
+  8. **Micaela Mosquera González** — named among the children on `PDF p. 38, Book p. 159`.
+  9. **Teresa Mosquera González** — est. b. 1781–1785; married **Andrés González** → son **Andrés** bapt. 26 Jan 1807 (fol. 185v; `PDF p. 43, Book p. 164`).
+
+---
+
+### Generation 4 — Late 18th Century (4th Great-Grandparents of Iván)
+
+- **Joseph Mosquera González**
+  - **Birth:** Date not found (est. c. 1762–1770, Piñeiro, San Ciprián de Las).
+  - **Marriage:** **28 November 1789**, San Ciprián de Las (Tomo 14.7.1, fol. 158; officiant Manuel Antonio Siota; witnesses José López of Piñeiro, D. Joseph Rafael & Isabel Arazo of Ouzas; `PDF p. 37, Book p. 158`).
+  - **Death:** **After 11 September 1826** — he is explicitly listed as alive (*"vecino de la de San Ciprián de Las"*, whereas his wife is *"ya difunta"*) in the 11 Sep 1826 baptism of his grandson Buenaventura (`PDF p. 34, Book p. 155`). *(Albino's synthesis on Book pp. 169 & 181 inadvertently wrote `falleció en 1789` and `hijo de Manuel y Micaela` — 1789 was his marriage year and his mother was Francisca González.)*
+- **Spouse:** **Josefa Fernández González**
+  - **Origin:** Lugar de Piñeiro, San Ciprián de Las.
+  - **Parents:** **Bartolomé Fernández** (d. before Dec 1788) and **Inés González**, vecinos of Piñeiro (`PDF pp. 36–37, Book pp. 157–158`). *(Her sister Benita married Joseph's brother Andrés.)*
+  - **Death:** **9 August 1818**, San Ciprián de Las (Tomo 14.7.1, Defunciones, fol. 416v; `PDF p. 37, Book p. 158`).
+- **Known Children:**
+  1. **Ignacio Mosquera Fernández** *(direct line — see Generation 5)* — b. **30 July 1795**, bapt. 3 Aug 1795.
+  2. **Rosa Mosquera Fernández** — b. 24 Feb 1800, bapt. 30 Mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v; mother mis-entered as "Josefa Pérez"; `PDF p. 36, Book p. 157`).
+  3. **Benito Mosquera Fernández** — named on `PDF p. 37, Book p. 158`.
+
+---
+
+### Generation 5 — 1795 – c. 1868 (3rd Great-Grandparents of Iván)
+
+- **Ignacio Mosquera Fernández**
+  - **Birth / Baptism:** Born **30 July 1795**, baptized **3 August 1795**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 144; officiant D. Jacobo González Novelle; godfather his uncle Andrés Mosquera; `PDF p. 35, Book p. 156`).
+  - **Migration:** Moved from Piñeiro (San Ciprián de Las) to neighboring **Santa Eugenia de Eiras** (San Amaro, Ourense), his wife's parish.
+  - **Death:** Book p. 158 (`PDF p. 37`) cites Eiras Tomo 14.5.5 (Defunciones) as **28 July 1878 at age 73**. However, grandson Jesús's civil birth record on **28 January 1871** (`PDF pp. 67–68, Anexos pp. 5–6`) explicitly records Ignacio as **already deceased (*"ya difunto"*)** and María Antonia as a widow (*"viuda"*). Combined with born 30 Jul 1795 + age 73, **28 July 1868** (1-digit transcription slip `1868` → `1878`) fits both the age and the 1871 record.
+- **Spouse:** **María Antonia López Pérez**
+  - **Birth / Baptism:** Born **9 December 1791**, baptized **11 December 1791**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 1; `PDF p. 33, Book p. 154`).
+  - **Parents:** **José López** and **Juana Pérez**, vecinos of Santa Eugenia de Eiras (both deceased before Sep 1826).
+  - **Death:** After 28 January 1871 (living widow when grandson Jesús was born — the only grandparent Jesús ever knew, `PDF p. 12, Book p. 9; Anexos pp. 5–6`).
+- **Known Children** *(all in Santa Eugenia de Eiras, Tomo 14.5.3; `PDF pp. 33–35, Book pp. 154–156`)*:
+  1. **Benito Hilario Mosquera López** — bapt. **14 Feb 1815** (fol. 32; book p. 155 has typo *"mil novecientos quince"* for *ochocientos*; godparents Juan Benito Mosquera & Rosa Puga).
+  2. **Carlos María Mosquera López** — (fol. 36, c. 1817–1818).
+  3. **Joseph Mosquera López** — b. 7 Mar 1820 (fol. 39v); lived in Ginzo-Eiras; married **Josefa Fernández** (dau. of Bartolomé Fernández & María López) → daughter **María Antonia** (San Ciprián de Las, Tomo 14.7.1, fol. 123v).
+  4. **Gabriel Mosquera López** *(direct line — see Generation 6)* — b. **15 March 1823**, bapt. 16 Mar 1823 (fol. 44v).
+  5. **Buenaventura Mosquera López** — b. 8 Sep 1826, bapt. 11 Sep 1826 (fol. 42v; godfather Buenaventura Mosquera of San Ciprián).
+  6. **Pascua Mosquera López** — b. 1829 (fol. 58; died in infancy).
+  7. **Manuel Mosquera López** — b. 1831 (fol. 61).
+  8. **Antonio Mosquera López** — b. 1832 (fol. 66); married **Juana Álvarez**; godparents of Gabriel's son Ramón (1861) and Antonio was godfather of Jesús (1871).
+  - *(Note: Albino's summary on Book p. 169 accidentally adds "Rosa" to Ignacio's children, conflating her with Ignacio's sister Rosa b. 1800.)*
+
+---
+
+### Generation 6 — 1823 – bef. 1918 (2nd Great-Grandparents of Iván)
+
+- **Gabriel Mosquera López**
+  - **Birth / Baptism:** Born **15 March 1823**, baptized **16 March 1823**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 44v; officiant Juan Benito Domínguez; `PDF p. 33, Book p. 154`).
+  - **Occupation:** Farmer (*labrador*), Santa Eugenia de Eiras.
+  - **Death:** Before son Ramón's trip to Cuba (prior to 1918); presumed buried in Eiras (`PDF pp. 12, 15, Book pp. 9, 12`).
+- **Spouse:** **Benita Seijo Puga** *(also written Benita Seijo López in civil birth record)*
+  - **Origin:** Santa Eugenia de Eiras / San Martín de Beariz (`PDF pp. 12, 32, Book pp. 9, 153`).
+  - **Parents:** **José Seijo** and **María de Puga**, labradores of Santa Eugenia de Eiras (both deceased before Feb 1861).
+  - **Death:** Before son Ramón's trip to Cuba.
+- **Known Children** *(Santa Eugenia de Eiras, Tomo 14.5.5; `PDF pp. 15, 32–33, Book pp. 12, 153–154`)*:
+  1. **Gregoria Mosquera Seijo** — b. 26 Oct 1854, bapt. 29 Oct 1854 (fol. 10v).
+  2. **Antonio Mosquera Seijo** — b. 13 Apr 1858, d. 13 Sep 1858 (fol. 27; referred to as *"Antonia"* in summaries on Book pp. 154 & 169).
+  3. **Ramón Mosquera Seijo** — b. 26 Feb 1861 (9 PM), bapt. 28 Feb 1861 (fol. 28v; godparents uncle Antonio Mosquera & Juana Álvarez). Livestock dealer (*ganadero*) who traded meat with Cuba and visited his brother Jesús in Santiago de Cuba.
+  4. **Emilio Mosquera Seijo** — farmer (*labrador*) in Eiras (baptism not located). Sold Jesús's inherited lands in Eiras under power of attorney, though the proceeds were never remitted (`PDF p. 15, Book p. 12`).
+  5. **Jesús Mosquera Seijo** *(direct line — see Generation 7)* — b. **26/27 January 1871**.
+
+---
+
+### Generation 7 — 1871 – 1948 (Paternal Great-Grandparents of Iván)
+
+- **Jesús Mosquera Seijo**
+  - **Birth:** **26 or 27 January 1871**, Santa Eugenia de Eiras, San Amaro, Ourense.
+    - *Parish baptism* (27 Jan 1871, Eiras Tomo 14.5.5; officiant D. Benito Rivera; godfather uncle Antonio Mosquera; witness sacristan Ángel Mosquera; `PDF p. 32, Book p. 153`) says *"nació el día de ayer"* (**26 Jan 1871**).
+    - *Civil birth record* (28 Jan 1871, Registro Civil de San Amaro, No. 9; `PDF pp. 12, 67–68, Book p. 9, Anexos pp. 5–6`) says *"a las diez de la noche del día de ayer"* (**27 Jan 1871** at 10 PM).
+  - **Life:** Tall, slender, kind-hearted, devoted to family. Sent to Cuba as a soldier during the **Cuban War** (*Guerra de Cuba*). After completing military service, remained in Cuba, bought a small dairy/livestock farm (*quinta*), and delivered milk to a hotel in Havana where he met **Catalina Vega Alonso**. After marrying, they sold the farm and opened a successful café called **"Hornos"** in Santiago de Cuba. Returned to Spain around **1918–1920**, withdrew their savings from **Banca Romero** just before it went bankrupt, and in **1920** bought the ~14-hectare estate **Finca de la Batundeira** (Parroquia de Velle, Ourense) from Florentina Cantón Caamaño and Elvira Pereira Cantón. Spent his final years blind from a detached retina (`PDF pp. 14–18, 21, Book pp. 11–15, 18`).
+  - **Death:** **15 July 1948**, Ourense (pulmonary edema; buried in the family pantheon in Velle; death record mistakenly stated age 74 instead of 77; `PDF p. 12, Book p. 9`).
+- **Spouse:** **Catalina Vega Alonso**
+  - **Birth:** **6 December 1885** (7 AM), Xares / Jares, A Veiga / La Vega, Ourense (Registro Civil de La Vega, Tomo 27, fol. 45, No. 197, registered 9 Dec 1885; `PDF pp. 13, 69–70, Book p. 10, Anexos pp. 7–8`). *(Book p. 10 prints "13 de diciembre", but the original birth certificate scan clearly reads "día seis de dicho [diciembre]".)*
+  - **Life:** Brought to Cuba as a young girl by an uncle along with her siblings Juan and Francisca (leaving half-sister Manuela in Jares). Worked in a Havana hotel where she met Jesús. Described by Albino as petite, energetic, strong-willed, and famous for roasting Cuban-style coffee beans in an iron pot at La Batundeira (`PDF pp. 14, 26, Book pp. 11, 23`). Pictured in **Photo nº 3** (`PDF p. 13, Book p. 10`).
+  - **Death:** **21 August 1963**, Ourense; buried in the family pantheon in Velle (`PDF p. 13, Book p. 10; Anexo p. 7` marginal note).
+  - *For Catalina Vega Alonso's full documented ancestry in Xares / Trives, see [Connected Maternal Ancestry: Vega–Alonso Line](#connected-maternal-ancestry-vegaalonso-line) below.*
+- **Children** *(born in Cuba; `PDF pp. 13, 27–30, 49, Book pp. 10, 24–27, 170`)*:
+  1. **Ramón Mosquera Vega** — cabinetmaker (*ebanista*) in La Lonia; married a young woman from Cebollino; had a daughter who died young; Ramón also died young (`PDF pp. 27–28, Book pp. 24–25`).
+  2. **Antonio Mosquera Vega** *(direct line — see Generation 8)*.
+  3. **Benita Mosquera Vega** — married **Juan Cid Prado**; emigrated to **Buenos Aires, Argentina** after the Spanish Civil War; returned briefly for the inheritance partition and later the FENOSA sale, selling her remaining parcel in *O Espadañal* to her brother Antonio before returning to Argentina, where she died (`PDF pp. 28–30, Book pp. 25–27`).
+     - Son: **Juan Cid Mosquera ("Chicho")**, who visited La Batundeira with his wife in **2002** (pictured in **Photo nº 10**, `PDF p. 29, Book p. 26`).
+  4. **Jesusa Mosquera Vega** — born **14 September 1916**, La Habana, Cuba (`PDF p. 9, Book p. 6`; summary on `Book p. 170` says 1914). Married **1936** **Albino Sanjuán Rodríguez** (b. 15 Sep 1911, Jares-La Vega, schoolteacher/*Maestro*, son of Francisco & Ana; d. 5 Jan 1975, Ourense, buried in Velle). Living in 2004 (pictured in Photos nº 2, 3, 10).
+     - Son: **Albino Sanjuán Mosquera** (b. 19 Jan 1937, Velle, Ourense — author of the *Memorandum*, police officer; m. **María del Carmen Velo Domínguez** of Puebla de Trives → daughter **María Belén Sanjuán Velo** → **Caride** line).
+     - Daughter: **María del Carmen Sanjuán Mosquera ("Mary")**.
+
+*(Note: Book p. 12 says "cinco hijos", while Book pp. 10, 25, and 170 consistently list four children: Ramón, Antonio, Benita, and Jesusa — possibly an infant died in Cuba, or it was a slip for Antonio's five children mentioned earlier on Book p. 10.)*
+
+---
+
+### Generation 8 — 20th Century (Paternal Grandparents of Iván)
+
+- **Antonio Mosquera Vega**
+  - **Parents:** Jesús Mosquera Seijo & Catalina Vega Alonso.
+  - **Life:** Inherited the *"casa nueva"* (former bodega and hayloft) in the 1949–1952 estate partition of La Batundeira. When **FENOSA** purchased most of La Batundeira to build the Velle hydroelectric power plant, Antonio bought his sister Benita's share of the remaining upper parcel (**O Espadañal**), lived temporarily in La Lonia, and built a new house on the remaining Batundeira/Espadañal land (`PDF pp. 29–30, Book pp. 26–27`). Pictured in **Photo nº 3** (`PDF p. 13, Book p. 10`).
+  - **Death:** Deceased before January 2004 (`PDF p. 13, Book p. 10`: *"todos ellos ya fallecidos"*).
+- **Spouse:** **María López López ("Maruja")**
+  - **Marriage:** Mid-20th century (c. 1940s; book p. 25 writes *"allá por mediados de 1900"*).
+  - **Life:** Pictured in **Photo nº 3** (`PDF p. 13, Book p. 10`) and hosting the 2002 family gathering at her home in La Batundeira in **Photo nº 10** (`PDF p. 29, Book p. 26`).
+- **Children** *(all 5 named on `PDF p. 13, Book p. 10` & `PDF p. 28, Book p. 25`, and pictured as children in **Photo nº 3**)*:
+  1. **Catalina Mosquera López ("Caty")** — married **Gonzalo** (deceased before 2004; gifted Albino the 1936 book *Parroquia de Velle*, `PDF p. 8, Book p. 5`); pictured in Photos nº 3 and nº 10.
+  2. **Antonio Mosquera López ("Toñito")** — pictured in Photo nº 3.
+  3. **Ramón Mosquera López** *(direct line — see Generation 9)* — pictured in Photo nº 3.
+  4. **Jesús Mosquera López** — pictured in Photo nº 3.
+  5. **Francisco Mosquera López** — pictured in Photo nº 3.
+
+---
+
+### Generation 9 — Parents of Iván
+
+- **Ramón Mosquera López**
+  - **Parents:** Antonio Mosquera Vega & María López López ("Maruja").
+  - **Documented appearances in source:** Named on `PDF p. 13 (Book p. 10)` and `PDF p. 28 (Book p. 25)`; pictured as a child in **Photo nº 3** (`PDF p. 13, Book p. 10`, second row between abuela Catalina Vega Alonso and aunt Jesusa Mosquera Vega).
+- **Spouse:** **[Mother — surname Paulo]** *(details to be added by Iván)*.
+- **Known Children:**
+  1. **Iván Mosquera Paulo** *(see Generation 10)*. *(Additional siblings, if any, to be added.)*
+
+---
+
+### Generation 10 — Present
+
+- **Iván Mosquera Paulo**
+  - **Father:** Ramón Mosquera López.
+  - **Relationship to author Albino Sanjuán Mosquera:** First cousin once removed (Albino is the first cousin of Ramón Mosquera López; both share grandparents **Jesús Mosquera Seijo** and **Catalina Vega Alonso**).
+
+---
+
+## Connected Maternal Ancestry: Vega–Alonso Line
+
+Because **Catalina Vega Alonso** (1885–1963) is Iván's paternal great-grandmother, Albino's extensive research into her ancestry in **Santa María de Xares (Jares, A Veiga / La Vega, Ourense)** and **Sobrado de Trives** (`PDF pp. 13, 49–60, 69–79; Book pp. 10, 170–181; Anexos pp. 7–8, 22, 41–46, 50–51`) also belongs directly to Iván's family tree:
+
+```mermaid
+flowchart TD
+    BVEGA["<b>Benito Vega</b> (Sobrado de Trives)<br/>m. Josefa Barrio"]
+    PDIEG["<b>Pedro [Fernández]</b> & <b>Águeda Diéguez</b><br/><i>Xares</i>"]
+    TPER["<b>Tirso Pérez</b> & <b>Dorotea Rodríguez</b>"]
+    DALO["<b>Domingo Alonso</b> & <b>Sebastiana Fernández</b>"]
+    FVAZ["<b>Felipe Vázquez</b> & <b>Josefa López</b><br/><i>Edreira, La Vega</i>"]
+
+    JAVEGA["<b>Juan Antonio Vega Barrio</b><br/>c. 1771 – 28 Nov 1852 (age 81) · Xares<br/>m. <b>Vicenta Fernández Diéguez</b><br/><i>Children: Juan Inocencio, Ramona, Mª Ángeles (m. Jerónimo Yáñez), Cayetana</i>"]
+
+    JIVEGA["<b>Juan Inocencio Vega Fernández</b><br/>1 Jul 1820 – 22 Feb 1872 · Xares<br/>m. (1) 3 Feb 1844 <b>Teresa Pérez Rodríguez</b><br/><i>(2) Catalina Rodríguez → Constantino, Teresa</i>"]
+    PALO["<b>Pedro Alonso Fernández</b><br/>m. <b>Cecilia Vázquez López</b><br/><i>Xares</i>"]
+
+    FVEGA["<b>Francisco Vega Pérez</b><br/>14 Oct 1846 – aft. 1889 · Xares (La Carreira)<br/><i>Carpenter & Sacristan of Xares (brother: Domingo)</i><br/>m. (2nd marriage) <b>Sebastiana Alonso Vázquez</b> (b. 28 Nov 1847)"]
+
+    CAT["<b>Catalina Vega Alonso</b> (6 Dec 1885 – 21 Aug 1963)<br/><i>Siblings: Juan, Francisca (to Cuba); half-sister Manuela (in Xares)</i><br/>m. <b>Jesús Mosquera Seijo</b> (1871–1948)"]
+
+    BVEGA --> JAVEGA
+    PDIEG --> JAVEGA
+    JAVEGA --> JIVEGA
+    TPER --> JIVEGA
+    DALO --> PALO
+    FVAZ --> PALO
+    JIVEGA --> FVEGA
+    PALO --> FVEGA
+    FVEGA --> CAT
+```
+
+---
+
+## Source Verification & Discrepancy Notes
+
+A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168–170, 181–182`) against his own transcriptions (`Book pp. 152–168`) and the original manuscript photocopies (`Anexos`) identified the following discrepancies:
+
+| # | Person / Topic | Book Summary Says | Primary Record / Original Scan Shows | Resolution |
+|---|---|---|---|---|
+| 1 | **Bernardo Mosquera** | Listed as son of Adrián Mosquera (`Book p. 168`) | Four parish baptisms (`Book pp. 166–167; Anexos pp. 61–63`) and Albino's own image captions (*"nieta/nieto de Antonio Mosquera"*) explicitly state Bernardo's parents are **Antonio Mosquera & Micaela Sobreira** | **Corrected:** Bernardo is Antonio's **son** (brother of Manuel), not Antonio's brother. |
+| 2 | **Surname *Pérez Mosquera*** | Albino suspects "Pérez" was a scribal error (`Book pp. 166, 168`) | Original 8 May 1720 marriage (`Anexo p. 60`) writes *"Anto. Pérez"* in the margin, *"Anto. Mosqra. hijo de Adrián Pérez Mosqra."* in the text, and lists *"Anto. Pérez, Michaela Sobreyra"* as witnesses 7 days later; 1779 baptism (`Anexo p. 63`) repeats *"Bernardo Pérez Mosquera"* & *"Antonio Pérez Mosquera"* | Recorded as compound surname **(Pérez) Mosquera**, later simplified to **Mosquera**. |
+| 3 | **Antonio Mosquera death** | `6-8-1765` (`Book p. 165`) | Original parish death record (`Anexo p. 58`) clearly writes *"El día **diez y seis** de Agosto del año de mil setecientos sesenta y cinco"* | **16 August 1765** (buried 17 Aug 1765). |
+| 4 | **Micaela Sobreira death** | Chart on `Book p. 182` prints `(+ 1720)` | Original funeral record (`Anexo p. 59`, `Book p. 165`) is **17 January 1769**; 1720 was her marriage year | **Funeral 17 January 1769** (married 8 May 1720). |
+| 5 | **Joseph Mosquera González** | `Book pp. 169 & 181` say *"hijo de Manuel y Micaela ... falleció en 1789"* | Marriage record (`Book p. 158`) proves his mother was **Francisca González** and he **married** on **28 Nov 1789**; grandson Buenaventura's baptism (`Book p. 155`) proves Joseph was **still alive on 11 Sep 1826** | **Corrected:** Son of Manuel & Francisca; married 1789; died **after 11 Sep 1826**. |
+| 6 | **Ignacio Mosquera death** | `Book p. 158` prints `28-7-1878 a la edad de 73 años` | Civil birth record of grandson Jesús on **28 Jan 1871** (`Anexos pp. 5–6`) states Ignacio is **"ya difunto"** and wife is *"viuda"*. Born 30 Jul 1795 + age 73 = **1868** | Flagged as likely **28 July 1868** (1-digit slip for 1878); both dates noted. |
+| 7 | **Benito Hilario baptism** | `Book p. 155` types *"mil novecientos quince"* (1915) | Recorded in Eiras Tomo 14.5.3 (1791–1853), fol. 32 | Clear typo for **14 February 1815**. |
+| 8 | **Rosa (Ignacio's sister vs daughter)** | `Book p. 169` includes *Rosa* among Ignacio's children | `Book pp. 154–157` show *Rosa* (b. 1800) was Ignacio's **sister** (daughter of Joseph & Josefa), not his daughter | Placed under Joseph & Josefa. |
+| 9 | **Jesús Mosquera Seijo birth** | Civil birth (`Anexo p. 5`, 28 Jan 1871) says *"10 de la noche del día de ayer"* (**27 Jan**); Parish baptism (`Book p. 153`, 27 Jan 1871) says *"nació el día de ayer"* (**26 Jan**) | Both are primary records 1 day apart | Recorded as **26/27 January 1871**. |
+| 10 | **Catalina Vega Alonso birth** | `Book p. 10` prints `13 de diciembre de 1885` | Original civil birth certificate (`Anexo p. 7`, registered 9 Dec 1885) clearly reads *"nació ... el día **seis** de dicho [diciembre]"* | **6 December 1885**. |
+| 11 | **Jesusa Mosquera Vega birth** | `Book p. 6` gives **14 Sep 1916**; `Book p. 170` says **1914** | `Book p. 6` gives full exact date | **14 September 1916** (1914 noted as variant). |
+| 12 | **Juana (dau. of Blas de la Iglesia & Teresa Mosquera)** | `Book p. 167` transcribes *"mil ochocientos diecinueve"* (1819) | Original scan (`Anexo p. 64`) margin reads **1810** and text reads *"mil ochocientos diez"* | **16 December 1810** (bapt. 19 Dec 1810). |
+
+---
+
+## Next Steps to Complete the Modern & Ancient Ends
+
+1. **Modern generations (Generations 8–10):**
+   - Add birth/marriage/death dates and places for **Antonio Mosquera Vega**, **María López López ("Maruja")**, and their five children (**Caty, Toñito, Ramón, Jesús, Francisco**).
+   - Add your mother's full name (**Paulo**), parents, marriage date, and any siblings, spouses, or children in your generation.
+   - Add any descendants of your aunts and uncles (Mosquera López branches) if you want a broader family tree.
+2. **Pushing further back (pre-1700, Generation 0):**
+   - Because Vilar de Rey parish books before 1771 are missing in the Diocesan Archive, check **notarial protocols** (*Protocolos Notariales* in the Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) and the **Catastro de Ensenada (1752–1753)** for **San Miguel de Vilar de Rey** and **San Ciprián de Las** (where Antonio Mosquera and his household in Piñeiro should appear in full detail!).
+   - Check **Cuban civil/parish records** (La Habana / Santiago de Cuba, c. 1898–1920) for the exact marriage date of Jesús Mosquera Seijo & Catalina Vega Alonso and the birth dates of Ramón, Antonio, Benita, and Jesusa.
