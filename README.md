@@ -3,6 +3,10 @@
 > 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)  
 > 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera)
 
+> [!TIP]
+> **🤝 ¡Contribuciones y Pull Requests bienvenidas!**  
+> Si tienes datos, correcciones o nuevas ramas familiares que amplíen este árbol, **las Pull Requests (y los Issues) son muy bienvenidas** siempre que incluyan **evidencia documental** (partidas parroquiales o del Registro Civil, protocolos notariales, Catastro de Ensenada, esquelas, fotografías antiguas o estudios genealógicos publicados). Por favor, consulta [Agents.md](Agents.md) para mantener sincronizadas las ediciones en español e inglés junto con `data/mosquera.json` y `data/mosquera.ged`.
+
 ---
 
 ## 🙏 En Agradecimiento y Memoria de Albino Sanjuán Mosquera (1937–2022)
@@ -81,3 +85,190 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 - **Identificación de Joseph (José Antonio) Mosquera González:** Casado en **1789** y vivo aún en **1826** (Libro pp. 155 y 158; el resumen de pp. 169 y 181 confundió 1789 con su defunción); el árbol independiente `seixalbo` lo identifica con **José Antonio Mosquera González**, nacido el **13 ene 1764** en Piñeiro (casado con 25 años).
 - **Fechas exactas y correcciones documentales:** Antonio Mosquera falleció el **16 ago 1765** (Anexo p. 58, no el 6 ago); funerales de Micaela Sobreira el **17 ene 1769** (Anexo p. 59); Catalina Vega Alonso nació el **6 dic 1885** (Anexo p. 7, no el 13 dic); Ignacio Mosquera ya había fallecido antes de enero de 1871 (Anexos pp. 5–6, apuntando al **28 jul 1868** con 73 años).
 - **Registros contemporáneos e historia local:** La esquela de «Maruja» la registra como **María López Pazos** (*«Viuda de Antonio Mosquera Vega»*, f. **23 jul 2018**, 97 años, Santa Marta de Velle); **Jesusa Mosquera Vega** falleció el **24 ene 2009** y **Albino Sanjuán Mosquera** el **15 jul 2022**. Asimismo, se confirma que **A Batundeira** fue sede medieval de la **Encomienda de la Orden de Alcántara** y que la **Banca Pedro Romero y Hermanos** quebró el **18–19 nov 1921**, apenas un año después de que Jesús Mosquera Seijo retirase sus ahorros para comprar la finca en 1920.
+
+---
+
+## 📊 Estadísticas, Cronología, Mapa y Patrimonio Familiar
+
+### 1. Cifras Clave del Árbol
+
+| Indicador | Valor |
+|---|---|
+| **Individuos documentados** | **125** en [data/mosquera.json](data/mosquera.json) · **130** en [data/mosquera.ged](data/mosquera.ged) |
+| **Unidades familiares** | **47** familias (JSON) · **49** familias (GEDCOM) |
+| **Generaciones directas (línea Mosquera)** | **10 generaciones** ininterrumpidas (s. XVII – presente) |
+| **Profundidad histórica total** | **~580 años** (desde c. 1440 vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
+| **Salto generacional medio (padre → hijo Mosquera)** | **35,0 años** (rango: 28 a 48 años; Gabriel tuvo a Jesús con 47/48 años) |
+| **Países de residencia documentados** | **3** (España/Galicia, Cuba y Argentina) |
+| **Nombres propios más repetidos** | María (12), Francisco (7), Juan (7), Antonio (6), Manuel (5), Catalina (5), Teresa (4), Bartolomé (4), Benito (4) |
+| **Apellidos más frecuentes** | Mosquera (49), López (27), González (24), Pérez (11), Rodríguez (10), Toubes (9), Fernández (9), Vázquez (8), Seijo (8) |
+
+---
+
+### 2. Longevidad y Percentiles de Años de Vida
+
+Cálculo exacto sobre los **22 familiares** con años de nacimiento/bautismo y defunción documentados (incluyendo el análisis separado de los **20 adultos** que superaron la mortalidad infantil `< 5 años`):
+
+| Muestra | n | Mín | P10 | P25 | Mediana (P50) | Media | P75 | P90 | Máx |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Todos los registros** *(incl. 2 fallecimientos infantiles)* | 22 | 0 | 50,1 | 66,2 | **72,0** | 67,5 | 81,0 | 84,8 | 97 |
+| **Adultos (≥ 5 años)** | 20 | 50 | 61,8 | 69,2 | **75,0** | **74,3** | 81,5 | 85,7 | **97** |
+
+**Evolución de la longevidad adulta por siglo de nacimiento:**
+
+| Siglo de nacimiento | n | Media (años) | Mediana (años) | Rango (Mín – Máx) |
+|---|---:|---:|---:|---|
+| **Siglos XVI–XVII** (1500–1699) | 5 | 67,8 | 70,0 | 50 – 81 |
+| **Siglo XVIII** (1700–1799) | 6 | 75,3 | 75,5 | 66 – 83 |
+| **Siglo XIX** (1800–1899) | 5 | 71,6 | 77,0 | 51 – 83 |
+| **Siglo XX** (1900–1999) | 4 | **84,2** | **88,5** | 63 – 97 |
+
+```mermaid
+xychart-beta
+    title "Edad media y mediana de adultos (≥5 años) por siglo de nacimiento"
+    x-axis ["s. XVI-XVII", "s. XVIII", "s. XIX", "s. XX"]
+    y-axis "Años de vida" 50 --> 95
+    bar [67.8, 75.3, 71.6, 84.2]
+    line [70.0, 75.5, 77.0, 88.5]
+```
+
+> **Top 5 miembros más longevos documentados:** **María López Pazos («Maruja»)** (97 años, c. 1921–2018), **Jesusa Mosquera Vega** (92 años, 1916–2009), **Albino Sanjuán Mosquera** (85 años, 1937–2022), **Diego González** (83 años, 1704–1787) y **Emilio Mosquera Seijo** (83 años, 1864–1948) — seguidos por **Capitán Francisco I Vázquez de Toubes** (81 años, 1572–1653) y **Juan Antonio Vega Barrio** (81 años, c. 1771–1852).
+
+---
+
+### 3. Cronología Histórica (Siglos XV – XXI)
+
+| Época / Año | Hito Familiar y Contexto Histórico |
+|---|---|
+| **c. 1440 – 1516** | Época medieval/renacentista de las líneas secundarias conectadas: **García II Díaz de Cadórniga** (Montederramo) y **Pedro IV Vázquez de Puga** con **Sancha Bella Mosquera** († >1516, Santo Domingo de Ribadavia). |
+| **1572 – 1630** | Bautismo del **Capitán Francisco I Vázquez de Toubes** (1572, Osmo), su boda en 1623 con María Antonia González de Riobó y nacimiento de **Francisco II Vázquez de Toubes** (1630, *Escribano de S.M.*, Casa da Touza en Navío). |
+| **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** costea el **cruceiro de Santa Baia de Laias (1661)** con su segunda mujer Isabel de Losada y otorga testamento (14 sep 1669). Su hija **Doña Luisa Mosquera Nóvoa Puga** casa c. 1666 con **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
+| **c. 1660 – 1700** | Viven en **San Miguel de Vilar de Rei (Cenlle)** los antepasados paternos más antiguos documentados: **Adrián (Pérez) Mosquera** e **Isabel García de Retorta**. En 1682 nace **Lorenzo Gallego Pérez** (Freás, Punxín) y en 1700 casan **Antonio de Toubes** y **Francisca Villamarín Sarmiento** en Soutolongo. |
+| **1720 – 1765** | **Antonio (Pérez) Mosquera García** casa el **8 may 1720** con **Micaela Sobreira López** (1702–1769) en **Piñeiro, San Cibrao de Lás**. En **1752**, el **Catastro de Ensenada** registra la hacienda de **Diego González** en Alemparte (5 casas, ~18 fincas). Antonio fallece el **16 ago 1765** y es sepultado en la capilla mayor con 11 sacerdotes. |
+| **1761 – 1801** | **Manuel Mosquera Sobreira** casa en 1761 con **Francisca González Toubes** (enlazando la rama Toubes/Pazo de Dés). Nacen **Joseph (José Antonio) Mosquera González** (1764) y su hijo **Ignacio Mosquera Fernández** (1795). |
+| **c. 1814 – 1871** | **Ignacio Mosquera («Sacristán»)** se traslada a **Santa Ouxea de Eiras** tras casar con **María Antonia López Pérez** (1791). Nacen **Gabriel Mosquera López** (1823), **Antonio Mosquera López** (1832, origen de la rama prima `seixalbo`) y **Jesús Mosquera Seijo** (26/27 ene 1871). |
+| **c. 1895 – 1920** | **Jesús Mosquera Seijo** marcha como soldado a la **Guerra de Cuba**, conoce en La Habana a **Catalina Vega Alonso** (nac. 1885 en Xares) y regentan la cafetería **«Hornos»** en Santiago de Cuba, donde nacen sus hijos (incluido **Antonio Mosquera Vega**). |
+| **1920 – 1921** | Regreso a Galicia: retiran sus ahorros de la **Banca Romero** y compran **Finca de la Batundeira** (14 ha, antigua **Encomienda de la Orden de Alcántara** en Velle, Ourense) en **1920**, justo un año antes de la quiebra histórica de Banca Romero (**18–19 nov 1921**). |
+| **1936 – 1963** | Bodas en La Batundeira: **Jesusa Mosquera Vega** (1936, madre de Albino) y **Antonio Mosquera Vega** con **María López Pazos («Maruja»)** (c. 1940s, padres de Caty, Toñito, **Ramón**, Jesús y Francisco). Emigración de **Benita** a Buenos Aires y venta posterior de la parte baja de la finca a **FENOSA** para el embalse de Velle. |
+| **2004 – 2026** | **Albino Sanjuán Mosquera** (1937–2022) redacta su *Memorandum* (2004); en 2026 se digitaliza, audita frente a manuscritos y archivos externos y se publica en GitHub y Geneanet (`ivmosquera`). |
+
+---
+
+### 4. Mapa Geográfico Interactivo de Ubicaciones y Ruta Migratoria
+
+*(GitHub renderiza este mapa GeoJSON de forma interactiva: haz clic en cada pin para ver su vínculo con la familia y la línea azul muestra el recorrido directo de los Mosquera desde Vilar de Rei hasta Cuba y Velle.)*
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "San Miguel de Vilar de Rei (Cenlle)", "era": "s. XVII – XVIII", "detail": "Origen de Adrián (Pérez) Mosquera e Isabel García de Retorta; rama de Bernardo Mosquera; sepultura de Micaela Sobreira (1769).", "marker-color": "#8b5e3c" },
+      "geometry": { "type": "Point", "coordinates": [-8.0667, 42.3417] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Piñeiro, San Cibrao de Lás (San Amaro)", "era": "1720 – c. 1810", "detail": "4 generaciones Mosquera (Antonio, Manuel, Joseph, Ignacio); boda 1720; junto al Castro de San Cibrao de Lás.", "marker-color": "#8b5e3c" },
+      "geometry": { "type": "Point", "coordinates": [-8.0270, 42.3610] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Alemparte (San Cibrao de Lás)", "era": "s. XVI – XVIII", "detail": "Diego González (1704–1787, Catastro 1752) y Doña Magdalena de Toubes y Villamarín; María González de Alemparte (s. XVI).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0340, 42.3560] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa Ouxea de Eiras (San Amaro)", "era": "1815 – 1948", "detail": "Ignacio Mosquera ('Sacristán'), María Antonia López Pérez, Gabriel Mosquera López, Jesús Mosquera Seijo y rama prima seixalbo.", "marker-color": "#8b5e3c" },
+      "geometry": { "type": "Point", "coordinates": [-8.0380, 42.3710] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "San Fiz de Navío · Casa da Touza (San Amaro)", "era": "1630 – 1765", "detail": "Solar de Francisco II Vázquez de Toubes y Antonio de Toubes (1673); defunción de Doña Magdalena de Toubes (7 jun 1765).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0740, 42.3670] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "San Miguel de Osmo · Casa dos Toubes (Cenlle)", "era": "s. XVI – XVII", "detail": "Álvaro Vázquez de Toubes, Capitán Francisco I Vázquez de Toubes (1572) y solar histórico de los Toubes.", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0970, 42.3330] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa Baia de Laias · Cruceiro 1661 (Cenlle)", "era": "s. XVII", "detail": "Don Juan López Mosquera Bahamonde y Puga (test. 1669), promotor del cruceiro de 1661 de la iglesia de Laias.", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0630, 42.3340] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa María de Freás (Punxín)", "era": "s. XVII – XVIII", "detail": "Línea Gallego–Araújo (Francisco Gallego, Lorenzo 1682, Bartolomé 1715, Lucía Escolástica 1746).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0050, 42.3670] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Convento de Santo Domingo (Ribadavia)", "era": "s. XV – XVI", "detail": "Lugar de sepultura de Pedro IV Vázquez de Puga y Sancha Bella Mosquera († >1516, rama secundaria).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.1440, 42.2880] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Pazo de Dés · Santa María de Soutolongo (Lalín)", "era": "s. XVII – XVIII", "detail": "Señorío de Don Diego Oxea Sarmiento Vilamarín y Doña Luisa Mosquera Nóvoa Puga; boda de Antonio de Toubes (1700).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.1650, 42.6420] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa María de Xares (A Veiga, Ourense)", "era": "s. XVIII – XIX", "detail": "Origen de Catalina Vega Alonso (1885), Francisco Vega Pérez (carpintero y sacristán) y Albino Sanjuán Rodríguez.", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-7.0150, 42.2660] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "A Batundeira · Santa Marta de Velle (Ourense)", "era": "1920 – presente", "detail": "Antigua Encomienda de la Orden de Alcántara; finca adquirida en 1920 por Jesús Mosquera Seijo y Catalina Vega Alonso; hogar de Antonio Mosquera Vega y Maruja.", "marker-color": "#1e7e34" },
+      "geometry": { "type": "Point", "coordinates": [-7.8480, 42.3580] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "La Habana (Cuba)", "era": "c. 1898 – 1916", "detail": "Donde se conocieron Jesús Mosquera Seijo y Catalina Vega Alonso; nacimiento de Jesusa Mosquera Vega (1916).", "marker-color": "#d97706" },
+      "geometry": { "type": "Point", "coordinates": [-82.3666, 23.1136] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santiago de Cuba (Cuba)", "era": "c. 1905 – 1918", "detail": "Cafetería 'Hornos' de Jesús Mosquera Seijo y Catalina Vega Alonso; visita de Ramón Mosquera Seijo.", "marker-color": "#d97706" },
+      "geometry": { "type": "Point", "coordinates": [-75.8219, 20.0247] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Buenos Aires (Argentina)", "era": "Post-1939 – presente", "detail": "Emigración de Benita Mosquera Vega y Juan Cid Prado (hijo Juan 'Chicho' Cid Mosquera).", "marker-color": "#6b7280" },
+      "geometry": { "type": "Point", "coordinates": [-58.3816, -34.6037] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ruta directa Mosquera (s. XVII – XX)", "stroke": "#2563eb", "stroke-width": 2.5 },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-8.0667, 42.3417],
+          [-8.0270, 42.3610],
+          [-8.0380, 42.3710],
+          [-82.3666, 23.1136],
+          [-75.8219, 20.0247],
+          [-7.8480, 42.3580]
+        ]
+      }
+    }
+  ]
+}
+```
+
+---
+
+### 5. Lugares Históricos, Pazos y Monumentos Vinculados a la Familia
+
+| Lugar y Vínculo Familiar | Fotografía (Wikimedia Commons) | Enlaces |
+|---|---|---|
+| **Castro de San Cibrao de Lás** *(San Amaro / Punxín)* — Junto al lugar de **Piñeiro**, hogar de 4 generaciones de Mosquera (1720–1810s) y citado por Albino en `Libro pp. 159–160`. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-19._Castro_de_San_Cibrao_de_Las_-_Galiza-5.jpg?width=420" width="240" alt="Castro de San Cibrao de Las" /> | [Galipedia](https://gl.wikipedia.org/wiki/Castro_de_San_Cibrao_de_Las) · [Commons](https://commons.wikimedia.org/wiki/Category:Castro_de_San_Cibrao_de_Las) |
+| **Casa dos Toubes / Casa do Outeiro** *(San Miguel de Osmo, Cenlle)* — Solar histórico de la estirpe **Toubes** (hoy *Finca Pazo de Toubes*), vinculada a Álvaro y Capitán Francisco I Vázquez de Toubes (1572–1630). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_do_outeiro_cheminea.JPG?width=420" width="240" alt="Casa dos Toubes - Osmo" /> | [Galipedia](https://gl.wikipedia.org/wiki/Casa_dos_Toubes) · [Vilar de Rei](https://gl.wikipedia.org/wiki/Vilar_de_Rei,_Cenlle) · [Eiras](https://gl.wikipedia.org/wiki/Eiras,_San_Amaro) |
+| **Convento de Santo Domingo** *(Ribadavia, Ourense)* — Templo gótico donde fueron sepultados **Pedro IV Vázquez de Puga** y **Sancha Bella Mosquera** († >1516, rama medieval secundaria). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Convento_e_igrexa_de_Santo_Domingo,_Ribadavia.jpg?width=420" width="240" alt="Convento de Santo Domingo de Ribadavia" /> | [Commons](https://commons.wikimedia.org/wiki/Category:Convent_of_San_Domingos_de_Ribadavia) |
+| **Igrexa de Santa Marta de Velle** *(Ourense)* — Parroquia de **La Batundeira** y panteón familiar donde descansan Jesús Mosquera Seijo, Catalina Vega Alonso, María López Pazos («Maruja») y la familia Sanjuán Mosquera. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg?width=420" width="240" alt="Igrexa de Santa Marta de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg) |
+| **Encoro de Velle** *(Río Miño, Ourense)* — Salto hidroeléctrico construido por **FENOSA** sobre la parte baja de la **Finca de la Batundeira**, donde estuvo el alcornoque milenario y la antigua *Encomienda de la Orden de Alcántara*. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Encoro_de_Velle,_Ourense,_Galiza.jpg?width=420" width="240" alt="Encoro de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Encoro_de_Velle,_Ourense,_Galiza.jpg) |
+| **Igrexa de Santa María de Xares** *(A Veiga, Ourense)* — Parroquia natal de **Catalina Vega Alonso** (1885) y de **Albino Sanjuán Rodríguez** (1911), donde **Francisco Vega Pérez** fue carpintero y sacristán. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_Xares,_A_Veiga_01.jpg?width=420" width="240" alt="Igrexa de Xares, A Veiga" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_Xares,_A_Veiga_01.jpg) |
+
+**Otros bienes patrimoniales clave (fichas externas):**
+- **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Conserva grabada la inscripción original *«AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER»* — [Ver ficha en Patrimonio Galego](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
+- **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* y **Pazo de Bergazos** *(Donsión, Lalín)*: Solar de **Don Diego Oxea Sarmiento Vilamarín** y **Doña Luisa Mosquera Nóvoa Puga** (padres de Francisca Villamarín Sarmiento y de Beatriz, cuya unión en 1696 con Francisco Gil Taboada enlazó ambos pazos y dio origen a la rama del virrey del Perú Francisco Gil de Taboada) — [Ficha del Pazo de Bergazos en Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).

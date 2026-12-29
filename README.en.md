@@ -3,6 +3,10 @@
 > 🌐 **Language / Idioma:** English (current) · [Versión en español (README.md)](README.md)  
 > 🌳 **Interactive Tree on Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera)
 
+> [!TIP]
+> **🤝 Contributions & Pull Requests Welcome!**  
+> If you have records, corrections, or new family branches to expand this tree, **Pull Requests (and Issues) are very welcome** as long as they include **documentary evidence** (parish or civil registry entries, notarial protocols, Catastro de Ensenada, obituaries, historic family photos, or published genealogical studies). Please check [Agents.md](Agents.md) to keep both the Spanish and English editions synchronized alongside `data/mosquera.json` and `data/mosquera.ged`.
+
 ---
 
 ## 🙏 In Gratitude and Memory of Albino Sanjuán Mosquera (1937–2022)
@@ -81,3 +85,190 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 - **Identification of Joseph (José Antonio) Mosquera González:** Married in **1789** and still alive in **1826** (Book pp. 155 & 158; pp. 169 & 181 misprinted 1789 as his death year); independent Geneanet tree `seixalbo` identifies him with **José Antonio Mosquera González**, born **13 Jan 1764** in Piñeiro (marrying at age 25).
 - **Exact dates verified from original scans:** Antonio Mosquera died **16 Aug 1765** (Anexo p. 58, not 6 Aug); Micaela Sobreira's funeral was **17 Jan 1769** (Anexo p. 59); Catalina Vega Alonso was born **6 Dec 1885** (Anexo p. 7, not 13 Dec); Ignacio Mosquera was already deceased by Jan 1871 (Anexos pp. 5–6), pointing to **28 Jul 1868** (age 73).
 - **Modern records & historical context:** Maruja's obituary records her as **María López Pazos** (*"Viuda de Antonio Mosquera Vega"*, d. **23 Jul 2018**, age 97, Santa Marta de Velle); **Jesusa Mosquera Vega** died **24 Jan 2009** and **Albino Sanjuán Mosquera** died **15 Jul 2022**. Historical records also confirm that **A Batundeira** was the medieval Galician headquarters of the **Order of Alcántara's Encomienda de la Batundeira**, and that **Banca Pedro Romero y Hermanos** collapsed on **18–19 Nov 1921**, just one year after Jesús Mosquera Seijo withdrew his savings in 1920 to buy the estate.
+
+---
+
+## 📊 Statistics, Timeline, Map & Family Heritage
+
+### 1. Key Tree Metrics
+
+| Metric | Value |
+|---|---|
+| **Documented individuals** | **125** in [data/mosquera.json](data/mosquera.json) · **130** in [data/mosquera.ged](data/mosquera.ged) |
+| **Family units** | **47** families (JSON) · **49** families (GEDCOM) |
+| **Direct paternal generations (Mosquera line)** | **10 unbroken generations** (17th c. – present) |
+| **Total historical time span** | **~580 years** (from c. 1440 via secondary nobiliary lines; from 1661/1682 via direct records) |
+| **Average father-to-son gap (direct Mosquera line)** | **35.0 years** (range: 28–48 yrs; Gabriel was 47/48 when Jesús was born) |
+| **Countries of documented residence** | **3** (Spain/Galicia, Cuba, and Argentina) |
+| **Most frequent given names** | María (12), Francisco (7), Juan (7), Antonio (6), Manuel (5), Catalina (5), Teresa (4), Bartolomé (4), Benito (4) |
+| **Most frequent surnames** | Mosquera (49), López (27), González (24), Pérez (11), Rodríguez (10), Toubes (9), Fernández (9), Vázquez (8), Seijo (8) |
+
+---
+
+### 2. Lifespan Statistics & Percentiles Across History
+
+Computed directly from the **22 documented individuals** with known birth/baptism and death years (shown both overall and for the **20 adults** who survived early childhood `≥ 5 years`):
+
+| Cohort | n | Min | P10 | P25 | Median (P50) | Mean | P75 | P90 | Max |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **All records** *(incl. 2 infant deaths)* | 22 | 0 | 50.1 | 66.2 | **72.0** | 67.5 | 81.0 | 84.8 | 97 |
+| **Adults (≥ 5 years)** | 20 | 50 | 61.8 | 69.2 | **75.0** | **74.3** | 81.5 | 85.7 | **97** |
+
+**Adult longevity by century of birth:**
+
+| Century of Birth | n | Mean (yrs) | Median (yrs) | Range (Min – Max) |
+|---|---:|---:|---:|---|
+| **16th–17th centuries** (1500–1699) | 5 | 67.8 | 70.0 | 50 – 81 |
+| **18th century** (1700–1799) | 6 | 75.3 | 75.5 | 66 – 83 |
+| **19th century** (1800–1899) | 5 | 71.6 | 77.0 | 51 – 83 |
+| **20th century** (1900–1999) | 4 | **84.2** | **88.5** | 63 – 97 |
+
+```mermaid
+xychart-beta
+    title "Adult mean & median lifespan (≥5 yrs) by century of birth"
+    x-axis ["16th-17th c.", "18th c.", "19th c.", "20th c."]
+    y-axis "Years lived" 50 --> 95
+    bar [67.8, 75.3, 71.6, 84.2]
+    line [70.0, 75.5, 77.0, 88.5]
+```
+
+> **Top 5 longest-lived documented family members:** **María López Pazos ("Maruja")** (97 yrs, c. 1921–2018), **Jesusa Mosquera Vega** (92 yrs, 1916–2009), **Albino Sanjuán Mosquera** (85 yrs, 1937–2022), **Diego González** (83 yrs, 1704–1787), and **Emilio Mosquera Seijo** (83 yrs, 1864–1948) — followed closely by **Capitán Francisco I Vázquez de Toubes** (81 yrs, 1572–1653) and **Juan Antonio Vega Barrio** (81 yrs, c. 1771–1852).
+
+---
+
+### 3. Historical Timeline (15th – 21st Centuries)
+
+| Era / Year | Family Milestone & Historical Context |
+|---|---|
+| **c. 1440 – 1516** | Medieval/Renaissance era of connected secondary lines: **García II Díaz de Cadórniga** (Montederramo) and **Pedro IV Vázquez de Puga** & **Sancha Bella Mosquera** (d. >1516, Santo Domingo de Ribadavia). |
+| **1572 – 1630** | Baptism of **Capitán Francisco I Vázquez de Toubes** (1572, Osmo), his 1623 marriage to María Antonia González de Riobó, and birth of **Francisco II Vázquez de Toubes** (1630, *Escribano de S.M.*, Casa da Touza in Navío). |
+| **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** commissions the **stone *cruceiro* of Santa Baia de Laias (1661)** with his second wife Isabel de Losada and signs his will (14 Sep 1669). His daughter **Doña Luisa Mosquera Nóvoa Puga** marries c. 1666 **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
+| **c. 1660 – 1700** | Earliest documented direct paternal ancestors live in **San Miguel de Vilar de Rei (Cenlle)**: **Adrián (Pérez) Mosquera** & **Isabel García de Retorta**. **Lorenzo Gallego Pérez** is born in Freás (Punxín, 1682), and **Antonio de Toubes** marries **Francisca Villamarín Sarmiento** in Soutolongo (1700). |
+| **1720 – 1765** | **Antonio (Pérez) Mosquera García** marries **Micaela Sobreira López** (1702–1769) on **8 May 1720** in **Piñeiro, San Cibrao de Lás**. In **1752**, the **Catastro de Ensenada** records **Diego González**'s estate in Alemparte (5 houses, ~18 parcels). Antonio dies **16 Aug 1765** and is buried in the *Capilla mayor* with 11 priests. |
+| **1761 – 1801** | **Manuel Mosquera Sobreira** marries **Francisca González Toubes** in 1761 (linking the Toubes/Pazo de Dés ancestry). Births of **Joseph (José Antonio) Mosquera González** (1764) and **Ignacio Mosquera Fernández** (1795). |
+| **c. 1814 – 1871** | **Ignacio Mosquera ("Sacristán")** relocates to **Santa Ouxea de Eiras** after marrying **María Antonia López Pérez** (1791). Births of **Gabriel Mosquera López** (1823), **Antonio Mosquera López** (1832, ancestor of cousin tree `seixalbo`), and **Jesús Mosquera Seijo** (26/27 Jan 1871). |
+| **c. 1895 – 1920** | **Jesús Mosquera Seijo** serves in the **Cuban War**, meets **Catalina Vega Alonso** (b. 1885, Xares) in Havana, and they run Café **"Hornos"** in Santiago de Cuba, where their children (including **Antonio Mosquera Vega**) are born. |
+| **1920 – 1921** | Return to Galicia: they withdraw their savings from **Banca Romero** and purchase **Finca de la Batundeira** (14 ha, former medieval **Encomienda of the Order of Alcántara** in Velle, Ourense) in **1920**, just one year before Banca Romero's historic collapse (**18–19 Nov 1921**). |
+| **1936 – 1963** | Marriages at La Batundeira: **Jesusa Mosquera Vega** (1936, mother of Albino) and **Antonio Mosquera Vega** with **María López Pazos ("Maruja")** (c. 1940s, parents of Caty, Toñito, **Ramón**, Jesús, and Francisco). **Benita** emigrates to Buenos Aires; lower estate later sold to **FENOSA** for the Velle hydroelectric dam. |
+| **2004 – 2026** | **Albino Sanjuán Mosquera** (1937–2022) writes his *Memorandum* (2004); in 2026 it is digitized, audited against original scans and external archives, and published on GitHub and Geneanet (`ivmosquera`). |
+
+---
+
+### 4. Interactive Geographic Map of Locations & Migration Path
+
+*(GitHub renders this GeoJSON map interactively: click any pin for its family connection; the blue path traces the direct Mosquera migration from Vilar de Rei to Cuba and Velle.)*
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "San Miguel de Vilar de Rei (Cenlle)", "era": "17th–18th c.", "detail": "Origin of Adrián (Pérez) Mosquera & Isabel García de Retorta; Bernardo Mosquera branch; burial of Micaela Sobreira (1769).", "marker-color": "#8b5e3c" },
+      "geometry": { "type": "Point", "coordinates": [-8.0667, 42.3417] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Piñeiro, San Cibrao de Lás (San Amaro)", "era": "1720–c. 1810", "detail": "4 Mosquera generations (Antonio, Manuel, Joseph, Ignacio); 1720 marriage; adjacent to Castro de San Cibrao de Lás.", "marker-color": "#8b5e3c" },
+      "geometry": { "type": "Point", "coordinates": [-8.0270, 42.3610] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Alemparte (San Cibrao de Lás)", "era": "16th–18th c.", "detail": "Diego González (1704–1787, 1752 Catastro) & Doña Magdalena de Toubes y Villamarín; María González de Alemparte (16th c.).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0340, 42.3560] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa Ouxea de Eiras (San Amaro)", "era": "1815–1948", "detail": "Ignacio Mosquera ('Sacristán'), María Antonia López Pérez, Gabriel Mosquera López, Jesús Mosquera Seijo & cousin branch seixalbo.", "marker-color": "#8b5e3c" },
+      "geometry": { "type": "Point", "coordinates": [-8.0380, 42.3710] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "San Fiz de Navío · Casa da Touza (San Amaro)", "era": "1630–1765", "detail": "Seat of Francisco II Vázquez de Toubes & Antonio de Toubes (1673); death of Doña Magdalena de Toubes (7 Jun 1765).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0740, 42.3670] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "San Miguel de Osmo · Casa dos Toubes (Cenlle)", "era": "16th–17th c.", "detail": "Álvaro Vázquez de Toubes, Capitán Francisco I Vázquez de Toubes (1572) & ancestral Toubes manor.", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0970, 42.3330] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa Baia de Laias · 1661 Cruceiro (Cenlle)", "era": "17th c.", "detail": "Don Juan López Mosquera Bahamonde y Puga (will 1669), patron of the 1661 church cruceiro of Laias.", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0630, 42.3340] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa María de Freás (Punxín)", "era": "17th–18th c.", "detail": "Gallego–Araújo line (Francisco Gallego, Lorenzo 1682, Bartolomé 1715, Lucía Escolástica 1746).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.0050, 42.3670] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Convento de Santo Domingo (Ribadavia)", "era": "15th–16th c.", "detail": "Burial site of Pedro IV Vázquez de Puga & Sancha Bella Mosquera (d. >1516, secondary medieval line).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.1440, 42.2880] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Pazo de Dés · Santa María de Soutolongo (Lalín)", "era": "17th–18th c.", "detail": "Lordship of Don Diego Oxea Sarmiento Vilamarín & Doña Luisa Mosquera Nóvoa Puga; wedding of Antonio de Toubes (1700).", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-8.1650, 42.6420] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santa María de Xares (A Veiga, Ourense)", "era": "18th–19th c.", "detail": "Birthplace of Catalina Vega Alonso (1885), Francisco Vega Pérez (carpenter & sacristan) & Albino Sanjuán Rodríguez.", "marker-color": "#2c5282" },
+      "geometry": { "type": "Point", "coordinates": [-7.0150, 42.2660] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "A Batundeira · Santa Marta de Velle (Ourense)", "era": "1920–present", "detail": "Former Order of Alcántara Encomienda; estate purchased in 1920 by Jesús Mosquera Seijo & Catalina Vega Alonso; home of Antonio Mosquera Vega & Maruja.", "marker-color": "#1e7e34" },
+      "geometry": { "type": "Point", "coordinates": [-7.8480, 42.3580] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Havana (Cuba)", "era": "c. 1898–1916", "detail": "Where Jesús Mosquera Seijo & Catalina Vega Alonso met; birthplace of Jesusa Mosquera Vega (1916).", "marker-color": "#d97706" },
+      "geometry": { "type": "Point", "coordinates": [-82.3666, 23.1136] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Santiago de Cuba (Cuba)", "era": "c. 1905–1918", "detail": "Café 'Hornos' owned by Jesús Mosquera Seijo & Catalina Vega Alonso; visited by Ramón Mosquera Seijo.", "marker-color": "#d97706" },
+      "geometry": { "type": "Point", "coordinates": [-75.8219, 20.0247] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Buenos Aires (Argentina)", "era": "Post-1939–present", "detail": "Emigration of Benita Mosquera Vega & Juan Cid Prado (son Juan 'Chicho' Cid Mosquera).", "marker-color": "#6b7280" },
+      "geometry": { "type": "Point", "coordinates": [-58.3816, -34.6037] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Direct Mosquera migration path (17th–20th c.)", "stroke": "#2563eb", "stroke-width": 2.5 },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-8.0667, 42.3417],
+          [-8.0270, 42.3610],
+          [-8.0380, 42.3710],
+          [-82.3666, 23.1136],
+          [-75.8219, 20.0247],
+          [-7.8480, 42.3580]
+        ]
+      }
+    }
+  ]
+}
+```
+
+---
+
+### 5. Historic Places, Pazos & Monuments Tied to the Family
+
+| Place & Family Connection | Photo (Wikimedia Commons) | Links |
+|---|---|---|
+| **Castro de San Cibrao de Lás** *(San Amaro / Punxín)* — Adjacent to **Piñeiro**, home of 4 Mosquera generations (1720–1810s) and described by Albino in `Book pp. 159–160`. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-19._Castro_de_San_Cibrao_de_Las_-_Galiza-5.jpg?width=420" width="240" alt="Castro de San Cibrao de Las" /> | [Galipedia](https://gl.wikipedia.org/wiki/Castro_de_San_Cibrao_de_Las) · [Commons](https://commons.wikimedia.org/wiki/Category:Castro_de_San_Cibrao_de_Las) |
+| **Casa dos Toubes / Casa do Outeiro** *(San Miguel de Osmo, Cenlle)* — Ancestral manor of the **Toubes** lineage (today *Finca Pazo de Toubes*), tied to Álvaro & Capitán Francisco I Vázquez de Toubes (1572–1630). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_do_outeiro_cheminea.JPG?width=420" width="240" alt="Casa dos Toubes - Osmo" /> | [Galipedia](https://gl.wikipedia.org/wiki/Casa_dos_Toubes) · [Vilar de Rei](https://gl.wikipedia.org/wiki/Vilar_de_Rei,_Cenlle) · [Eiras](https://gl.wikipedia.org/wiki/Eiras,_San_Amaro) |
+| **Convento de Santo Domingo** *(Ribadavia, Ourense)* — Gothic convent church where **Pedro IV Vázquez de Puga** and **Sancha Bella Mosquera** were buried (d. >1516, secondary medieval line). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Convento_e_igrexa_de_Santo_Domingo,_Ribadavia.jpg?width=420" width="240" alt="Convento de Santo Domingo de Ribadavia" /> | [Commons](https://commons.wikimedia.org/wiki/Category:Convent_of_San_Domingos_de_Ribadavia) |
+| **Church of Santa Marta de Velle** *(Ourense)* — Parish of **La Batundeira** and the family pantheon of Jesús Mosquera Seijo, Catalina Vega Alonso, María López Pazos ("Maruja"), and the Sanjuán Mosquera branch. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg?width=420" width="240" alt="Church of Santa Marta de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg) |
+| **Velle Reservoir (Encoro de Velle)** *(Miño River, Ourense)* — Hydroelectric dam built by **FENOSA** on the lower grounds of **Finca de la Batundeira**, site of the ancient cork oak and former *Order of Alcántara Encomienda*. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Encoro_de_Velle,_Ourense,_Galiza.jpg?width=420" width="240" alt="Encoro de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Encoro_de_Velle,_Ourense,_Galiza.jpg) |
+| **Church of Santa María de Xares** *(A Veiga, Ourense)* — Home parish of **Catalina Vega Alonso** (b. 1885) and **Albino Sanjuán Rodríguez** (b. 1911), where **Francisco Vega Pérez** served as carpenter and sacristan. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_Xares,_A_Veiga_01.jpg?width=420" width="240" alt="Church of Santa Maria de Xares" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_Xares,_A_Veiga_01.jpg) |
+
+**Additional Key Heritage Sites (external catalog entries):**
+- **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Still preserves the original stone inscription *“AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER”* — [Patrimonio Galego entry](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
+- **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* & **Pazo de Bergazos** *(Donsión, Lalín)*: Lordship of **Don Diego Oxea Sarmiento Vilamarín** and **Doña Luisa Mosquera Nóvoa Puga** (parents of Francisca Villamarín Sarmiento and of Beatriz, whose 1696 marriage to Francisco Gil Taboada united both pazos and produced Viceroy of Peru Francisco Gil de Taboada) — [Pazo de Bergazos entry on Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
