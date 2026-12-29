@@ -1,6 +1,6 @@
 # Frequently Asked Questions (FAQ) — Mosquera Genealogy
 
-> 🌐 **Language / Idioma:** English (current) · [Versión en español (FAQ.md)](FAQ.md)  
+> 🌐 **Language / Idioma:** English (current) · [Versión en español (FAQ.md)](FAQ.md)<br>
 > ⬅️ **Back to main overview:** [README.en.md](README.en.md) · **Full tree:** [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md)
 
 This document gathers detailed answers, generation-by-generation comparison tables, and historical rigor notes on specific research questions to keep [README.en.md](README.en.md) concise and readable.
@@ -20,30 +20,31 @@ This document gathers detailed answers, generation-by-generation comparison tabl
 
 ## 1. Is Pazo de Bentraces (Barbadás, Ourense) related to the family?
 
-**Yes — collaterally (indirectly)**, and **not** through the direct paternal line of Vilar de Rei (documented back to **Adrián Pérez Mosquera**, d. before 1720), but through the **secondary medieval *hidalguía* line** connected via **Doña Magdalena de Toubes y Villamarín** ([tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#extended-medieval-hidalguía-lines-14th16th-c--secondary-compilations)).
+Secondary genealogies suggest a **collateral link** through **Doña Magdalena de Toubes y Villamarín**. The paternal line of Vilar de Rei goes back to **Adrián Pérez Mosquera** (d. before 8 May 1720). [Medieval branch of the tree](tree/mosquera-tree_en.md#extended-medieval-hidalguía-lines-14th16th-c--secondary-compilations).
 
 ### The genealogical bridge
 
 1. **Direct ancestors in the secondary line:** **Pedro IV Vázquez de Puga** (*regidor of Ribadavia* and *alcaide of Roucos Castle*) and **Sancha Bella Mosquera** (*Sancha Vella Mosquera*, both d. >1516, buried in the Gospel apse chapel of **Convento de Santo Domingo de Ribadavia**, beneath blazoned tombs bearing the arms of Puga, Mosquera, Vaamonde, and Sandoval).
-2. **Parents of Sancha Bella Mosquera:** **Afonso (Alonso) Vázquez de Vilar** (*escudero, Lord of Villar de Payo Muñiz*, A Merca, Ourense — descended from **Rui Lorenzo de Villar**, granted that lordship in **1336** by Infante Don Felipe, son of King Sancho IV) and **Doña Mencía López Mosquera** (through whom the *Mosquera* surname entered this house).
-3. **How Pazo de Bentraces enters (early 17th c.):** Sancha Bella Mosquera was the **sister of Galaor Mosquera de Villar**, continuator of the Lords of *Villar de Payo Muñiz*. Three generations later, his descendant **Pedro López de Mosquera Pimentel** (d. c. 1632, Lord of Villar de Payo Muñiz and first Lord of Guimarei) married **Luisa Sarmiento de Meira, Nóvoa y Ulloa**, heiress of **Casa/Pazo de Bentraces (Barbadás, Ourense)**, uniting both estates (and later giving rise to the **Marquisate of Guimarei**, 1716).
+2. **Parents of Sancha Bella Mosquera:** **Afonso (Alonso) Vázquez de Vilar** (*escudero, Lord of Villar de Payo Muñiz*, A Merca, Ourense — descended from **Rui Lorenzo de Villar**) and **Doña Mencía López Mosquera** (through whom the *Mosquera* surname entered this house).
+3. **Link to Pazo de Bentraces:** Sancha Bella Mosquera was the **sister of Galaor Mosquera de Villar**, continuator of the Lords of *Villar de Payo Muñiz*. Three generations later, his descendant **Pedro López de Mosquera Pimentel** (d. c. 1632, Lord of Villar de Payo Muñiz and first Lord of Guimarei) married **Luisa Sarmiento de Meira, Nóvoa y Ulloa**, heiress of **Casa/Pazo de Bentraces (Barbadás, Ourense)**, uniting both estates (and later giving rise to the **Marquisate of Guimarei**, 1716).
 
 > **Historical rigor notes:**
 > - **Collateral link, not direct ownership:** Pazo de Bentraces belonged to the descendants of Sancha Bella Mosquera's **brother** from the 17th century onward (collateral cousins), not directly to the Puga–Vaamonde–Vilamarín–Toubes branch.
 > - **No proven link to Vilar de Rei:** There is no documentary evidence connecting the Lords of Bentraces to the direct paternal line of **Adrián Pérez Mosquera** (Vilar de Rei, Cenlle, 17th c.).
 > - **Secondary sourcing:** This entire medieval segment (14th–16th c.) rests on **secondary published Galician nobiliary compilations** (Iglesias Almeida, Dalmiro de la Válgoma, Odriozola y Rico-Avello, Carlos de la Peña Vidal, and `seixalbo`), not direct parish registers.
+> - The grant to Rui Lorenzo attributed to Infante Felipe in **1336** remains unverified. According to the [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe), this son of Sancho IV died in **1327**. The original document needs to be checked for the grantor and dating system (discrepancy 20).
 
 ---
 
 ## 2. What is the exact relationship to Emilia Pardo Bazán, and who is the most recent common ancestor?
 
-Because of extensive endogamy (*pedigree collapse*) among the Galician nobility, **Iván Mosquera Paulo** and the celebrated writer **Emilia Pardo Bazán (1851–1921)** share **at least two common ancestral couples** in the secondary medieval *hidalguía* lines—both of which reconverge in Emilia's tree through the marriage of **Antonio de Mosquera y Pimentel** (bapt. 1589) and **Doña María Antonia Cadórniga** (bapt. 1610).
+Secondary genealogies suggest **two lines of kinship** between **Iván Mosquera Paulo** and **Emilia Pardo Bazán (1851–1921)**. The two lines meet on Emilia’s side with the marriage of **Antonio de Mosquera y Pimentel** (bapt. 1589) and **María Antonia Cadórniga** (bapt. 1610).
 
-### A) Most recent documented common ancestors (c. 1480–1530): Cadórniga–Sarmiento line
+### A) Cadórniga–Sarmiento (c. 1480–1530)
 
-The **most recent documented common ancestors** identified so far are **Juan Díaz de Cadórniga y Losada** (*Lord of La Mezquita*, son of García II Díaz de Cadórniga [1440–c. 1495] and Mayor Álvarez de Losada [d. 1516]) and **Doña María Francisca Sarmiento de Arellano** *(late 15th – early 16th c.)*.
+The more recent of the two proposed ancestral couples consists of **Juan Díaz de Cadórniga y Losada** (*Lord of La Mezquita*, son of García II Díaz de Cadórniga [1440–c. 1495] and Mayor Álvarez de Losada [d. 1516]) and **Doña María Francisca Sarmiento de Arellano** *(late 15th – early 16th c.)*.
 
-- **Exact kinship:** **10th cousins, 4 times removed** — **Emilia Pardo Bazán was 10th cousin to Iván's great-great-grandfather, Gabriel Mosquera López (1823–<1918)**.
+Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In this reconstruction, Emilia and Iván’s great-great-grandfather Gabriel Mosquera López (1823–before 1918) would be tenth cousins, making Emilia and Iván **10th cousins, 4 times removed**.
 
 | Gen. | Emilia Pardo Bazán's branch *(via Pedro)* | Iván's branch *(via Beatriz)* |
 |---:|---|---|
@@ -57,7 +58,7 @@ The **most recent documented common ancestors** identified so far are **Juan Dí
 | **7** | Manuel José Ignacio Mosquera y Aranda *(b. 1730, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(d. 1765)* |
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
 | **9** | Joaquina Mosquera y Ribera *(1805–1848, Emilia's paternal grandmother)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
-| **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández ("Sacristán", *1795–c. 1868*) |
+| **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871) |
 | **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(great-great-grandfather)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
@@ -67,7 +68,7 @@ The **most recent documented common ancestors** identified so far are **Juan Dí
 
 **Common ancestors (mid-15th c.):** **Afonso (Alonso) Vázquez de Vilar** *(Lord of Villar de Payo Muñiz)* and **Doña Mencía López Mosquera**.
 
-- **Exact kinship:** **11th cousins, 5 times removed** — **Emilia Pardo Bazán was 11th cousin to Iván's 3× great-grandfather, Ignacio Mosquera Fernández ("Sacristán", 1795–c. 1868)**.
+Counting from this couple gives **12 generations to Emilia and 17 to Iván**. In this reconstruction, Emilia and Gabriel’s father Ignacio Mosquera Fernández would be eleventh cousins, making Emilia and Iván **11th cousins, 5 times removed**.
 
 | Gen. | Emilia Pardo Bazán's branch *(via Galaor)* | Iván's branch *(via Sancha Bella)* |
 |---:|---|---|
@@ -83,51 +84,57 @@ The **most recent documented common ancestors** identified so far are **Juan Dí
 | **9** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(d. 1765)* |
 | **10** | Joaquina Mosquera y Ribera *(1805–1848)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
 | **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
-| **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández ("Sacristán", 1795–c. 1868)** |
+| **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871)** |
 | **13–17** | — | Gabriel (1823) → Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
-> **Could an even more recent common ancestor exist (16th–17th c.)?**  
-> None is proven to date, though two open theoretical leads remain if their exact ancestry is documented: the parents of **Don Juan López Mosquera Bahamonde y Puga** *(Santa Baia de Laias, will 1669)* or a possible 17th-century intersection between the **Somoza** family of Deza/Lalín (*María Sánchez da Somoza*) and Emilia's maternal **Somoza** ancestors (*Amalia de la Rúa-Figueroa y Somoza*).  
+Pedro and Luisa’s marriage date remains uncertain. The earlier estimate of the early 17th century would place the wedding after Antonio’s reported baptism in 1589 (discrepancy 21).
+
+> **Could an even more recent common ancestor exist (16th–17th c.)?**<br>
+> None is proven to date, though two open theoretical leads remain if their exact ancestry is documented: the parents of **Don Juan López Mosquera Bahamonde y Puga** *(Santa Baia de Laias, will 1669)* or a possible 17th-century intersection between the **Somoza** family of Deza/Lalín (*María Sánchez da Somoza*) and Emilia's maternal **Somoza** ancestors (*Amalia de la Rúa-Figueroa y Somoza*).<br>
 > **Reliability note:** The 17th–21st c. generations rest on parish/civil records and published studies; the 15th–16th c. medieval connections derive from **secondary nobiliary compilations** (`seixalbo`, `xenealoxia.org`, `genealogiabermudezdecastro.es`).
+>
+> [Beatriz de Cadórniga’s entry](data/mosquera.json) (`M008`) cites `seixalbo` (S3) for her parentage. Jesús’s birth registration on 28 January 1871 lists his grandfather Ignacio as deceased (`PDF pp. 67–68, Anexos pp. 5–6`). His exact death date remains unknown (discrepancy 6).
 
 ---
 
 ## 3. What is the relationship to Frey Francisco Gil de Taboada (35th Viceroy of Peru)?
 
-This kinship is **much closer and backed by 17th–18th century parish and notarial records** (Pazo de Dés and Pazo de Bergazos, Lalín):
+Francisca González’s 1761 marriage record names her mother, **Doña Magdalena Toubes** (`PDF p. 38, Book p. 159`). The reconstruction of the Dés and Bergazos branches also draws on genealogical studies such as *A liñaxe dos Toubes* (Carlos de la Peña Vidal, 2004, pp. 47–72).
 
 - **Common ancestors (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* and **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)*, Lords of **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - They were the parents of two sisters:
   1. **Francisca Villamarín Sarmiento** *(Iván's direct ancestor; m. 30 Jun 1700 in Soutolongo to Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(paternal Gen 3)* → ... → **Iván Mosquera Paulo**.
   2. **Beatriz Sarmiento Villamarín y Mosquera** *(m. 1696 Francisco Gil Taboada, Pazo de Bergazos)* → **Diego Felipe Gil de Taboada** → **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 1809; 35th Viceroy of Peru, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy)* and his brother **Benito Gil de Taboada** *(1st Count of Taboada)*.
-- **Exact kinship:** **2nd cousins, 7 times removed** — the Viceroy was **second cousin** to **Francisca González Toubes** (wife of Manuel Mosquera Sobreira, Gen 3).
+- The viceroy and **Francisca González Toubes** were **second cousins** according to these lines. Counting **3 generations to the viceroy and 10 to Iván** from the common couple makes them **2nd cousins, 7 times removed**.
 
 ---
 
 ## 4. What do we know about Café "Hornos" and the 1919 *Gaceta Oficial de Cuba* mention?
 
-- **Family account (`docs/mosquera.pdf`, Book pp. 11–14):** **Jesús Mosquera Seijo** (1871–1948) served as a soldier in the Cuban War, later bought a small dairy *quinta*, and delivered milk to a Havana hotel where he met **Catalina Vega Alonso** (1885–1963). After marrying, they sold the farm and opened **Café "Hornos"** in **Santiago de Cuba**, where their children were born (though their daughter Jesusa's record places her birth in **Havana**, 14 Sep 1916).
+- According to the family account, **Jesús Mosquera Seijo** (1871–1948) served in the Cuban War. He later bought a dairy farm and delivered milk to the **Havana** hotel where he met **Catalina Vega Alonso** (1885–1963). After marrying, they sold the farm and bought **Café "Hornos"**. Albino places it in **Santiago de Cuba** when describing a visit by Jesús’s brother Ramón (`PDF pp. 14–15, Book pp. 11–12`).
+- Albino places his mother **Jesusa’s** birth in **Havana on 14 September 1916** (`PDF p. 9, Book p. 6`). The summary gives 1914 and lists four children, Ramón, Antonio, Benita and Jesusa (`PDF p. 49, Book p. 170`). The reference to “five children” in `PDF p. 15, Book p. 12` remains unexplained. Antonio’s precise birthplace is still unknown.
 - **Open location lead ("Calle Hornos"):** Historic **Calle Hornos** exists in **Centro Habana** (the same city where Jesusa was born in 1916), contrasting with the oral recollection of **Santiago de Cuba**. *Unconfirmed hypothesis* to check against 1905–1920 Cuban Commercial Directories.
 - **Mention in the *Gaceta Oficial de la República de Cuba* (8 March 1919, p. 2878):**
   - **Local archived scan:** [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive (`gacetaoficialdel1919cuba`)](https://archive.org/details/gacetaoficialdel1919cuba).
   - **Exact content (entry `3437 I 8.`):** A court summons from the *Juzgado de Instrucción de Santiago de Cuba* (dated 3 Mar 1919, case No. 1117 of 1918 for theft/*hurto*, Audiencia de Oriente, calle Saco alta No. 12) calls **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to give testimony.
-  - **Reliability — low–medium (unconfirmed):** The name, exact city (*Santiago de Cuba*), and departure window (1918–1919, typical when a witness or injured party had already left Cuba) match closely, but **the second surname (*Seijo*) is missing** and his procedural role is unstated. For strict accuracy, it is **not treated as proven** and a homonym cannot be ruled out.
+  - **Identity unconfirmed.** The notice gives three days to appear. It omits Jesús’s second surname and his role in the proceedings. Identifying him as Jesús Mosquera Seijo would require checking case 1117 of 1918. The summons alone cannot establish when he returned to Spain.
 
 ---
 
 ## 5. What is the history of Finca de la Batundeira and the 1921 Banca Romero collapse?
 
-- **1920 purchase:** Returning from Cuba around 1918–1920, Jesús Mosquera Seijo and Catalina Vega Alonso withdrew their savings from **Banca Pedro Romero y Hermanos (Banca Romero)** and bought the ~14-hectare **A Batundeira** estate (Santa Marta de Velle, Ourense) in **1920** from Florentina Cantón Caamaño and Elvira Pereira Cantón.
+- **1920 purchase:** Returning from Cuba around 1918–1920, Jesús Mosquera Seijo and Catalina Vega Alonso withdrew their savings from **Banca Pedro Romero y Hermanos (Banca Romero)** and bought the ~14-hectare **A Batundeira** estate (Santa Marta de Velle, Ourense) in **1920** from Florentina Cantón Caamaño and Elvira Pereira Cantón. Albino says he kept the purchase document. The 14 hectares were roughly half of the original estate (`PDF pp. 15–17, Book pp. 12–14`).
 - **Banca Romero collapse (18–19 November 1921):** Barely a year after they withdrew their funds, the historic Ourense bank suspended payments and collapsed dramatically (1921–1922 Galician press: *Faro de Vigo*, *La Región*, *La Voz de Galicia*; its manager Daniel Romero was arrested in Tangier in Nov 1922), corroborating the family's oral tradition.
 - **Medieval history of A Batundeira:** Historical records confirm Catalina Vega's oral account of the estate's noble past: from at least the **13th century**, **A Batundeira** served as the Galician administrative headquarters of the **Encomienda de la Batundeira** of the **Military Order of Alcántara**, exercising civil and criminal jurisdiction (explaining the coat of arms, former jail, and right of sanctuary/*cadea*). Decades later, **FENOSA** purchased the lower estate for the **Velle Hydroelectric Dam**, while **Antonio Mosquera Vega** kept the upper parcel (*O Espadañal*).
+- **A lead for archival research.** Albino mentions a lease dated 11 September 1481 that included vineyards in A Batundeira. He also cites a Pereira family living there around 1672 in *Parroquia de Velle* (1936, p. 56). Their possible relationship to the 1920 sellers remains unproven (`PDF pp. 16–17, Book pp. 13–14`).
 
 ---
 
 ## 6. Why do surnames like *Pérez Mosquera* or date differences appear compared to `docs/mosquera.pdf`?
 
-During the audit of Albino Sanjuán Mosquera's 2004 *Memorandum*, every photocopied original parish and civil manuscript in the PDF Annexes was checked line by line and cross-referenced with external archives (`seixalbo`, official obituaries, *Catastro de Ensenada*). Key examples include:
+Comparing Albino Sanjuán Mosquera’s 2004 *Memorandum* with the reproduced records clarifies several details.
 
-- **Compound surname *Pérez Mosquera*:** Original 1720 (Annex p. 60) and 1779 (Annex p. 63) manuscripts record the earliest generations as **Adrián Pérez Mosquera** and **Antonio Pérez Mosquera**, later shortened to *Mosquera*.
-- **Minor slips in the typed summary vs. original manuscripts:** For instance, Antonio Mosquera's actual death date was **16 August 1765** (Annex p. 58, not 6 Aug), Catalina Vega Alonso was born **6 December 1885** (Annex p. 7, not 13 Dec), and **Bernardo Mosquera** was a son—not a brother—of Antonio Mosquera and Micaela Sobreira (Annexes pp. 61–63).
+- The 1720 marriage entry names **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). The 1779 baptism names **Bernardo Pérez Mosquera** and **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). Later generations shortened the surname to *Mosquera*.
+- **Antonio Mosquera** died on **16 August 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** was born on **6 December 1885** (`PDF p. 69, Anexo p. 7`). The baptismal entries for **Bernardo’s** children identify Antonio Mosquera and Micaela Sobreira as Bernardo’s parents (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
 
-See the **full 16-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).
+See the **full 21-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).

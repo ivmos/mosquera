@@ -32,9 +32,30 @@
       {
         "id": "S5",
         "title": "Galician Pazo & Hidalguía Studies (Casa / Pazo de Dés in Soutolongo, Lalín & Pazo de Bergazos)"
+      },
+      {
+        "id": "S6",
+        "title": "Galician Nobiliary Studies (Villar de Payo Muñiz, Pazo de Bentraces & Guimarei)",
+        "author": "Ernesto Iglesias Almeida, Dalmiro de la Válgoma, Carlos Odriozola y Rico-Avello, Carlos de la Peña Vidal"
+      },
+      {
+        "id": "S8",
+        "title": "Infante don Felipe",
+        "publisher": "Real Academia de la Historia, Historia Hispánica",
+        "url": "https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe",
+        "scope": "Chronology of the infante only. The grant to Rui Lorenzo de Villar remains unverified."
       }
     ],
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-29",
+    "context_sources": [
+      {
+        "id": "S7",
+        "title": "Alteraciones de los municipios en los Censos de Población desde 1842",
+        "author": "Instituto Nacional de Estadística (INE)",
+        "file": "data/censos.csv",
+        "scope": "Municipal totals and names, 1842-1920. No individual identifications."
+      }
+    ]
   },
   "individuals": [
     {
@@ -58,7 +79,8 @@
         "PDF p. 44 (Book p. 165)",
         "PDF p. 47 (Book p. 168)",
         "PDF p. 61 (Book p. 182)",
-        "PDF p. 86 (Anexo p. 60)"
+        "PDF p. 86 (Anexo p. 60)",
+        "PDF p. 45 (Book p. 166)"
       ]
     },
     {
@@ -79,7 +101,8 @@
       },
       "sources": [
         "PDF p. 44 (Book p. 165)",
-        "PDF p. 86 (Anexo p. 60)"
+        "PDF p. 86 (Anexo p. 60)",
+        "PDF p. 45 (Book p. 166)"
       ]
     },
     {
@@ -168,7 +191,8 @@
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 86 (Anexo p. 60)"
-      ]
+      ],
+      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and marriage call her mother Rosa López."
     },
     {
       "id": "I003",
@@ -839,10 +863,10 @@
         "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
       },
       "death": {
-        "date": "ABT 1868-07-28",
+        "date": "BEF 1871-01-28",
         "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
       },
-      "notes": "Book p. 158 prints death as 28-7-1878 at age 73, but Anexo pp. 5-6 (28 Jan 1871) already lists him as deceased; born 30 Jul 1795 + age 73 points to 28 Jul 1868.",
+      "notes": "Already deceased at registration on 28 Jan 1871. Book p. 158 gives 28 Jul 1878, age 73. On 28 Jul 1868 he would have been 72. Check 28 Jul 1869 as well in Eiras vol. 14.5.5.",
       "sources": [
         "PDF pp. 35, 37 (Book pp. 156, 158)",
         "PDF pp. 67-68 (Anexos pp. 5-6)"
@@ -1168,7 +1192,7 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in Cuban War; dairy farmer & café owner ('Hornos', Santiago de Cuba); withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in the Cuban War and ran a dairy farm. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
         "PDF pp. 67-68 (Anexos pp. 5-6)",
@@ -1195,7 +1219,7 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847).",
+      "notes": "Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.",
       "sources": [
         "PDF pp. 13-15, 58 (Book pp. 10-12, 179)",
         "PDF pp. 69-70 (Anexos pp. 7-8)"
@@ -1213,10 +1237,12 @@
         "date": "1846-10-14",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "occupation": "Carpintero y Sacristán de Xares",
-      "notes": "Parents: Juan Inocencio Vega Fernández (1820-1872) & Teresa Pérez Rodríguez. Grandparents: Juan Antonio Vega Barrio (c. 1771-1852) & Vicenta Fernández Diéguez; Tirso Pérez & Dorotea Rodríguez. Great-grandparents: Benito Vega (Sobrado de Trives) & Josefa Barrio; Pedro & Águeda Diéguez.",
+      "occupation": "Carpintero",
+      "notes": "Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890.",
       "sources": [
-        "PDF pp. 13, 49-59 (Book pp. 10, 170-180)"
+        "PDF pp. 13, 49-59 (Book pp. 10, 170-180)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)",
+        "PDF p. 71 (Anexo p. 22)"
       ]
     },
     {
@@ -1231,9 +1257,11 @@
         "date": "1847-11-28",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "notes": "Parents: Pedro Alonso Fernández & Cecilia Vázquez López. Grandparents: Domingo Alonso & Sebastiana Fernández; Felipe Vázquez & Josefa López (Edreira-La Vega).",
+      "notes": "Book p. 10 calls her Alonso Álvarez. Book p. 179 gives Alonso Vázquez, consistent with Cecilia Vázquez in Catalina’s civil birth record. The reported parental ages of 34 and 33 conflict with the parish dates (39 and 38). Albino reports the family home in La Carreira, Xares, was still standing in 2005.",
       "sources": [
-        "PDF pp. 13, 58 (Book pp. 10, 179)"
+        "PDF pp. 13, 58 (Book pp. 10, 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)",
+        "PDF p. 49 (Book p. 170)"
       ]
     },
     {
@@ -2223,7 +2251,8 @@
       },
       "notes": "Regidor of Ribadavia and Alcaide of the Castle of Roucos; buried with his wife Sancha Bella Mosquera in the Gospel apse chapel of Convento de Santo Domingo de Ribadavia (blazoned tombs with arms of Puga, Mosquera, Vaamonde, and Sandoval). Secondary nobiliary compilation (seixalbo; Galician nobiliary monographs).",
       "sources": [
-        "S3 (Geneanet seixalbo)"
+        "S3 (Geneanet seixalbo)",
+        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
       ]
     },
     {
@@ -2242,9 +2271,10 @@
         "date": null,
         "place": "Convento de Santo Domingo, Ribadavia, Ourense, Spain"
       },
-      "notes": "Also Sancha Vella Mosquera. Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo and Galician nobiliary monographs). Daughter of Afonso (Alonso) Vázquez de Vilar (Señor of Villar de Payo Muñiz, A Merca) and Doña Mencía López Mosquera; sister of Galaor Mosquera de Villar, whose later descendants married into Casa/Pazo de Bentraces (Barbadás) in the early 17th c. and gave rise to Emilia Pardo Bazán's paternal Mosquera line (collateral link; no proven link to the direct paternal Vilar de Rei Mosquera line).",
+      "notes": "Also Sancha Vella Mosquera. Third historical Mosquera connection (15th-16th c., secondary nobiliary compilation in seixalbo and Galician nobiliary monographs). Daughter of Afonso (Alonso) Vázquez de Vilar (Señor of Villar de Payo Muñiz, A Merca) and Doña Mencía López Mosquera; sister of Galaor Mosquera de Villar, whose later descendants married into Casa/Pazo de Bentraces (Barbadás) and gave rise to Emilia Pardo Bazán's paternal Mosquera line (collateral link; no proven link to the direct paternal Vilar de Rei Mosquera line). The marriage date is uncertain. Check the reported 1589 baptism and parentage of Antonio de Mosquera y Pimentel (discrepancy 21).",
       "sources": [
-        "S3 (Geneanet seixalbo)"
+        "S3 (Geneanet seixalbo)",
+        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
       ]
     },
     {
@@ -2274,6 +2304,117 @@
       ]
     },
     {
+      "id": "VA01",
+      "name": "Juan Inocencio Vega Fernández",
+      "given_name": "Juan Inocencio",
+      "surname": "Vega Fernández",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": true,
+      "birth": {
+        "date": "1820-07-01",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1820-07-04",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "death": {
+        "date": "BEF 1872-02-23",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "burial": {
+        "date": "1872-02-22",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "notes": "Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 records burial, age 50 (51 by baptism). Book p. 180 treats this as the death date. The priest later paid for the funeral.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)",
+        "PDF pp. 58-59 (Book pp. 179-180)",
+        "PDF p. 73 (Anexo p. 43)",
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)"
+      ]
+    },
+    {
+      "id": "VA02",
+      "name": "Teresa Pérez Rodríguez",
+      "given_name": "Teresa",
+      "surname": "Pérez Rodríguez",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": true,
+      "sources": [
+        "PDF pp. 58-59 (Book pp. 179-180)",
+        "PDF p. 73 (Anexo p. 43)",
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)",
+        "PDF p. 54 (Book p. 175)"
+      ]
+    },
+    {
+      "id": "VA03",
+      "name": "Juan Antonio Vega Barrio",
+      "given_name": "Juan Antonio",
+      "surname": "Vega Barrio",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": true,
+      "birth": {
+        "date": "ABT 1771",
+        "place": null
+      },
+      "death": {
+        "date": "1852-11-28",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "burial": {
+        "date": "1852-11-29",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "notes": "Died at 5 a.m., aged 81. Burial entry mentions colic and a will before Manuel Lucas Martínez of O Bolo. His son Juan was executor. The will itself has not been examined.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)",
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 75 (Anexo p. 44)"
+      ]
+    },
+    {
+      "id": "VA04",
+      "name": "Vicenta Fernández Diéguez",
+      "given_name": "Vicenta",
+      "surname": "Fernández Diéguez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": true,
+      "death": {
+        "date": "BEF 1883-07-24",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "notes": "Named Vicenta Fernández. Diéguez is reconstructed from her mother’s surname. Both parents are listed as deceased in the 1883 entry.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)",
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 75 (Anexo p. 44)",
+        "PDF p. 77 (Anexo p. 46)"
+      ]
+    },
+    {
+      "id": "I008B2S",
+      "name": "Juan Cid Prado",
+      "given_name": "Juan",
+      "surname": "Cid Prado",
+      "sex": "M",
+      "generation": 8,
+      "direct_line": false,
+      "sources": [
+        "PDF pp. 28-30 (Book pp. 25-27)"
+      ]
+    },
+    {
       "id": "M015",
       "name": "Afonso (Alonso) Vázquez de Vilar",
       "given_name": "Afonso (Alonso)",
@@ -2285,10 +2426,11 @@
         "date": null,
         "place": "Vilar de Paio Muñiz, A Merca, Ourense, Spain"
       },
-      "notes": "Escudero, Señor of Villar de Payo Muñiz (A Merca, Ourense), descended from Rui Lorenzo de Villar (granted the lordship in 1336 by Infante Don Felipe, son of King Sancho IV). Secondary Galician nobiliary compilations (Iglesias Almeida, Válgoma, Odriozola, Peña Vidal).",
+      "notes": "Escudero, Señor of Villar de Payo Muñiz (A Merca, Ourense). Secondary genealogies trace his descent to Rui Lorenzo de Villar. The reported 1336 grant to Rui Lorenzo by Infante Felipe, son of Sancho IV, conflicts with Felipe’s death in 1327. Check the original charter for the date, dating system and grantor.",
       "sources": [
         "S3 (Geneanet seixalbo)",
-        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
+        "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)",
+        "S8 (Infante don Felipe, chronology only)"
       ]
     },
     {
@@ -2317,9 +2459,654 @@
         "date": null,
         "place": "Vilar de Paio Muñiz, A Merca, Ourense, Spain"
       },
-      "notes": "Collateral brother of Sancha Bella Mosquera; continuator of the Señores of Villar de Payo Muñiz. His later descendant Pedro López de Mosquera Pimentel married Luisa Sarmiento de Meira, Nóvoa y Ulloa (early 17th c.), uniting Villar de Payo Muñiz, Guimarei (Marquisate of Guimarei, 1716), and Casa/Pazo de Bentraces (Barbadás, Ourense); Emilia Pardo Bazán (1851-1921) descends from this collateral branch. Secondary nobiliary compilations; no proven link to direct Vilar de Rei Mosquera line.",
+      "notes": "Collateral brother of Sancha Bella Mosquera; continuator of the Señores of Villar de Payo Muñiz. His later descendant Pedro López de Mosquera Pimentel married Luisa Sarmiento de Meira, Nóvoa y Ulloa, uniting Villar de Payo Muñiz, Guimarei (Marquisate of Guimarei, 1716), and Casa/Pazo de Bentraces (Barbadás, Ourense); Emilia Pardo Bazán (1851-1921) descends from this collateral branch. Secondary nobiliary compilations; no proven link to direct Vilar de Rei Mosquera line. The marriage date is uncertain. Check the reported 1589 baptism and parentage of Antonio de Mosquera y Pimentel (discrepancy 21).",
       "sources": [
         "S6 (Galician nobiliary studies: Villar de Payo Muñiz / Bentraces)"
+      ]
+    },
+    {
+      "id": "VA05",
+      "name": "Benito Vega",
+      "given_name": "Benito",
+      "surname": "Vega",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": true,
+      "notes": "Resident of Sobrado de Trives according to the baptism of his grandson Juan Inocencio.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)",
+        "PDF p. 59 (Book p. 180)"
+      ]
+    },
+    {
+      "id": "VA06",
+      "name": "Josefa Barrio",
+      "given_name": "Josefa",
+      "surname": "Barrio",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": true,
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)"
+      ]
+    },
+    {
+      "id": "VA07",
+      "name": "Pedro",
+      "given_name": "Pedro",
+      "surname": "",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": true,
+      "notes": "Of Xares. The baptism gives no surname. Fernández is conjectural.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)"
+      ]
+    },
+    {
+      "id": "VA08",
+      "name": "Águeda Diéguez",
+      "given_name": "Águeda",
+      "surname": "Diéguez",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": true,
+      "notes": "Of Xares.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF p. 72 (Anexo p. 41)"
+      ]
+    },
+    {
+      "id": "VA09",
+      "name": "Tirso Pérez",
+      "given_name": "Tirso",
+      "surname": "Pérez",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": true,
+      "sources": [
+        "PDF pp. 54, 58 (Book pp. 175, 179)"
+      ]
+    },
+    {
+      "id": "VA10",
+      "name": "Dorotea Rodríguez",
+      "given_name": "Dorotea",
+      "surname": "Rodríguez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": true,
+      "sources": [
+        "PDF pp. 54, 58 (Book pp. 175, 179)"
+      ]
+    },
+    {
+      "id": "VA11",
+      "name": "Pedro Alonso Fernández",
+      "given_name": "Pedro",
+      "surname": "Alonso Fernández",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": true,
+      "notes": "Of Xares. Second surname reconstructed from maternal line.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
+    },
+    {
+      "id": "VA12",
+      "name": "Cecilia Vázquez López",
+      "given_name": "Cecilia",
+      "surname": "Vázquez López",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": true,
+      "notes": "Of Xares. Second surname reconstructed from maternal line.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
+    },
+    {
+      "id": "VA13",
+      "name": "Domingo Alonso",
+      "given_name": "Domingo",
+      "surname": "Alonso",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": true,
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
+    },
+    {
+      "id": "VA14",
+      "name": "Sebastiana Fernández",
+      "given_name": "Sebastiana",
+      "surname": "Fernández",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": true,
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
+    },
+    {
+      "id": "VA15",
+      "name": "Felipe Vázquez",
+      "given_name": "Felipe",
+      "surname": "Vázquez",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": true,
+      "notes": "Of Edreira, La Vega.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
+    },
+    {
+      "id": "VA16",
+      "name": "Josefa López",
+      "given_name": "Josefa",
+      "surname": "López",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": true,
+      "notes": "Of Edreira, La Vega.",
+      "sources": [
+        "PDF p. 58 (Book p. 179)",
+        "PDF pp. 69-70 (Anexos pp. 7-8)"
+      ]
+    },
+    {
+      "id": "VA17",
+      "name": "Domingo Vega Pérez",
+      "given_name": "Domingo",
+      "surname": "Vega Pérez",
+      "sex": "M",
+      "generation": 6,
+      "direct_line": false,
+      "notes": "Leased Corredoira in Xares on 12 Dec 1880 for five years from Jan 1881 at three maquilas of rye a year. His brother Francisco was a witness.",
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)",
+        "PDF pp. 50-51 (Book pp. 171-172)",
+        "PDF p. 71 (Anexo p. 22)"
+      ]
+    },
+    {
+      "id": "VA18",
+      "name": "Catalina Rodríguez",
+      "given_name": "Catalina",
+      "surname": "Rodríguez",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "notes": "Second wife of Juan Inocencio Vega Fernández.",
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)"
+      ]
+    },
+    {
+      "id": "VA19",
+      "name": "Constantino Vega Rodríguez",
+      "given_name": "Constantino",
+      "surname": "Vega Rodríguez",
+      "sex": "M",
+      "generation": 6,
+      "direct_line": false,
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)"
+      ]
+    },
+    {
+      "id": "VA20",
+      "name": "Teresa Vega Rodríguez",
+      "given_name": "Teresa",
+      "surname": "Vega Rodríguez",
+      "sex": "F",
+      "generation": 6,
+      "direct_line": false,
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)"
+      ]
+    },
+    {
+      "id": "VA21",
+      "name": "María Ángeles Vega Fernández",
+      "given_name": "María Ángeles",
+      "surname": "Vega Fernández",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "ABT 1813",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "death": {
+        "date": "1883-07-22",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "burial": {
+        "date": "1883-07-23",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "notes": "La Vega death register, vol. 15, fol. 14, no. 90. Died at home at 3 p.m., aged 70, of hidropesía. Her son Isidoro reported the death the following day. The 1852 list reads María, Ángela. Birth year estimated from age at death.",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)"
+      ]
+    },
+    {
+      "id": "VA22",
+      "name": "Ramona Vega Fernández",
+      "given_name": "Ramona",
+      "surname": "Vega Fernández",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 75 (Anexo p. 44)"
+      ]
+    },
+    {
+      "id": "VA23",
+      "name": "Cayetana Vega Fernández",
+      "given_name": "Cayetana",
+      "surname": "Vega Fernández",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 75 (Anexo p. 44)"
+      ]
+    },
+    {
+      "id": "VA24",
+      "name": "Jerónimo Yáñez",
+      "given_name": "Jerónimo",
+      "surname": "Yáñez",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": false,
+      "death": {
+        "date": "BEF 1885-04-29",
+        "place": null
+      },
+      "notes": "Leased Piedras quebradas. A funeral entry on 28 Apr 1885 is not an exact death date. Albino interprets it as an anniversary.",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)",
+        "PDF pp. 55-56 (Book pp. 176-177)"
+      ]
+    },
+    {
+      "id": "VA25",
+      "name": "Cayetana Yáñez Vega",
+      "given_name": "Cayetana",
+      "surname": "Yáñez Vega",
+      "sex": "F",
+      "generation": 6,
+      "direct_line": false,
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)"
+      ]
+    },
+    {
+      "id": "VA26",
+      "name": "Benita Yáñez Vega",
+      "given_name": "Benita",
+      "surname": "Yáñez Vega",
+      "sex": "F",
+      "generation": 6,
+      "direct_line": false,
+      "notes": "Took over Piedras quebradas from her father. Also leased Campo de Abajo.",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)",
+        "PDF p. 56 (Book p. 177)",
+        "PDF pp. 78-79 (Anexos pp. 50-51)"
+      ]
+    },
+    {
+      "id": "VA27",
+      "name": "Juliana Yáñez Vega",
+      "given_name": "Juliana",
+      "surname": "Yáñez Vega",
+      "sex": "F",
+      "generation": 6,
+      "direct_line": false,
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)"
+      ]
+    },
+    {
+      "id": "VA28",
+      "name": "Antonio Yáñez Vega",
+      "given_name": "Antonio",
+      "surname": "Yáñez Vega",
+      "sex": "M",
+      "generation": 6,
+      "direct_line": false,
+      "notes": "Leased a meadow from the parish priest.",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)",
+        "PDF p. 56 (Book p. 177)"
+      ]
+    },
+    {
+      "id": "VA29",
+      "name": "Juan Yáñez Vega",
+      "given_name": "Juan",
+      "surname": "Yáñez Vega",
+      "sex": "M",
+      "generation": 6,
+      "direct_line": false,
+      "notes": "Albino suggests he may be the account book’s “tío Juan”. Unconfirmed.",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)",
+        "PDF p. 59 (Book p. 180)"
+      ]
+    },
+    {
+      "id": "VA30",
+      "name": "Isidoro Yáñez Vega",
+      "given_name": "Isidoro",
+      "surname": "Yáñez Vega",
+      "sex": "M",
+      "generation": 6,
+      "direct_line": false,
+      "occupation": "Labrador",
+      "notes": "Married farmer from Xares. Reported his mother’s death in La Vega on 23 Jul 1883.",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)"
+      ]
+    },
+    {
+      "id": "VR01",
+      "name": "Pantaleón Rodríguez",
+      "given_name": "Pantaleón",
+      "surname": "Rodríguez",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": false,
+      "death": {
+        "date": "BEF 1771-11-27",
+        "place": null
+      },
+      "sources": [
+        "PDF p. 45 (Book p. 166)",
+        "PDF p. 85 (Anexo p. 61)",
+        "PDF p. 46 (Book p. 167)",
+        "PDF p. 87 (Anexo p. 62)"
+      ]
+    },
+    {
+      "id": "VR02",
+      "name": "Juana Pérez",
+      "given_name": "Juana",
+      "surname": "Pérez",
+      "sex": "F",
+      "generation": 2,
+      "direct_line": false,
+      "death": {
+        "date": "BEF 1771-11-27",
+        "place": null
+      },
+      "sources": [
+        "PDF p. 45 (Book p. 166)",
+        "PDF p. 85 (Anexo p. 61)",
+        "PDF p. 46 (Book p. 167)",
+        "PDF p. 87 (Anexo p. 62)"
+      ]
+    },
+    {
+      "id": "VR03",
+      "name": "Carolina Mosquera Rodríguez",
+      "given_name": "Carolina",
+      "surname": "Mosquera Rodríguez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": false,
+      "baptism": {
+        "date": "1771-11-27",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Three days old. Godparents Joseph and Carolina de Prado, siblings.",
+      "sources": [
+        "PDF p. 45 (Book p. 166)",
+        "PDF p. 85 (Anexo p. 61)"
+      ]
+    },
+    {
+      "id": "VR04",
+      "name": "María Teresa Mosquera Rodríguez",
+      "given_name": "María Teresa",
+      "surname": "Mosquera Rodríguez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": false,
+      "baptism": {
+        "date": "1774-03-13",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Three days old. Godfather Manuel Varela. Called Teresa in daughter Juana’s baptism.",
+      "sources": [
+        "PDF p. 46 (Book p. 167)",
+        "PDF p. 87 (Anexo p. 62)",
+        "PDF pp. 46-47 (Book pp. 167-168)",
+        "PDF p. 89 (Anexo p. 64)"
+      ]
+    },
+    {
+      "id": "VR05",
+      "name": "María Josefa Mosquera Rodríguez",
+      "given_name": "María Josefa",
+      "surname": "Mosquera Rodríguez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": false,
+      "baptism": {
+        "date": "1776",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Albino’s summary of fol. 8.",
+      "sources": [
+        "PDF p. 46 (Book p. 167)"
+      ]
+    },
+    {
+      "id": "VR06",
+      "name": "Nicolás Antonio Pérez Mosquera Rodríguez",
+      "given_name": "Nicolás Antonio",
+      "surname": "Pérez Mosquera Rodríguez",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": false,
+      "baptism": {
+        "date": "1779-09-21",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Three days old. Godfather Nicolás Rodríguez. The children’s baptisms name him as Nicolás Mosquera.",
+      "sources": [
+        "PDF p. 46 (Book p. 167)",
+        "PDF p. 88 (Anexo p. 63)",
+        "PDF p. 89 (Anexo p. 64)",
+        "PDF p. 90 (Anexo p. 65)"
+      ]
+    },
+    {
+      "id": "VR07",
+      "name": "Blas de la Iglesia",
+      "given_name": "Blas",
+      "surname": "de la Iglesia",
+      "sex": "M",
+      "generation": 4,
+      "direct_line": false,
+      "sources": [
+        "PDF pp. 46-47 (Book pp. 167-168)",
+        "PDF p. 89 (Anexo p. 64)"
+      ]
+    },
+    {
+      "id": "VR08",
+      "name": "Cayetano de la Iglesia",
+      "given_name": "Cayetano",
+      "surname": "de la Iglesia",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": false,
+      "sources": [
+        "PDF pp. 46-47 (Book pp. 167-168)",
+        "PDF p. 89 (Anexo p. 64)"
+      ]
+    },
+    {
+      "id": "VR09",
+      "name": "Manuela Fernández",
+      "given_name": "Manuela",
+      "surname": "Fernández",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": false,
+      "sources": [
+        "PDF pp. 46-47 (Book pp. 167-168)",
+        "PDF p. 89 (Anexo p. 64)"
+      ]
+    },
+    {
+      "id": "VR10",
+      "name": "Juana de la Iglesia Mosquera",
+      "given_name": "Juana",
+      "surname": "de la Iglesia Mosquera",
+      "sex": "F",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1810-12-16",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1810-12-19",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Cima de Vila. The scan reads 1810, correcting 1819 in Book p. 167. Albino names Nicolás Pérez, alias Frade, as godfather.",
+      "sources": [
+        "PDF pp. 46-47 (Book pp. 167-168)",
+        "PDF p. 89 (Anexo p. 64)"
+      ]
+    },
+    {
+      "id": "VR11",
+      "name": "Benita Rodríguez",
+      "given_name": "Benita",
+      "surname": "Rodríguez",
+      "sex": "F",
+      "generation": 4,
+      "direct_line": false,
+      "sources": [
+        "PDF p. 89 (Anexo p. 64)",
+        "PDF p. 90 (Anexo p. 65)"
+      ]
+    },
+    {
+      "id": "VR12",
+      "name": "Juan Rodríguez",
+      "given_name": "Juan",
+      "surname": "Rodríguez",
+      "sex": "M",
+      "generation": 3,
+      "direct_line": false,
+      "sources": [
+        "PDF p. 89 (Anexo p. 64)",
+        "PDF p. 90 (Anexo p. 65)"
+      ]
+    },
+    {
+      "id": "VR13",
+      "name": "María Monrero",
+      "given_name": "María",
+      "surname": "Monrero",
+      "sex": "F",
+      "generation": 3,
+      "direct_line": false,
+      "notes": "Reading of surname uncertain. Compare both grandsons’ baptisms.",
+      "sources": [
+        "PDF p. 89 (Anexo p. 64)",
+        "PDF p. 90 (Anexo p. 65)"
+      ]
+    },
+    {
+      "id": "VR14",
+      "name": "Josef María Mosquera Rodríguez",
+      "given_name": "Josef María",
+      "surname": "Mosquera Rodríguez",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": false,
+      "baptism": {
+        "date": "1811-01-27",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Six days old at baptism. Baptised by assistant priest D. Andrés González, who had not entered it into the parish register; recorded and signed on 8 May 1811 by D. Juan Benito Domínguez.",
+      "sources": [
+        "PDF p. 89 (Anexo p. 64)"
+      ]
+    },
+    {
+      "id": "VR15",
+      "name": "Manuel Antonio Mosquera Rodríguez",
+      "given_name": "Manuel Antonio",
+      "surname": "Mosquera Rodríguez",
+      "sex": "M",
+      "generation": 5,
+      "direct_line": false,
+      "birth": {
+        "date": "1819-06-17",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "baptism": {
+        "date": "1819-06-21",
+        "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
+      },
+      "notes": "Fol. 221. San Miguel de Villar de Rey is described as an annex of Santa María de Cenlle.",
+      "sources": [
+        "PDF p. 90 (Anexo p. 65)"
+      ]
+    },
+    {
+      "id": "VR16",
+      "name": "José Francisco Sobreira",
+      "given_name": "José Francisco",
+      "surname": "Sobreira",
+      "sex": "M",
+      "generation": 2,
+      "direct_line": false,
+      "baptism": {
+        "date": "1699",
+        "place": "San Ciprián de Las, San Amaro, Ourense, Spain"
+      },
+      "notes": "Albino cites fol. 19. His parents appeared together as godparents in 1697.",
+      "sources": [
+        "PDF p. 44 (Book p. 165)"
       ]
     }
   ],
@@ -2345,6 +3132,7 @@
         "place": "San Ciprián de Las, Ourense, Spain"
       },
       "children": [
+        "VR16",
         "I002S"
       ]
     },
@@ -2484,7 +3272,12 @@
         "date": "BEF 1771",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "children": []
+      "children": [
+        "VR03",
+        "VR04",
+        "VR05",
+        "VR06"
+      ]
     },
     {
       "id": "F004P",
@@ -2624,7 +3417,7 @@
     },
     {
       "id": "F008B2",
-      "husband": null,
+      "husband": "I008B2S",
       "wife": "I008B2",
       "notes": "Husband: Juan Cid Prado (emigrated to Buenos Aires, Argentina).",
       "children": [
@@ -2812,6 +3605,40 @@
       ]
     },
     {
+      "id": "FVA01",
+      "husband": "VA01",
+      "wife": "VA02",
+      "marriage": {
+        "date": "1844-02-03",
+        "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 58-59 (Book pp. 179-180)",
+        "PDF p. 73 (Anexo p. 43)"
+      ],
+      "children": [
+        "I007SF",
+        "VA17"
+      ]
+    },
+    {
+      "id": "FVA02",
+      "husband": "VA03",
+      "wife": "VA04",
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 75 (Anexo p. 44)",
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)"
+      ],
+      "children": [
+        "VA21",
+        "VA01",
+        "VA22",
+        "VA23"
+      ]
+    },
+    {
       "id": "FM08",
       "husband": "M015",
       "wife": "M016",
@@ -2820,6 +3647,125 @@
         "M017"
       ],
       "notes": "House of Villar de Payo Muñiz (A Merca, Ourense), 15th c. Secondary nobiliary compilation."
+    },
+    {
+      "id": "FVA03",
+      "husband": "VA05",
+      "wife": "VA06",
+      "children": [
+        "VA03"
+      ]
+    },
+    {
+      "id": "FVA04",
+      "husband": "VA07",
+      "wife": "VA08",
+      "children": [
+        "VA04"
+      ]
+    },
+    {
+      "id": "FVA05",
+      "husband": "VA09",
+      "wife": "VA10",
+      "children": [
+        "VA02"
+      ]
+    },
+    {
+      "id": "FVA06",
+      "husband": "VA11",
+      "wife": "VA12",
+      "children": [
+        "I007SM"
+      ]
+    },
+    {
+      "id": "FVA07",
+      "husband": "VA13",
+      "wife": "VA14",
+      "children": [
+        "VA11"
+      ]
+    },
+    {
+      "id": "FVA08",
+      "husband": "VA15",
+      "wife": "VA16",
+      "children": [
+        "VA12"
+      ]
+    },
+    {
+      "id": "FVA09",
+      "husband": "VA01",
+      "wife": "VA18",
+      "sources": [
+        "PDF p. 59 (Book p. 180)",
+        "PDF p. 74 (Anexo p. 42)"
+      ],
+      "children": [
+        "VA19",
+        "VA20"
+      ]
+    },
+    {
+      "id": "FVA10",
+      "husband": "VA24",
+      "wife": "VA21",
+      "sources": [
+        "PDF pp. 54-55 (Book pp. 175-176)",
+        "PDF pp. 76-77 (Anexos pp. 45-46)"
+      ],
+      "children": [
+        "VA25",
+        "VA26",
+        "VA27",
+        "VA28",
+        "VA29",
+        "VA30"
+      ]
+    },
+    {
+      "id": "FVR01",
+      "husband": "VR01",
+      "wife": "VR02",
+      "children": [
+        "I003B1S"
+      ]
+    },
+    {
+      "id": "FVR02",
+      "husband": "VR08",
+      "wife": "VR09",
+      "children": [
+        "VR07"
+      ]
+    },
+    {
+      "id": "FVR03",
+      "husband": "VR07",
+      "wife": "VR04",
+      "children": [
+        "VR10"
+      ]
+    },
+    {
+      "id": "FVR04",
+      "husband": "VR12",
+      "wife": "VR13",
+      "children": [
+        "VR11"
+      ]
+    },
+    {
+      "id": "FVR05",
+      "husband": "VR06",
+      "wife": "VR11",
+      "children": [
+        "VR14",
+        "VR15"
+      ]
     }
   ]
 }

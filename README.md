@@ -42,7 +42,7 @@ flowchart TD
     G3["Gen 3 · c. 1720–1801<br/><b>Manuel Mosquera Sobreira</b><br/>c. 1761 Francisca González Toubes (f. 1794)<br/><i>Piñeiro, San Ciprián de Las</i>"]
     B3["<i>Rama hidalga Toubes / Villamarín / Mosquera Puga</i><br/>Diego González (1704–1787, Catastro 1752) y<br/>D.ª Magdalena de Toubes (f. 1765) → Casa da Touza,<br/>Pazo de Dés, cruceiro de Laias (1661) → s. XV–XVI"]
     G4["Gen 4 · 1764–desp. 1826<br/><b>Joseph (José Antonio) Mosquera González</b><br/>c. 1789 Josefa Fernández González (f. 1818)<br/><i>Piñeiro · Suegros: Bartolomé Fernández e Inés González (c. 1743)</i>"]
-    G5["Gen 5 · 1795–c. 1868<br/><b>Ignacio Mosquera Fernández ('Sacristán')</b><br/>c. María Antonia López Pérez (1791–desp. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
+    G5["Gen 5 · 1795–ant. 1871<br/><b>Ignacio Mosquera Fernández ('Sacristán')</b><br/>c. María Antonia López Pérez (1791–desp. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
     B5["<i>Rama López–Pérez–Gallego (6 generaciones)</i><br/>Eiras, San Ciprián de Las y Freás (Punxín)<br/>hasta Francisco Gallego y Catalina Pérez (s. XVII)"]
     G6["Gen 6 · 1823–ant. 1918<br/><b>Gabriel Mosquera López</b><br/>c. Benita Seijo Puga (Beariz)<br/><i>Santa Eugenia de Eiras · Hermano Antonio (1832) → rama seixalbo</i>"]
     G7["Gen 7 · 1871–1948<br/><b>Jesús Mosquera Seijo</b><br/>c. Catalina Vega Alonso (1885–1963)<br/><i>Eiras → Cuba → La Batundeira (Velle, Ourense)</i>"]
@@ -69,9 +69,10 @@ flowchart TD
 | [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, ascendencia hidalga **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (s. XV–XVIII), línea **López–Pérez–Gallego** (6 gen., s. XVII–XVIII), línea **Vega–Alonso** (Xares/Trives), citas documentales y auditoría de discrepancias. |
 | [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English), synchronized with the Spanish edition. |
 | [README.en.md](README.en.md) | Versión en inglés de este README. |
-| [FAQ.md](FAQ.md) · [FAQ.en.md](FAQ.en.md) | Preguntas frecuentes con tablas generacionales detalladas (Pazo de Bentraces, doble parentesco con Emilia Pardo Bazán, Virrey Gil de Taboada, Cuba 1919 y Batundeira). |
+| [FAQ.md](FAQ.md) · [FAQ.en.md](FAQ.en.md) | Preguntas frecuentes con tablas generacionales detalladas (Pazo de Bentraces, posible doble parentesco con Emilia Pardo Bazán, Virrey Gil de Taboada, Cuba 1919 y Batundeira). |
 | [data/mosquera.json](data/mosquera.json) | Conjunto de datos estructurado en JSON con todos los individuos, familias, eventos y fuentes documentadas. |
 | [data/mosquera.ged](data/mosquera.ged) | Archivo estándar GEDCOM 5.5.1 (UTF-8) listo para importar en Gramps, FamilySearch, Ancestry, Geneanet o MacFamilyTree. |
+| [data/censos.csv](data/censos.csv) | 87 registros de 10 municipios vinculados a la investigación, con denominaciones históricas, población, hogares y enlaces al INE (1842–1920). |
 | [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las versiones bilingües y los archivos de datos estructurados. |
 | [docs/mosquera.pdf](docs/mosquera.pdf) | Copia escaneada del *Memorandum de Antecedentes Familiares* de Albino Sanjuán Mosquera (90 páginas). |
 | [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) | Copia de la página 2878 de la *Gaceta Oficial de la República de Cuba* (8 mar 1919, Internet Archive) con el edicto de Santiago de Cuba que cita a *Jesús Mosquera* (pista abierta sin confirmar). |
@@ -85,7 +86,11 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 - **Apellido compuesto *Pérez Mosquera*:** El acta matrimonial original de 1720 (Anexo p. 60) y el bautismo de 1779 (Anexo p. 63) demuestran el uso del apellido compuesto *Pérez Mosquera*, posteriormente simplificado en *Mosquera*.
 - **Ubicación correcta de Bernardo Mosquera:** Los bautismos de Vilar de Rey (Anexos pp. 61–63) prueban que Bernardo Mosquera era **hijo** de Antonio Mosquera y Micaela Sobreira (hermano de Manuel), y no hermano de Antonio como figuraba en el resumen de la Libro p. 168.
 - **Identificación de Joseph (José Antonio) Mosquera González:** Casado en **1789** y vivo aún en **1826** (Libro pp. 155 y 158; el resumen de pp. 169 y 181 confundió 1789 con su defunción); el árbol independiente `seixalbo` lo identifica con **José Antonio Mosquera González**, nacido el **13 ene 1764** en Piñeiro (casado con 25 años).
-- **Fechas exactas y correcciones documentales:** Antonio Mosquera falleció el **16 ago 1765** (Anexo p. 58, no el 6 ago); funerales de Micaela Sobreira el **17 ene 1769** (Anexo p. 59); Catalina Vega Alonso nació el **6 dic 1885** (Anexo p. 7, no el 13 dic); Ignacio Mosquera ya había fallecido antes de enero de 1871 (Anexos pp. 5–6, apuntando al **28 jul 1868** con 73 años).
+- **Fechas exactas y correcciones documentales:** Antonio Mosquera falleció el **16 ago 1765** (Anexo p. 58, no el 6 ago); funerales de Micaela Sobreira el **17 ene 1769** (Anexo p. 59); Catalina Vega Alonso nació el **6 dic 1885** (Anexo p. 7, no el 13 dic).
+- **Vilar de Rei y Cenlle.** Los archivos importables incluyen a los cuatro hijos y tres nietos documentados de Bernardo. El bautismo de Manuel Antonio de 1819 identifica San Miguel de Villar de Rey como anexo de Santa María de Cenlle (`PDF p. 90, Anexo p. 65`).
+- **Xares y O Bolo.** El asiento de sepultura de Juan Antonio Vega cita su testamento ante Manuel Lucas Martínez. El acta de su hija María Ángeles identifica a los seis hermanos Yáñez Vega. Véanse [las partidas y los arriendos de la familia](tree/mosquera-tree_es.md#tres-generaciones-en-los-libros-de-xares) (`PDF pp. 75–77, Anexos pp. 44–46`).
+- **Villar de Payo Muñiz.** La atribución de la concesión de 1336 al infante Felipe requiere cotejar el original. La [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe) fecha su muerte en 1327. Véase la discrepancia 20 del árbol.
+- **Defunción de Ignacio Mosquera.** Ya había fallecido el **28 ene 1871** (`PDF pp. 67–68, Anexos pp. 5–6`). El 28 jul 1868 habría tenido 72 años. Sigue pendiente comprobar el tomo 14.5.5 de Eiras.
 - **Registros contemporáneos e historia local:** La esquela de «Maruja» la registra como **María López Pazos** (*«Viuda de Antonio Mosquera Vega»*, f. **23 jul 2018**, 97 años, Santa Marta de Velle); **Jesusa Mosquera Vega** falleció el **24 ene 2009** y **Albino Sanjuán Mosquera** el **15 jul 2022**. Asimismo, se confirma que **A Batundeira** fue sede medieval de la **Encomienda de la Orden de Alcántara** y que la **Banca Pedro Romero y Hermanos** quebró el **18–19 nov 1921**, apenas un año después de que Jesús Mosquera Seijo retirase sus ahorros para comprar la finca en 1920.
 
 ---
@@ -96,14 +101,16 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 | Indicador | Valor |
 |---|---|
-| **Individuos documentados** | **128** en [data/mosquera.json](data/mosquera.json) · **133** en [data/mosquera.ged](data/mosquera.ged) |
-| **Unidades familiares** | **48** familias (JSON) · **50** familias (GEDCOM) |
+| **Individuos documentados** | **175** en [data/mosquera.json](data/mosquera.json) · **175** en [data/mosquera.ged](data/mosquera.ged) |
+| **Unidades familiares** | **63** familias (JSON) · **63** familias (GEDCOM) |
 | **Generaciones directas (línea Mosquera)** | **10 generaciones** ininterrumpidas (s. XVII – presente) |
-| **Profundidad histórica total** | **~580 años** (desde c. 1440 —y concesión de Villar de Payo Muñiz en 1336— vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
+| **Profundidad histórica total** | **~580 años** (desde c. 1440 vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
 | **Salto generacional medio (padre → hijo Mosquera)** | **35,0 años** (rango: 28 a 48 años; Gabriel tuvo a Jesús con 47/48 años) |
 | **Países de residencia documentados** | **3** (España/Galicia, Cuba y Argentina) |
-| **Nombres propios más repetidos** | María (12), Francisco (7), Juan (7), Antonio (6), Manuel (5), Catalina (5), Teresa (4), Bartolomé (4), Benito (4) |
-| **Apellidos más frecuentes** | Mosquera (51), López (28), González (24), Pérez (11), Rodríguez (10), Toubes (9), Vázquez (9), Fernández (9), Seijo (8) |
+| **Nombres propios más repetidos** | María (19), Antonio (12), Juan (12), Francisco (8), Benito (7), Teresa (7), Catalina (6), Manuel (6), Alonso (5), Benita (5), José (5) |
+| **Apellidos más frecuentes** | Mosquera (58), López (29), Rodríguez (24), González (23), Vega (21), Fernández (17), Pérez (16), Vázquez (11), Toubes (9), Seijo (8) |
+
+Cada componente de nombre o apellido cuenta una vez por persona en el JSON. Se incluyen nombres compuestos y variantes consignadas en `given_name` y `surname`.
 
 ---
 
@@ -111,14 +118,15 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 | Época / Año | Hito Familiar y Contexto Histórico |
 |---|---|
-| **1336 / c. 1440 – 1516** | Época medieval/renacentista de las líneas secundarias conectadas: concesión del señorío de **Villar de Payo Muñiz** (1336, Rui Lorenzo de Villar → padres de Sancha Bella Mosquera), **García II Díaz de Cadórniga** (Montederramo) y **Pedro IV Vázquez de Puga** (*regidor de Ribadavia, alcaide de Roucos*) con **Sancha Bella Mosquera** († >1516, Santo Domingo de Ribadavia). |
+| **c. 1440 – 1516** | Época medieval/renacentista de las líneas secundarias conectadas: **García II Díaz de Cadórniga** (Montederramo) y **Pedro IV Vázquez de Puga** (*regidor de Ribadavia, alcaide de Roucos*) con **Sancha Bella Mosquera** († >1516, Santo Domingo de Ribadavia). |
 | **1572 – 1630** | Bautismo del **Capitán Francisco I Vázquez de Toubes** (1572, Osmo), su boda en 1623 con María Antonia González de Riobó y nacimiento de **Francisco II Vázquez de Toubes** (1630, *Escribano de S.M.*, Casa da Touza en Navío). |
 | **1661 – 1669** | **Don Juan López Mosquera Bahamonde y Puga** costea el **cruceiro de Santa Baia de Laias (1661)** con su segunda mujer Isabel de Losada y otorga testamento (14 sep 1669). Su hija **Doña Luisa Mosquera Nóvoa Puga** casa c. 1666 con **Don Diego Oxea Sarmiento Vilamarín** (Pazo de Dés, Soutolongo). |
 | **c. 1660 – 1700** | Viven en **San Miguel de Vilar de Rei (Cenlle)** los antepasados paternos más antiguos documentados: **Adrián (Pérez) Mosquera** e **Isabel García de Retorta**. En 1682 nace **Lorenzo Gallego Pérez** (Freás, Punxín) y en 1700 casan **Antonio de Toubes** y **Francisca Villamarín Sarmiento** en Soutolongo. |
 | **1720 – 1765** | **Antonio (Pérez) Mosquera García** casa el **8 may 1720** con **Micaela Sobreira López** (1702–1769) en **Piñeiro, San Cibrao de Lás**. En **1752**, el **Catastro de Ensenada** registra la hacienda de **Diego González** en Alemparte (5 casas, ~18 fincas). Antonio fallece el **16 ago 1765** y es sepultado en la capilla mayor con 11 sacerdotes. |
 | **1761 – 1801** | **Manuel Mosquera Sobreira** casa en 1761 con **Francisca González Toubes** (enlazando la rama Toubes/Pazo de Dés). Nacen **Joseph (José Antonio) Mosquera González** (1764) y su hijo **Ignacio Mosquera Fernández** (1795). |
 | **c. 1814 – 1871** | **Ignacio Mosquera («Sacristán»)** se traslada a **Santa Ouxea de Eiras** tras casar con **María Antonia López Pérez** (1791). Nacen **Gabriel Mosquera López** (1823), **Antonio Mosquera López** (1832, origen de la rama prima `seixalbo`) y **Jesús Mosquera Seijo** (26/27 ene 1871). |
-| **c. 1895 – 1920** | **Jesús Mosquera Seijo** marcha como soldado a la **Guerra de Cuba**, conoce en La Habana a **Catalina Vega Alonso** (nac. 1885 en Xares) y regentan la cafetería **«Hornos»** en Santiago de Cuba, donde nacen sus hijos (incluido **Antonio Mosquera Vega**). |
+| **1852 – 1889** | La partida de sepultura de Juan Antonio Vega en Xares menciona su testamento. Su nieto Francisco firma como testigo del arriendo de *Corredoira* (1880) y recibe cuatro tegas de centeno en préstamo (1889). |
+| **c. 1895 – 1920** | Jesús Mosquera Seijo viajó a Cuba como soldado. Según la memoria familiar, Jesús y Catalina se conocieron en La Habana y regentaron la cafetería «Hornos» en Santiago de Cuba. Albino sitúa el nacimiento de Jesusa en La Habana. El municipio de nacimiento de Antonio sigue pendiente de verificación. |
 | **1920 – 1921** | Regreso a Galicia: retiran sus ahorros de la **Banca Romero** y compran **Finca de la Batundeira** (14 ha, antigua **Encomienda de la Orden de Alcántara** en Velle, Ourense) en **1920**, justo un año antes de la quiebra histórica de Banca Romero (**18–19 nov 1921**). |
 | **1936 – 1963** | Bodas en La Batundeira: **Jesusa Mosquera Vega** (1936, madre de Albino) y **Antonio Mosquera Vega** con **María López Pazos («Maruja»)** (c. 1940s, padres de Caty, Toñito, **Ramón**, Jesús y Francisco). Emigración de **Benita** a Buenos Aires y venta posterior de la parte baja de la finca a **FENOSA** para el embalse de Velle. |
 | **2004 – 2026** | **Albino Sanjuán Mosquera** (1937–2022) redacta su *Memorandum* (2004); en 2026 se digitaliza, audita frente a manuscritos y archivos externos y se publica en GitHub y Geneanet (`ivmosquera`). |
@@ -132,12 +140,12 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 - **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* y **Doña Luisa Mosquera Nóvoa Puga** *(† >1699)* — Señores jurisdiccionales de la **Casa Grande / Pazo de Dés** (Santa María de Soutolongo, Lalín), con jurisdicción civil y criminal sobre el *Coto de Dés*.
 - **Capitán Francisco I Vázquez de Toubes** *(1572–1653, Osmo)* y **Francisco II Vázquez de Toubes** *(nac. 1630, Casa da Touza, San Fiz de Navío)* — Capitán y *Escribano de Su Majestad* (notario real), figuras centrales de la casa hidalga de los Toubes en O Ribeiro.
 - **Antonio (Pérez) Mosquera García** *(c. 1695–1765, Vilar de Rei → Piñeiro)* — Patriarca de la línea en San Cibrao de Lás; su sepultura en la **Capilla Mayor** de la iglesia con asistencia de **11 sacerdotes** (17 ago 1765) refleja su notable relevancia vecinal y económica.
-- **Jesús Mosquera Seijo** *(1871–1948)* y **Catalina Vega Alonso** *(1885–1963)* — Emprendedores indianos (veterano de la Guerra de Cuba y fundadores de la *Cafetería «Hornos»* en Santiago de Cuba) que rescataron sus ahorros justo antes de la quiebra de la **Banca Romero (1921)** y adquirieron en 1920 la histórica **Finca de la Batundeira** (antigua *Encomienda de la Orden de Alcántara*).
-- **Pedro IV Vázquez de Puga** (*regidor de Ribadavia* y *alcaide del castillo de Roucos*), **Sancha Bella Mosquera** *(hija de Afonso Vázquez de Vilar, Señor de **Villar de Payo Muñiz** [concesión de 1336], y Doña Mencía López Mosquera; ambos † >1516, sepultados en la capilla del Evangelio de Santo Domingo de Ribadavia)* y **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, sepultado en el Monasterio de Montederramo)* — *(Rama medieval secundaria en `seixalbo` y nobiliarios gallegos)*: figuras de la nobleza gallega bajomedieval.
+- **Jesús Mosquera Seijo** *(1871–1948)* y **Catalina Vega Alonso** *(1885–1963)* — Emprendedores indianos (veterano de la Guerra de Cuba y propietarios de la *Cafetería «Hornos»* en Santiago de Cuba) que rescataron sus ahorros justo antes de la quiebra de la **Banca Romero (1921)** y adquirieron en 1920 la histórica **Finca de la Batundeira** (antigua *Encomienda de la Orden de Alcántara*).
+- **Pedro IV Vázquez de Puga** (*regidor de Ribadavia* y *alcaide del castillo de Roucos*), **Sancha Bella Mosquera** *(hija de Afonso Vázquez de Vilar, Señor de **Villar de Payo Muñiz**, y Doña Mencía López Mosquera; ambos † >1516, sepultados en la capilla del Evangelio de Santo Domingo de Ribadavia)* y **García II Díaz de Cadórniga y Castro** *(1440–c. 1495, sepultado en el Monasterio de Montederramo)* — *(Rama medieval secundaria en `seixalbo` y nobiliarios gallegos)*: figuras de la nobleza gallega bajomedieval.
 
 #### Parientes colaterales de relevancia histórica
 - **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 1809)* — **35.º Virrey del Perú (1790–1796)**, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina de España ([Wikipedia](https://es.wikipedia.org/wiki/Francisco_Gil_de_Taboada)). Era **nieto de Beatriz Sarmiento Villamarín y Mosquera** (hermana de tu antepasada directa **Francisca Villamarín Sarmiento**), es decir, **primo segundo de Francisca González Toubes** (Gen 3). Su hermano **Benito Gil de Taboada** fue el **1.er Conde de Taboada**.
-- **Emilia Pardo Bazán** *(1851–1921)* y la casa del **Pazo de Bentraces (Barbadás) / Marquesado de Guimarei** — *(Vínculo colateral vía ramas medievales secundarias)*: doble parentesco lejano (primos 10.º grado con 4 gen. de diferencia vía **Juan Díaz de Cadórniga y María Sarmiento de Arellano** [c. 1500] y 11.º grado con 5 gen. vía **Villar de Payo Muñiz / Bentraces**; sin vínculo probado con la línea paterna de Vilar de Rei) — [Wikipedia](https://es.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n) · [**Ver tabla generacional completa en FAQ.md**](FAQ.md#2-cuál-es-la-relación-exacta-con-emilia-pardo-bazán-y-cuál-es-el-pariente-común-más-moderno).
+- **Emilia Pardo Bazán** *(1851–1921)* y la casa del **Pazo de Bentraces (Barbadás) / Marquesado de Guimarei** — *(Vínculo colateral vía ramas medievales secundarias)*: dos posibles vías de parentesco (primos 10.º grado con 4 gen. de diferencia vía **Juan Díaz de Cadórniga y María Sarmiento de Arellano** [c. 1500] y 11.º grado con 5 gen. vía **Villar de Payo Muñiz / Bentraces**; sin vínculo probado con la línea paterna de Vilar de Rei) — [Wikipedia](https://es.wikipedia.org/wiki/Emilia_Pardo_Baz%C3%A1n) · [**Ver tabla generacional completa en FAQ.md**](FAQ.md#2-cuál-es-la-relación-exacta-con-emilia-pardo-bazán-y-cuál-es-el-pariente-común-más-moderno).
 - **Felipe Antonio de Toubes Villamarín** y el **Dr. Agustín Cayetano de Toubes Villamarín Sarmiento** *(s. XVIII, Casa da Touza, Navío)* — Sobrinos de Doña Magdalena de Toubes: el primero protagonista de pleitos antiseñoriales frente al Monasterio de Melón, y el segundo doctor, **Canónigo Penitenciario y Arcediano**.
 - **Albino Sanjuán Mosquera** *(1937–2022, Velle / Ourense)* — Primo hermano de Ramón Mosquera López, **Inspector Jefe de la Brigada de Policía Judicial** en Ourense y autor del *Memorandum de Antecedentes Familiares* (2004), sin cuya investigación no existiría este archivo familiar.
 
@@ -148,20 +156,33 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 | Lugar y Vínculo Familiar | Fotografía (Wikimedia Commons) | Enlaces |
 |---|---|---|
 | **Castro de San Cibrao de Lás** *(San Amaro / Punxín)* — Junto al lugar de **Piñeiro**, hogar de 4 generaciones de Mosquera (1720–1810s) y citado por Albino en `Libro pp. 159–160`. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-19._Castro_de_San_Cibrao_de_Las_-_Galiza-5.jpg?width=420" width="240" alt="Castro de San Cibrao de Las" /> | [Galipedia](https://gl.wikipedia.org/wiki/Castro_de_San_Cibrao_de_Las) · [Commons](https://commons.wikimedia.org/wiki/Category:Castro_de_San_Cibrao_de_Las) |
-| **Casa dos Toubes / Casa do Outeiro** *(San Miguel de Osmo, Cenlle)* — Solar histórico de la estirpe **Toubes** (hoy *Finca Pazo de Toubes*), vinculada a Álvaro y Capitán Francisco I Vázquez de Toubes (1572–1630). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_do_outeiro_cheminea.JPG?width=420" width="240" alt="Casa dos Toubes - Osmo" /> | [Galipedia](https://gl.wikipedia.org/wiki/Casa_dos_Toubes) · [Vilar de Rei](https://gl.wikipedia.org/wiki/Vilar_de_Rei,_Cenlle) · [Eiras](https://gl.wikipedia.org/wiki/Eiras,_San_Amaro) |
+| **Casa dos Toubes / Casa do Outeiro** *(San Miguel de Osmo, Cenlle)* — Solar histórico de la estirpe **Toubes** (hoy *Finca Pazo de Toubes*), vinculada a Álvaro y Capitán Francisco I Vázquez de Toubes (baut. 1572, f. 1653). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_do_outeiro_cheminea.JPG?width=420" width="240" alt="Casa dos Toubes - Osmo" /> | [Galipedia](https://gl.wikipedia.org/wiki/Casa_dos_Toubes) · [Vilar de Rei](https://gl.wikipedia.org/wiki/Vilar_de_Rei,_Cenlle) · [Eiras](https://gl.wikipedia.org/wiki/Eiras,_San_Amaro) |
 | **Convento de Santo Domingo** *(Ribadavia, Ourense)* — Templo gótico donde fueron sepultados **Pedro IV Vázquez de Puga** y **Sancha Bella Mosquera** († >1516, rama medieval secundaria). | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Convento_e_igrexa_de_Santo_Domingo,_Ribadavia.jpg?width=420" width="240" alt="Convento de Santo Domingo de Ribadavia" /> | [Commons](https://commons.wikimedia.org/wiki/Category:Convent_of_San_Domingos_de_Ribadavia) |
 | **Igrexa de Santa Marta de Velle** *(Ourense)* — Parroquia de **La Batundeira** y panteón familiar donde descansan Jesús Mosquera Seijo, Catalina Vega Alonso, María López Pazos («Maruja») y la familia Sanjuán Mosquera. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg?width=420" width="240" alt="Igrexa de Santa Marta de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_de_Santa_Marta_de_Velle,_Ourense.jpg) |
 | **Encoro de Velle** *(Río Miño, Ourense)* — Salto hidroeléctrico construido por **FENOSA** sobre la parte baja de la **Finca de la Batundeira**, donde estuvo el alcornoque milenario y la antigua *Encomienda de la Orden de Alcántara*. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Encoro_de_Velle,_Ourense,_Galiza.jpg?width=420" width="240" alt="Encoro de Velle" /> | [Commons](https://commons.wikimedia.org/wiki/File:Encoro_de_Velle,_Ourense,_Galiza.jpg) |
-| **Igrexa de Santa María de Xares** *(A Veiga, Ourense)* — Parroquia natal de **Catalina Vega Alonso** (1885) y de **Albino Sanjuán Rodríguez** (1911), donde **Francisco Vega Pérez** fue carpintero y sacristán. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_Xares,_A_Veiga_01.jpg?width=420" width="240" alt="Igrexa de Xares, A Veiga" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_Xares,_A_Veiga_01.jpg) |
+| **Igrexa de Santa María de Xares** *(A Veiga, Ourense)* — Parroquia natal de **Catalina Vega Alonso** (1885) y de **Albino Sanjuán Rodríguez** (1911), donde **Francisco Vega Pérez** fue carpintero y posiblemente sacristán. | <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igrexa_Xares,_A_Veiga_01.jpg?width=420" width="240" alt="Igrexa de Xares, A Veiga" /> | [Commons](https://commons.wikimedia.org/wiki/File:Igrexa_Xares,_A_Veiga_01.jpg) |
 
 **Otros bienes patrimoniales clave (fichas externas):**
 - **Cruceiro de Santa Baia de Laias (1661, Cenlle):** Conserva grabada la inscripción original *«AÑO 1661 ESTA OBRA MANDARON HACER A SU COSTA JULIO [JUAN] LÓPEZ MOSQUERA Y PUGA E ISABEL DE LOSADA SU MUJER»* — [Ver ficha en Patrimonio Galego](https://patrimoniogalego.net/index.php/cruceiro-de-laias).
 - **Casa / Pazo de Dés** *(Santa María de Soutolongo, Lalín)* y **Pazo de Bergazos** *(Donsión, Lalín)*: Solar de **Don Diego Oxea Sarmiento Vilamarín** y **Doña Luisa Mosquera Nóvoa Puga** (padres de Francisca Villamarín Sarmiento y de Beatriz, cuya unión en 1696 con Francisco Gil Taboada enlazó ambos pazos y dio origen a la rama del virrey del Perú Francisco Gil de Taboada) — [Ficha del Pazo de Bergazos en Patrimonio Galego](https://patrimoniogalego.net/index.php/pazo-de-bergazos).
-- **Vilar de Paio Muñiz** *(A Merca, Ourense)* y **Pazo de Bentraces** *(Barbadás, Ourense — vínculo colateral)*: Señorío medieval (1336) de los padres de **Sancha Bella Mosquera** y pazo unido en el s. XVII a la rama colateral de su hermano Galaor *(fuentes secundarias; sin enlace probado con Vilar de Rei)* — [Vilar de Paio Muñiz](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s) · [**Detalle completo en FAQ.md**](FAQ.md#1-está-relacionado-el-pazo-de-bentraces-barbadás-ourense-con-la-familia).
+- **Vilar de Paio Muñiz** *(A Merca, Ourense)* y **Pazo de Bentraces** *(Barbadás, Ourense — vínculo colateral)*: Señorío medieval de los padres de **Sancha Bella Mosquera** y pazo vinculado a la rama colateral de su hermano Galaor *(fuentes secundarias; sin enlace probado con Vilar de Rei)* — [Vilar de Paio Muñiz](https://gl.wikipedia.org/wiki/Vilar_de_Paio_Mu%C3%B1iz,_A_Merca,_A_Merca) · [Bentraces](https://gl.wikipedia.org/wiki/Bentraces,_Barbad%C3%A1s) · [**Detalle completo en FAQ.md**](FAQ.md#1-está-relacionado-el-pazo-de-bentraces-barbadás-ourense-con-la-familia).
 
 ---
 
 ### 5. Mapa Geográfico Interactivo de Ubicaciones y Ruta Migratoria
+
+#### Cómo buscar los municipios en los censos de 1842–1920
+
+El [extracto del INE](data/censos.csv) recoge nueve censos. Cada fila enlaza a la ficha oficial de *Alteraciones de los municipios en los Censos de Población desde 1842*. Para localizar la documentación de una parroquia conviene tener en cuenta el nombre y los límites municipales de la época.
+
+| Lugar familiar | Denominaciones y ámbito de búsqueda |
+|---|---|
+| Piñeiro y Eiras | [San Amaro](https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=32&codigoMunicipio=074) aparece como **Salamonde** en 1842, con 566 hogares. En 1857 figura como San Amaro. |
+| Freás | [Punxín](https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=32&codigoMunicipio=065) aparece separado de [Maside](https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=32&codigoMunicipio=045) en 1877, con 614 hogares. De 1887 a 1920 figura como **Pungín**. |
+| Xares y Sobrado | En 1857 hay que buscar **Vega** y **Puebla de Tribes**. En 1887, [La Vega](https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=32&codigoMunicipio=083) y [Puebla de Trives](https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=32&codigoMunicipio=063). |
+| Protocolo de Juan Antonio Vega | Para [O Bolo](https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=32&codigoMunicipio=015) conviene probar **Bollo** (1842–1860) y **El Bollo** (desde 1877 en el extracto). |
+
+Las cifras son municipales y no identifican a personas. *Población de hecho* cuenta a los presentes y *de derecho* a los residentes legales. Un campo vacío indica que el INE muestra `..`. El concepto de hogar varió entre censos. Se ha normalizado el orden de los artículos en los topónimos.
 
 *(GitHub renderiza este mapa GeoJSON de forma interactiva: haz clic en cada pin para ver su vínculo con la familia y la línea azul muestra el recorrido directo de los Mosquera desde Vilar de Rei hasta Cuba, Velle y Bizkaia.)*
 
@@ -216,7 +237,7 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
     },
     {
       "type": "Feature",
-      "properties": { "name": "Vilar de Paio Muñiz (A Merca, Ourense)", "era": "s. XIV – XV", "detail": "Señorío medieval (1336) de Afonso Vázquez de Vilar y Doña Mencía López Mosquera, padres de Sancha Bella Mosquera (rama medieval secundaria).", "marker-color": "#6b7280" },
+      "properties": { "name": "Vilar de Paio Muñiz (A Merca, Ourense)", "era": "s. XIV – XV", "detail": "Señorío medieval de Afonso Vázquez de Vilar y Doña Mencía López Mosquera, padres de Sancha Bella Mosquera (rama medieval secundaria).", "marker-color": "#6b7280" },
       "geometry": { "type": "Point", "coordinates": [-7.8950, 42.2280] }
     },
     {
@@ -231,7 +252,7 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
     },
     {
       "type": "Feature",
-      "properties": { "name": "Santa María de Xares (A Veiga, Ourense)", "era": "s. XVIII – XIX", "detail": "Origen de Catalina Vega Alonso (1885), Francisco Vega Pérez (carpintero y sacristán) y Albino Sanjuán Rodríguez.", "marker-color": "#2c5282" },
+      "properties": { "name": "Santa María de Xares (A Veiga, Ourense)", "era": "s. XVIII – XIX", "detail": "Origen de Catalina Vega Alonso (1885), Francisco Vega Pérez (carpintero y posible sacristán) y Albino Sanjuán Rodríguez.", "marker-color": "#2c5282" },
       "geometry": { "type": "Point", "coordinates": [-7.0150, 42.2660] }
     },
     {
@@ -289,52 +310,52 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 ### 6. Oficios, Ocupaciones y Estadísticas Laborales
 
-A lo largo de cuatro siglos (s. XVII–XX) se han documentado **24 roles ocupacionales** repartidos entre **20 familiares** (varios ejercieron más de un oficio a lo largo de su vida, como Francisco Vega Pérez —carpintero y sacristán— o Jesús Mosquera Seijo —soldado, ganadero y hostelero—), reflejando la transición desde la hidalguía rural y la agricultura gallega hasta la emigración emprendedora en Cuba y la función pública del siglo XX:
+La tabla recoge **25 menciones de oficios y funciones** de **22 personas**. Incluye apodos y atribuciones del memorándum. Jesús Mosquera Seijo aparece en tres categorías y Francisco Vega Pérez en dos.
 
-| Categoría profesional | Roles doc. | % de roles | Miembros y oficios documentados |
+| Categoría profesional | Roles doc. | % de roles | Personas y funciones |
 |---|---:|---:|---|
-| **Agricultura y ganadería** | 7 | 29,2 % | Diego González (*propietario rural, Catastro 1752*), Gabriel Mosquera López (*labrador*), José Seijo y María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero*, comercio de carne con Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*quinta ganadera lechera* en Cuba y finca de La Batundeira). |
-| **Iglesia y servicio parroquial** | 6 | 25,0 % | D. Andrés González Toubes (*presbítero / cura en vacante*, San Cibrao de Lás), Dr. Agustín Cayetano de Toubes (*canónigo penitenciario y arcediano*), Ignacio Mosquera Fernández (*«Sacristán»*), Antonio Mosquera López (*«Sacristán»*), Ángel Mosquera (*sacristán* de Eiras), Francisco Vega Pérez (*sacristán* de Xares desde 1876). |
-| **Hidalguía, administración real y milicia** | 4 | 16,7 % | Capitán Francisco I Vázquez de Toubes (*capitán*, Osmo), Francisco II Vázquez de Toubes (*Escribano de Su Majestad*, Navío), Don Diego Oxea Sarmiento Vilamarín (*señor jurisdiccional* del Coto de Dés), Jesús Mosquera Seijo (*soldado* en la Guerra de Cuba). |
-| **Artesanía (madera y textil)** | 3 | 12,5 % | Bartolomé Fernández González (*sastre*, Piñeiro), Francisco Vega Pérez (*carpintero*, Xares), Ramón Mosquera Vega (*ebanista* en La Lonia, tallador de muebles). |
-| **Hostelería y comercio (emigración a Cuba)** | 2 | 8,3 % | Jesús Mosquera Seijo y Catalina Vega Alonso (*hotel en La Habana* y propietarios de la *Cafetería «Hornos»* en Santiago de Cuba). |
-| **Función pública y educación (s. XX)** | 2 | 8,3 % | Albino Sanjuán Rodríguez (*Maestro*, Xares/Ourense) y Albino Sanjuán Mosquera (*Inspector Jefe de la Brigada de Policía Judicial*, Ourense). |
+| **Agricultura y ganadería** | 8 | 32 % | Isidoro Yáñez Vega (*labrador*, Xares, 1883), Diego González (*propietario rural, Catastro 1752*), Gabriel Mosquera López (*labrador*), José Seijo y María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero*, comercio de carne con Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*quinta ganadera lechera* en Cuba y finca de La Batundeira). |
+| **Iglesia y servicio parroquial** | 6 | 24 % | D. Andrés González Toubes (*presbítero / cura en vacante*, San Cibrao de Lás), Dr. Agustín Cayetano de Toubes (*canónigo penitenciario y arcediano*), Ignacio Mosquera Fernández (*«Sacristán»*), Antonio Mosquera López (*«Sacristán»*), Ángel Mosquera (*sacristán* de Eiras), Francisco Vega Pérez (posible *sacristán* de Xares desde 1876). |
+| **Hidalguía, administración real y milicia** | 4 | 16 % | Capitán Francisco I Vázquez de Toubes (*capitán*, Osmo), Francisco II Vázquez de Toubes (*Escribano de Su Majestad*, Navío), Don Diego Oxea Sarmiento Vilamarín (*señor jurisdiccional* del Coto de Dés), Jesús Mosquera Seijo (*soldado* en la Guerra de Cuba). |
+| **Artesanía (madera y textil)** | 3 | 12 % | Bartolomé Fernández González (*sastre*, Piñeiro), Francisco Vega Pérez (*carpintero*, Xares), Ramón Mosquera Vega (*ebanista* en La Lonia, tallador de muebles). |
+| **Hostelería y comercio (emigración a Cuba)** | 2 | 8 % | Jesús Mosquera Seijo y Catalina Vega Alonso (*hotel en La Habana* y propietarios de la *Cafetería «Hornos»* en Santiago de Cuba). |
+| **Función pública y educación (s. XX)** | 2 | 8 % | Albino Sanjuán Rodríguez (*Maestro*, Xares/Ourense) y Albino Sanjuán Mosquera (*Inspector Jefe de la Brigada de Policía Judicial*, Ourense). |
 
 ```mermaid
 xychart-beta
-    title "Distribución de roles y oficios documentados (n = 24)"
+    title "Distribución de menciones de oficios y funciones (n = 25)"
     x-axis ["Agro/Ganad.", "Iglesia/Sacr.", "Hidal./Mil.", "Artesanía", "Hostelería", "Func. Púb."]
     y-axis "Número de roles" 0 --> 8
-    bar [7, 6, 4, 3, 2, 2]
+    bar [8, 6, 4, 3, 2, 2]
 ```
 
 ---
 
 ### 7. Longevidad y Percentiles de Años de Vida
 
-Cálculo exacto sobre los **22 familiares** con años de nacimiento/bautismo y defunción documentados (incluyendo el análisis separado de los **20 adultos** que superaron la mortalidad infantil `< 5 años`):
+El JSON contiene **16 personas** con año de nacimiento o bautismo y año de defunción, incluidos los aproximados (`ABT`). Para Francisco I Vázquez de Toubes se usa el bautismo de 1572 como aproximación al nacimiento. Se excluyen intervalos y límites. Con fechas completas se calculan años cumplidos. En los demás casos se restan los años. Los percentiles usan interpolación lineal. La muestra es pequeña y las edades son en parte estimadas.
 
 | Muestra | n | Mín | P10 | P25 | Mediana (P50) | Media | P75 | P90 | Máx |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Todos los registros** *(incl. 2 fallecimientos infantiles)* | 22 | 0 | 50,1 | 66,2 | **72,0** | 67,5 | 81,0 | 84,8 | 97 |
-| **Adultos (≥ 5 años)** | 20 | 50 | 61,8 | 69,2 | **75,0** | **74,3** | 81,5 | 85,7 | **97** |
+| **Todos los registros** *(incl. 2 fallecimientos infantiles)* | 16 | 0 | 25,0 | 66,0 | **77,0** | 67,3 | 83,0 | 88,5 | 97 |
+| **Personas de 5 años o más** | 14 | 50 | 64,2 | 70,25 | **79,0** | **76,9** | 83,0 | 89,9 | **97** |
 
-**Evolución de la longevidad adulta por siglo de nacimiento:**
+**Longevidad por siglo de nacimiento a partir de los 5 años**
 
 | Siglo de nacimiento | n | Media (años) | Mediana (años) | Rango (Mín – Máx) |
 |---|---:|---:|---:|---|
-| **Siglos XVI–XVII** (1500–1699) | 5 | 67,8 | 70,0 | 50 – 81 |
-| **Siglo XVIII** (1700–1799) | 6 | 75,3 | 75,5 | 66 – 83 |
-| **Siglo XIX** (1800–1899) | 5 | 71,6 | 77,0 | 51 – 83 |
-| **Siglo XX** (1900–1999) | 4 | **84,2** | **88,5** | 63 – 97 |
+| **Siglos XVI–XVII** (1500–1699) | 3 | 66,0 | 67,0 | 50 – 81 |
+| **Siglo XVIII** (1700–1799) | 3 | 78,3 | 81,0 | 71 – 83 |
+| **Siglo XIX** (1800–1899) | 4 | 76,75 | 77,0 | 70 – 83 |
+| **Siglo XX** (1900–1999) | 4 | **84,25** | **88,5** | 63 – 97 |
 
 ```mermaid
 xychart-beta
-    title "Edad media y mediana de adultos (≥5 años) por siglo de nacimiento"
+    title "Edad media y mediana (≥5 años) por siglo de nacimiento"
     x-axis ["s. XVI-XVII", "s. XVIII", "s. XIX", "s. XX"]
     y-axis "Años de vida" 50 --> 95
-    bar [67.8, 75.3, 71.6, 84.2]
-    line [70.0, 75.5, 77.0, 88.5]
+    bar [66.0, 78.3, 76.75, 84.25]
+    line [67.0, 81.0, 77.0, 88.5]
 ```
 
 > **Top 5 miembros más longevos documentados:** **María López Pazos («Maruja»)** (97 años, c. 1921–2018), **Jesusa Mosquera Vega** (92 años, 1916–2009), **Albino Sanjuán Mosquera** (85 años, 1937–2022), **Diego González** (83 años, 1704–1787) y **Emilio Mosquera Seijo** (83 años, 1864–1948) — seguidos por **Capitán Francisco I Vázquez de Toubes** (81 años, 1572–1653) y **Juan Antonio Vega Barrio** (81 años, c. 1771–1852).
@@ -348,10 +369,10 @@ Las siguientes líneas de investigación siguen abiertas (si dispones de documen
 1. **Generaciones modernas (Generaciones 8–10):**
    - Completar fechas y lugares exactos de nacimiento/matrimonio/defunción de **Antonio Mosquera Vega**, sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**) y la rama materna **Paulo**.
 2. **Remontar antes de 1700 en Galicia:**
-   - Consultar el **Catastro de Ensenada (1752–1753)** en **PARES** y los **Protocolos Notariales** (Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) para buscar el hogar de **Antonio Mosquera** en Piñeiro y pistas anteriores sobre **Adrián Pérez Mosquera** e **Isabel García de Retorta** en **San Miguel de Vilar de Rei** (cuyos libros parroquiales anteriores a 1771 no se conservan).
+   - Consultar el **Catastro de Ensenada (1752–1753)** en **PARES** y los **Protocolos Notariales** (Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) para buscar el hogar de **Antonio Mosquera** en Piñeiro y pistas anteriores sobre **Adrián Pérez Mosquera** e **Isabel García de Retorta** en **San Miguel de Vilar de Rei** (los libros que consultó Albino comienzan en 1771). Revisar también los fondos de Santa María de Cenlle.
    - Contrastar apuntes con el árbol primo **`seixalbo`** sobre posibles antepasados de **Manuel Sobreira**, **Diego González (1704)** y **José Seijo / María de Puga**.
 3. **Etapa de Cuba (c. 1895 – 1920) — Pistas abiertas (sin confirmar):**
    - Rastrear actas civiles/parroquiales de **La Habana y Santiago de Cuba**, listas de pasajeros y **Directorios Comerciales de Cuba (1905–1920)** para confirmar la fecha de boda de Jesús Mosquera Seijo y Catalina Vega Alonso, el nacimiento de sus hijos y la ubicación exacta de la **Cafetería «Hornos»** *(pista abierta: existe la histórica **Calle Hornos** en Centro Habana, ciudad donde nació Jesusa Mosquera Vega en 1916, frente al recuerdo oral de Santiago de Cuba — hipótesis sin confirmar)*.
-   - **Mención en la *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878 — [copia local en `docs/`](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (fechado el 3 mar 1919, asiento `3437`, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, Saco alta n.º 12) cita a declarar a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*. **Fiabilidad baja–media (sin confirmar):** coinciden la ciudad exacta (*Santiago de Cuba*), el nombre y los años de regreso a España (1918–1919, típico de edictos cuando un testigo o perjudicado ya se ha ausentado), pero **falta el segundo apellido (*Seijo*)** y no consta su papel procesal, por lo que podría tratarse de un homónimo y no se da por probado.
+   - **Mención en la *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878 — [copia local en `docs/`](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (fechado el 3 mar 1919, asiento `3437`, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, Saco alta n.º 12) cita a declarar a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*. **Identificación pendiente.** El edicto da tres días para comparecer. Omite el segundo apellido y la condición procesal de Jesús. Para identificarlo con Jesús Mosquera Seijo habría que cotejar la causa 1117 de 1918. La citación por sí sola tampoco permite fechar su regreso a España.
 4. **Verificación primaria de ramas medievales:**
    - Contrastar las líneas secundarias de los siglos XIV–XVI (*Toubes / Taboada / Puga–Mosquera / Villar de Payo Muñiz*, procedentes de `seixalbo` y bibliografía nobiliaria) con expedientes y protocolos primarios en PARES y el Arquivo do Reino de Galicia.

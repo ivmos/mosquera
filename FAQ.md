@@ -1,6 +1,6 @@
 # Preguntas Frecuentes (FAQ) — Genealogía Mosquera
 
-> 🌐 **Idioma / Language:** Español (actual) · [English version (FAQ.en.md)](FAQ.en.md)  
+> 🌐 **Idioma / Language:** Español (actual) · [English version (FAQ.en.md)](FAQ.en.md)<br>
 > ⬅️ **Volver al resumen principal:** [README.md](README.md) · **Árbol completo:** [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md)
 
 Este documento reúne respuestas detalladas, tablas generacionales y aclaraciones de rigor histórico sobre preguntas concretas que complementan el [README.md](README.md) sin sobrecargarlo.
@@ -20,30 +20,31 @@ Este documento reúne respuestas detalladas, tablas generacionales y aclaracione
 
 ## 1. ¿Está relacionado el Pazo de Bentraces (Barbadás, Ourense) con la familia?
 
-**Sí, pero de forma colateral (indirecta)** —y **no** a través de la línea paterna directa de Vilar de Rei (documentada hasta **Adrián Pérez Mosquera**, f. antes de 1720), sino a través de la **rama hidalga medieval secundaria** conectada por vía de **Doña Magdalena de Toubes y Villamarín** ([tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#extensión-medieval-de-líneas-hidalgas-siglos-xivxvi--compilaciones-secundarias)).
+Las genealogías secundarias proponen un **vínculo colateral** a través de **Doña Magdalena de Toubes y Villamarín**. La línea paterna de Vilar de Rei se remonta a **Adrián Pérez Mosquera** (f. antes del 8 de mayo de 1720). [Rama medieval del árbol](tree/mosquera-tree_es.md#extensión-medieval-de-líneas-hidalgas-siglos-xivxvi--compilaciones-secundarias).
 
 ### El puente genealógico
 
 1. **Antepasados directos en la rama secundaria:** **Pedro IV Vázquez de Puga** (*regidor de Ribadavia* y *alcaide del castillo de Roucos*) y **Sancha Bella Mosquera** (*Sancha Vella Mosquera*, ambos † >1516, sepultados en la capilla del Evangelio del **Convento de Santo Domingo de Ribadavia**, bajo sepulcros con las armas de Puga, Mosquera, Vaamonde y Sandoval).
-2. **Padres de Sancha Bella Mosquera:** **Afonso (Alonso) Vázquez de Vilar** (*escudero, Señor del Villar de Payo Muñiz*, A Merca, Ourense — descendiente de **Rui Lorenzo de Villar**, a quien el infante Don Felipe, hijo del rey Sancho IV, concedió ese señorío en **1336**) y **Doña Mencía López Mosquera** (por quien entró el apellido *Mosquera* en la casa).
-3. **Entrada del Pazo de Bentraces (principios del s. XVII):** Sancha Bella Mosquera era **hermana de Galaor Mosquera de Villar**, continuador de los señores de *Villar de Payo Muñiz*. Tres generaciones después, su descendiente **Pedro López de Mosquera Pimentel** († c. 1632, Señor de Villar de Payo Muñiz y primer Señor de Guimarei) casó con **Luisa Sarmiento de Meira, Nóvoa y Ulloa**, señora heredera de la **Casa/Pazo de Bentraces (Barbadás, Ourense)**, uniendo ambos mayorazgos (y originando más tarde el **Marquesado de Guimarei**, 1716).
+2. **Padres de Sancha Bella Mosquera:** **Afonso (Alonso) Vázquez de Vilar** (*escudero, Señor del Villar de Payo Muñiz*, A Merca, Ourense — descendiente de **Rui Lorenzo de Villar**) y **Doña Mencía López Mosquera** (por quien entró el apellido *Mosquera* en la casa).
+3. **Vínculo con el Pazo de Bentraces:** Sancha Bella Mosquera era **hermana de Galaor Mosquera de Villar**, continuador de los señores de *Villar de Payo Muñiz*. Tres generaciones después, su descendiente **Pedro López de Mosquera Pimentel** († c. 1632, Señor de Villar de Payo Muñiz y primer Señor de Guimarei) casó con **Luisa Sarmiento de Meira, Nóvoa y Ulloa**, señora heredera de la **Casa/Pazo de Bentraces (Barbadás, Ourense)**, uniendo ambos mayorazgos (y originando más tarde el **Marquesado de Guimarei**, 1716).
 
 > **Matices de rigor histórico:**
 > - **Vínculo colateral, no propiedad directa:** El Pazo de Bentraces perteneció a la rama de los descendientes del **hermano** de Sancha Bella Mosquera (primos colaterales desde el s. XVII), no a la rama directa Puga–Vaamonde–Vilamarín–Toubes.
 > - **Sin vínculo probado con Vilar de Rei:** No existe evidencia documental que conecte a los señores de Bentraces con la línea paterna directa de **Adrián Pérez Mosquera** (Vilar de Rei, Cenlle, s. XVII).
 > - **Fuente secundaria:** Todo este tramo medieval (ss. XIV–XVI) procede de **compilaciones nobiliarias secundarias gallegas** (Iglesias Almeida, Dalmiro de la Válgoma, Odriozola y Rico-Avello, Carlos de la Peña Vidal y `seixalbo`), no de partidas parroquiales directas.
+> - La concesión a Rui Lorenzo atribuida al infante Felipe en **1336** sigue pendiente de cotejo. Según la [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe), el hijo de Sancho IV murió en **1327**. Hay que comprobar el otorgante y el sistema de datación del original (discrepancia 20).
 
 ---
 
 ## 2. ¿Cuál es la relación exacta con Emilia Pardo Bazán y cuál es el pariente común más moderno?
 
-Debido a la fuerte endogamia (*implección*) de la hidalguía gallega, **Iván Mosquera Paulo** y la escritora **Emilia Pardo Bazán (1851–1921)** comparten **al menos dos parejas de antepasados comunes** en las ramas hidalgas medievales secundarias, que vuelven a confluir en la ascendencia de Emilia por el matrimonio de **Antonio de Mosquera y Pimentel** (baut. 1589) con **Doña María Antonia Cadórniga** (baut. 1610).
+Las genealogías secundarias proponen **dos vías de parentesco** entre **Iván Mosquera Paulo** y **Emilia Pardo Bazán (1851–1921)**. Ambas confluyen en la rama de Emilia en el matrimonio de **Antonio de Mosquera y Pimentel** (baut. 1589) y **María Antonia Cadórniga** (baut. 1610).
 
-### A) Pariente común más moderno documentado (c. 1480–1530): vía Cadórniga–Sarmiento
+### A) Cadórniga–Sarmiento (c. 1480–1530)
 
-El **pariente común más moderno documentado hasta ahora** es el matrimonio de **Juan Díaz de Cadórniga y Losada** (*Señor de La Mezquita*, hijo de García II Díaz de Cadórniga [1440–c. 1495] y Mayor Álvarez de Losada [† 1516]) y **Doña María Francisca Sarmiento de Arellano** *(finales del s. XV – principios del s. XVI)*.
+La pareja común más reciente de las dos reconstrucciones la forman **Juan Díaz de Cadórniga y Losada** (*Señor de La Mezquita*, hijo de García II Díaz de Cadórniga [1440–c. 1495] y Mayor Álvarez de Losada [† 1516]) y **Doña María Francisca Sarmiento de Arellano** *(finales del s. XV – principios del s. XVI)*.
 
-- **Grado de parentesco exacto:** **Primos en 10.º grado con 4 generaciones de diferencia** *(10th cousins, 4 times removed)* — **Emilia Pardo Bazán era prima 10.ª del tatarabuelo de Iván, Gabriel Mosquera López (1823–<1918)**.
+Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. Según esta reconstrucción, Emilia y Gabriel Mosquera López (1823–antes de 1918), tatarabuelo de Iván, serían **primos décimos**, con cuatro generaciones más hasta Iván.
 
 | Gen. | Rama de Emilia Pardo Bazán *(por Pedro)* | Rama de Iván *(por Beatriz)* |
 |---:|---|---|
@@ -57,7 +58,7 @@ El **pariente común más moderno documentado hasta ahora** es el matrimonio de 
 | **7** | Manuel José Ignacio Mosquera y Aranda *(n. 1730, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(† 1765)* |
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
 | **9** | Joaquina Mosquera y Ribera *(1805–1848, abuela paterna de Emilia)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
-| **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández («Sacristán», *1795–c. 1868*) |
+| **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871) |
 | **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(tatarabuelo)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
@@ -67,7 +68,7 @@ El **pariente común más moderno documentado hasta ahora** es el matrimonio de 
 
 **Antepasados comunes (mediados s. XV):** **Afonso (Alonso) Vázquez de Vilar** *(Señor de Villar de Payo Muñiz)* y **Doña Mencía López Mosquera**.
 
-- **Grado de parentesco exacto:** **Primos en 11.º grado con 5 generaciones de diferencia** *(11th cousins, 5 times removed)* — **Emilia Pardo Bazán era prima 11.ª del trastatarabuelo de Iván, Ignacio Mosquera Fernández («Sacristán», 1795–c. 1868)**.
+Desde esta pareja se cuentan **12 generaciones hasta Emilia y 17 hasta Iván**. Según esta reconstrucción, Emilia e Ignacio Mosquera Fernández, padre de Gabriel, serían **primos undécimos**, con cinco generaciones más hasta Iván.
 
 | Gen. | Rama de Emilia Pardo Bazán *(por Galaor)* | Rama de Iván *(por Sancha Bella)* |
 |---:|---|---|
@@ -83,51 +84,57 @@ El **pariente común más moderno documentado hasta ahora** es el matrimonio de 
 | **9** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(† 1765)* |
 | **10** | Joaquina Mosquera y Ribera *(1805–1848)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
 | **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
-| **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández («Sacristán», 1795–c. 1868)** |
+| **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871)** |
 | **13–17** | — | Gabriel (1823) → Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
-> **¿Podría existir un pariente común aún más moderno (ss. XVI–XVII)?**  
-> Hoy por hoy **no hay ninguno probado**, aunque existen dos hipótesis teóricas abiertas si se documenta su ascendencia exacta: los padres de **Don Juan López Mosquera Bahamonde y Puga** *(Santa Baia de Laias, test. 1669)* o un eventual cruce entre los **Somoza** de Deza/Lalín (*María Sánchez da Somoza*) y los **Somoza** maternos de Emilia (*Amalia de la Rúa-Figueroa y Somoza*).  
+La fecha del enlace de Pedro y Luisa queda abierta. La datación anterior, a comienzos del siglo XVII, situaría la boda después del bautismo atribuido a Antonio en 1589 (discrepancia 21).
+
+> **¿Podría existir un pariente común aún más moderno (ss. XVI–XVII)?**<br>
+> Hoy por hoy **no hay ninguno probado**, aunque existen dos hipótesis teóricas abiertas si se documenta su ascendencia exacta: los padres de **Don Juan López Mosquera Bahamonde y Puga** *(Santa Baia de Laias, test. 1669)* o un eventual cruce entre los **Somoza** de Deza/Lalín (*María Sánchez da Somoza*) y los **Somoza** maternos de Emilia (*Amalia de la Rúa-Figueroa y Somoza*).<br>
 > **Nivel de fiabilidad:** Las generaciones de los siglos XVII–XXI se sustentan en partidas parroquiales/civiles y estudios publicados; los enlaces medievales de los siglos XV–XVI proceden de **compilaciones nobiliarias secundarias** (`seixalbo`, `xenealoxia.org`, `genealogiabermudezdecastro.es`).
+>
+> La ficha `M008` de [Beatriz de Cadórniga](data/mosquera.json) atribuye su filiación a `seixalbo` (S3). El registro de nacimiento de Jesús ya da por fallecido a su abuelo Ignacio el 28 de enero de 1871 (`PDF pp. 67–68, Anexos pp. 5–6`). La fecha exacta de la muerte sigue abierta (discrepancia 6).
 
 ---
 
 ## 3. ¿Cuál es la relación con Frey Francisco Gil de Taboada (35.º Virrey del Perú)?
 
-Este parentesco es **mucho más cercano y está respaldado por documentación parroquial/notarial de los siglos XVII–XVIII** (Pazo de Dés y Pazo de Bergazos, Lalín):
+El acta de matrimonio de Francisca González en 1761 menciona a su madre, **Doña Magdalena Toubes** (`PDF p. 38, Libro p. 159`). Para reconstruir las ramas de los pazos de Dés y Bergazos se recurre también a estudios genealógicos como *A liñaxe dos Toubes* (Carlos de la Peña Vidal, 2004, pp. 47–72).
 
 - **Antepasados comunes (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* y **Doña Luisa Mosquera Nóvoa Puga** *(† >1699)*, Señores de la **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - Fueron padres de dos hermanas:
   1. **Francisca Villamarín Sarmiento** *(antepasada directa de Iván; casó el 30 jun 1700 en Soutolongo con Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(Gen 3 paterna)* → ... → **Iván Mosquera Paulo**.
   2. **Beatriz Sarmiento Villamarín y Mosquera** *(casó en 1696 con Francisco Gil Taboada, Pazo de Bergazos)* → **Diego Felipe Gil de Taboada** → **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 1809; 35.º Virrey del Perú, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina)* y su hermano **Benito Gil de Taboada** *(1.er Conde de Taboada)*.
-- **Parentesco exacto:** **Primos segundos con 7 generaciones de diferencia** *(2nd cousins, 7 times removed)* — el virrey era **primo segundo** de **Francisca González Toubes** (esposa de Manuel Mosquera Sobreira, Gen 3).
+- El virrey y **Francisca González Toubes** eran **primos segundos** según estas líneas. Desde la pareja común se cuentan **3 generaciones hasta el virrey y 10 hasta Iván**, una diferencia de siete generaciones.
 
 ---
 
 ## 4. ¿Qué sabemos sobre la Cafetería «Hornos» y la mención en la *Gaceta Oficial de Cuba* (1919)?
 
-- **Relato familiar (`docs/mosquera.pdf`, Libro pp. 11–14):** **Jesús Mosquera Seijo** (1871–1948) marchó como soldado a la Guerra de Cuba, adquirió después una pequeña *quinta* ganadera lechera y repartía leche en un hotel de La Habana donde conoció a **Catalina Vega Alonso** (1885–1963). Ya casados vendieron la quinta y abrieron la **Cafetería «Hornos»** en **Santiago de Cuba**, donde nacieron sus hijos (aunque la partida/memoria de su hija Jesusa registra nacimiento en **La Habana**, 14 sep 1916).
+- Según el relato familiar, **Jesús Mosquera Seijo** (1871–1948) fue soldado en la Guerra de Cuba. Después adquirió una quinta y repartía leche en el hotel de **La Habana** donde conoció a **Catalina Vega Alonso** (1885–1963). Ya casados, vendieron la quinta y compraron la cafetería **«Hornos»**. Albino la sitúa en **Santiago de Cuba** al narrar la visita de Ramón, hermano de Jesús (`PDF pp. 14–15, Libro pp. 11–12`).
+- Albino sitúa el nacimiento de su madre, **Jesusa**, en **La Habana el 14 de septiembre de 1916** (`PDF p. 9, Libro p. 6`). El resumen da 1914 y enumera cuatro hijos, Ramón, Antonio, Benita y Jesusa (`PDF p. 49, Libro p. 170`). La mención de «cinco hijos» en `PDF p. 15, Libro p. 12` queda sin aclarar. El municipio de nacimiento de Antonio sigue por confirmar.
 - **Pista abierta sobre la ubicación («Calle Hornos»):** En **Centro Habana** existe la histórica **Calle Hornos** (en la misma ciudad donde nació Jesusa en 1916), frente al recuerdo oral que sitúa la cafetería en **Santiago de Cuba**. *Hipótesis sin confirmar* a contrastar en Directorios Comerciales de Cuba (1905–1920).
 - **Mención en la *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878):**
   - **Archivo conservado:** [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive (`gacetaoficialdel1919cuba`)](https://archive.org/details/gacetaoficialdel1919cuba).
   - **Contenido exacto (asiento `3437 I 8.`):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (fechado el 3 mar 1919, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, calle Saco alta n.º 12) cita a prestar declaración a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*.
-  - **Fiabilidad — baja–media (sin confirmar):** Coinciden el nombre, la ciudad exacta (*Santiago de Cuba*) y la ventana temporal del regreso a España (1918–1919, habitual en edictos cuando un testigo o perjudicado ya se había ausentado), pero **falta el segundo apellido (*Seijo*)** y no consta su condición procesal. Por rigor, **no se da por probado** que sea el mismo Jesús Mosquera Seijo y no se descarta un homónimo.
+  - **Identificación pendiente.** El edicto da tres días para comparecer. Omite el segundo apellido y la condición procesal de Jesús. Para identificarlo con Jesús Mosquera Seijo habría que cotejar la causa 1117 de 1918. La citación por sí sola tampoco permite fechar su regreso a España.
 
 ---
 
 ## 5. ¿Qué historia tiene la Finca de la Batundeira y la quiebra de la Banca Romero (1921)?
 
-- **Compra en 1920:** Al regresar de Cuba hacia 1918–1920, Jesús Mosquera Seijo y Catalina Vega Alonso retiraron sus ahorros de la **Banca Pedro Romero y Hermanos (Banca Romero)** y compraron en **1920** las ~14 hectáreas de **A Batundeira** (Santa Marta de Velle, Ourense) a Florentina Cantón Caamaño y Elvira Pereira Cantón.
+- **Compra en 1920:** Al regresar de Cuba hacia 1918–1920, Jesús Mosquera Seijo y Catalina Vega Alonso retiraron sus ahorros de la **Banca Pedro Romero y Hermanos (Banca Romero)** y compraron en **1920** las ~14 hectáreas de **A Batundeira** (Santa Marta de Velle, Ourense) a Florentina Cantón Caamaño y Elvira Pereira Cantón. Albino afirma que conservaba el documento de compra. Las 14 hectáreas eran aproximadamente la mitad de la finca original (`PDF pp. 15–17, Libro pp. 12–14`).
 - **Quiebra de la Banca Romero (18–19 de noviembre de 1921):** Apenas un año después de retirar su dinero, la histórica banca orensana suspendió pagos y quebró de forma estrepitosa (prensa gallega de 1921–1922: *Faro de Vigo*, *La Región*, *La Voz de Galicia*; su gerente Daniel Romero fue detenido en Tánger en nov 1922), confirmando el relato oral familiar.
 - **Pasado medieval de A Batundeira:** La documentación histórica ratifica la tradición oral de Catalina Vega sobre el pasado señorial del lugar: desde al menos el **siglo XIII**, **A Batundeira** fue sede administrativa en Galicia de la **Encomienda de la Batundeira** de la **Orden Militar de Alcántara**, con jurisdicción civil y criminal (lo que explicaba el escudo heráldico, la antigua cárcel y el derecho de asilo o *cadea*). Décadas después, **FENOSA** adquirió la parte baja para el **Embalse de Velle**, conservando **Antonio Mosquera Vega** la zona alta (*O Espadañal*).
+- **Una pista para buscar la finca en los archivos.** Albino menciona un arriendo del 11 de septiembre de 1481 que incluye viñas de A Batundeira. Cita también a una familia Pereira hacia 1672 en *Parroquia de Velle* (1936, p. 56). Su posible parentesco con las vendedoras de 1920 queda por demostrar (`PDF pp. 16–17, Libro pp. 13–14`).
 
 ---
 
 ## 6. ¿Por qué aparecen apellidos como *Pérez Mosquera* o diferencias con `docs/mosquera.pdf`?
 
-Durante la auditoría del *Memorandum* de Albino Sanjuán Mosquera (2004) se revisaron uno a uno los manuscritos originales fotocopiados en los Anexos del PDF y se cruzaron con partidas externas (`seixalbo`, esquelas oficiales, Catastro de Ensenada). Algunos ejemplos:
+El cotejo del *Memorandum* de Albino Sanjuán Mosquera (2004) con las reproducciones de las partidas permite precisar varios datos.
 
-- **Apellido compuesto *Pérez Mosquera*:** En los manuscritos originales de 1720 (Anexo p. 60) y 1779 (Anexo p. 63), las primeras generaciones figuran como **Adrián Pérez Mosquera** y **Antonio Pérez Mosquera**, abreviándose después en *Mosquera*.
-- **Pequeñas erratas en el resumen mecanografiado frente a los manuscritos originales:** Por ejemplo, la fecha real de defunción de Antonio Mosquera es el **16 de agosto de 1765** (Anexo p. 58, no el 6 ago), el nacimiento de Catalina Vega Alonso fue el **6 de diciembre de 1885** (Anexo p. 7, no el 13 dic), y **Bernardo Mosquera** era hijo —no hermano— de Antonio Mosquera y Micaela Sobreira (Anexos pp. 61–63).
+- El acta matrimonial de 1720 nombra a **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). El bautismo de 1779 recoge **Bernardo Pérez Mosquera** y **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). En generaciones posteriores se abrevia el apellido a *Mosquera*.
+- **Antonio Mosquera** murió el **16 de agosto de 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** nació el **6 de diciembre de 1885** (`PDF p. 69, Anexo p. 7`). Los bautismos de los hijos de **Bernardo** identifican a Antonio Mosquera y Micaela Sobreira como padres de Bernardo (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
 
-Puedes consultar la **auditoría completa de las 16 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).
+Puedes consultar la **auditoría completa de las 21 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).
