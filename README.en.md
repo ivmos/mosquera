@@ -19,40 +19,51 @@
 
 ---
 
-Genealogical repository for the **Mosquera** paternal lineage of **Iván Mosquera Paulo**, traced across **10 direct generations** from the 17th century in **San Miguel de Vilar de Rey (Cenlle, Ourense, Galicia)** through **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba**, and **La Batundeira / Velle (Ourense)** to the present day — and extended through Generation 3's maternal line (**Doña Magdalena de Toubes y Villamarín**) back to the **mid-16th century** via the Galician *hidalgo* lineages of **Toubes**, **Villamarín Sarmiento**, and **Mosquera Bahamonde y Puga**.
+Genealogical repository for the **Mosquera** paternal lineage of **Iván Mosquera Paulo**, traced across **10 direct generations** from the 17th century in **San Miguel de Vilar de Rey (Cenlle, Ourense, Galicia)** through **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba**, and **La Batundeira / Velle (Ourense)** to the present day — expanded through its connected maternal branches: **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (15th–18th c.), **López–Pérez–Gallego** (6 generations back to the mid-17th c.), and **Vega–Alonso** (Xares / Sobrado de Trives).
 
 ## Primary Sources
 
 - [docs/mosquera.pdf](docs/mosquera.pdf) — *Memorandum de Antecedentes Familiares*, written starting in January 2004 by **Albino Sanjuán Mosquera** (1937–2022), first cousin of **Ramón Mosquera López** (son of his aunt Jesusa Mosquera Vega), including transcriptions and photocopies of 18th–20th century parish and civil registry records.
 - **Cross-referenced external historical & genealogical sources:**
-  - Carlos de la Peña Vidal, *«A liñaxe dos Toubes»*, in *Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, No. 3 (2004), pp. 47–72 (indexed in the `alvarez.page` archive), plus Galician historical studies on the **Casa / Pazo de Dés** (Soutolongo, Lalín) and **Pazo de Bergazos**.
+  - Carlos de la Peña Vidal, *«A liñaxe dos Toubes»* (No. 3, 2004, pp. 47–72) and *«Avoengo dos Mosquera do Pazo de Vilariño»* (No. 10, 2012), in *Estudios de Genealogía, Heráldica y Nobiliaria de Galicia* (indexed on `alvarez.page`), plus Galician historical studies on the **Casa / Pazo de Dés** (Soutolongo, Lalín) and **Pazo de Bergazos**.
   - Cousin Geneanet tree (`seixalbo`, *«Las raíces genealógicas de Leo»* by Juan Manuel Fernández López — descending from **Antonio Mosquera López**, b. 1832, brother of Gabriel Mosquera López), containing verbatim parish transcriptions and the **Catastro de Ensenada (1752)**.
   - Galician obituary and press archives (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`) and historical records on the **Encomienda de la Batundeira** (Military Order of Alcántara) and the collapse of **Banca Pedro Romero y Hermanos** (November 1921).
 
-## Direct Paternal Lineage (10 Generations)
+## Direct Paternal Lineage (10 Generations) & Connected Branches
 
 ```mermaid
 flowchart TD
     G1["Gen 1 · c. 1660s–bef. 1720<br/><b>Adrián (Pérez) Mosquera</b><br/>m. Isabel García de Retorta<br/><i>Vilar de Rey (Cenlle, Ourense)</i>"]
     G2["Gen 2 · c. 1695–1765<br/><b>Antonio (Pérez) Mosquera García</b><br/>m. 1720 Micaela Sobreira López (1702–1769)<br/><i>Piñeiro, San Ciprián de Las</i>"]
-    G3["Gen 3 · c. 1720s–1801<br/><b>Manuel Mosquera Sobreira</b><br/>m. 1761 Francisca González Toubes (d. 1794)<br/><i>Piñeiro, San Ciprián de Las · Toubes link (16th c.)</i>"]
-    G4["Gen 4 · 1764–aft. 1826<br/><b>Joseph (José Antonio) Mosquera González</b><br/>m. 1789 Josefa Fernández González (d. 1818)<br/><i>Piñeiro, San Ciprián de Las</i>"]
-    G5["Gen 5 · 1795–c. 1868<br/><b>Ignacio Mosquera Fernández</b><br/>m. María Antonia López Pérez (1791–aft. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
-    G6["Gen 6 · 1823–bef. 1918<br/><b>Gabriel Mosquera López</b><br/>m. Benita Seijo Puga<br/><i>Santa Eugenia de Eiras (San Amaro)</i>"]
+    G3["Gen 3 · c. 1720s–1801<br/><b>Manuel Mosquera Sobreira</b><br/>m. 1761 Francisca González Toubes (d. 1794)<br/><i>Piñeiro, San Ciprián de Las</i>"]
+    B3["<i>Hidalguía line: Toubes / Villamarín / Mosquera Puga</i><br/>Diego González (1704–1787, Catastro 1752) &<br/>D.ª Magdalena de Toubes (d. 1765) → Casa da Touza,<br/>Pazo de Dés, Laias cruceiro (1661) → 15th–16th c."]
+    G4["Gen 4 · 1764–aft. 1826<br/><b>Joseph (José Antonio) Mosquera González</b><br/>m. 1789 Josefa Fernández González (d. 1818)<br/><i>Piñeiro · In-laws: Bartolomé Fernández & Inés González (m. 1743)</i>"]
+    G5["Gen 5 · 1795–c. 1868<br/><b>Ignacio Mosquera Fernández ('Sacristán')</b><br/>m. María Antonia López Pérez (1791–aft. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
+    B5["<i>López–Pérez–Gallego line (6 generations)</i><br/>Eiras, San Ciprián de Las & Freás (Punxín)<br/>back to Francisco Gallego & Catalina Pérez (mid-1600s)"]
+    G6["Gen 6 · 1823–bef. 1918<br/><b>Gabriel Mosquera López</b><br/>m. Benita Seijo Puga (Beariz)<br/><i>Santa Eugenia de Eiras · Brother Antonio (1832) → seixalbo branch</i>"]
     G7["Gen 7 · 1871–1948<br/><b>Jesús Mosquera Seijo</b><br/>m. Catalina Vega Alonso (1885–1963)<br/><i>Eiras → Cuba → La Batundeira (Velle, Ourense)</i>"]
+    B7["<i>Vega–Alonso line (4 generations)</i><br/>Xares (A Veiga) & Sobrado de Trives<br/>back to Benito Vega & Josefa Barrio (18th c.)"]
     G8["Gen 8 · 20th c.<br/><b>Antonio Mosquera Vega</b><br/>m. María López Pazos ('Maruja', c. 1921–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
     G9["Gen 9 · 20th c.<br/><b>Ramón Mosquera López</b><br/>m. [Mother — Paulo]"]
     G10["Gen 10<br/><b>Iván Mosquera Paulo</b>"]
 
     G1 --> G2 --> G3 --> G4 --> G5 --> G6 --> G7 --> G8 --> G9 --> G10
+    B3 -.-> G3
+    B5 -.-> G5
+    B7 -.-> G7
+
+    style B3 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
+    style B5 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
+    style B7 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
+    style G10 fill:#e6f4ea,stroke:#1e7e34,stroke-width:3px
 ```
 
 ## Repository Contents
 
 | File | Description |
 |---|---|
-| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, ascendencia Vega–Alonso y línea hidalga Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga hasta el siglo XVI. |
-| [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English) with siblings, collateral branches, Catalina Vega Alonso's Xares/Trives ancestry, the 16th-century Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga lines, citations, and verification notes. |
+| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, línea hidalga Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga (s. XV–XVIII), línea López–Pérez–Gallego (6 gen.) y línea Vega–Alonso. |
+| [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English) with siblings, collateral branches, the 15th–18th c. Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga lines, the 6-generation López–Pérez–Gallego line, Catalina Vega Alonso's Xares/Trives ancestry, citations, and verification notes. |
 | [README.md](README.md) | Spanish primary README. |
 | [data/mosquera.json](data/mosquera.json) | Structured JSON dataset of all documented individuals, family units, events, and source references. |
 | [data/mosquera.ged](data/mosquera.ged) | Standard GEDCOM 5.5.1 (UTF-8) file ready to import into Gramps, FamilySearch, Ancestry, Geneanet, or MacFamilyTree. |
