@@ -1,6 +1,7 @@
 # Árbol Genealógico de la Familia Mosquera
 
-> 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)
+> 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)  
+> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera)
 
 ---
 
