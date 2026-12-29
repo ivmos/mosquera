@@ -37,7 +37,7 @@ flowchart TD
 
     %% Gen 7
     JESUS["<b>Gen 7: Jesús Mosquera Seijo</b><br/>26/27 Jan 1871 – 15 Jul 1948<br/><i>Eiras → Cuba → La Batundeira (Velle)</i><br/>m. Catalina Vega Alonso (1885–1963)"]
-    G_SIBS["Siblings (Eiras):<br/>Gregoria (1854), Antonio (1858–1858),<br/>Ramón (1861, ganadero), Emilio (labrador)"]
+    G_SIBS["Siblings (Eiras):<br/>Domingo Antonio (1850, seixalbo), Gregoria (1854),<br/>Antonio (1858–1858), Ramón (1861, ganadero), Emilio"]
 
     %% Gen 8
     ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>m. c. 1940s María López Pazos ('Maruja', c. 1921–2018)<br/><i>La Batundeira, Velle (Ourense)</i>"]
@@ -165,7 +165,7 @@ flowchart TD
   - **Death:** **After 11 September 1826** — he is explicitly listed as alive (*"vecino de la de San Ciprián de Las"*, whereas his wife is *"ya difunta"*) in the 11 Sep 1826 baptism of his grandson Buenaventura (`PDF p. 34, Book p. 155`). *(Albino's synthesis on Book pp. 169 & 181 inadvertently wrote `falleció en 1789` and `hijo de Manuel y Micaela` — 1789 was his marriage year and his mother was Francisca González.)*
 - **Spouse:** **Josefa Fernández González**
   - **Origin:** Lugar de Piñeiro, San Ciprián de Las.
-  - **Parents:** **Bartolomé Fernández** (d. before Dec 1788) and **Inés González**, vecinos of Piñeiro (`PDF pp. 36–37, Book pp. 157–158`). *(Her sister Benita married Joseph's brother Andrés.)*
+  - **Parents:** **Bartolomé Fernández González** (d. before Dec 1788) and **Inés González González**, vecinos of Piñeiro — married **28 December 1743** in Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Book pp. 157–158`; Geneanet `seixalbo`). *(Her sister Benita married Joseph's brother Andrés.)*
   - **Death:** **9 August 1818**, San Ciprián de Las (Tomo 14.7.1, Defunciones, fol. 416v; `PDF p. 37, Book p. 158`).
 - **Known Children:**
   1. **Ignacio Mosquera Fernández** *(direct line — see Generation 5)* — b. **30 July 1795**, bapt. 3 Aug 1795.
@@ -186,7 +186,7 @@ flowchart TD
   - **Death:** After 28 January 1871 (living widow when grandson Jesús was born — the only grandparent Jesús ever knew, `PDF p. 12, Book p. 9; Anexos pp. 5–6`).
 - **Known Children** *(all in Santa Eugenia de Eiras, Tomo 14.5.3; `PDF pp. 33–35, Book pp. 154–156`)*:
   1. **Benito Hilario Mosquera López** — bapt. **14 Feb 1815** (fol. 32; book p. 155 has typo *"mil novecientos quince"* for *ochocientos*; godparents Juan Benito Mosquera & Rosa Puga).
-  2. **Carlos María Mosquera López** — (fol. 36, c. 1817–1818).
+  2. **Carlos María (or Castor María) Mosquera López** — (fol. 36, c. 1817–1818; recorded in Geneanet `seixalbo` as *Castor María*, married **Juana López Bello** [b. 1818, Eiras] → son **José María Mosquera López** [b. 1845, Eiras]).
   3. **Joseph Mosquera López** — b. 7 Mar 1820 (fol. 39v); lived in Ginzo-Eiras; married **Josefa Fernández** (dau. of Bartolomé Fernández & María López) → daughter **María Antonia** (San Ciprián de Las, Tomo 14.7.1, fol. 123v).
   4. **Gabriel Mosquera López** *(direct line — see Generation 6)* — b. **15 March 1823**, bapt. 16 Mar 1823 (fol. 44v).
   5. **Buenaventura Mosquera López** — b. 8 Sep 1826, bapt. 11 Sep 1826 (fol. 42v; godfather Buenaventura Mosquera of San Ciprián).
@@ -207,12 +207,13 @@ flowchart TD
   - **Origin:** Santa Eugenia de Eiras / San Martín de Beariz (`PDF pp. 12, 32, Book pp. 9, 153`).
   - **Parents:** **José Seijo** and **María de Puga**, labradores of Santa Eugenia de Eiras (both deceased before Feb 1861).
   - **Death:** Before son Ramón's trip to Cuba.
-- **Known Children** *(Santa Eugenia de Eiras, Tomo 14.5.5; `PDF pp. 15, 32–33, Book pp. 12, 153–154`)*:
-  1. **Gregoria Mosquera Seijo** — b. 26 Oct 1854, bapt. 29 Oct 1854 (fol. 10v).
-  2. **Antonio Mosquera Seijo** — b. 13 Apr 1858, d. 13 Sep 1858 (fol. 27; referred to as *"Antonia"* in summaries on Book pp. 154 & 169).
-  3. **Ramón Mosquera Seijo** — b. 26 Feb 1861 (9 PM), bapt. 28 Feb 1861 (fol. 28v; godparents uncle Antonio Mosquera & Juana Álvarez). Livestock dealer (*ganadero*) who traded meat with Cuba and visited his brother Jesús in Santiago de Cuba.
-  4. **Emilio Mosquera Seijo** — farmer (*labrador*) in Eiras (baptism not located). Sold Jesús's inherited lands in Eiras under power of attorney, though the proceeds were never remitted (`PDF p. 15, Book p. 12`).
-  5. **Jesús Mosquera Seijo** *(direct line — see Generation 7)* — b. **26/27 January 1871**.
+- **Known Children** *(Santa Eugenia de Eiras, Tomo 14.5.5 & Geneanet `seixalbo`; `PDF pp. 15, 32–33, Book pp. 12, 153–154`)*:
+  1. **Domingo Antonio Mosquera Seijo** — b. **1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; born prior to the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino).
+  2. **Gregoria Mosquera Seijo** — b. 26 Oct 1854, bapt. 29 Oct 1854 (fol. 10v).
+  3. **Antonio Mosquera Seijo** — b. 13 Apr 1858, d. 13 Sep 1858 (fol. 27; referred to as *"Antonia"* in summaries on Book pp. 154 & 169).
+  4. **Ramón Mosquera Seijo** — b. 26 Feb 1861 (9 PM), bapt. 28 Feb 1861 (fol. 28v; godparents uncle Antonio Mosquera & Juana Álvarez). Livestock dealer (*ganadero*) who traded meat with Cuba and visited his brother Jesús in Santiago de Cuba.
+  5. **Emilio Mosquera Seijo** — farmer (*labrador*) in Eiras (baptism not located). Sold Jesús's inherited lands in Eiras under power of attorney, though the proceeds were never remitted (`PDF p. 15, Book p. 12`).
+  6. **Jesús Mosquera Seijo** *(direct line — see Generation 7)* — b. **26/27 January 1871**.
 
 ---
 
@@ -386,6 +387,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 | 12 | **Juana (dau. of Blas de la Iglesia & Teresa Mosquera)** | `Book p. 167` transcribes *"mil ochocientos diecinueve"* (1819) | Original scan (`Anexo p. 64`) margin reads **1810** and text reads *"mil ochocientos diez"* | **16 December 1810** (bapt. 19 Dec 1810). |
 | 13 | **Joseph vs. José Antonio Mosquera González** | `Book pp. 158, 161` list *José Antonio* (b. 13 Jan 1764) and *Joseph* (m. 28 Nov 1789, birth not found) separately | Independent Geneanet research (`seixalbo`, Juan Manuel Fernández López) identifies them as the **same individual** (marrying at age 25) | Unified as **Joseph (José Antonio) Mosquera González** (b. 13 Jan 1764) with attribution to `seixalbo`. |
 | 14 | **María López ("Maruja") second surname** | Albino's 2004 memoir (`Book pp. 10, 25`) writes **María López López** | Official obituary (`esquelasdegalicia.es`) records her as **María López Pazos**, *"Viuda de Antonio Mosquera Vega"*, d. **23 Jul 2018** at age 97 (Santa Marta de Velle) | Updated to **María López Pazos ("Maruja")**, retaining the memoir variant transparently. |
+| 15 | **Date slips in Geneanet `seixalbo`** | `seixalbo` lists Micaela Sobreira's death as `16 Aug 1765` (her husband's date) and Gabriel Mosquera López's birth as `1871` (his son Jesús's year) | Primary parish records in `docs/mosquera.pdf` prove Micaela's funeral was **17 Jan 1769** (`Anexo p. 59`) and Gabriel was born **15 Mar 1823** (`Book p. 154`, Eiras fol. 44v) | Primary parish dates from `docs/mosquera.pdf` retained; `seixalbo` slips flagged to avoid copying into `ivmosquera`. |
 
 ---
 

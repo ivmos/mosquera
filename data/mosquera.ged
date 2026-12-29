@@ -306,7 +306,7 @@
 1 SOUR @S1@
 2 PAGE PDF p. 37 (Book p. 158)
 0 @I15@ INDI
-1 NAME Bartolomé /Fernández/
+1 NAME Bartolomé /Fernández González/
 1 SEX M
 1 DEAT
 2 DATE BEF 15 DEC 1788
@@ -314,12 +314,14 @@
 1 FAMS @F4P@
 1 SOUR @S1@
 2 PAGE PDF p. 35-37 (Book p. 156-158)
+1 SOUR @S3@
 0 @I16@ INDI
-1 NAME Inés /González/
+1 NAME Inés /González González/
 1 SEX F
 1 FAMS @F4P@
 1 SOUR @S1@
 2 PAGE PDF p. 35-37 (Book p. 156-158)
+1 SOUR @S3@
 0 @I18@ INDI
 1 NAME Andrea Francisca /Mosquera González/
 1 SEX F
@@ -482,9 +484,13 @@
 2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
 1 FAMC @F5@
 0 @I36@ INDI
-1 NAME Carlos María /Mosquera López/
+1 NAME Carlos María (Castor María) /Mosquera López/
 1 SEX M
+1 NOTE Recorded in Geneanet seixalbo as Castor María Mosquera López, married Juana López Bello (b. 1818, Eiras), son José María Mosquera López (b. 1845, Eiras).
 1 FAMC @F5@
+1 SOUR @S1@
+2 PAGE PDF p. 34 (Book p. 155)
+1 SOUR @S3@
 0 @I37@ INDI
 1 NAME Joseph /Mosquera López/
 1 SEX M
@@ -614,6 +620,15 @@
 1 NAME Vicenta /Fernández Diéguez/
 1 SEX F
 1 FAMS @F7PPP@
+0 @I89@ INDI
+1 NAME Domingo Antonio /Mosquera Seijo/
+1 SEX M
+1 BIRT
+2 DATE 1850
+2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
+1 NOTE Born before the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino.
+1 FAMC @F6@
+1 SOUR @S3@
 0 @I50@ INDI
 1 NAME Gregoria /Mosquera Seijo/
 1 SEX F
@@ -851,6 +866,9 @@
 0 @F4P@ FAM
 1 HUSB @I15@
 1 WIFE @I16@
+1 MARR
+2 DATE 28 DEC 1743
+2 PLAC Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain
 1 CHIL @I14@
 0 @F4@ FAM
 1 HUSB @I13@
@@ -883,6 +901,7 @@
 0 @F6@ FAM
 1 HUSB @I31@
 1 WIFE @I32@
+1 CHIL @I89@
 1 CHIL @I50@
 1 CHIL @I51@
 1 CHIL @I52@

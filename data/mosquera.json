@@ -417,24 +417,24 @@
     },
     {
       "id": "I004SF",
-      "name": "Bartolomé Fernández",
+      "name": "Bartolomé Fernández González",
       "given_name": "Bartolomé",
-      "surname": "Fernández",
+      "surname": "Fernández González",
       "sex": "M",
       "generation": 3,
       "direct_line": true,
       "death": { "date": "BEF 1788-12-15", "place": "Piñeiro, San Ciprián de Las, Ourense, Spain" },
-      "sources": ["PDF pp. 35-37 (Book pp. 156-158)"]
+      "sources": ["PDF pp. 35-37 (Book pp. 156-158)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I004SM",
-      "name": "Inés González",
+      "name": "Inés González González",
       "given_name": "Inés",
-      "surname": "González",
+      "surname": "González González",
       "sex": "F",
       "generation": 3,
       "direct_line": true,
-      "sources": ["PDF pp. 35-37 (Book pp. 156-158)"]
+      "sources": ["PDF pp. 35-37 (Book pp. 156-158)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I004B2",
@@ -654,14 +654,15 @@
     },
     {
       "id": "I006B2",
-      "name": "Carlos María Mosquera López",
-      "given_name": "Carlos María",
+      "name": "Carlos María (Castor María) Mosquera López",
+      "given_name": "Carlos María (Castor María)",
       "surname": "Mosquera López",
       "sex": "M",
       "generation": 6,
       "direct_line": false,
       "birth": { "date": "ABT 1817", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "sources": ["PDF p. 34 (Book p. 155)"]
+      "notes": "Recorded in Geneanet 'seixalbo' as Castor María Mosquera López, married Juana López Bello (b. 1818, Eiras) with son José María Mosquera López (b. 1845, Eiras).",
+      "sources": ["PDF p. 34 (Book p. 155)", "S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I006B3",
@@ -775,6 +776,18 @@
       "birth": { "date": "1847-11-28", "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain" },
       "notes": "Parents: Pedro Alonso Fernández & Cecilia Vázquez López. Grandparents: Domingo Alonso & Sebastiana Fernández; Felipe Vázquez & Josefa López (Edreira-La Vega).",
       "sources": ["PDF pp. 13, 58 (Book pp. 10, 179)"]
+    },
+    {
+      "id": "I007B0",
+      "name": "Domingo Antonio Mosquera Seijo",
+      "given_name": "Domingo Antonio",
+      "surname": "Mosquera Seijo",
+      "sex": "M",
+      "generation": 7,
+      "direct_line": false,
+      "birth": { "date": "1850", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "notes": "Born prior to the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino.",
+      "sources": ["S3 (Geneanet seixalbo)"]
     },
     {
       "id": "I007B1",
@@ -1121,6 +1134,7 @@
       "id": "F004P",
       "husband": "I004SF",
       "wife": "I004SM",
+      "marriage": { "date": "1743-12-28", "place": "Piñeiro, San Ciprián de Las, San Amaro, Ourense, Spain" },
       "children": ["I004S"]
     },
     {
@@ -1153,8 +1167,8 @@
       "id": "F006",
       "husband": "I006",
       "wife": "I006S",
-      "marriage": { "date": "BEF 1854-10", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
-      "children": ["I007B1", "I007B2", "I007B3", "I007B4", "I007"]
+      "marriage": { "date": "BEF 1850", "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain" },
+      "children": ["I007B0", "I007B1", "I007B2", "I007B3", "I007B4", "I007"]
     },
     {
       "id": "F007P",

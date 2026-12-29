@@ -37,7 +37,7 @@ flowchart TD
 
     %% Gen 7
     JESUS["<b>Gen 7: Jesús Mosquera Seijo</b><br/>26/27 ene 1871 – 15 jul 1948<br/><i>Eiras → Cuba → La Batundeira (Velle)</i><br/>c. Catalina Vega Alonso (1885–1963)"]
-    G_SIBS["Hermanos (Eiras):<br/>Gregoria (1854), Antonio (1858–1858),<br/>Ramón (1861, ganadero), Emilio (labrador)"]
+    G_SIBS["Hermanos (Eiras):<br/>Domingo Antonio (1850, seixalbo), Gregoria (1854),<br/>Antonio (1858–1858), Ramón (1861, ganadero), Emilio"]
 
     %% Gen 8
     ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>c. ca. 1940s María López Pazos ('Maruja', c. 1921–2018)<br/><i>La Batundeira, Velle (Ourense)</i>"]
@@ -165,7 +165,7 @@ flowchart TD
   - **Defunción:** **Posterior al 11 de septiembre de 1826** — consta explícitamente como vivo (*«vecino de la de San Ciprián de Las»*, mientras su esposa consta *«ya difunta»*) en el bautismo de su nieto Buenaventura del 11 sep 1826 (`PDF p. 34, Libro p. 155`). *(La síntesis de Albino en Libro pp. 169 y 181 escribió por descuido `falleció en 1789` e `hijo de Manuel y Micaela`: 1789 fue su año de matrimonio y su madre era Francisca González.)*
 - **Cónyuge:** **Josefa Fernández González**
   - **Origen:** Lugar de Piñeiro, San Ciprián de Las.
-  - **Padres:** **Bartolomé Fernández** (f. antes de dic 1788) e **Inés González**, vecinos de Piñeiro (`PDF pp. 36–37, Libro pp. 157–158`). *(Su hermana Benita casó con Andrés, hermano de Joseph.)*
+  - **Padres:** **Bartolomé Fernández González** (f. antes de dic 1788) e **Inés González González**, vecinos de Piñeiro — casados el **28 de diciembre de 1743** en Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Libro pp. 157–158`; Geneanet `seixalbo`). *(Su hermana Benita casó con Andrés, hermano de Joseph.)*
   - **Defunción:** **9 de agosto de 1818**, San Ciprián de Las (Tomo 14.7.1, Defunciones, fol. 416v; `PDF p. 37, Libro p. 158`).
 - **Hijos documentados:**
   1. **Ignacio Mosquera Fernández** *(línea directa — véase Generación 5)* — nac. **30 de julio de 1795**, baut. 3 ago 1795.
@@ -186,7 +186,7 @@ flowchart TD
   - **Defunción:** Posterior al 28 de enero de 1871 (vivía viuda al nacer su nieto Jesús — fue la única abuela a la que Jesús llegó a conocer, `PDF p. 12, Libro p. 9; Anexos pp. 5–6`).
 - **Hijos documentados** *(todos en Santa Eugenia de Eiras, Tomo 14.5.3; `PDF pp. 33–35, Libro pp. 154–156`)*:
   1. **Benito Hilario Mosquera López** — baut. **14 feb 1815** (fol. 32; la Libro p. 155 tiene la errata *«mil novecientos quince»* por *ochocientos*; padrinos Juan Benito Mosquera y Rosa Puga).
-  2. **Carlos María Mosquera López** — (fol. 36, c. 1817–1818).
+  2. **Carlos María (o Castor María) Mosquera López** — (fol. 36, c. 1817–1818; registrado en Geneanet `seixalbo` como *Castor María*, casado con **Juana López Bello** [nac. 1818, Eiras] → hijo **José María Mosquera López** [nac. 1845, Eiras]).
   3. **Joseph Mosquera López** — nac. 7 mar 1820 (fol. 39v); vecino de Ginzo-Eiras; casado con **Josefa Fernández** (hija de Bartolomé Fernández y María López) → hija **María Antonia** (San Ciprián de Las, Tomo 14.7.1, fol. 123v).
   4. **Gabriel Mosquera López** *(línea directa — véase Generación 6)* — nac. **15 de marzo de 1823**, baut. 16 mar 1823 (fol. 44v).
   5. **Buenaventura Mosquera López** — nac. 8 sep 1826, baut. 11 sep 1826 (fol. 42v; padrino Buenaventura Mosquera de San Ciprián).
@@ -207,12 +207,13 @@ flowchart TD
   - **Origen:** Santa Eugenia de Eiras / San Martín de Beariz (`PDF pp. 12, 32, Libro pp. 9, 153`).
   - **Padres:** **José Seijo** y **María de Puga**, labradores de Santa Eugenia de Eiras (ambos difuntos antes de feb 1861).
   - **Defunción:** Anterior al viaje de su hijo Ramón a Cuba.
-- **Hijos documentados** *(Santa Eugenia de Eiras, Tomo 14.5.5; `PDF pp. 15, 32–33, Libro pp. 12, 153–154`)*:
-  1. **Gregoria Mosquera Seijo** — nac. 26 oct 1854, baut. 29 oct 1854 (fol. 10v).
-  2. **Antonio Mosquera Seijo** — nac. 13 abr 1858, f. 13 sep 1858 (fol. 27; citado como *«Antonia»* en los resúmenes de Libro pp. 154 y 169).
-  3. **Ramón Mosquera Seijo** — nac. 26 feb 1861 (9 de la noche), baut. 28 feb 1861 (fol. 28v; padrinos sus tíos paternos Antonio Mosquera y Juana Álvarez). Ganadero que comerciaba carne con Cuba y visitó a su hermano Jesús en Santiago de Cuba.
-  4. **Emilio Mosquera Seijo** — labrador en Eiras (bautismo no localizado). Vendió las tierras heredadas por Jesús en Eiras mediante poder notarial, aunque nunca le remitió el importe (`PDF p. 15, Libro p. 12`).
-  5. **Jesús Mosquera Seijo** *(línea directa — véase Generación 7)* — nac. **26/27 de enero de 1871**.
+- **Hijos documentados** *(Santa Eugenia de Eiras, Tomo 14.5.5 y Geneanet `seixalbo`; `PDF pp. 15, 32–33, Libro pp. 12, 153–154`)*:
+  1. **Domingo Antonio Mosquera Seijo** — nac. **1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; nacido antes del corte de 1853 del Tomo 14.5.5 de Eiras consultado por Albino).
+  2. **Gregoria Mosquera Seijo** — nac. 26 oct 1854, baut. 29 oct 1854 (fol. 10v).
+  3. **Antonio Mosquera Seijo** — nac. 13 abr 1858, f. 13 sep 1858 (fol. 27; citado como *«Antonia»* en los resúmenes de Libro pp. 154 y 169).
+  4. **Ramón Mosquera Seijo** — nac. 26 feb 1861 (9 de la noche), baut. 28 feb 1861 (fol. 28v; padrinos sus tíos paternos Antonio Mosquera y Juana Álvarez). Ganadero que comerciaba carne con Cuba y visitó a su hermano Jesús en Santiago de Cuba.
+  5. **Emilio Mosquera Seijo** — labrador en Eiras (bautismo no localizado). Vendió las tierras heredadas por Jesús en Eiras mediante poder notarial, aunque nunca le remitió el importe (`PDF p. 15, Libro p. 12`).
+  6. **Jesús Mosquera Seijo** *(línea directa — véase Generación 7)* — nac. **26/27 de enero de 1871**.
 
 ---
 
@@ -386,6 +387,7 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 | 12 | **Juana (hija de Blas de la Iglesia y Teresa Mosquera)** | `Libro p. 167` transcribe *«mil ochocientos diecinueve»* (1819) | La copia original (`Anexo p. 64`) indica **1810** al margen y *«mil ochocientos diez»* en el cuerpo | **16 de diciembre de 1810** (baut. 19 dic 1810). |
 | 13 | **Joseph vs. José Antonio Mosquera González** | `Libro pp. 158, 161` enumeran por separado a *José Antonio* (nac. 13 ene 1764) y a *Joseph* (casado el 28 nov 1789, bautismo no hallado) | La investigación independiente en Geneanet (`seixalbo`, Juan Manuel Fernández López) los identifica como la **misma persona** (casado con 25 años) | Unificado como **Joseph (José Antonio) Mosquera González** (nac. 13 ene 1764), con atribución a `seixalbo`. |
 | 14 | **Segundo apellido de María López («Maruja»)** | Las memorias de Albino de 2004 (`Libro pp. 10, 25`) escriben **María López López** | Su esquela oficial (`esquelasdegalicia.es`) la registra como **María López Pazos**, *«Viuda de Antonio Mosquera Vega»*, f. **23 jul 2018** con 97 años (Santa Marta de Velle) | Actualizado a **María López Pazos («Maruja»)**, conservando de forma transparente la variante de las memorias. |
+| 15 | **Erratas de fecha en Geneanet `seixalbo`** | `seixalbo` asigna a Micaela Sobreira la defunción `16 ago 1765` (la de su marido) y a Gabriel Mosquera López el nacimiento `1871` (el año de su hijo Jesús) | Las partidas parroquiales de `docs/mosquera.pdf` prueban funerales de Micaela el **17 ene 1769** (`Anexo p. 59`) y nacimiento de Gabriel el **15 mar 1823** (`Libro p. 154`, fol. 44v de Eiras) | Se mantienen las fechas primarias de `docs/mosquera.pdf`; erratas de `seixalbo` documentadas para no copiarlas en `ivmosquera`. |
 
 ---
 
