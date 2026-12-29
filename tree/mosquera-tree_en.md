@@ -28,7 +28,7 @@ flowchart TD
     M_SIBS["Siblings (Piñeiro, Las):<br/>Andrea Francisca (1767), Francisco Ramón (1768),<br/>Jacinta Juliana (1769), Juan Benito (1771),<br/>Andrés (m. 1788 & 1820), Micaela, Teresa (c. 1781–85)"]
 
     %% Gen 5
-    IGNACIO["<b>Gen 5: Ignacio Mosquera Fernández</b><br/>30 Jul 1795 – c. 28 Jul 1868 (bk: 1878)<br/><i>Piñeiro → Santa Eugenia de Eiras</i><br/>m. Mª Antonia López Pérez (1791–aft. 1871)"]
+    IGNACIO["<b>Gen 5: Ignacio Mosquera Fernández</b><br/>30 Jul 1795 – bef. 28 Jan 1871<br/><i>Piñeiro → Santa Eugenia de Eiras</i><br/>m. Mª Antonia López Pérez (1791–aft. 1871)"]
     J_SIBS["Siblings:<br/>Rosa (1800), Benito"]
 
     %% Gen 6
@@ -103,12 +103,12 @@ flowchart TD
 - **Adrián (Pérez) Mosquera**
   - **Recorded name:** *Adrián Pérez Mosquera* in the 1720 marriage record of his son Antonio (`PDF p. 44, Book p. 165; PDF p. 86, Anexo p. 60`); referred to by Albino as *Adrián Mosquera ¿Pérez?* (`PDF p. 47, Book p. 168; PDF p. 61, Book p. 182`).
   - **Origin / Residence:** San Miguel de Vilar de Rey (Cenlle, Ourense).
-  - **Dates:** Birth/marriage/death records not preserved in Vilar de Rey (surviving parish books Tomos 14.17.2–14.17.4 begin in 1771). Both Adrián and Isabel were **already deceased by 8 May 1720**.
+  - **Dates:** The Vilar de Rey volumes 14.17.2–14.17.4 examined by Albino contain no entries before 1771 (`PDF p. 45, Book p. 166`). Both Adrián and Isabel were **already deceased by 8 May 1720**.
 - **Spouse:** **Isabel García de Retorta**
   - Resident of San Miguel de Vilar de Rey; deceased before 8 May 1720 (`PDF p. 44, Book p. 165; PDF p. 86, Anexo p. 60`).
 - **Known Children:**
   1. **Antonio (Pérez) Mosquera García** *(direct line — see Generation 2)*.
-  - *Note on Bernardo Mosquera:* Albino's summary on `Book p. 168` (`PDF p. 47–48`) lists Bernardo as a second son of Adrián, but all primary baptismal records (`Book pp. 166–167; Anexos pp. 61–63`) explicitly identify Bernardo Mosquera's parents as **Antonio Mosquera and Micaela Sobreira** — making Bernardo Adrián's **grandson**, not son.
+  - *Note on Bernardo Mosquera:* Albino's summary on `Book p. 168` (`PDF pp. 47–48`) lists Bernardo as a second son of Adrián, but all primary baptismal records (`Book pp. 166–167; Anexos pp. 61–63`) explicitly identify Bernardo Mosquera's parents as **Antonio Mosquera and Micaela Sobreira** — making Bernardo Adrián's **grandson**, not son.
 
 ---
 
@@ -127,9 +127,13 @@ flowchart TD
   1. **Manuel Mosquera Sobreira** *(direct line — see Generation 3)*.
   2. **Bernardo (Pérez) Mosquera Sobreira** — settled in **San Miguel de Vilar de Rey** (Cenlle). Married **Rosa Rodríguez Pérez** (dau. of Pantaleón Rodríguez & Juana Pérez, vecinos of Vilar de Rey). Documented children & grandchildren (Vilar de Rey, Tomo 14.17.2):
      - **Carolina Mosquera Rodríguez** — bapt. 27 Nov 1771 (3 days old; fol. 2; `PDF p. 45, Book p. 166; PDF p. 85, Anexo p. 61`).
-     - **María Teresa Mosquera Rodríguez** — bapt. 13 Mar 1774 (3 days old; fol. 5v; `PDF p. 46, Book p. 167; PDF p. 87, Anexo p. 62`). Married **Blas de la Iglesia** (son of Cayetano de la Iglesia & Manuela Fernández) → daughter **Juana** b. 16 Dec 1810, bapt. 19 Dec 1810 (`PDF p. 46–47, Book p. 167–168; PDF p. 89, Anexo p. 64` — note book p. 167 transcribed year as 1819, while original scan margin clearly reads `1810` and *"mil ochocientos diez"*).
+     - **María Teresa Mosquera Rodríguez** — bapt. 13 Mar 1774 (3 days old; fol. 5v; `PDF p. 46, Book p. 167; PDF p. 87, Anexo p. 62`). Married **Blas de la Iglesia** (son of Cayetano de la Iglesia & Manuela Fernández) → daughter **Juana** b. 16 Dec 1810, bapt. 19 Dec 1810 (`PDF pp. 46–47, Book pp. 167–168; PDF p. 89, Anexo p. 64` — note book p. 167 transcribed year as 1819, while original scan margin clearly reads `1810` and *"mil ochocientos diez"*).
      - **María Josefa Mosquera Rodríguez** — bapt. 1776 (fol. 8; `PDF p. 46, Book p. 167`).
-     - **Nicolás Antonio (Pérez) Mosquera Rodríguez** — bapt. 21 Sep 1779 (3 days old; fol. 14v; `PDF p. 46, Book p. 167; PDF p. 88, Anexo p. 63`). Married **Benita Rodríguez** (dau. of Juan Rodríguez & María Monrero) → sons **Josef María** (bapt. 27 Jan 1811, 6 days old; `Anexo p. 64`) and **Manuel Antonio** (b. 17 Jun 1819, bapt. 21 Jun 1819, fol. 221; `Anexo p. 65`).
+     - **Nicolás Antonio (Pérez) Mosquera Rodríguez** — bapt. 21 Sep 1779 (3 days old; fol. 14v; `PDF p. 46, Book p. 167; PDF p. 88, Anexo p. 63`). Married **Benita Rodríguez** (dau. of Juan Rodríguez & María Monrero (uncertain reading)) → sons **Josef María** (bapt. 27 Jan 1811, 6 days old; `PDF p. 89, Anexo p. 64`) and **Manuel Antonio** (b. 17 Jun 1819, bapt. 21 Jun 1819, fol. 221; `PDF p. 90, Anexo p. 65`).
+
+**Godparents and parishes.** Siblings Joseph and Carolina de Prado stood as godparents to Carolina in 1771. Manuel Varela sponsored María Teresa in 1774 and Nicolás Rodríguez sponsored Nicolás Antonio in 1779. The maternal grandparents, Pantaleón and Juana, were already deceased in 1771 (`PDF pp. 45–46, Book pp. 166–167` and `PDF pp. 85, 87–88, Anexos pp. 61–63`). Albino identifies Juana’s godfather as Nicolás Pérez, alias Frade (`PDF p. 47, Book p. 168` and `PDF p. 89, Anexo p. 64`). Josef María’s entry mentions a copy from the *Libro Diario*. Manuel Antonio’s entry describes **San Miguel de Villar de Rey** as a dependent church of **Santa María de Cenlle**. Search under both parish names (`PDF pp. 89–90, Anexos pp. 64–65`).
+
+On the Sobreira side, Manuel and Juana Rosa López acted together as godparents in 1697. The 1702 baptismal transcription calls Micaela’s mother “Rosa López” (`PDF p. 44, Book p. 165`).
 
 *(Unconfirmed collateral record noted by Albino on `Book p. 164`: a Nov 1721 marriage of Joseph Mosquera — son of Antonio & Hermenegilda — with Micaela González, relationship not established.)*
 
@@ -176,12 +180,12 @@ flowchart TD
 
 ---
 
-### Generation 5 — 1795 – c. 1868 (3rd Great-Grandparents of Iván)
+### Generation 5 — 1795 – bef. 1871 (3rd Great-Grandparents of Iván)
 
 - **Ignacio Mosquera Fernández («Sacristán»)**
   - **Birth / Baptism:** Born **30 July 1795**, baptized **3 August 1795**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 144; officiant D. Jacobo González Lobelle/Novelle; signed Manuel Antonio Siota; godfather his uncle Andrés Mosquera; `PDF p. 35, Book p. 156`; `seixalbo`).
   - **Migration / Role:** Moved from Piñeiro (San Ciprián de Las) to neighboring **Santa Eugenia de Eiras** (San Amaro, Ourense), his wife's parish; recorded with the byname *«Sacristán»* in `seixalbo`.
-  - **Death:** Book p. 158 (`PDF p. 37`) cites Eiras Tomo 14.5.5 (Defunciones) as **28 July 1878 at age 73**. However, grandson Jesús's civil birth record on **28 January 1871** (`PDF pp. 67–68, Anexos pp. 5–6`) explicitly records Ignacio as **already deceased (*"ya difunto"*)** and María Antonia as a widow (*"viuda"*). Combined with born 30 Jul 1795 + age 73, **28 July 1868** (1-digit transcription slip `1868` → `1878`) fits both the age and the 1871 record.
+  - **Died before 28 January 1871.** His grandson Jesús’s civil registration lists Ignacio as deceased and María Antonia as widowed (`PDF pp. 67–68, Anexos pp. 5–6`). The exact date awaits verification in Eiras vol. 14.5.5. See discrepancy 6.
 - **Spouse:** **María Antonia López Pérez**
   - **Birth / Baptism:** Born **9 December 1791**, baptized **11/13 December 1791**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 1; signed D. Blas Penín; `PDF p. 33, Book p. 154`; `seixalbo`). Sibling: **Manuel López Pérez**.
   - **Parents:** **José López Rodríguez** and **Juana Pérez Gallego** (married **14 April 1785**, Eiras), vecinos of Santa Eugenia de Eiras (both deceased before Sep 1826).
@@ -350,7 +354,7 @@ flowchart TD
 - **Vaamonde / Vilamarín / Puga–Mosquera line (through Diego Oxea Sarmiento Vilamarín):**
   - **Alonso II Oxea Nieto de Temes** (son of **Alonso Suárez Nieto de Temes** & **Isabel de Vaamonde Sarmiento y Vilamarín Sotomayor** [c. 1580–1630]) & **Beatriz Gundín Sánchez Somoza** (dau. of **Cristóbal Alonso Gundín Salgado** & **María Sánchez da Somoza y Traspenas**, Goiás/Cercio, Lalín).
   - Isabel de Vaamonde was the daughter of **Juan Alonso López de Vaamonde y Sarmiento** (b. <1565, d. >1596) & **Ana de Vilamarín y Zúñiga** → paternal grandparents **Alonso López de Vaamonde y Mosquera** & **Beatriz de Cadórniga Losada y Sarmiento** → **Lope García Varela Vaamonde** & **Violante de Puga y Mosquera** → **Pedro IV Vázquez de Puga** (*regidor of Ribadavia* & *alcaide of Roucos Castle*; Roucos, Pena, Cenlle; d. >1516) & **Sancha Bella Mosquera** (*Sancha Vella Mosquera*, d. >1516; both buried in the Gospel apse chapel of **Convento de Santo Domingo de Ribadavia**, beneath blazoned tombs bearing the arms of Puga, Mosquera, Vaamonde, and Sandoval — a **third historical Mosquera connection**!).
-  - **Origin of Sancha Bella Mosquera (*Villar de Payo Muñiz*, 1336):** According to Galician nobiliary studies, Sancha Bella was the daughter of **Afonso (Alonso) Vázquez de Vilar** (*escudero, Lord of Villar de Payo Muñiz*, A Merca, Ourense — descended from **Rui Lorenzo de Villar**, granted that lordship in **1336** by Infante Don Felipe, son of King Sancho IV) and **Doña Mencía López Mosquera** (through whom the *Mosquera* surname entered this house).
+  - **Origin of Sancha Bella Mosquera (*Villar de Payo Muñiz*):** According to Galician nobiliary studies, Sancha Bella was the daughter of **Afonso (Alonso) Vázquez de Vilar** (*escudero, Lord of Villar de Payo Muñiz*, A Merca, Ourense — descended from **Rui Lorenzo de Villar**, see discrepancy 20) and **Doña Mencía López Mosquera** (through whom the *Mosquera* surname entered this house).
   - **Collateral link to Pazo de Bentraces (Barbadás) & Emilia Pardo Bazán *(secondary source — collateral kinship)*:** Sancha Bella Mosquera was the **sister of Galaor Mosquera de Villar**, continuator of the *Villar de Payo Muñiz* house. Several generations later, a descendant of Galaor—**Pedro López de Mosquera Pimentel** (Lord of Villar de Payo Muñiz and Guimarei)—married **Luisa Sarmiento de Meira, Nóvoa y Ulloa**, heiress of **Casa/Pazo de Bentraces (Barbadás, Ourense)**, in the early 17th century, uniting both estates (and later giving rise to the **Marquisate of Guimarei**, 1716). The celebrated Galician writer **Emilia Pardo Bazán (1851–1921)** descends directly from this exact collateral *Mosquera de Villar de Payo Muñiz / Bentraces* branch (through her paternal grandmother Joaquina Mosquera y Ribera). *Rigor note:* Pazo de Bentraces belonged to the collateral descendants of Sancha Bella's brother from the 17th century onward (not directly to her Puga–Vaamonde–Vilamarín–Toubes descendants), and **no proven documentary link exists** between Bentraces and the direct paternal line of **Adrián Pérez Mosquera** (Vilar de Rei, Cenlle, 17th c.).
   - Other documented 15th-century ancestors in this cluster include **García II Díaz de Cadórniga y Castro** (1440–c. 1495, buried at Montederramo) & **Mayor Álvarez de Losada** (d. 1516); **Pedro Sarmiento de Villandrando** & **Aldonza de Arellano**; **Luis III de Vilamarín y Bolaño** (d. c. 1570) & **Inés de Zúñiga y Sotomayor** (d. >1578), back to **Luis I de Villamarín** & **Violante de Noguerol y Montenegro** and **Álvaro II González de Ribadeneira** (d. <1522) & **María de Miranda y Bolaño** (d. 1527).
 - **Toubes / Taboada / Deza line (through Catalina Vázquez de Toubes):**
@@ -414,17 +418,17 @@ Because **Catalina Vega Alonso** (1885–1963) is Iván's paternal great-grandmo
 ```mermaid
 flowchart TD
     BVEGA["<b>Benito Vega</b> (Sobrado de Trives)<br/>m. Josefa Barrio"]
-    PDIEG["<b>Pedro [Fernández]</b> & <b>Águeda Diéguez</b><br/><i>Xares</i>"]
+    PDIEG["<b>Pedro</b> & <b>Águeda Diéguez</b><br/><i>Xares</i>"]
     TPER["<b>Tirso Pérez</b> & <b>Dorotea Rodríguez</b>"]
     DALO["<b>Domingo Alonso</b> & <b>Sebastiana Fernández</b>"]
     FVAZ["<b>Felipe Vázquez</b> & <b>Josefa López</b><br/><i>Edreira, La Vega</i>"]
 
-    JAVEGA["<b>Juan Antonio Vega Barrio</b><br/>c. 1771 – 28 Nov 1852 (age 81) · Xares<br/>m. <b>Vicenta Fernández Diéguez</b><br/><i>Children: Juan Inocencio, Ramona, Mª Ángeles (m. Jerónimo Yáñez), Cayetana</i>"]
+    JAVEGA["<b>Juan Antonio Vega Barrio</b><br/>c. 1771 – 28 Nov 1852 (age 81) · Xares<br/>m. <b>Vicenta Fernández Diéguez</b><br/><i>Children: Juan Inocencio, Ramona, Mª Ángeles, Cayetana</i>"]
 
-    JIVEGA["<b>Juan Inocencio Vega Fernández</b><br/>1 Jul 1820 – 22 Feb 1872 · Xares<br/>m. (1) 3 Feb 1844 <b>Teresa Pérez Rodríguez</b><br/><i>(2) Catalina Rodríguez → Constantino, Teresa</i>"]
+    JIVEGA["<b>Juan Inocencio Vega Fernández</b><br/>1 Jul 1820 – bur. 22 Feb 1872 · Xares<br/>m. (1) 3 Feb 1844 <b>Teresa Pérez Rodríguez</b><br/><i>(2) Catalina Rodríguez → Constantino, Teresa</i>"]
     PALO["<b>Pedro Alonso Fernández</b><br/>m. <b>Cecilia Vázquez López</b><br/><i>Xares</i>"]
 
-    FVEGA["<b>Francisco Vega Pérez</b><br/>14 Oct 1846 – aft. 1889 · Xares (La Carreira)<br/><i>Carpenter & Sacristan of Xares (brother: Domingo)</i><br/>m. (2nd marriage) <b>Sebastiana Alonso Vázquez</b> (b. 28 Nov 1847)"]
+    FVEGA["<b>Francisco Vega Pérez</b><br/>14 Oct 1846 – recorded in 1889 · Xares (La Carreira)<br/><i>Carpenter & possible sacristan of Xares (brother: Domingo)</i><br/>m. (2nd marriage) <b>Sebastiana Alonso Vázquez</b> (b. 28 Nov 1847)"]
 
     CAT["<b>Catalina Vega Alonso</b> (6 Dec 1885 – 21 Aug 1963)<br/><i>Siblings: Juan, Francisca (to Cuba); half-sister Manuela (in Xares)</i><br/>m. <b>Jesús Mosquera Seijo</b> (1871–1948)"]
 
@@ -437,7 +441,34 @@ flowchart TD
     JIVEGA --> FVEGA
     PALO --> FVEGA
     FVEGA --> CAT
+    JAVEGA --> YANEZ["<b>María Ángeles Vega Fernández</b> (c. 1813–1883)<br/>m. Jerónimo Yáñez"]
+    YANEZ --> YV["Cayetana, Benita, Juliana,<br/>Antonio, Juan and Isidoro Yáñez Vega"]
 ```
+
+### Three generations in the Xares registers
+
+- **Juan Antonio Vega Barrio** died on 28 November 1852 at five in the morning, aged 81. The priest recorded “cólico” and buried him on the 29th. The entry mentions a will made before **Manuel Lucas Martínez** of El Bollo (O Bolo) and names his son **Juan** as executor. This points to a notarial record predating the death. The will itself remains to be located (`PDF p. 75, Anexo p. 44`, third burial register, fol. 3v, and `PDF p. 59, Book p. 180`).
+- **Juan Inocencio Vega Fernández** was born on 1 July 1820 and baptised on the 4th. His godparents were José Lorenzo Pro and María Fernández. The entry gives only the first name of his maternal grandfather **Pedro**. It records Benito Vega as a resident of Sobrado de Trives (`PDF p. 72, Anexo p. 41`, second register, fol. 25, and `PDF p. 58, Book p. 179`).
+- His marriage to **Teresa Pérez** is dated 3 February 1844 (second register, fol. 118v). The burial entry distinguishes **Domingo and Francisco** from this marriage and **Constantino and Teresa** from his second marriage to **Catalina Rodríguez**. A note says the priest later paid for the funeral (`PDF pp. 73–74, Anexos pp. 43 and 42`, in that order, and `PDF pp. 58–59, Book pp. 179–180`).
+- **Francisco Vega Pérez** and **Sebastiana Alonso Vázquez** had a house in La Carreira, on the square in Xares. Albino reports it was still standing in 2005. According to family testimony, Catalina’s half-sister Manuela stayed in Xares and had three children, María, Francisca and Francisco. María moved to Barcelona. Manuela’s parentage still needs documentation (`PDF pp. 13–14, 49, Book pp. 10–11, 170`).
+
+### The Yáñez Vega family
+
+**María Ángeles Vega Fernández**, daughter of Juan Antonio and Vicenta, died at home in Xares at three in the afternoon on **22 July 1883**, aged 70. The record gives “hidropesía” (dropsy). On the 23rd her son **Isidoro**, a married farmer from Xares, reported her death in La Vega. The parish accounts date the burial to the same day, the 23rd. The civil record names her husband **Jerónimo Yáñez** and their six adult children, **Cayetana, Benita, Juliana, Antonio, Juan and Isidoro** (`PDF pp. 76–77, Anexos pp. 45–46`, civil register, section 3, vol. 15, fol. 14, no. 90, and `PDF pp. 54–55, Book pp. 175–176`).
+
+The accounts record a funeral for Jerónimo on 28 April 1885. Albino interprets it as an anniversary service. **Benita** took over the lease of *Piedras quebradas* and also rented *Campo de Abajo*. Her brother **Antonio** rented a meadow. The identification of “tío Juan” as **Juan Yáñez Vega** remains open. His uncle Juan Inocencio had died before the 1880–1885 entries (`PDF pp. 53–56, 59, Book pp. 174–177, 180` and `PDF pp. 78–79, Anexos pp. 50–51`).
+
+### The Vega Pérez brothers in the accounts of parish priest Florencio Sanjuán
+
+| Date | Transaction in Xares | Evidence |
+|---|---|---|
+| 12 Dec 1880 | Domingo leased *Corredoira* for five years from January 1881. Annual rent was three maquilas of rye. Francisco witnessed the agreement. | Start of the contract in `PDF p. 71, Anexo p. 22` and transcription in `PDF p. 51, Book p. 172`. |
+| 1886–1890 | Francisco leased *As Murias* for eight tegas of rye per year. The use clause explicitly mentions “su hermano Domingo” (his brother Domingo). | Transcription of fol. 109 and verso in `PDF p. 51, Book p. 172`. |
+| 1 Nov 1889 | Francisco signed a receipt for four tegas of rye, due back in August 1890. The receipt documents activity in 1889. | Reproduction of the signature and entry in `PDF p. 50, Book p. 171`, document 12. |
+
+Catalina’s birth registration identifies Francisco as a **carpenter**. Albino also suggests he was the **sacristan** because his name occurs in the accounts. The service began on 1 August 1876, but the identification is an inference (`PDF p. 69, Anexo p. 7` and `PDF pp. 52–53, 56, Book pp. 173–174, 177`).
+
+The structured records supply some children’s surnames from their named parents. Examples include *Vega Rodríguez* and *Yáñez Vega*. Where evidence is insufficient, only the given name is used.
 
 ---
 
@@ -452,7 +483,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 | 3 | **Antonio Mosquera death** | `6-8-1765` (`Book p. 165`) | Original parish death record (`Anexo p. 58`) clearly writes *"El día **diez y seis** de Agosto del año de mil setecientos sesenta y cinco"* | **16 August 1765** (buried 17 Aug 1765). |
 | 4 | **Micaela Sobreira death** | Chart on `Book p. 182` prints `(+ 1720)` | Original funeral record (`Anexo p. 59`, `Book p. 165`) is **17 January 1769**; 1720 was her marriage year | **Funeral 17 January 1769** (married 8 May 1720). |
 | 5 | **Joseph Mosquera González** | `Book pp. 169 & 181` say *"hijo de Manuel y Micaela ... falleció en 1789"* | Marriage record (`Book p. 158`) proves his mother was **Francisca González** and he **married** on **28 Nov 1789**; grandson Buenaventura's baptism (`Book p. 155`) proves Joseph was **still alive on 11 Sep 1826** | **Corrected:** Son of Manuel & Francisca; married 1789; died **after 11 Sep 1826**. |
-| 6 | **Ignacio Mosquera death** | `Book p. 158` prints `28-7-1878 a la edad de 73 años` | Civil birth record of grandson Jesús on **28 Jan 1871** (`Anexos pp. 5–6`) states Ignacio is **"ya difunto"** and wife is *"viuda"*. Born 30 Jul 1795 + age 73 = **1868** | Flagged as likely **28 July 1868** (1-digit slip for 1878); both dates noted. |
+| 6 | **Ignacio Mosquera’s death** | Albino gives 28 Jul 1878 at age 73 (`PDF p. 37, Book p. 158`). | Already deceased on 28 Jan 1871 (`PDF pp. 67–68, Anexos pp. 5–6`). Born 30 Jul 1795 (`PDF p. 35, Book p. 156`). | He would still have been 72 on the previously proposed 28 Jul 1868. If the day and age are accurate, they suggest 28 Jul 1869. **Only the 1871 upper bound is established**. |
 | 7 | **Benito Hilario baptism** | `Book p. 155` types *"mil novecientos quince"* (1915) | Recorded in Eiras Tomo 14.5.3 (1791–1853), fol. 32 | Clear typo for **14 February 1815**. |
 | 8 | **Rosa (Ignacio's sister vs daughter)** | `Book p. 169` includes *Rosa* among Ignacio's children | `Book pp. 154–157` show *Rosa* (b. 1800) was Ignacio's **sister** (daughter of Joseph & Josefa), not his daughter | Placed under Joseph & Josefa. |
 | 9 | **Jesús Mosquera Seijo birth** | Civil birth (`Anexo p. 5`, 28 Jan 1871) says *"10 de la noche del día de ayer"* (**27 Jan**); Parish baptism (`Book p. 153`, 27 Jan 1871) says *"nació el día de ayer"* (**26 Jan**) | Both are primary records 1 day apart | Recorded as **26/27 January 1871**. |
@@ -463,6 +494,10 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 | 14 | **María López ("Maruja") second surname** | Albino's 2004 memoir (`Book pp. 10, 25`) writes **María López López** | Official obituary (`esquelasdegalicia.es`) records her as **María López Pazos**, *"Viuda de Antonio Mosquera Vega"*, d. **23 Jul 2018** at age 97 (Santa Marta de Velle) | Updated to **María López Pazos ("Maruja")**, retaining the memoir variant transparently. |
 | 15 | **Date slips in Geneanet `seixalbo`** | `seixalbo` lists Micaela Sobreira's death as `16 Aug 1765` (her husband's date) and duplicates Gabriel Mosquera López with `1871` (his son Jesús's birth) alongside `16 Mar 1823` | Primary parish records in `docs/mosquera.pdf` prove Micaela's funeral was **17 Jan 1769** (`Anexo p. 59`) and Gabriel was born **15 Mar 1823** (`Book p. 154`, Eiras fol. 44v) | Primary parish dates from `docs/mosquera.pdf` retained; `seixalbo` slips flagged to avoid copying into `ivmosquera`. |
 | 16 | **Inés González González birth year** | `seixalbo` profile header displays `12 Feb 1720` | `seixalbo`'s own verbatim parish baptism transcription (signed *D. Balthasar Soutullo*) explicitly reads *"En 21 de febrero de 724 [1724] ... nació el día 12 de dicho mes"* | Recorded as **12 February 1724** (bapt. 21 Feb 1724), matching the verbatim parish record. |
+| 17 | **Catalina’s parents** | `PDF p. 13, Book p. 10` gives “Alonso Álvarez” and ages 34 and 33. | The civil record gives those ages and names Cecilia Vázquez as grandmother (`PDF pp. 69–70, Anexos pp. 7–8`). The parish birth dates reported in `PDF p. 58, Book p. 179` imply ages 39 and 38. | Retain Alonso Vázquez and check both parish entries. |
+| 18 | **Juan Inocencio** | `PDF p. 59, Book p. 180` dates death to 22 Feb 1872. | `PDF p. 74, Anexo p. 42` dates burial and gives age 50. The baptism implies 51 (`PDF p. 72, Anexo p. 41`). | He died on or before the 22nd. |
+| 19 | **María and Ángela** | The 1852 list separates “María, Ángela” (`PDF p. 75, Anexo p. 44`). | The 1883 record establishes María Ángeles as a daughter of the same couple (`PDF pp. 76–77, Anexos pp. 45–46`). | Record the documented daughter. The possibility of another sister remains open. |
+| 20 | **Villar de Payo Muñiz** | The previous version attributes a grant to Rui Lorenzo de Villar in 1336 to Infante Felipe, son of Sancho IV. | The [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe) dates Felipe’s death to 1327. His biography provides a chronological check. | The attribution and year conflict if 1336 is a CE date. Check the original charter for the grantor, date and dating system. |
 
 ---
 
@@ -473,7 +508,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
    - Add your mother's full name (**Paulo**), parents, marriage date, and any siblings, spouses, or children in your generation.
    - Add any descendants of your aunts and uncles (Mosquera López branches) if you want a broader family tree.
 2. **Pushing further back (pre-1700, Generation 0 & open Galician lines):**
-   - Because **San Miguel de Vilar de Rei** parish books before 1771 are missing in the Diocesan Archive, check **notarial protocols** (*Protocolos Notariales* in the Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) and the **Catastro de Ensenada (1752–1753)** on **PARES** for **San Miguel de Vilar de Rei** and **San Ciprián de Las** (where Antonio Mosquera's household in Piñeiro should appear).
+   - For records before 1771, check the Santa María de Cenlle holdings as well as **notarial protocols** (*Protocolos Notariales* in the Arquivo Histórico Provincial de Ourense — Cenlle / Ribadavia / Carballiño) and the **Catastro de Ensenada (1752–1753)** on **PARES** for **San Miguel de Vilar de Rei** and **San Ciprián de Las** (where Antonio Mosquera's household in Piñeiro should appear).
    - Exchange notes with cousin researcher **`seixalbo`** (Juan Manuel Fernández López on Geneanet) regarding any unpublished leads on **Adrián Pérez Mosquera**, **Manuel Sobreira**, **Diego González (1704)**, and **José Seijo / María de Puga**.
    - Cross-check the secondary 15th–16th century medieval extensions (*Toubes / Taboada / Puga–Mosquera*) against primary archival sources.
 3. **Cuban chapter (c. 1895 – 1920) — Open leads pending verification:**
