@@ -341,6 +341,64 @@
             "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=49349"
           }
         ]
+      },
+      {
+        "id": "S13",
+        "title": "Embarque hacia Cuba. Censo-Guía de Archivos y Gaceta de Madrid",
+        "scope": "Context only. The 1896 order covers volunteers presented by private individuals. No verified embarkation for Jesús Mosquera Seijo. The 1898 examination entry names a different person.",
+        "records": [
+          {
+            "title": "Depósitos de Bandera y Embarque para Ultramar",
+            "reference": "ES.40194.AGMS/14",
+            "extent": "70 legajos",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579064",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579064",
+            "file": "docs/catalogo/segovia-579064.xml"
+          },
+          {
+            "title": "Capitanía General de Cuba",
+            "reference": "ES.28079.AGMM/9",
+            "dates": "1770/1902",
+            "extent": "Cajas 3308–5127",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579427",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579427",
+            "file": "docs/catalogo/madrid-579427.xml"
+          },
+          {
+            "title": "Archivo General Militar de Segovia",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=48705"
+          },
+          {
+            "date": "14/01/1896",
+            "page": "159",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1896-p159-art1.jpg"
+          },
+          {
+            "date": "14/01/1896",
+            "page": "159",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1896-p159-art3.jpg"
+          },
+          {
+            "date": "14/01/1896",
+            "page": "159",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1896-p159-art12.jpg"
+          },
+          {
+            "date": "31/03/1898",
+            "page": "1104",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1898-p1104.jpg"
+          },
+          {
+            "date": "31/03/1898",
+            "page": "1105",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1898-p1105.jpg"
+          }
+        ]
       }
     ]
   },
@@ -1503,7 +1561,8 @@
       "context_sources": [
         "S10",
         "S11",
-        "S12"
+        "S12",
+        "S13"
       ]
     },
     {

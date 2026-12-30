@@ -864,6 +864,8 @@
 2 PAGE PDF pp. 67-68 (Anexos pp. 5-6)
 1 SOUR @S10@
 2 PAGE Recruitment context only. See 1885 arts. 26-27, 1889 p. 381, 1891 pp. 507, 863, 867.
+1 SOUR @S13@
+2 PAGE Context only. No individual embarkation record or port confirmed.
 1 SOUR @S12@
 2 PAGE Catalogue context only. San Amaro ES.32074.AM/1.7 and Guadalajara recruitment collections.
 1 SOUR @S11@
@@ -2795,4 +2797,17 @@
 1 NOTE 2.1.32 CAJA DE RECLUTA. PONTEVEDRA - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758232&eventDescendiente=descendienteDetail
 1 NOTE 2.2.36 ZONA DE RECLUTAMIENTO. PONTEVEDRA - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758313&eventDescendiente=descendienteDetail
 1 NOTE Archivo General Militar de Guadalajara - https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=49349
+0 @S13@ SOUR
+1 TITL Embarque hacia Cuba. Censo-Guía de Archivos y Gaceta de Madrid
+1 NOTE Context only. The 1896 order covers volunteers presented by private individuals. No verified embarkation for Jesús Mosquera Seijo. The 1898 examination entry names a different person.
+1 NOTE Depósitos de Bandera y Embarque para Ultramar ES.40194.AGMS/14 70 legajos - https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579064
+1 NOTE https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579064 - docs/catalogo/segovia-579064.xml
+1 NOTE Capitanía General de Cuba ES.28079.AGMM/9 1770/1902 Cajas 3308–5127 - https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579427
+1 NOTE https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579427 - docs/catalogo/madrid-579427.xml
+1 NOTE Archivo General Militar de Segovia - https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=48705
+1 NOTE Gaceta de Madrid 14/01/1896 p. 159 - https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1 - docs/evidencias/gaceta-1896-p159-art1.jpg
+1 NOTE Gaceta de Madrid 14/01/1896 p. 159 - https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1 - docs/evidencias/gaceta-1896-p159-art3.jpg
+1 NOTE Gaceta de Madrid 14/01/1896 p. 159 - https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1 - docs/evidencias/gaceta-1896-p159-art12.jpg
+1 NOTE Gaceta de Madrid 31/03/1898 p. 1104 - https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1 - docs/evidencias/gaceta-1898-p1104.jpg
+1 NOTE Gaceta de Madrid 31/03/1898 p. 1105 - https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2 - docs/evidencias/gaceta-1898-p1105.jpg
 0 TRLR

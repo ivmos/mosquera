@@ -114,6 +114,29 @@ El Censo-Guía indica el correo `agm_guadalajara@et.mde.es`.
 
 > Busco la filiación de Jesús Mosquera Seijo (también Mosquera y Seijo), hijo de Gabriel Mosquera y Benita Seijo, nacido el 26 o 27 de enero de 1871 en Santa Eugenia de Eiras, San Amaro, partido de Carballino, Orense. ¿Conservan la relación de San Amaro, el acta o la lista numerada del sorteo de diciembre de 1890 de la zona de Vigo n.º 36, o expedientes trasladados a Ribadavia n.º 59? Si figura como voluntario, me interesan el cuerpo y el arma. Agradecería la signatura, las anotaciones de destino, embarque y licencia o, si la documentación se transfirió, el archivo de destino.
 
+### El embarque hacia Cuba
+
+**Se desconoce desde dónde y cuándo salió Jesús Mosquera Seijo.** Vigo n.º 36 era una zona de reclutamiento. Para averiguar el destino individual sigue siendo prioritaria la copia militar del sorteo de 1890. Las fuentes siguientes (S13) permiten buscar el viaje por otra vía.
+
+La [Real orden circular publicada el 14 de enero de 1896, p. 159](https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1) regulaba la presentación de voluntarios por particulares para servir en Cuba. No consta que Jesús se acogiera a ella. Tampoco permite reconstruir un posible embarque de 1891.
+
+| Recorte de la *Gaceta de Madrid* | Qué se puede comprobar |
+|---|---|
+| [Art. 1](gaceta-1896-p159-art1.jpg) | Jesús tenía 24 años cuando se publicó la orden. Encajaba en el intervalo de 19 a 40 años, pero se exigía además aptitud y estar fuera de los tres primeros años de servicio. |
+| [Arts. 3–6](gaceta-1896-p159-art3.jpg) | Quien presentaba a los voluntarios elegía el punto de embarque. El depósito de ese lugar registraba la filiación de los admitidos. |
+| [Art. 12](gaceta-1896-p159-art12.jpg) | Cada depósito numeraba sus certificaciones de embarque. La Caja General de Ultramar daba cuenta mensual de las emitidas, que debían cotejarse con las listas de embarque autorizadas por los comisarios de Guerra. El número del certificado es distinto del número de sorteo. |
+
+**Dónde buscar los documentos.** Las fichas del Censo-Guía describen conjuntos documentales. No identifican a Jesús ni confirman que se conserven listas nominales de esos años.
+
+1. **Segovia.** Los [Depósitos de Bandera y Embarque para Ultramar](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579064) (`ES.40194.AGMS/14`) reúnen **70 legajos en total** para Barcelona, Cádiz, Coruña, Málaga, Palma, Santander y Valencia. La ficha no da fechas extremas ni reparte los legajos por puerto. [XML oficial](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579064) · [copia](../catalogo/segovia-579064.xml).
+2. **Madrid.** Si aparece una fecha, un buque o una unidad, consultar las relaciones mecanografiadas de las cajas de la [Capitanía General de Cuba](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579427) (`ES.28079.AGMM/9`). El fondo incluye correspondencia sobre transportes. Los años 1770–1902 y las cajas 3308–5127 corresponden al fondo completo. [XML oficial](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579427) · [copia](../catalogo/madrid-579427.xml).
+
+**Coincidencia descartada.** Al buscar «Jesús Mosquera», «Mosquera Seijo» y «Mosquera y Seijo» en la [Gaceta](https://www.boe.es/buscar/gazeta.php) entre 1891 y 1898 apareció «Jesús Mosquera V. Pimentel», n.º 525. El [encabezado de la p. 1104](gaceta-1898-p1104.jpg) identifica la lista como aspirantes admitidos a las oposiciones al Cuerpo de Abogados del Estado. El [nombre de la p. 1105](gaceta-1898-p1105.jpg) no coincide en los apellidos. Véanse los originales del 31 de marzo de 1898 ([p. 1104](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1) y [p. 1105](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2)). La búsqueda de texto puede omitir nombres.
+
+**Borrador sin enviar para el [Archivo General Militar de Segovia](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=48705)** (`agmsegovia@et.mde.es`)
+
+> Busco a Jesús Mosquera Seijo (también Mosquera y Seijo), hijo de Gabriel Mosquera y Benita Seijo, nacido el 26 o 27 de enero de 1871 en Santa Eugenia de Eiras, San Amaro, partido de Carballino, Orense. ¿Conservan en ES.40194.AGMS/14 o en otra serie filiaciones, listas o certificaciones de embarque para Cuba de 1891 a 1898? Desconozco el puerto y si fue voluntario. ¿Hay índices por apellido? Si figura, agradecería la signatura, la fecha, el buque y la unidad que consten. Si se transfirió la documentación, ¿a qué archivo pasó?
+
 ## La venta de las tierras de Eiras
 
 Albino cuenta que Ramón visitó a su hermano Jesús en Santiago de Cuba cuando ya habían fallecido sus padres, Gabriel Mosquera López y Benita Seijo Puga. Después, Jesús envió a Emilio un poder para vender tierras heredadas en Eiras. Albino sitúa la venta antes del regreso y de la compra de la finca de Velle en 1920 ([PDF p. 15, Libro p. 12](eiras-p15.jpg)). Escribe «sobre 1918» al resumir el regreso ([PDF p. 49, Libro p. 170](memorandum-p49.jpg)). Por eso el límite «antes de 1921» para ambas defunciones es una deducción del relato. Faltan las partidas y se desconoce dónde murieron.

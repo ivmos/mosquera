@@ -114,6 +114,29 @@ The Censo-Guía lists the email address `agm_guadalajara@et.mde.es`.
 
 > I am seeking the military record of Jesús Mosquera Seijo (also Mosquera y Seijo), son of Gabriel Mosquera and Benita Seijo, born on 26 or 27 January 1871 in Santa Eugenia de Eiras, San Amaro, Carballino district, Orense. Do you hold the San Amaro list, minutes or numbered list for the December 1890 draw in Vigo zone No. 36, or files transferred to Ribadavia No. 59? If listed as a volunteer, I would like to know his unit and branch. Please provide the reference, any posting, embarkation and discharge entries or, if transferred, the receiving archive.
 
+### Embarkation for Cuba
+
+**Jesús Mosquera Seijo’s port and date of departure remain unknown.** Vigo No. 36 was a recruitment district. The military copy of the 1890 draw list remains the first place to check for his posting. The following sources (S13) offer another way to trace the voyage.
+
+The [Royal Circular Order published on 14 January 1896, p. 159](https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1) covered volunteers put forward by private individuals to serve in Cuba. There is no evidence that Jesús enlisted under this order. It also cannot establish the procedure for a possible sailing in 1891.
+
+| Excerpt from the *Gaceta de Madrid* | What it establishes |
+|---|---|
+| [Art. 1](gaceta-1896-p159-art1.jpg) | Jesús was 24 when the order was published. He fell within the 19–40 age range, but applicants also had to be fit and outside their first three years of service. |
+| [Arts. 3–6](gaceta-1896-p159-art3.jpg) | The person presenting the volunteers chose the point of embarkation. The depot there recorded the personal details of those accepted. |
+| [Art. 12](gaceta-1896-p159-art12.jpg) | Each depot numbered its own embarkation certificates. The Caja General de Ultramar reported monthly on the certificates issued, which had to be checked against embarkation lists authorised by the war commissaries. The certificate number was separate from the draft draw number. |
+
+**Where to look for records.** The Censo-Guía entries describe collections. They neither identify Jesús nor confirm that lists of names survive for those years.
+
+1. **Segovia.** The [Depósitos de Bandera y Embarque para Ultramar](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579064) (`ES.40194.AGMS/14`) comprise **70 bundles in total** across Barcelona, Cádiz, Coruña, Málaga, Palma, Santander and Valencia. The entry gives no date range or breakdown by port. [Official XML](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579064) · [copy](../catalogo/segovia-579064.xml).
+2. **Madrid.** If a date, ship or unit emerges, consult the typewritten box inventories for the [Capitanía General de Cuba](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579427) (`ES.28079.AGMM/9`). The collection includes correspondence on transport. The dates 1770–1902 and boxes 3308–5127 refer to the entire collection. [Official XML](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579427) · [copy](../catalogo/madrid-579427.xml).
+
+**Excluded match.** Searches for “Jesús Mosquera”, “Mosquera Seijo” and “Mosquera y Seijo” in the [Gaceta](https://www.boe.es/buscar/gazeta.php) for 1891–1898 turned up “Jesús Mosquera V. Pimentel”, No. 525. The [heading on p. 1104](gaceta-1898-p1104.jpg) identifies the list as candidates admitted to the State Lawyers’ Corps entrance examination. The [entry on p. 1105](gaceta-1898-p1105.jpg) has different surnames. See the originals of 31 March 1898 ([p. 1104](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1) and [p. 1105](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2)). Text searches can miss names.
+
+**Unsent draft for the [Archivo General Militar de Segovia](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=48705)** (`agmsegovia@et.mde.es`)
+
+> I am seeking Jesús Mosquera Seijo (also Mosquera y Seijo), son of Gabriel Mosquera and Benita Seijo, born on 26 or 27 January 1871 in Santa Eugenia de Eiras, San Amaro, Carballino district, Orense. Do you hold personal records, lists or certificates of embarkation for Cuba for 1891–1898 under ES.40194.AGMS/14 or in another series? I do not know his port of departure or whether he volunteered. Are there surname indexes? If he appears, please provide the reference and any recorded date, ship and unit. If the records were transferred, which archive received them?
+
 ## The sale of land in Eiras
 
 Albino writes that Ramón visited his brother Jesús in Santiago de Cuba after the deaths of their parents, Gabriel Mosquera López and Benita Seijo Puga. Jesús later sent Emilio a power of attorney to sell inherited land in Eiras. Albino places the sale before the family’s return and the purchase of the estate in Velle in 1920 ([PDF p. 15, Book p. 12](eiras-p15.jpg)). He describes the return as “around 1918” in his summary ([PDF p. 49, Book p. 170](memorandum-p49.jpg)). The upper bound “before 1921” for both deaths is therefore an inference from the memoir. The death records are still missing and the places of death are unknown.
