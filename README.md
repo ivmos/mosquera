@@ -177,6 +177,8 @@ Cada componente de nombre o apellido cuenta una vez por persona en el JSON. Se i
 
 ### 5. Mapa Geográfico Interactivo de Ubicaciones y Ruta Migratoria
 
+[A Batundeira antes de la presa](docs/evidencias/README.md#a-batundeira-antes-de-la-presa) · Compara el mapa de 1944, el vuelo de 1956–1957 y la ortofoto de 2023. El marcador del mapa indica la zona de forma aproximada. Sigue sin confirmarse el emplazamiento de la vivienda familiar.
+
 #### Cómo buscar los municipios en los censos de 1842–1920
 
 El [extracto del INE](data/censos.csv) recoge nueve censos. Cada fila enlaza a la ficha oficial de *Alteraciones de los municipios en los Censos de Población desde 1842*. Para localizar la documentación de una parroquia conviene tener en cuenta el nombre y los límites municipales de la época.

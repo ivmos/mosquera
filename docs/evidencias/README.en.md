@@ -211,6 +211,32 @@ Notices for the [Rega do Cego quarry](https://www.boe.es/boe/dias/1964/07/03/pdf
 
 > Do you hold parcel maps and property lists for the Velle project displayed at Orense Town Hall, particularly for the reservoir and dam access in 1964–1965? I am tracing the property of Jesús Mosquera Seijo and Catalina Vega Alonso at A Batundeira on the left bank, bordered to the north by Manuel Blanco de la Orden and the road to La Granja. I am looking for the map references and any mention of negotiated purchases by FENOSA from the Mosquera Vega family before 21 August 1963. If the files were transferred, which archive holds them?
 
+### A Batundeira before the dam
+
+| American aerial survey, Series B · 1956–1957 | PNOA · 2023 |
+|---|---|
+| [![Miño and Velle tracks before the dam](batundeira-1956-1957.jpg)](batundeira-1956-1957.jpg) | [![Velle dam and bridge upstream](batundeira-2023.jpg)](batundeira-2023.jpg) |
+
+To use the [comparison viewer](../batundeira.html), open the HTML file with the `evidencias` folder next to it. Find the bend in the road at bottom right and follow the tracks towards the Miño. North is up. Both images cover the same 1,200 × 1,000 m rectangle. The scale and road alignments help compare the landscape. No individual house has been identified in the aerial survey and no parcel boundaries have been established.
+
+**Albino’s landmarks**
+
+- [Two tracks (PDF p. 19, Book p. 16)](velle-p19-caminos.jpg). The upper route via the Mirador allowed vehicles to reach the houses. The cart track followed the river towards La Lonia. Albino says that Manuel Blanco chose the first route for his right of way.
+- [The old house (PDF p. 19, Book p. 16)](velle-p19-casa.jpg). Albino identifies it on the right of [photo 5 (PDF p. 20, Book p. 17)](velle-p20-foto5.jpg). He estimates the houses stood about **60 metres from the river channel**. Between them and the river he places a meadow and the “naveira del río”, a vegetable plot of about 1,500 m² ([PDF p. 21, Book p. 18](velle-p21.jpg) and [PDF p. 22, Book p. 19](velle-p22.jpg)).
+- [The quarry and the “tapada” (PDF p. 23, Book p. 20)](velle-p23.jpg). The lower track crossed a granite quarry towards the “regata do cego”. A cork oak stood behind the houses in the “tapada”. Albino places [“la aira”, about 300 m² (PDF p. 24, Book p. 21)](velle-p24.jpg), beside it. The family threshed grain there. At the time of writing, he identified the site with the forecourt leading to the hydroelectric plant offices.
+
+**What to look for on the parcel map.** The [notice of 3 July 1964, p. 8603](https://www.boe.es/boe/dias/1964/07/03/pdfs/A08603-08603.pdf#page=1) lists plots at [“Rega do Cego”](boe-1964-p8603.jpg) for the quarry extension. The [September list](boe-1964-p12217.jpg) mentions “Tapada” and “Batundeira” at numbers 11 and 14, both under Pegerto Sánchez González. The names help locate the area. A match does not establish that these were the plots Albino described. The [gazetteer published on 18 November 1998, p. 37874](https://www.boe.es/boe/dias/1998/11/18/pdfs/A37858-37887.pdf#page=17) lists [“Batundeira, A” under Velle (Santa Marta)](boe-1998-p37874.jpg).
+
+In addition to the municipal archive, ask the Arquivo Histórico Provincial de Ourense about pre-reservoir rural cadastral maps and road plans. The Censo-Guía describes the provincial [Finance](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=602944) (`ES.32054.AHPO/13`, [1751–1987](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=602944) · [copy](../catalogo/ahpo-602944.xml)) and [Public Works and Urban Planning](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=602947) (`ES.32054.AHPO/15`, [1850–1980](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=602947) · [copy](../catalogo/ahpo-602947.xml)) collections. Dates refer to each collection as a whole. Whether these plans survive there is unknown.
+
+**Maps and reproducibility (S16).** © IGN / SCNE, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original WMS images without annotations. ETRS89 / UTM 29N (EPSG:25829), southwest corner (594300, 4689800), northeast corner (595500, 4690800). Metadata queries refer to the centre of the frame.
+
+| Source | IGN image | Metadata |
+|---|---|---|
+| [First edition MTN50](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&REQUEST=GetCapabilities) · [copy](batundeira-1944.jpg) | [Sheet 0188, Nogueira de Ramuín](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MTN50&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1944](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=MTN50&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+| [Historical orthophotos](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&REQUEST=GetCapabilities) | [AMS, Series B](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1956–1957, 1 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=AMS_1956-1957&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+| Annual PNOA | [PNOA 2023](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=PNOA2023&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [2023, 0.15 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2023&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=PNOA2023&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+
 ## Galicia and Cuba
 
 | Source | What it establishes |

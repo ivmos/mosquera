@@ -211,6 +211,32 @@ También se revisaron la [cantera de Rega do Cego](https://www.boe.es/boe/dias/1
 
 > ¿Conservan los planos parcelarios y las relaciones de fincas del Salto de Velle expuestos en el Ayuntamiento de Orense, en particular los del embalse y el acceso a la presa de 1964–1965? Busco en la margen izquierda, en A Batundeira, la finca de Jesús Mosquera Seijo y Catalina Vega Alonso, lindante al norte con Manuel Blanco de la Orden y el camino de la Granja. Me interesan las signaturas de los planos y cualquier referencia a adquisiciones por acuerdo de FENOSA a los Mosquera Vega anteriores al 21 de agosto de 1963. Si se trasladaron los expedientes, ¿qué archivo los custodia?
 
+### A Batundeira antes de la presa
+
+| Vuelo americano, serie B · 1956–1957 | PNOA · 2023 |
+|---|---|
+| [![Miño y caminos de Velle antes de la presa](batundeira-1956-1957.jpg)](batundeira-1956-1957.jpg) | [![Presa de Velle y puente aguas arriba](batundeira-2023.jpg)](batundeira-2023.jpg) |
+
+Para usar el [comparador](../batundeira.html), abre el archivo HTML con la carpeta `evidencias` a su lado. Localiza la curva de la carretera abajo a la derecha y sigue los caminos hacia el Miño. El norte está arriba. Las imágenes cubren el mismo rectángulo de 1.200 × 1.000 m. La escala y el trazado de los caminos ayudan a comparar el paisaje. No se ha identificado una casa concreta en el vuelo ni se han delimitado las parcelas.
+
+**Las referencias de Albino**
+
+- [Dos caminos (PDF p. 19, Libro p. 16)](velle-p19-caminos.jpg). El acceso por el Mirador permitía llegar en vehículo a las casas. El camino de carros seguía el río hacia La Lonia. Albino cuenta que Manuel Blanco eligió el primero para ejercer su derecho de paso.
+- [La casa vieja (PDF p. 19, Libro p. 16)](velle-p19-casa.jpg). Albino la identifica a la derecha de la [foto 5 (PDF p. 20, Libro p. 17)](velle-p20-foto5.jpg). Calcula que las viviendas distaban unos **60 metros del cauce**. Entre las casas y el río sitúa un prado y la «naveira del río», una huerta de unos 1.500 m² ([PDF p. 21, Libro p. 18](velle-p21.jpg) y [PDF p. 22, Libro p. 19](velle-p22.jpg)).
+- [La cantera y la «tapada» (PDF p. 23, Libro p. 20)](velle-p23.jpg). El camino bajo cruzaba una cantera de granito hacia la «regata do cego». Detrás de las viviendas, en la «tapada», había un alcornoque. Albino sitúa junto a él [«la aira», de unos 300 m² (PDF p. 24, Libro p. 21)](velle-p24.jpg), donde se trillaba el cereal. Al escribir, identificaba ese lugar con la explanada de acceso a las oficinas del salto.
+
+**Qué buscar en el plano parcelario.** El [anuncio del 3 de julio de 1964, p. 8603](https://www.boe.es/boe/dias/1964/07/03/pdfs/A08603-08603.pdf#page=1) enumera fincas de [«Rega do Cego»](boe-1964-p8603.jpg) para ampliar la cantera. La [lista de septiembre](boe-1964-p12217.jpg) cita «Tapada» y «Batundeira» en los números 11 y 14, ambos a nombre de Pegerto Sánchez González. Los nombres ayudan a buscar la zona. La coincidencia no demuestra que esas fincas fueran las descritas por Albino. El [nomenclátor publicado el 18 de noviembre de 1998, p. 37874](https://www.boe.es/boe/dias/1998/11/18/pdfs/A37858-37887.pdf#page=17) recoge [«Batundeira, A» en Velle (Santa Marta)](boe-1998-p37874.jpg).
+
+Además del archivo municipal, preguntar en el Arquivo Histórico Provincial de Ourense por el parcelario rústico anterior al embalse y los planos de la carretera. El Censo-Guía describe los fondos provinciales de [Hacienda](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=602944) (`ES.32054.AHPO/13`, [1751–1987](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=602944) · [copia](../catalogo/ahpo-602944.xml)) y [Obras Públicas y Urbanismo](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=602947) (`ES.32054.AHPO/15`, [1850–1980](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=602947) · [copia](../catalogo/ahpo-602947.xml)). Las fechas son del conjunto de cada fondo. Falta confirmar si conservan esos planos.
+
+**Cartografía y reproducción (S16).** © IGN / SCNE, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Imágenes originales del servicio WMS, sin anotaciones. Coordenadas ETRS89 / UTM 29N (EPSG:25829), esquina suroeste (594300, 4689800), noreste (595500, 4690800). Las consultas de metadatos corresponden al centro del encuadre.
+
+| Fuente | Imagen del IGN | Metadatos |
+|---|---|---|
+| [Primera edición MTN50](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&REQUEST=GetCapabilities) · [copia](batundeira-1944.jpg) | [Hoja 0188, Nogueira de Ramuín](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MTN50&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1944](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=MTN50&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+| [Ortofotos históricas](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&REQUEST=GetCapabilities) | [AMS, serie B](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1956–1957, 1 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=AMS_1956-1957&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+| PNOA anual | [PNOA 2023](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=PNOA2023&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [2023, 0,15 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2023&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=PNOA2023&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+
 ## Galicia y Cuba
 
 | Fuente | Qué permite comprobar |

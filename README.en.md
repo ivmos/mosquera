@@ -177,6 +177,8 @@ Each component of a given name or surname counts once per person in the JSON, in
 
 ### 5. Interactive Geographic Map of Locations & Migration Path
 
+[A Batundeira before the dam](docs/evidencias/README.en.md#a-batundeira-before-the-dam) · Compare the 1944 map, the 1956–1957 aerial survey and the 2023 orthophoto. The map pin marks the area approximately. The location of the family home is still uncertain.
+
 #### Finding municipalities in the 1842–1920 censuses
 
 The [INE extract](data/censos.csv) covers nine censuses. Each row links to the official table in *Alteraciones de los municipios en los Censos de Población desde 1842*. When looking for parish records, check municipal names and boundaries for the period.
