@@ -3,7 +3,7 @@
 **Titular:** Iván Mosquera Paulo  
 **Padre:** Ramón Mosquera López  
 **Fuente principal:** Albino Sanjuán Mosquera, *Memorandum de Antecedentes Familiares* (iniciado en enero de 2004), [docs/mosquera.pdf](../docs/mosquera.pdf).  
-**Fuentes secundarias contrastadas:** Carlos de la Peña Vidal, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72) y *«Avoengo dos Mosquera do Pazo de Vilariño»* (n.º 10, 2012), indexados en `alvarez.page`; árbol primo en Geneanet `seixalbo` (*«Las raíces genealógicas de Leo»*, de Juan Manuel Fernández López, descendiente de Antonio Mosquera López [nac. 1832], hermano de Gabriel Mosquera López); hemeroteca y archivos necrológicos de Galicia (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`, `farodevigo.es`, `lavozdegalicia.es`).
+**Fuentes secundarias contrastadas:** Carlos de la Peña Vidal, *«[A liñaxe dos Toubes](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES)»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72) y *«[Avoengo dos Mosquera do Pazo de Vilariño](https://www.academia.edu/83871239/AVOENGO_DOS_MOSQUERA_DO_PAZO_DE_VILARI%C3%91O)»* (n.º 10, 2012), indexados en `alvarez.page`; árbol primo en Geneanet `seixalbo` (*«Las raíces genealógicas de Leo»*, de Juan Manuel Fernández López, descendiente de Antonio Mosquera López [nac. 1832], hermano de Gabriel Mosquera López); hemeroteca y archivos necrológicos de Galicia (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`, `farodevigo.es`, `lavozdegalicia.es`).
 
 > **Convención de citas:** Dado que `docs/mosquera.pdf` es una selección de 90 páginas con los capítulos y anexos relativos a los Mosquera procedentes del volumen encuadernado más amplio de Albino Sanjuán Mosquera, las citas indican tanto la **página del PDF** (`PDF p. X`) como la **página impresa original del libro o anexo** (`Libro p. Y` o `Anexo p. Z`), además de la referencia parroquial o del Registro Civil cuando consta.
 
@@ -24,15 +24,15 @@ flowchart TD
     BERNARDO["Bernardo (Pérez) Mosquera Sobreira<br/><i>Vilar de Rey</i> · c. Rosa Rodríguez Pérez<br/>Hijos: Carolina (1771), Mª Teresa (1774),<br/>Mª Josefa (1776), Nicolás Antonio (1779)"]
 
     %% Gen 4
-    JOSEPH["<b>Gen 4: Joseph (José Antonio) Mosquera González</b><br/>nac. 13 ene 1764 (seixalbo) · Vivo en 1826 · Piñeiro<br/>c. 28 nov 1789 Josefa Fernández González (f. 1818)"]
+    JOSEPH["<b>Gen 4: Joseph Mosquera González</b><br/>Posible bautismo en 1764 · Piñeiro<br/>c. 28 nov 1789 Josefa Fernández González (f. 1818)"]
     M_SIBS["Hermanos (Piñeiro, Las):<br/>Andrea Francisca (1767), Francisco Ramón (1768),<br/>Jacinta Juliana (1769), Juan Benito (1771),<br/>Andrés (c. 1788 y 1820), Micaela, Teresa (c. 1781–85)"]
 
     %% Gen 5
     IGNACIO["<b>Gen 5: Ignacio Mosquera Fernández</b><br/>30 jul 1795 – ant. 28 ene 1871<br/><i>Piñeiro → Santa Eugenia de Eiras</i><br/>c. Mª Antonia López Pérez (1791–desp. 1871)"]
-    J_SIBS["Hermanos:<br/>Rosa (1800), Benito"]
+    J_SIBS["Hermanos:<br/>Gabriela (1793, seixalbo), Rosa (1800), Benito"]
 
     %% Gen 6
-    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 mar 1823 – ant. 1918 · Eiras<br/>c. Benita Seijo Puga (Beariz)"]
+    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 mar 1823 – ant. 1921 · Eiras<br/>c. Benita Seijo Puga (Beariz)"]
     I_SIBS["Hermanos (Eiras):<br/>Benito Hilario (1815), Castor/Carlos Mª (1818),<br/>José (1820), Mª Cayetana (1822), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832 → seixalbo)"]
 
     %% Gen 7
@@ -40,7 +40,7 @@ flowchart TD
     G_SIBS["Hermanos (Eiras):<br/>Domingo Antonio (1850), Gregoria (1854),<br/>Antonio/a (1858–1858), Ramón (1861), Emilio (1864–1948)"]
 
     %% Gen 8
-    ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>c. ca. 1940s María López Pazos ('Maruja', c. 1921–2018)<br/><i>La Batundeira, Velle (Ourense)</i>"]
+    ANTONIO2["<b>Gen 8: Antonio Mosquera Vega</b><br/>c. María López Pazos ('Maruja', c. 1921–2018)<br/><i>La Batundeira, Velle (Ourense)</i>"]
     RAMON_V["Ramón Mosquera Vega<br/><i>Ebanista (f. joven)</i>"]
     BENITA_V["Benita Mosquera Vega<br/>c. Juan Cid Prado → Buenos Aires<br/>Hijo: Juan 'Chicho' Cid Mosquera"]
     JESUSA_V["Jesusa Mosquera Vega (1916–24 ene 2009)<br/>c. 1936 Albino Sanjuán Rodríguez (1911–1975)<br/>Hijos: <b>Albino Sanjuán Mosquera</b> (1937–2022, autor)<br/>y Mª del Carmen ('Mary')"]
@@ -90,7 +90,7 @@ flowchart TD
 1. **Siglo XVII – inicios del XVIII:** **San Miguel de Vilar de Rey** (Cenlle, Ourense) — Adrián (Pérez) Mosquera e Isabel García de Retorta.
 2. **1720 – c. década de 1810:** **Lugar de Piñeiro, Parroquia de San Ciprián de Las** (San Amaro, Ourense; junto al castro prerromano de *San Ciprián de Las*) — Antonio, Manuel y Joseph Mosquera (4 generaciones afincadas en Piñeiro).
 3. **c. 1814 – década de 1890:** **Parroquia de Santa Eugenia de Eiras** (San Amaro, Ourense) — Ignacio, Gabriel y Jesús Mosquera.
-4. **c. 1895 – 1918/1920:** **Cuba (La Habana y Santiago de Cuba)** — Jesús Mosquera Seijo (servicio militar en la Guerra de Cuba, quinta ganadera y cafetería *"Hornos"*) y Catalina Vega Alonso; sus cuatro hijos (incluido Antonio Mosquera Vega) nacieron en Cuba.
+4. **Regreso hacia 1918–1920:** **Cuba (La Habana y Santiago de Cuba)** — Jesús Mosquera Seijo (servicio militar en la Guerra de Cuba según su hija, quinta ganadera y cafetería *"Hornos"*) y Catalina Vega Alonso; sus cuatro hijos (incluido Antonio Mosquera Vega) nacieron en Cuba.
 5. **1920 – s. XX:** **Finca de la Batundeira, Parroquia de Velle (Ourense)** — adquirida por Jesús Mosquera Seijo y Catalina Vega Alonso en 1920; Antonio Mosquera Vega y María López Pazos («Maruja») criaron allí a sus cinco hijos, construyendo más tarde una nueva vivienda en *O Espadañal* cuando FENOSA adquirió la parte baja de la finca para el salto hidroeléctrico de Velle.
 6. **Generación 10 (presente):** **Barakaldo y Santurtzi (Bizkaia, País Vasco)** — lugar de nacimiento (Barakaldo) y crianza (Santurtzi) de Iván Mosquera Paulo.
 
@@ -144,19 +144,32 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
 - **Manuel Mosquera Sobreira**
   - **Nacimiento:** Fecha y lugar no localizados (probablemente Piñeiro, San Ciprián de Las, c. 1720–1740).
   - **Matrimonio:** **1 de julio de 1761**, San Ciprián de Las (Tomo 14.7.1, fol. 245; oficiante D. Agustín Hidalgo de Santa Eugenia de Eiras; testigos Andrés y Josefa González; `PDF pp. 37–38, Libro pp. 158–159`).
-  - **Defunción:** **27 de marzo de 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); sepultado el 28 de marzo de 1801 en el cuerpo de la iglesia con asistencia de 9 sacerdotes — acta firmada por su cuñado, el presbítero **Andrés González y Toubes** (*cura en vacante*; `PDF p. 38, Libro p. 159`; `seixalbo`).
+  - **Defunción:** **27 de marzo de 1801**, Lugar de Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 131–131v); sepultado el 28 de marzo de 1801 en el cuerpo de la iglesia con asistencia de 9 sacerdotes. Albino resume el entierro (`PDF p. 38, Libro p. 159`). `seixalbo` atribuye la firma al cuñado Andrés González y Toubes, cura en vacante. La firma no figura en ese resumen.
 - **Cónyuge:** **Francisca González Toubes**
   - **Origen:** Lugar de Alemparte, San Ciprián de Las.
-  - **Padres:** **Diego González** (nac. **1704**, f. **17 de enero de 1787**, Alemparte, 83 años) y **Doña Magdalena de Toubes y Villamarín** (f. **7 de junio de 1765**, San Fiz de Navío), vecinos de Alemparte (`PDF p. 38, Libro p. 159`; Peña Vidal 2004; `alvarez.page`; Geneanet `seixalbo`). El asiento de Diego González en el **Catastro de Ensenada (1752)** (transcrito en `seixalbo`) detalla 5 casas, ~18 fincas en Alemparte, foros pagados al Conde de Ribadavia y al Cabildo de Santiago, 2 vacas con cría, 3 bueyes, 5 colmenas y 3 cerdos. La defunción de Magdalena en 1765 explica además la deducción de Albino (`Libro p. 161`) de que entre 1767 y 1771 solo actuase como padrino el abuelo Diego. Sus **7 hijos documentados** (`seixalbo`) fueron: **María Josefa** (nac. 29 jun 1738), **Francisco Antonio** (nac. 15 oct 1740), **María Teresa** (nac. 26 jul 1742), **Andrés Antonio** (nac. 6 feb 1745), **María Antonia** (baut. 27 nov 1746), **Andrés González Toubes** (nac. 13 sep 1749, baut. 30 sep 1749 — presbítero / *cura en vacante* de San Ciprián de Las) y **Francisca González Toubes**.
-  - *Para la ascendencia documentada de Doña Magdalena de Toubes y Villamarín hasta los siglos XV–XVI (Casa da Touza, Casa/Pazo de Dés, Don Juan López Mosquera Bahamonde y Puga y líneas medievales Toubes/Villamarín/Puga–Mosquera), véase [Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga](#ascendencia-hidalga-conectada-líneas-toubes-villamarín-sarmiento-y-mosquera-bahamonde-y-puga-siglos-xvxviii) más abajo.*
+  - **Padres.** Diego González (1704–17 ene 1787, San Cibrao de Las) y Magdalena de Toubes y Villamarín († 7 jun 1765, San Fiz de Navío). La boda del 1 jul 1761 los sitúa en **Alemparte** y nombra testigos a Andrés y Josefa González, sin precisar parentesco (`PDF p. 38, Libro p. 159`). En el bautismo de Juan Benito (20 oct 1771, fol. 105), Diego consta como abuelo materno y padrino (`PDF p. 39, Libro p. 160`). La muerte de Magdalena en 1765 concuerda con la observación de Albino sobre los padrinazgos (`PDF p. 40, Libro p. 161`).
+  - **Hacienda.** Según la transcripción del Catastro de 1752 en `seixalbo`, Diego tenía cinco casas, unas 18 fincas en Alemparte, foros al conde de Ribadavia y al cabildo de Santiago, dos vacas con cría, tres bueyes, cinco colmenas y tres cerdos. Falta cotejar el asiento original.
+  - **Hermanos.** Peña Vidal (2004, anexo I, III.C.1–5) recoge cinco bautismos de Las. A estos cinco hijos se suman Francisca por el matrimonio de 1761 y, provisionalmente, **Francisco Antonio** (15 oct 1740) solo por `seixalbo`. El autor sugiere que el primer Andrés murió pronto por la repetición del nombre. Falta el acta de defunción. La identificación del menor con el presbítero procede de `seixalbo`.
+  - *Para la ascendencia propuesta de Doña Magdalena de Toubes y Villamarín hasta los siglos XV–XVI (Casa da Touza, Casa/Pazo de Dés, Don Juan López Mosquera Bahamonde y Puga y líneas medievales Toubes/Villamarín/Puga–Mosquera), véase [Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga](#ascendencia-hidalga-conectada-líneas-toubes-villamarín-sarmiento-y-mosquera-bahamonde-y-puga-siglos-xvxviii) más abajo.*
   - **Defunción:** **10 de septiembre de 1794**, San Ciprián de Las (Tomo 14.7.1, fol. 425; `PDF p. 38, Libro p. 159`).
+
+| González Toubes | Nacimiento | Bautismo en Las | Padrinos citados |
+|---|---|---|---|
+| María Josefa | 29 jun 1738 | 6 jul 1738 | Andrés Gil Taboada · Isabel de Villarino |
+| María Teresa | 26 jul 1742 | 6 ago 1742 | Manuel de Araujo y Toubes · María de Toubes |
+| Andrés Antonio | 6 feb 1745 | 1 mar 1745 | Andrés Gil (Partovia) |
+| María Antonia | — | 27 nov 1746 | Pedro Roubin |
+| Andrés | 13 sep 1749 | 30 sep 1749 | Andrés Gil (Partovia) |
+
 - **Hijos documentados** *(todos en Piñeiro, San Ciprián de Las, Tomo 14.7.1 y `seixalbo`)*:
   1. **María Micaela Mosquera González** — nac. **8 may 1760**, Piñeiro (`seixalbo`; citada como *Micaela* en `PDF p. 38, Libro p. 159`).
-  2. **Joseph (José Antonio) Mosquera González** *(línea directa — véase Generación 4)* — nac. **13 ene 1764**, baut. **18 ene 1764** (fol. 92v; padrino Diego González; `PDF p. 40, Libro p. 161`). La investigación independiente en Geneanet (`seixalbo`) identifica a *Joseph* (casado el 28 nov 1789, cuyo bautismo separado Albino no halló) con *José Antonio* (nac. 1764, casado con 25 años).
-  3. **Andrés Bruno Mosquera González** — nac. **6 oct 1765**, Piñeiro (`seixalbo`); padrino de su sobrino Ignacio en 1795. Casado en 1.as nupcias el **15 dic 1788** con **Benita Fernández González** (hija de Bartolomé Fernández González e Inés González González — hermana de Josefa, la esposa de Joseph; fol. 258; `PDF pp. 35–36, Libro pp. 156–157`); Benita falleció el 14 nov 1800 (fol. 431). Tuvo un hijo natural llamado **Ventura** (nac. 1 may 1803, fol. 161v) con Juana Pérez. Casado en 2.as nupcias el **30 oct 1820** con **María/Benita Fernández** (hija de Francisco Fernández y Rosa do Viso, de Santa María de Salamonde; `PDF p. 42, Libro p. 163; PDF p. 82, Anexo p. 57`).
-  4. **Andrea Francisca Mosquera González** — nac. 18 feb 1767, baut. 25 feb 1767 (fol. 92v; nota marginal *«murió»* — fallecida en la infancia; `PDF p. 40, Libro p. 161`).
+  2. **Joseph Mosquera González** — casado el 28 nov 1789. Su posible identificación con **José Antonio** se analiza en la generación 4.
+  3. **Andrés Bruno Mosquera González** — nac. **6 oct 1765**, Piñeiro (`seixalbo`); padrino de su sobrino Ignacio en 1795. El **15 dic 1788** se casó con **Benita Fernández González**, hermana de Josefa, la esposa de Joseph (fol. 258, `PDF pp. 35–36, Libro pp. 156–157`). Benita murió el 14 nov 1800 (fol. 431). Juana Pérez señaló al viudo Andrés como padre de **Ventura**, nacido el 1 may 1803 (fol. 161v). En la boda del **30 oct 1820**, la novia era hija de Francisco Fernández y Rosa do Viso, de Santa María de Salamonde. Hay dudas sobre los nombres de la novia y de la difunta esposa (véase fila 27, `PDF p. 42, Libro p. 163` y `PDF p. 82, Anexo p. 57`).
+  4. **Andrea Francisca Mosquera González** — nac. 18 feb 1767, baut. 25 feb 1767 (fol. 92v; nota marginal *«murió»* — sin fecha ni edad; `PDF p. 40, Libro p. 161`).
   5. **Francisco Ramón Mosquera González** — nac. 1 ene 1768, baut. 9 ene 1768 (fol. 99v; padrino Diego González; `PDF p. 39, Libro p. 160`).
-  6. **Jacinta Juliana Mosquera González** — baut. 19 jun 1769 (fol. 110; `PDF pp. 40–41, Libro pp. 161–162`; `seixalbo` indica 19 jun 1774). Casada el **30 sep 1805** con **Andrés González Pérez** (hijo de Juan González y Marina Pérez, Piñeiro; fol. 273v–274). Hijos: hija natural **Antonia** (nac. 26 jun 1803, fol. 161v) y los gemelos **Agustín** y **Pablo** (nac. 20 may, baut. 29 may 1806, fol. 182v; `PDF p. 81, Anexo p. 56`).
+  6. **Jacinta Juliana Mosquera González** — baut. 19 jun 1769 (fol. 110; `PDF pp. 40–41, Libro pp. 161–162`; `seixalbo` indica 19 jun 1774). Casada el **30 sep 1805** con **Andrés González Pérez** (hijo de Juan González y Marina Pérez, Piñeiro; fol. 273v–274). Jacinta declaró que Andrés era el padre de **Antonia**, nacida el 26 jun 1803 (fol. 161v). En los datos, Antonia y Ventura llevan el apellido de su madre para facilitar la búsqueda. Albino solo cita sus nombres de pila.
+
+     Los gemelos nacieron el **26 may 1806**. **Agustín** fue el primero. Juana González, soltera y vecina de Piñeiro, bautizó de necesidad a **Pablo** ese mismo día. El 29, Andrés González y Toubes, presbítero de Alemparte, bautizó a Agustín y administró los óleos a ambos. Su tío Andrés Mosquera, viudo, fue padrino de Agustín y sostuvo a Pablo durante las ceremonias. El abuelo paterno Juan González ya había fallecido (fol. 182v, [PDF p. 81, Anexo p. 56](../docs/evidencias/las-anexo56.jpg)).
   7. **Juan Benito Mosquera González** — nac. 15 oct 1771, baut. 20 oct 1771 (fol. 105; `PDF pp. 39–40, Libro pp. 160–161`). Casado con **Rosa de Puga Pérez** de Santa Eugenia de Eiras (padrinos de Benito Hilario en Eiras en 1815). Hijos: **Teresa Marina** (nac. 2 oct 1799, fol. 13v), **Andrés María** (fol. 17) y **Juan** (nac. 7 oct 1815, Eiras Tomo 14.5.3, fol. 32v).
   8. **Teresa Mosquera González** — nac. est. 1781–1785; casada con **Andrés González** (según `Libro p. 164`, hijo Andrés baut. 26 ene 1807, fol. 185v; `seixalbo` consigna como marido a **Juan González Fernández** de Figueiroá, Amoeiro).
 
@@ -164,10 +177,10 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
 
 ### Generación 4 — Finales del Siglo XVIII (4.ºs Tatarabuelos de Iván)
 
-- **Joseph (José Antonio) Mosquera González**
-  - **Nacimiento / Bautismo:** Identificado por la investigación independiente de Geneanet (`seixalbo`, Juan Manuel Fernández López) con **José Antonio Mosquera González**, nacido el **13 de enero de 1764** y bautizado el **18 de enero de 1764** en Piñeiro, San Ciprián de Las (Tomo 14.7.1, fol. 92v; padrino Diego González; `PDF p. 40, Libro p. 161`), lo que sitúa su matrimonio a los 25 años y explica por qué Albino no halló un bautismo separado para «Joseph».
+- **Joseph Mosquera González** · [Comparar documentos](../docs/evidencias/README.md#piñeiro-y-eiras)
+  - **Posible bautismo.** El árbol `seixalbo` identifica al novio con **José Antonio**, nacido el **13 ene 1764** en Piñeiro. Albino deduce el bautismo del 18 de enero de los asientos anteriores (tomo 14.7.1, fol. 92v, padrino Diego González de Alemparte, `PDF p. 40, Libro p. 161`). Coinciden los padres, Manuel Mosquera y Francisca González, y la localidad. La boda omite «Antonio» y la edad. Los 25 años resultan del cálculo si se acepta la identificación.
   - **Matrimonio:** **28 de noviembre de 1789**, San Ciprián de Las (Tomo 14.7.1, fol. 158; oficiante Manuel Antonio Siota; testigos José López de Piñeiro, D. Joseph Rafael e Isabel Arazo de Ouzas; `PDF p. 37, Libro p. 158`).
-  - **Defunción:** **Posterior al 11 de septiembre de 1826** — consta explícitamente como vivo (*«vecino de la de San Ciprián de Las»*, mientras su esposa consta *«ya difunta»*) en el bautismo de su nieto Buenaventura del 11 sep 1826 (`PDF p. 34, Libro p. 155`). *(La síntesis de Albino en Libro pp. 169 y 181 escribió por descuido `falleció en 1789` e `hijo de Manuel y Micaela`: 1789 fue su año de matrimonio y su madre era Francisca González.)*
+  - **Última mención localizada.** El abuelo paterno de Gabriel aparece como «Josef» en 1823. En el bautismo de Buenaventura del **11 sep 1826** figura «Joseph» como vecino de Las y Josefa como «ya difunta» (`PDF pp. 33–34, Libro pp. 154–155`). Es probable que aún viviera. En 1823 también llamaron vecinos a ambos, aunque Josefa había muerto en 1818. La fecha y el lugar de muerte de Joseph siguen abiertos.
 - **Cónyuge:** **Josefa Fernández González**
   - **Origen:** Lugar de Piñeiro, San Ciprián de Las.
   - **Padres:** **Bartolomé Fernández González** (*sastre*, nac. c. 1726, f. antes de dic 1788 — hijo de **José Fernández** y **Rufina González**, Piñeiro) e **Inés González González** (nac. **12 de febrero de 1724**, baut. **21 de febrero de 1724**, Piñeiro, oficiante D. Baltasar Soutullo — hija de **Pedro González** y **Manuela González**, Piñeiro), casados el **28 de diciembre de 1743** en Piñeiro, San Ciprián de Las (`PDF pp. 36–37, Libro pp. 157–158`; Geneanet `seixalbo`). *(Nota: la cabecera de `seixalbo` muestra 1720 para Inés, pero su propia transcripción literal del bautismo indica expresamente 1724. Su hermana Benita casó con Andrés Bruno, hermano de Joseph.)*
@@ -175,7 +188,7 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
 - **Hijos documentados:**
   1. **Gabriela Mosquera Fernández** — nac. **1793**, Piñeiro (`seixalbo`).
   2. **Ignacio Mosquera Fernández («Sacristán»)** *(línea directa — véase Generación 5)* — nac. **30 de julio de 1795**, baut. 3 ago 1795.
-  3. **Rosa Mosquera Fernández** — nac. 24 feb 1800, baut. 30 mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v; la madre figura por error como «Josefa Pérez»; `PDF p. 36, Libro p. 157`).
+  3. **Rosa Mosquera Fernández** — nac. 24 feb 1800, baut. 30 mar 1800, Piñeiro (Tomo 14.7.1, fol. 155v). La madre figura como «Josefa Pérez». Los cuatro abuelos coinciden con los de Ignacio, lo que respalda la lectura familiar Fernández. Padrinos José González y Rosa Iglesias de Christimil (`PDF pp. 35–36, Libro pp. 156–157`).
   4. **Benito Mosquera Fernández** — mencionado en `PDF p. 37, Libro p. 158`.
 
 ---
@@ -197,7 +210,7 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
   3. **José (Joseph) Mosquera López** — nac. **7/9 mar 1820** (fol. 39v); vecino de Ginzo-Eiras; casado con **Josefa Fernández López** (hija de Bartolomé Fernández y María López) → 9 hijos nac. 1850–1867 en Xinzo/Eiras (incl. María Antonia, San Ciprián de Las Tomo 14.7.1, fol. 123v).
   4. **María Cayetana Mosquera López** — nac. **29 mar 1822**, f. **12 abr 1822**, Eiras (14 días; `seixalbo`).
   5. **Gabriel Mosquera López** *(línea directa — véase Generación 6)* — nac. **15 de marzo de 1823**, baut. **16 mar 1823** (fol. 44v).
-  6. **Buenaventura Mosquera López** — nac. **8 sep 1826**, baut. 11 sep 1826 (fol. 42v; padrino Buenaventura Mosquera de San Ciprián); casado con **Gabriela López Bello** → hijos Domingo (1857–1857) y Manuela (nac. 1860; `seixalbo`).
+  6. **Buenaventura Mosquera López** — nac. **8 sep 1826**, baut. 11 sep 1826 (fol. 42v; padrino Buenaventura Mosquera de San Ciprián y madrina Rosa González, soltera, de Eiras, `PDF pp. 34–35, Libro pp. 155–156`); casado con **Gabriela López Bello** → hijos Domingo (1857–1857) y Manuela (nac. 1860; `seixalbo`).
   7. **Pascua Mosquera López** — nac. **17 may 1829**, Eiras (fol. 58; falleció siendo párvula).
   8. **Manuel Mosquera López** — nac. **15 ene 1831**, Eiras (fol. 61).
   9. **Antonio Mosquera López («Sacristán»)** — nac. **3 nov 1832**, baut. **4 nov 1832**, Eiras (fol. 66, Abad Sebastián Sampaio); casado con **Juana Magdalena Álvarez de Seijo** (nac. 20 jul 1835, Reguenga, Eiras); padrinos de Ramón (1861) y Antonio padrino de Jesús (1871), hijos de Gabriel. Padres de 7 hijos, entre ellos **Florinda Mosquera Álvarez** (1868–1944) — **línea directa del investigador de Geneanet `seixalbo` (Juan Manuel Fernández López)**!
@@ -205,22 +218,22 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
 
 ---
 
-### Generación 6 — 1823 – ant. 1918 (Tatarabuelos de Iván)
+### Generación 6 — 1823 – ant. 1921 (Tatarabuelos de Iván)
 
 - **Gabriel Mosquera López**
   - **Nacimiento / Bautismo:** Nacido el **15 de marzo de 1823**, bautizado el **16 de marzo de 1823**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 44v; oficiante Juan Benito Domínguez; `PDF p. 33, Libro p. 154`).
   - **Oficio:** Labrador, Santa Eugenia de Eiras.
-  - **Defunción:** Anterior al viaje de su hijo Ramón a Cuba (antes de 1918); probablemente sepultado en Eiras (`PDF pp. 12, 15, Libro pp. 9, 12`).
+  - **Defunción:** Según Albino, Gabriel y Benita ya habían fallecido cuando Ramón viajó a Cuba. Por tanto, ambas muertes serían anteriores a la compra de la finca en 1920. Se desconocen las fechas y los lugares de defunción de ambos (`PDF pp. 15, 49, Libro pp. 12, 170`).
 - **Cónyuge:** **Benita Seijo Puga** *(también anotada como Benita Seijo López en el Registro Civil)*
   - **Origen:** Santa Eugenia de Eiras / San Martín de Beariz (`PDF pp. 12, 32, Libro pp. 9, 153`).
   - **Padres:** **José Seijo** y **María de Puga**, labradores de Santa Eugenia de Eiras (ambos difuntos antes de feb 1861).
-  - **Defunción:** Anterior al viaje de su hijo Ramón a Cuba.
+  - **Defunción:** Anterior a la visita de Ramón a Cuba, según Albino (`PDF p. 15, Libro p. 12`).
 - **Hijos documentados** *(Santa Eugenia de Eiras, Tomo 14.5.5 y Geneanet `seixalbo`; `PDF pp. 15, 32–33, Libro pp. 12, 153–154`)*:
   1. **Domingo Antonio Mosquera Seijo** — nac. **3 dic 1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; nacido antes del corte de 1853 del Tomo 14.5.5 de Eiras consultado por Albino).
   2. **Gregoria Mosquera Seijo** — nac. 26 oct 1854, baut. 29 oct 1854 (fol. 10v).
   3. **Antonio (o Antonia) Mosquera Seijo** — nac. 12/13 abr 1858, f. 13/14 sep 1858 (fol. 27; citado como *«Antonia»* en los resúmenes de Libro pp. 154, 169 y en `seixalbo`).
   4. **Ramón Mosquera Seijo** — nac. 26 feb 1861 (9 de la noche), baut. 28 feb 1861 (fol. 28v; padrinos sus tíos paternos Antonio Mosquera y Juana Álvarez). Ganadero que comerciaba carne con Cuba y visitó a su hermano Jesús en Santiago de Cuba.
-  5. **Emilio Mosquera Seijo** — nac. **6 dic 1864**, f. **22 oct 1948**, Santa Eugenia de Eiras (83 años — ¡falleció apenas 3 meses después que su hermano Jesús! Casado en **1916** con **Dolores Vázquez**; `seixalbo`). Labrador en Eiras; vendió las tierras heredadas por Jesús en Eiras mediante poder notarial, aunque nunca le remitió el importe (`PDF p. 15, Libro p. 12`).
+  5. **Emilio Mosquera Seijo** — nac. **6 dic 1864**, f. **22 oct 1948**, Santa Eugenia de Eiras (83 años — ¡falleció apenas 3 meses después que su hermano Jesús! Casado en **1916** con **Dolores Vázquez**; `seixalbo`). Labrador en Eiras. Según Albino, Emilio vendió por poder tierras heredadas por Jesús y este nunca recibió el importe. La escritura y el pago siguen sin verificar (`PDF p. 15, Libro p. 12`).
   6. **Jesús Mosquera Seijo** *(línea directa — véase Generación 7)* — nac. **26/27 de enero de 1871**.
 
 ---
@@ -231,7 +244,8 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
   - **Nacimiento:** **26 o 27 de enero de 1871**, Santa Eugenia de Eiras, San Amaro, Ourense.
     - *Bautismo parroquial* (27 ene 1871, Eiras Tomo 14.5.5; oficiante D. Benito Rivera; padrino su tío Antonio Mosquera; testigo el sacristán Ángel Mosquera; `PDF p. 32, Libro p. 153`) indica *«nació el día de ayer»* (**26 ene 1871**).
     - *Inscripción civil* (28 ene 1871, Registro Civil de San Amaro, n.º 9; `PDF pp. 12, 67–68, Libro p. 9, Anexos pp. 5–6`) indica *«a las diez de la noche del día de ayer»* (**27 ene 1871** a las 22:00).
-  - **Biografía:** Alto, delgado, enjuto, de buen carácter y gran amor familiar. Marchó a Cuba como soldado en la **Guerra de Cuba**. Al terminar el servicio militar permaneció en la isla, adquirió una pequeña finca o *quinta* ganadera y repartía leche en un hotel de La Habana, donde conoció a **Catalina Vega Alonso**. Ya casados vendieron la quinta y adquirieron la cafetería **«Hornos»**, que Albino sitúa en Santiago de Cuba al relatar la visita de Ramón (`PDF pp. 14–15, Libro pp. 11–12`). Regresaron a España hacia **1918–1920**, retiraron sus ahorros de la **Banca Pedro Romero y Hermanos (Banca Romero)** apenas un año antes de su sonada quiebra del **18–19 de noviembre de 1921** (*Faro de Vigo*, *La Región*, *La Voz de Galicia*; su gerente Daniel Romero fue detenido en Tánger en nov 1922), y en **1920** compraron la finca de unas 14 hectáreas conocida como **La Batundeira** (Parroquia de Velle, Ourense) a Florentina Cantón Caamaño y Elvira Pereira Cantón. La documentación histórica confirma la tradición oral de Catalina sobre el pasado señorial de la finca: desde al menos el **siglo XIII**, **A Batundeira** fue sede administrativa en Galicia de la **Encomienda de la Batundeira** de la **Orden Militar de Alcántara**, cuyos *Comendadores* ejercían jurisdicción civil y criminal (lo que explica el escudo heráldico, la antigua cárcel y la *cadea* o derecho de asilo). Pasó sus últimos años invidente por un desprendimiento de retina (`PDF pp. 14–18, 21, Libro pp. 11–15, 18`).
+  - **Servicio militar.** Jesusa recordaba que su padre decía ser «de la quinta del 70» (`PDF p. 12, Libro p. 9`). Por su nacimiento en enero de 1871, el alistamiento ordinario corresponde a **1890**. Si se alistó en San Amaro, le correspondía la zona de **Vigo n.º 36**. El cupo de 113 plazas para Ultramar del 17 feb 1891 no identifica a los soldados ni sus destinos. La reorganización de 1892 asignó Carballino a **Ribadavia n.º 59**. Falta su expediente individual. [Ver el testimonio y la Gaceta de Madrid](../docs/evidencias/README.md#jesús-mosquera-seijo-y-el-servicio-en-cuba).
+  - **Biografía:** Alto, delgado, enjuto, de buen carácter y gran amor familiar. Su hija Jesusa contaba que marchó a Cuba como soldado y participó en la **Guerra de Cuba**. Al terminar el servicio militar permaneció en la isla, adquirió una pequeña finca o *quinta* ganadera y repartía leche en un hotel de La Habana, donde conoció a **Catalina Vega Alonso**. Ya casados vendieron la quinta y adquirieron la cafetería **«Hornos»**, que Albino sitúa en Santiago de Cuba al relatar la visita de Ramón (`PDF pp. 14–15, Libro pp. 11–12`). Regresaron a España hacia **1918–1920**, retiraron sus ahorros de la **Banca Pedro Romero y Hermanos (Banca Romero)** apenas un año antes de su sonada quiebra del **18–19 de noviembre de 1921** (*Faro de Vigo*, *La Región*, *La Voz de Galicia*; su gerente Daniel Romero fue detenido en Tánger en nov 1922), y en **1920** compraron la finca de unas 14 hectáreas conocida como **La Batundeira** (Parroquia de Velle, Ourense) a Florentina Cantón Caamaño y Elvira Pereira Cantón. La documentación histórica confirma la tradición oral de Catalina sobre el pasado señorial de la finca: desde al menos el **siglo XIII**, **A Batundeira** fue sede administrativa en Galicia de la **Encomienda de la Batundeira** de la **Orden Militar de Alcántara**, cuyos *Comendadores* ejercían jurisdicción civil y criminal (lo que explica el escudo heráldico, la antigua cárcel y la *cadea* o derecho de asilo). Pasó sus últimos años invidente por un desprendimiento de retina (`PDF pp. 14–18, 21, Libro pp. 11–15, 18`).
   - **Defunción:** **15 de julio de 1948**, Ourense (edema pulmonar; sepultado en el panteón familiar de Velle; su partida de defunción indicó por error 74 años en lugar de 77; `PDF p. 12, Libro p. 9`).
 - **Cónyuge:** **Catalina Vega Alonso**
   - **Nacimiento:** **6 de diciembre de 1885** (7 de la mañana), Xares (Jares), A Veiga (La Vega), Ourense (Registro Civil de La Vega, Tomo 27, fol. 45, n.º 197, inscrito el 9 dic 1885; `PDF pp. 13, 69–70, Libro p. 10, Anexos pp. 7–8`). *(La Libro p. 10 imprime «13 de diciembre», pero la copia original de la partida dice claramente «día seis de dicho [diciembre]».)*
@@ -243,7 +257,7 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
   2. **Antonio Mosquera Vega** *(línea directa — véase Generación 8)*.
   3. **Benita Mosquera Vega** — casada con **Juan Cid Prado**; emigraron a **Buenos Aires, Argentina** tras la Guerra Civil; regresó brevemente para la partición de la herencia y más tarde para la venta a FENOSA, vendiendo su parcela restante en *O Espadañal* a su hermano Antonio antes de volver a Argentina, donde falleció (`PDF pp. 28–30, Libro pp. 25–27`).
      - Hijo: **Juan Cid Mosquera («Chicho»)**, quien visitó La Batundeira con su esposa en **2002** (aparece en la **Foto n.º 10**, `PDF p. 29, Libro p. 26`).
-  4. **Jesusa Mosquera Vega** — nacida el **14 de septiembre de 1916**, La Habana, Cuba (`PDF p. 9, Libro p. 6`; el resumen de `Libro p. 170` dice 1914); fallecida el **24 de enero de 2009** en Ourense (velatorio en Tanatorio Velle - Local Social; `esquelasdegalicia.es`). Casada en **1936** con **Albino Sanjuán Rodríguez** (nac. 15 sep 1911 en Jares-La Vega, Maestro, hijo de Francisco y Ana; f. 5 ene 1975 en Ourense, sepultado en Velle). Aparece en las Fotos n.º 2, 3 y 10.
+  4. **Jesusa Mosquera Vega** — nacida el **14 de septiembre de 1916**, La Habana, Cuba (`PDF p. 9, Libro p. 6`; el resumen de `Libro p. 170` dice 1914); fallecida el **24 de enero de 2009** ([esquela](https://esquelasdegalicia.es/esquelas/3001/JESUSA-MOSQUERA-VEGA), viuda de Albino Sanjuán). La [segunda publicación](https://esquelasdegalicia.es/esquelas/12899/JESUSA-MOSQUERA-VEGA) es del primer aniversario. [Comparar las dos publicaciones](../docs/evidencias/README.md#jesusa-mosquera-vega). Casada en **1936** con **Albino Sanjuán Rodríguez** (nac. 15 sep 1911 en Jares-La Vega, Maestro, hijo de Francisco y Ana; f. 5 ene 1975 en Ourense, sepultado en Velle). Aparece en las Fotos n.º 2, 3 y 10.
      - Hijo: **Albino Sanjuán Mosquera** (nac. 19 ene 1937, Velle, Ourense; f. **15 de julio de 2022**, A Batundeira, Ourense — curiosamente en el 74.º aniversario exacto del fallecimiento de su abuelo Jesús Mosquera Seijo el 15 jul 1948; `deourense.com`, `laregion.es`). Autor del *Memorandum*; Inspector Jefe de la Brigada de Policía Judicial en Ourense (`boe.es`, `laregion.es`). Casado con **María del Carmen Velo Domínguez** de Puebla de Trives → hija **María Belén Sanjuán Velo** → linaje **Caride**.
      - Hija: **María del Carmen Sanjuán Mosquera («Mary»)**.
 
@@ -255,19 +269,24 @@ Albino menciona «cinco hijos» (`PDF p. 15, Libro p. 12`), pero en su resumen i
 
 - **Antonio Mosquera Vega**
   - **Padres:** Jesús Mosquera Seijo y Catalina Vega Alonso.
+  - **Nacimiento.** Cuba. El resumen familiar enumera a los cuatro hijos y sitúa allí la boda de sus padres. Quedan sin confirmar las estimaciones de 1910 para Antonio y 1905 para la boda (`PDF p. 49, Libro p. 170`).
   - **Biografía:** Recibió la *«casa nueva»* (destinada antes a bodega y pajar) en la partición de La Batundeira entre 1949 y 1952. Cuando **FENOSA** adquirió la mayor parte de La Batundeira para construir la central hidroeléctrica de Velle, Antonio compró a su hermana Benita la parte que le correspondió en la zona alta (**O Espadañal**), residió provisionalmente en La Lonia y levantó una nueva casa en los terrenos restantes (`PDF pp. 29–30, Libro pp. 26–27`). Aparece en la **Foto n.º 3** (`PDF p. 13, Libro p. 10`).
-  - **Defunción:** Fallecido antes de enero de 2004 (`PDF p. 13, Libro p. 10`: *«todos ellos ya fallecidos»*).
+  - **Fecha de la venta.** Albino sitúa el traslado de «Antonio y la Abuela» a La Lonia después del acuerdo con FENOSA (PDF p. 30, Libro p. 27). Si la abuela era Catalina y el relato sigue el orden de los hechos, el acuerdo sería anterior a su muerte el 21 de agosto de 1963 (PDF p. 69, Anexo p. 7). [Evidencias y planos que conviene cotejar](../docs/evidencias/README.md#la-venta-a-fenosa-en-velle).
+  - **La casa vieja.** Albino la sitúa a la derecha de la foto 5 y calcula que las viviendas quedaban a unos 60 metros del Miño (PDF pp. 19–22, Libro pp. 16–19). [Foto familiar, caminos y cartografía histórica](../docs/evidencias/README.md#a-batundeira-antes-de-la-presa).
+  - **Defunción.** Albino da por fallecidos a Antonio, Benita y Ramón al redactar este pasaje (`PDF p. 13, Libro p. 10`). Albino comenzó la obra en enero de 2004. Se desconoce la fecha del párrafo. La esquela de María en 2018 confirma que era viuda.
 - **Cónyuge:** **María López Pazos («Maruja»)** *(citada como «María López López» en las memorias de Albino de 2004)*
-  - **Nacimiento:** c. **1920–1921** (falleció con 97 años en julio de 2018).
-  - **Matrimonio:** Mediados del siglo XX (c. década de 1940; la Libro p. 25 escribe *«allá por mediados de 1900»*).
-  - **Defunción:** **23 de julio de 2018**, Ourense (97 años); su esquela oficial la registra como **María López Pazos**, *«Viuda de Antonio Mosquera Vega»*, con funeral y sepelio en **Santa Marta de Velle (Ourense)** (`esquelasdegalicia.es`).
+  - **Nacimiento estimado.** Del 24 jul 1920 al 23 jul 1921 si tenía 97 años cumplidos al fallecer.
+  - **Matrimonio.** Albino escribe «allá por mediados de 1900» sin precisar año ni lugar (`PDF p. 28, Libro p. 25`). La estimación anterior de 1940 en Ourense queda pendiente de prueba.
+  - **Defunción.** La [esquela de María López Pazos](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS), «Viuda de Antonio Mosquera Vega», da el **23 jul 2018** y anuncia el funeral y sepelio para el día 24 a las 18:00 en Santa Marta de Velle (Ourense). Falta cotejar la inscripción de sepultura. [Ver la transcripción visual y los pasajes del libro](../docs/evidencias/README.md).
   - **Biografía:** Aparece en la **Foto n.º 3** (`PDF p. 13, Libro p. 10`) y como anfitriona de la reunión familiar de 2002 en su casa de La Batundeira en la **Foto n.º 10** (`PDF p. 29, Libro p. 26`).
 - **Hijos** *(los 5 constan en `PDF p. 13, Libro p. 10` y `PDF p. 28, Libro p. 25`, y aparecen de niños en la **Foto n.º 3**)*:
-  1. **Catalina Mosquera López («Caty»)** — casada con **Gonzalo** (fallecido antes de 2004; facilitó a Albino el libro de 1936 *Parroquia de Velle*, `PDF p. 8, Libro p. 5`); aparece en las Fotos n.º 3 y n.º 10.
+  1. **Catalina Mosquera López («Caty»)** — casada con **Gonzalo** (ya fallecido al redactarse el pasaje; facilitó a Albino el libro de 1936 *Parroquia de Velle*, `PDF p. 8, Libro p. 5`); aparece en las Fotos n.º 3 y n.º 10.
   2. **Antonio Mosquera López («Toñito»)** — aparece en la Foto n.º 3.
   3. **Ramón Mosquera López** *(línea directa — véase Generación 9)* — aparece en la Foto n.º 3.
   4. **Jesús Mosquera López** — aparece en la Foto n.º 3.
   5. **Francisco Mosquera López** — aparece en la Foto n.º 3.
+
+**Cómo leer la foto n.º 3.** Según Albino, de izquierda a derecha, en segunda fila están Caty, Toñito, la abuela Catalina, Ramón, Jesusa y Mary. En la primera están Maruja, Antonio, Jesús y Francisco (`PDF p. 13, Libro p. 10`).
 
 ---
 
@@ -293,11 +312,29 @@ Albino menciona «cinco hijos» (`PDF p. 15, Libro p. 12`), pero en su resumen i
 
 ## Ascendencia Hidalga Conectada: Líneas Toubes, Villamarín Sarmiento y Mosquera Bahamonde y Puga (Siglos XV–XVIII)
 
-A través de **Francisca González Toubes** (f. 1794, esposa del antepasado de 3.ª generación **Manuel Mosquera Sobreira**), la mención con tratamiento honorífico de **«Doña Magdalena Toubes»** en el acta matrimonial de 1761 (`PDF p. 38, Libro p. 159`) enlaza directamente con investigaciones genealógicas gallegas publicadas —especialmente **Carlos de la Peña Vidal**, *«A liñaxe dos Toubes»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72) y *«Avoengo dos Mosquera do Pazo de Vilariño»* (n.º 10, 2012), indexados en `alvarez.page`, el árbol primo `seixalbo` en Geneanet y estudios sobre la **Casa / Pazo de Dés** (Soutolongo, Lalín).
+A través de **Francisca González Toubes** (f. 1794, esposa del antepasado de 3.ª generación **Manuel Mosquera Sobreira**), la mención con tratamiento honorífico de **«Doña Magdalena Toubes»** en el acta matrimonial de 1761 (`PDF p. 38, Libro p. 159`) enlaza directamente con investigaciones genealógicas gallegas publicadas —especialmente **Carlos de la Peña Vidal**, *«[A liñaxe dos Toubes](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES)»* (*Estudios de Genealogía, Heráldica y Nobiliaria de Galicia*, n.º 3, 2004, pp. 47–72) y *«[Avoengo dos Mosquera do Pazo de Vilariño](https://www.academia.edu/83871239/AVOENGO_DOS_MOSQUERA_DO_PAZO_DE_VILARI%C3%91O)»* (n.º 10, 2012), indexados en `alvarez.page`, el árbol primo `seixalbo` en Geneanet y estudios sobre la **Casa / Pazo de Dés** (Soutolongo, Lalín).
 
-Hitos históricos verificados en esta rama:
-- **Don Juan López Mosquera Bahamonde y Puga** (vecino de **Santa Baia de Laias, Cenlle**): **en 1661 construyó a su costa el cruceiro de la iglesia de Laias** junto con su segunda esposa Isabel de Losada y Quiroga; otorgó **testamento el 14 de septiembre de 1669** (`alvarez.page`, Peña Vidal 2012, `seixalbo`).
-- **Implección en Osmo/Eiras:** **Francisco II Vázquez de Toubes** (*Escribano de su Majestad*, baut. 1630) y su esposa **Francisca Vázquez de Toubes** (baut. 1644, Eiras) eran parientes consanguíneos, descendiendo ambos de **Álvaro Vázquez de Toubes** y **María González de Alemparte**, así como de **Alonso de Riobó** y **María González**.
+### Documentos de Osmo, Eiras, Laias y Navío
+
+Las referencias notariales siguientes proceden de los dos estudios de Peña Vidal. El cotejo de los originales sigue pendiente.
+
+- **Don Juan López Mosquera Bahamonde y Puga** (vecino de **Santa Baia de Laias, Cenlle**): **en 1661 construyó a su costa el cruceiro de la iglesia de Laias** junto con su segunda esposa Isabel de Losada y Quiroga; otorgó **testamento el 14 de septiembre de 1669** (`alvarez.page`, Peña Vidal 2012, `seixalbo`). Peña Vidal (2012, pasaje junto a la nota 29) identifica al escribano **Fernando Losada**. Isabel usó la facultad testamentaria para vincular bienes. Pedro de Oitabén Alemparte autorizó la agregación de Alonso (30 abr 1706) y la mejora de Juan Antonio (1 jul 1706).
+- **Osmo.** La solicitud de órdenes de Antonio de Toubes del **18 may 1699** (Archivo Histórico Diocesano de Ourense) identifica a sus abuelos paternos Francisco y María González de Riobó, casados el 4 ene 1623. María testó el 24 mar 1643 ante Gonzalo da Cervela. Peña Vidal indica que su protocolo no se conserva en el archivo provincial y remite al expediente de Santiago de Miguel Ramiro del Villar y Bermúdez, **8934 (1729)** (2004, anexo I, I, notas 13 y 18).
+- **Eiras.** El estudio llama a Juan «Vázquez de Sabariz» y «Vázquez de Castro». La concordia del 6 ago 1654 ante Amaro Sueiro del Corral distingue los hijos de sus matrimonios con Mariana Rodríguez de Camba y Ana Vázquez de Toubes. La defunción de una Ana homónima del 26 feb 1696 menciona un testamento ante Bartolomé Rojo que el autor no halló. La identificación es tentativa (anexo II, II, nota 27).
+- **El capitán y Francisca.** Rosendo Vázquez de Sabariz y Lucía González apadrinaron a Francisco II en Osmo (3 feb 1630). Diego de Puga y Catalina González de Toubes apadrinaron a Francisca en Eiras (18 ene 1644). El poder del **8 ene 1697** ante Antonio Rodríguez para reclamar bienes en manos de Jacinto, hermano de Francisca, vincula al matrimonio (anexo I, II y anexo II, II.F). La línea discontinua del gráfico indica la filiación propuesta de Francisco I. De ella depende la ascendencia común por Álvaro y María de Alemparte.
+- **Partición de 1710.** Gabriel de Castro autorizó la dote de Antonio el 14 jun 1700 y el convenio y partición del **22 dic 1710**. Antonio compareció ya viudo de **Francisca Villamarín Sarmiento** y tutor de tres hijos. Magdalena ya había nacido, aunque sigue sin localizarse su bautismo. **Juana María** fue bautizada en Las el 27 jun 1703 con Francisco Gil y Rosa de Toubes de padrinos (anexo I, III).
+
+#### La familia de Francisco de Toubes en Banga y Navío
+
+Diego Sarmiento Villamarín apadrinó a su nieto **Francisco** en Las el **17 mar 1702**. El estudio reserva el nombre Francisco Antonio para un hijo. Tras la escritura de esponsales ante Andrés Fernández de Godás en A Touza (29 feb 1724), Francisco casó en Santa Baia de Banga el **20 mar 1724** con **María Rodríguez de Castro y Canda** (bautizada allí el 19 ene 1700). Ambos murieron en Navío. Él testó ante Diego Vázquez de Parada el día de su muerte (23 mar 1780). Ella figura como María Antonia al morir (17 nov 1787). Su testamento del 29 oct 1787 ante Joaquín Fernández menciona a Gregorio (anexo I, IV–V).
+
+| Hijos | Datos para cotejar en los archivos |
+|---|---|
+| Felipe Antonio | Viudo de Leonor María Ordóñez y Mosquera. Testó ante Diego Vázquez de Parada el 18 oct 1782, día de su muerte en Navío. |
+| Agustín Cayetano | Bautizado en Banga el 1 sep 1728. Doctor en Cánones en 1756, canónigo en Santiago y arcediano de O Salnés. |
+| Francisco Antonio | Bautizado en Navío el 2 mar 1732. Padrino Antonio Gil Taboada. Solicitud de órdenes de 1752. |
+| Gregorio | Soltero, fallecido en Navío el 29 ago 1831. Testamento ante Baltasar Cernada. |
+| Benito | Tomó el hábito benedictino en San Martiño Pinario el 22 jun 1754. Prior de Baíñas. Falleció en Navío el 25 may 1821. |
 
 ```mermaid
 flowchart TD
@@ -309,11 +346,11 @@ flowchart TD
     AVT["<b>Álvaro Vázquez de Toubes</b> (f. 21 dic 1612, Osmo)<br/>c. <b>María González de Alemparte</b><br/><i>San Miguel de Osmo (Cenlle)</i>"]
 
     %% Finales s. XVI - principios s. XVII
-    CFVT["<b>Capitán Francisco I Vázquez de Toubes</b> (baut. 1572, f. 6 ene 1653, Osmo)<br/>c. 4 ene 1623 <b>María Antonia González de Riobó</b> (f. 26 mar 1643, Osmo)"]
-    JVS["<b>Juan Vázquez de Sabariz y Castro</b> (f. 1651)<br/>c. 17 nov 1636 (Osmo) <b>Ana Vázquez de Toubes</b> (f. 26 feb 1696, Eiras)<br/><i>(hija de Pedro Vázquez de Toubes y Eiré [1589–1660] y Lucía González de Riobó)</i>"]
+    CFVT["<b>Francisco I Vázquez de Toubes</b> (f. 6 ene 1653, Osmo)<br/>c. 4 ene 1623 <b>María González de Riobó</b> (f. 26 mar 1643, Osmo)"]
+    JVS["<b>Juan Vázquez de Sabariz y Castro</b> (f. 1651)<br/>c. 17 nov 1636 (Osmo) <b>Ana Vázquez de Toubes</b> (f. 26 feb 1696?, Eiras)<br/><i>(hija de Pedro Vázquez de Toubes y Eiré [1589–1660] y Lucía González de Riobó)</i>"]
 
     %% Mediados s. XVII
-    FTOUB["<b>Francisco II Vázquez de Toubes</b> (baut. 3 feb 1630, Osmo)<br/><i>Escribano de S.M. · Casa da Touza, San Fiz de Navío</i><br/>c. <b>Francisca Vázquez de Toubes</b> (baut. 18 ene 1644, Eiras)"]
+    FTOUB["<b>Francisco II Vázquez de Toubes</b> (baut. 3 feb 1630, Osmo)<br/><i>Capitán · Casa da Touza, San Fiz de Navío</i><br/>c. <b>Francisca Vázquez de Toubes</b> (baut. 18 ene 1644, Eiras)"]
 
     JLMOSQ["<b>Don Juan López Mosquera Bahamonde y Puga</b> (test. 14 sep 1669)<br/><i>Santa Baia de Laias (Cenlle) · Construyó el cruceiro de Laias (1661)</i><br/>c. (1) <b>Doña Catalina de Noboa Enríquez</b>"]
 
@@ -322,17 +359,17 @@ flowchart TD
     DVILL["<b>Don Diego Oxea Sarmiento Vilamarín</b> (nac. 16 jul 1644, Soutolongo; f. >1714)<br/>c. ca. 1666 <b>Doña Luisa Mosquera Nóvoa Puga</b> (f. >1699)<br/><i>Señores de la Casa / Pazo de Dés (Soutolongo, Lalín)</i><br/><i>(También padres de Beatriz, c. 1696 Francisco Gil Taboada → Pazo de Bergazos)</i>"]
 
     %% Finales s. XVII - inicios s. XVIII
-    ATOUB["<b>Antonio de Toubes y Toubes</b> (baut. 18 nov 1673, San Fiz de Navío)<br/><i>Hidalgo de la Casa da Touza · Dote 14 jun 1700</i><br/>c. 30 jun 1700 (Soutolongo, Lalín) <b>Francisca Villamarín Sarmiento</b><br/><i>(También padres de Francisco Antonio [1702–1780] y Juana María)</i>"]
+    ATOUB["<b>Antonio de Toubes y Toubes</b> (baut. 18 nov 1673, San Fiz de Navío)<br/><i>Hidalgo de la Casa da Touza · Dote 14 jun 1700</i><br/>c. 30 jun 1700 (Soutolongo, Lalín) <b>Francisca Villamarín Sarmiento</b> († antes del 22 dic 1710)<br/><i>(También padres de Francisco [1702–1780] y Juana María)</i>"]
 
     %% Primera mitad s. XVIII
-    MTOUB["<b>Doña Magdalena de Toubes y Villamarín</b> (f. 7 jun 1765, Navío)<br/>c. <b>Diego González</b> (1704 – 17 ene 1787, Alemparte; Catastro 1752)<br/><i>7 hijos incl. Francisca y D. Andrés González Toubes (n. 1749, presbítero)</i>"]
+    MTOUB["<b>Doña Magdalena de Toubes y Villamarín</b> (f. 7 jun 1765, Navío)<br/>c. <b>Diego González</b> (1704 – 17 ene 1787, Las)<br/><i>6 hijos y un séptimo provisional (seixalbo)</i>"]
 
     %% Enlace Gen 3
     FGONZ["<b>Francisca González Toubes</b> (f. 10 sep 1794)<br/>c. 1 jul 1761 <b>Manuel Mosquera Sobreira</b> (Gen 3)"]
 
     FRODR --> AVT
     JGONZ --> AVT
-    AVT --> CFVT
+    AVT -.-> CFVT
     CFVT --> FTOUB
     JVS --> FTOUB
     FTOUB --> ATOUB
@@ -350,6 +387,8 @@ flowchart TD
 ### Extensión Medieval de Líneas Hidalgas (Siglos XIV–XVI — Compilaciones Secundarias)
 
 > **Nota sobre fuentes:** A diferencia de las Generaciones 1–9 (basadas en partidas parroquiales y civiles directas), estas generaciones medievales de los siglos XIV–XVI proceden de compilaciones nobiliarias secundarias recogidas en `seixalbo` y en monografías gallegas publicadas (Carlos de la Peña Vidal, Ernesto Iglesias Almeida, Dalmiro de la Válgoma, Carlos Odriozola y Rico-Avello), por lo que se documentan aparte para mayor rigor histórico.
+
+[Iglesias Almeida, pp. 408–409, nota 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) sigue a Crespo para el enlace de Violante Mosquera y Lope García Baamonde y el mayorazgo de hacia 1533. Para la descendencia utiliza árboles aportados al **pleito de 1763 por la vacante del beneficio de Regodeigón** (Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo). Nombra a Alonso López de Baamonde y Beatriz Sarmiento, a su hijo Juan y a su segunda esposa Ana de Villamarín, y a la hija de estos, Isabel de Baamonde, casada con Alonso Suárez de Temes. Los nombres ampliados y la filiación de Beatriz requieren prueba aparte.
 
 - **Línea Vaamonde / Vilamarín / Puga–Mosquera (por Diego Oxea Sarmiento Vilamarín):**
   - **Alonso II Oxea Nieto de Temes** (hijo de **Alonso Suárez Nieto de Temes** e **Isabel de Vaamonde Sarmiento y Vilamarín Sotomayor** [c. 1580–1630]) y **Beatriz Gundín Sánchez Somoza** (hija de **Cristóbal Alonso Gundín Salgado** y **María Sánchez da Somoza y Traspenas**, Goiás/Cercio, Lalín).
@@ -482,7 +521,7 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 | 2 | **Apellido *Pérez Mosquera*** | Albino sospecha un error del escribano al añadir «Pérez» (`Libro pp. 166, 168`) | El acta matrimonial original del 8 may 1720 (`Anexo p. 60`) escribe *«Anto. Pérez»* al margen, *«Anto. Mosqra. hijo de Adrián Pérez Mosqra.»* en el texto, y 7 días después cita como testigos a *«Anto. Pérez, Michaela Sobreyra»*; el bautismo de 1779 (`Anexo p. 63`) repite *«Bernardo Pérez Mosquera»* y *«Antonio Pérez Mosquera»* | Registrado como apellido compuesto **(Pérez) Mosquera**, posteriormente simplificado a **Mosquera**. |
 | 3 | **Defunción de Antonio Mosquera** | `6-8-1765` (`Libro p. 165`) | El acta parroquial original (`Anexo p. 58`) dice claramente *«El día **diez y seis** de Agosto del año de mil setecientos sesenta y cinco»* | **16 de agosto de 1765** (sepultado el 17 ago 1765). |
 | 4 | **Defunción de Micaela Sobreira** | El cuadro de `Libro p. 182` imprime `(+ 1720)` | El acta original de funerales (`Anexo p. 59`, `Libro p. 165`) es del **17 de enero de 1769**; 1720 fue su año de matrimonio | **Funerales el 17 de enero de 1769** (casada el 8 may 1720). |
-| 5 | **Joseph Mosquera González** | `Libro pp. 169 y 181` dicen *«hijo de Manuel y Micaela ... falleció en 1789»* | El acta de matrimonio (`Libro p. 158`) prueba que su madre fue **Francisca González** y que se **casó** el **28 nov 1789**; el bautismo de su nieto Buenaventura (`Libro p. 155`) prueba que **seguía vivo el 11 sep 1826** | **Corregido:** Hijo de Manuel y Francisca; casado en 1789; fallecido **después del 11 sep 1826**. |
+| 5 | **Joseph Mosquera González** | `PDF p. 48, Libro p. 169` dice «Manuel y Micaela» y sitúa su muerte en 1789. `PDF p. 60, Libro p. 181` repite la fecha. | La boda de 1789 y el bautismo de Ignacio en 1795 identifican a Manuel y Francisca (`PDF pp. 35, 37, Libro pp. 156, 158`). | 1789 corresponde a la boda. El bautismo de 1826 sugiere que seguía vivo. |
 | 6 | **Defunción de Ignacio Mosquera** | Albino fecha la muerte el 28 jul 1878 a los 73 años (`PDF p. 37, Libro p. 158`). | Ya había fallecido el 28 ene 1871 (`PDF pp. 67–68, Anexos pp. 5–6`). Nació el 30 jul 1795 (`PDF p. 35, Libro p. 156`). | El 28 jul 1868, propuesto anteriormente, aún tenía 72 años. Si el día y la edad son correctos, correspondería al 28 jul 1869. **Solo consta el límite de 1871**. |
 | 7 | **Bautismo de Benito Hilario** | `Libro p. 155` escribe *«mil novecientos quince»* (1915) | Inscrito en el Tomo 14.5.3 de Eiras (1791–1853), fol. 32 | Errata evidente por **14 de febrero de 1815**. |
 | 8 | **Rosa (hermana vs. hija de Ignacio)** | `Libro p. 169` incluye a *Rosa* entre los hijos de Ignacio | `Libro pp. 154–157` demuestran que *Rosa* (nac. 1800) era **hermana** de Ignacio (hija de Joseph y Josefa), no su hija | Ubicada como hija de Joseph y Josefa. |
@@ -490,8 +529,8 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 | 10 | **Nacimiento de Catalina Vega Alonso** | `Libro p. 10` imprime `13 de diciembre de 1885` | El certificado civil original (`Anexo p. 7`, inscrito el 9 dic 1885) dice claramente *«nació ... el día **seis** de dicho [diciembre]»* | **6 de diciembre de 1885**. |
 | 11 | **Nacimiento de Jesusa Mosquera Vega** | `Libro p. 6` da el **14 sep 1916**; `Libro p. 170` dice **1914** | `Libro p. 6` aporta la fecha completa exacta | **14 de septiembre de 1916** (se anota 1914 como variante). |
 | 12 | **Juana (hija de Blas de la Iglesia y Teresa Mosquera)** | `Libro p. 167` transcribe *«mil ochocientos diecinueve»* (1819) | La copia original (`Anexo p. 64`) indica **1810** al margen y *«mil ochocientos diez»* en el cuerpo | **16 de diciembre de 1810** (baut. 19 dic 1810). |
-| 13 | **Joseph vs. José Antonio Mosquera González** | `Libro pp. 158, 161` enumeran por separado a *José Antonio* (nac. 13 ene 1764) y a *Joseph* (casado el 28 nov 1789, bautismo no hallado) | La investigación independiente en Geneanet (`seixalbo`, Juan Manuel Fernández López) los identifica como la **misma persona** (casado con 25 años) | Unificado como **Joseph (José Antonio) Mosquera González** (nac. 13 ene 1764), con atribución a `seixalbo`. |
-| 14 | **Segundo apellido de María López («Maruja»)** | Las memorias de Albino de 2004 (`Libro pp. 10, 25`) escriben **María López López** | Su esquela oficial (`esquelasdegalicia.es`) la registra como **María López Pazos**, *«Viuda de Antonio Mosquera Vega»*, f. **23 jul 2018** con 97 años (Santa Marta de Velle) | Actualizado a **María López Pazos («Maruja»)**, conservando de forma transparente la variante de las memorias. |
+| 13 | **Joseph y José Antonio** | Albino los enumera por separado (`PDF pp. 38, 48, Libro pp. 159, 169`). | `seixalbo` los reúne. Coinciden padres y lugar, pero falta la edad en la boda. | Un perfil provisional. Sigue abierta la posibilidad de dos hermanos. |
+| 14 | **Segundo apellido de María López («Maruja»)** | Las memorias de Albino de 2004 (`PDF pp. 13, 28, Libro pp. 10, 25`) escriben **María López López** | Su [esquela](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) la registra como **María López Pazos**, *«Viuda de Antonio Mosquera Vega»*, f. **23 jul 2018** con 97 años (Santa Marta de Velle) | Actualizado a **María López Pazos («Maruja»)**, conservando de forma transparente la variante de las memorias. |
 | 15 | **Erratas de fecha en Geneanet `seixalbo`** | `seixalbo` asigna a Micaela Sobreira la defunción `16 ago 1765` (la de su marido) y duplica a Gabriel Mosquera López con `1871` (el nacimiento de su hijo Jesús) junto a `16 mar 1823` | Las partidas parroquiales de `docs/mosquera.pdf` prueban funerales de Micaela el **17 ene 1769** (`Anexo p. 59`) y nacimiento de Gabriel el **15 mar 1823** (`Libro p. 154`, fol. 44v de Eiras) | Se mantienen las fechas primarias de `docs/mosquera.pdf`; erratas de `seixalbo` documentadas para no copiarlas en `ivmosquera`. |
 | 16 | **Año de nacimiento de Inés González González** | La cabecera de `seixalbo` muestra `12 feb 1720` | La propia transcripción literal del bautismo en `seixalbo` (firmada por *D. Balthasar Soutullo*) dice expresamente *«En 21 de febrero de 724 [1724] ... nació el día 12 de dicho mes»* | Consignado como **12 de febrero de 1724** (baut. 21 feb 1724), conforme a la partida literal. |
 | 17 | **Padres de Catalina** | `PDF p. 13, Libro p. 10` da «Alonso Álvarez» y edades de 34 y 33 años. | El acta da esas edades y nombra a Cecilia Vázquez como abuela (`PDF pp. 69–70, Anexos pp. 7–8`). Según los nacimientos parroquiales reseñados en `PDF p. 58, Libro p. 179`, tenían 39 y 38. | Se conserva Alonso Vázquez y se pide cotejar ambas partidas parroquiales. |
@@ -499,6 +538,12 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 | 19 | **María y Ángela** | La lista de 1852 separa «María, Ángela» (`PDF p. 75, Anexo p. 44`). | La partida de 1883 acredita a María Ángeles, hija de la misma pareja (`PDF pp. 76–77, Anexos pp. 45–46`). | Se registra la hija acreditada. Queda abierta la posibilidad de otra hermana. |
 | 20 | **Villar de Payo Muñiz** | La versión anterior atribuye al infante Felipe, hijo de Sancho IV, una concesión a Rui Lorenzo de Villar en 1336. | La [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe) sitúa la muerte de Felipe en 1327. Su biografía permite contrastar la cronología. | La atribución y el año son incompatibles si 1336 es de la era cristiana. Quedan por cotejar el otorgante, la fecha y el sistema de datación del documento original. |
 | 21 | **Bentraces** | La versión anterior fechaba la boda de Pedro López de Mosquera Pimentel y Luisa Sarmiento de Meira, Nóvoa y Ulloa a comienzos del siglo XVII. | La [segunda tabla de parentesco](../FAQ.md#2-cuál-es-la-relación-exacta-con-emilia-pardo-bazán-y-cuál-es-el-pariente-común-más-moderno) sitúa el bautismo de su supuesto hijo Antonio en 1589, antes de esa fecha. Ambos datos proceden de reconstrucciones secundarias. | Quedan por cotejar el bautismo, la filiación de Antonio y la fecha de la boda. |
+| 22 | **Francisco I de Toubes** | Se le asignaba el bautismo de 1572 y se estimaban 81 años de vida. | Peña Vidal (Osmo II.A/H) duda de que el niño bautizado el 7 ago 1572 en Osmo fuera el novio por la edad al casarse en 1623 y la sucesión de Pedro en la obra pía. Propone un hermano menor homónimo. | Se conserva al esposo de María González de Riobó (variante anterior «María Antonia»), con filiación provisional y sin bautismo ni edad asignados. |
+| 23 | **Francisco II** | El padre figuraba como capitán y el hijo como escribano real. | Peña Vidal (anexo I, I.C y II) llama capitán al hijo bautizado en 1630. | Se asigna el grado al hijo. El oficio de escribano queda sin acreditar. |
+| 24 | **Beatriz Sarmiento** | `seixalbo` la identifica como Beatriz de Cadórniga Losada y Sarmiento. | Iglesias Almeida (p. 409) cita a Beatriz Sarmiento sin nombrar a sus padres. | El parentesco por Cadórniga de la tabla A de la FAQ sigue siendo hipotético. |
+| 25 | **Folio 92v** | Albino lo cita para 1764 y 1767 (`PDF p. 40, Libro p. 161`). | La nota «murió» de Andrea carece de fecha. | Verificar ambos folios y la edad de Andrea al morir. |
+| 26 | **Agustín y Pablo** | El árbol indicaba nacimiento el 20 y bautismo de ambos el 29. | «Veinte y seis» aparece dos veces (`PDF p. 81, Anexo p. 56`). | Nacieron el 26 may 1806. Bautismos de Pablo el 26 y Agustín el 29. |
+| 27 | **Andrés Mosquera** | Benita murió en 1800. En 1820 él figura como viudo de Francisca (`PDF p. 42, Libro p. 163`). | La partida de 1820 también alterna María y Benita para la novia (`PDF p. 82, Anexo p. 57`). | Buscar la certificación de Salamonde antes de asignar otra esposa o numerar las bodas. |
 
 ---
 
@@ -506,14 +551,23 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 
 1. **Generaciones modernas (Generaciones 8–10):**
    - Añadir fechas y lugares de nacimiento, matrimonio y defunción de **Antonio Mosquera Vega** y sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**), así como la fecha exacta de nacimiento de **María López Pazos («Maruja»)**.
+   - Buscar a la familia Mosquera Vega en el [padrón de Velle de 1924](../docs/evidencias/README.md#el-padrón-de-velle-de-1924). Con el año de nacimiento declarado para Antonio, buscar su posible alistamiento en las quintas de Ourense.
+   - Buscar el **poder notarial de Benita Mosquera Vega** para el sorteo de las fincas de La Batundeira (1949–1950) y la escritura posterior de venta de su parte de O Espadañal a Antonio. Albino distingue el reparto de tierras del de las viviendas, unos dos años después (`PDF pp. 29–30, Libro pp. 26–27`). Estos documentos podrían precisar domicilio y estado civil.
+   - Buscar la [venta a FENOSA](../docs/evidencias/README.md#la-venta-a-fenosa-en-velle) empezando por 1960–1963. Cotejar los linderos del libro con los planos del embalse de Velle y sus accesos. La finca 14 del anuncio de 1964 figura a nombre de Pegerto Sánchez González.
    - Añadir el nombre completo de tu madre (**Paulo**), sus padres, fecha de matrimonio y cualquier hermano, cónyuge o descendiente de tu generación.
    - Incorporar la descendencia de tus tíos (ramas Mosquera López) si deseas ampliar el árbol.
-2. **Retroceder más allá de 1700 (Generación 0 y líneas gallegas abiertas):**
-   - Para buscar datos anteriores a 1771, comprobar también los fondos de Santa María de Cenlle y consultar los **Protocolos Notariales** (Arquivo Histórico Provincial de Ourense — distritos de Cenlle / Ribadavia / Carballiño) y el **Catastro de Ensenada (1752–1753)** en **PARES** para **San Miguel de Vilar de Rei** y **San Ciprián de Las** (donde debería figurar el hogar de Antonio Mosquera en Piñeiro).
+2. **Investigación parroquial en Galicia**
+   - En el [Archivo Histórico Diocesano de Ourense](https://obispadodeourense.com/guiadiocesana/archivohistorico/), cotejar los bautismos de enero de 1764 y febrero de 1767 en San Ciprián de Las (tomo 14.7.1, ambos atribuidos al fol. 92v). Revisar la boda de 1789 (fol. 158 según Albino) y buscar la defunción de Joseph desde 1826 hasta 1850. Si falta, ampliar hacia atrás. Buscar edad, cónyuge y padres para distinguir a posibles hermanos.
+   - Para buscar el hogar de Antonio Mosquera y Micaela Sobreira en Piñeiro, localizar los **libros personales y reales de legos** de San Cibrao de Las en el Arquivo Histórico Provincial de Ourense. Las Respuestas Generales de PARES sirven de contexto. El [índice parcial de Álvarez](https://alvarez.page/research/census/) sitúa a otro candidato, «Antonio Mosquera» (2 nov 1752, libro 1576, `CAT1576-EL02`), en **Labego**. Falta un vínculo con Piñeiro.
+   - Para Adrián Pérez Mosquera e Isabel García de Retorta, revisar Santa María de Cenlle y los protocolos de Cenlle, Ribadavia y Carballiño anteriores a 1720. Los libros de Vilar de Rei consultados por Albino empiezan en 1771 (`PDF p. 45, Libro p. 166`). Peña Vidal (Osmo II.B) cita a un **Antonio Mosquera** como padrino de Constanza Vázquez de Toubes el 4 abr 1574 en Osmo. Se desconoce si hubo parentesco.
    - Intercambiar notas con el investigador primo **`seixalbo`** (Juan Manuel Fernández López en Geneanet) sobre posibles apuntes sin publicar de **Adrián Pérez Mosquera**, **Manuel Sobreira**, **Diego González (1704)** y **José Seijo / María de Puga**.
    - Contrastar con documentación primaria las ramas medievales secundarias de los siglos XV–XVI (líneas *Toubes / Taboada / Puga–Mosquera*).
-3. **Etapa de Cuba (c. 1895 – 1920) — Pistas abiertas pendientes de verificación:**
+3. **Etapa de Cuba (hasta 1920) — Pistas abiertas pendientes de verificación:**
+   - Preguntar al [Archivo General Militar de Guadalajara](../docs/evidencias/README.md#dónde-buscar-el-sorteo-de-jesús) por la copia de la lista del sorteo de diciembre de 1890 de Vigo n.º 36 y los posibles traslados a Ribadavia n.º 59. Cotejar el número con la filiación de Jesús Mosquera Seijo. Los libros de quintas catalogados de San Amaro empiezan en 1924.
+   - Consultar en Segovia qué [documentos de embarque hacia Cuba](../docs/evidencias/README.md#el-embarque-hacia-cuba) se conservan de 1891 a 1898. Si aparece una fecha, un buque o una unidad, revisar la correspondencia sobre transportes en Madrid.
+   - Buscar a Emilio y Jesús Mosquera Seijo en los [índices notariales de Carballino, Boborás y Cea](../docs/evidencias/README.md#la-venta-de-las-tierras-de-eiras). La escritura de venta de las tierras de Eiras podría indicar dónde y cuándo otorgó Jesús el poder.
    - Consultar los **registros civiles y parroquiales de Cuba** (La Habana y Santiago de Cuba, c. 1898–1920), listas de pasajeros España–Cuba y los **Directorios Comerciales de Cuba / *Diario de la Marina*** (dLOC / Biblioteca Nacional José Martí) para localizar la boda exacta de **Jesús Mosquera Seijo** y **Catalina Vega Alonso**, las partidas de nacimiento de sus hijos y la dirección real de la **Cafetería «Hornos»**.
    - **Pista sin confirmar — *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878 — [copia en `docs/`](../docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** Aparece un edicto del **Juzgado de Instrucción de Santiago de Cuba** (fechado el 3 mar 1919, asiento `3437`, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, Saco alta n.º 12) citando a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*, para prestar declaración.
      - **Identificación pendiente.** El edicto da tres días para comparecer. Omite el segundo apellido y la condición procesal de Jesús. Para identificarlo con Jesús Mosquera Seijo habría que cotejar la causa 1117 de 1918. La citación por sí sola tampoco permite fechar su regreso a España.
-   - **Pista sin confirmar — Cafetería «Hornos» y *Calle Hornos* (La Habana):** No constan referencias indexadas de un café llamado «Hornos» en Santiago de Cuba, mientras que en **Centro Habana** (ciudad donde nació Jesusa Mosquera Vega en 1916 y donde se conocieron Jesús y Catalina) existe la histórica **Calle Hornos**. *Fiabilidad:* **Hipótesis abierta** pendiente de confirmar en directorios comerciales cubanos de 1905–1920.
+   - **Correos, La Habana.** La lista del 25 ene 1919 publicada en la *Gaceta* del 27 feb 1919 ([p. 2230](../docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](../docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg)) recoge «Mosquera Antonio» en el n.º **732** entre las cartas detenidas por dirección insuficiente o ausente. Sin segundo apellido ni domicilio, el aviso no permite identificar al destinatario con Antonio Mosquera Vega ni localizar el café.
+   - **Cafetería «Hornos».** La Calle Hornos de La Habana sigue siendo una hipótesis. Albino sitúa el negocio en Santiago de Cuba (`PDF pp. 14–15, Libro pp. 11–12`). La búsqueda literal de «Hornos» y «Mosquera» en el texto digital de las guías turísticas *Standard Guide to Cuba* de [1905](https://archive.org/details/standardguideto00cogoog) y [1920](https://archive.org/details/standardguidecu00reyn) no dio coincidencias. Su cobertura y los errores de reconocimiento de texto limitan el resultado. Quedan por revisar los directorios comerciales de ambas ciudades por «Hornos», «Los Hornos» y los apellidos de los propietarios.

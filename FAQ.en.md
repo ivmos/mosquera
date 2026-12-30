@@ -44,7 +44,9 @@ Secondary genealogies suggest **two lines of kinship** between **Iván Mosquera 
 
 The more recent of the two proposed ancestral couples consists of **Juan Díaz de Cadórniga y Losada** (*Lord of La Mezquita*, son of García II Díaz de Cadórniga [1440–c. 1495] and Mayor Álvarez de Losada [d. 1516]) and **Doña María Francisca Sarmiento de Arellano** *(late 15th – early 16th c.)*.
 
-Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In this reconstruction, Emilia and Iván’s great-great-grandfather Gabriel Mosquera López (1823–before 1918) would be tenth cousins, making Emilia and Iván **10th cousins, 4 times removed**.
+Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In this reconstruction, Emilia and Iván’s great-great-grandfather Gabriel Mosquera López (1823–before 1921) would be tenth cousins, making Emilia and Iván **10th cousins, 4 times removed**.
+
+> [Iglesias Almeida, pp. 408–409, note 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) names Alonso López de Baamonde’s wife as **Beatriz Sarmiento**. He gives no parentage for her. This route depends on showing that she was a daughter of the couple in row 0. The next records to examine are the pedigrees in the 1763 Regodeigón case (Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo).
 
 | Gen. | Emilia Pardo Bazán's branch *(via Pedro)* | Iván's branch *(via Beatriz)* |
 |---:|---|---|
@@ -57,9 +59,9 @@ Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In
 | **6** | Gaspar Antonio Mosquera de Villar y Vera *(1674–1757, Bentraces)* | Francisca Villamarín Sarmiento *(m. 1700 Antonio de Toubes)* |
 | **7** | Manuel José Ignacio Mosquera y Aranda *(b. 1730, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(d. 1765)* |
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
-| **9** | Joaquina Mosquera y Ribera *(1805–1848, Emilia's paternal grandmother)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **9** | Joaquina Mosquera y Ribera *(1805–1848, Emilia's paternal grandmother)* | Joseph Mosquera González *(married in 1789)* |
 | **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871) |
-| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(great-great-grandfather)* |
+| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1921)** *(great-great-grandfather)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
 ---
@@ -83,7 +85,7 @@ Counting from this couple gives **12 generations to Emilia and 17 to Iván**. In
 | **8** | Manuel José Ignacio Mosquera y Aranda *(b. 1730, Bentraces)* | Francisca Villamarín Sarmiento *(m. 1700 Antonio de Toubes)* |
 | **9** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(d. 1765)* |
 | **10** | Joaquina Mosquera y Ribera *(1805–1848)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
-| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph Mosquera González *(married in 1789)* |
 | **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871)** |
 | **13–17** | — | Gabriel (1823) → Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
@@ -101,6 +103,8 @@ Pedro and Luisa’s marriage date remains uncertain. The earlier estimate of the
 
 Francisca González’s 1761 marriage record names her mother, **Doña Magdalena Toubes** (`PDF p. 38, Book p. 159`). The reconstruction of the Dés and Bergazos branches also draws on genealogical studies such as *A liñaxe dos Toubes* (Carlos de la Peña Vidal, 2004, pp. 47–72).
 
+[Peña Vidal’s study](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES) (appendix I, III) offers a way to check this link. At the partition before Gabriel de Castro on **22 Dec 1710**, Antonio was already the widower of Francisca Villamarín Sarmiento and guardian of Francisco, Juana María and Magdalena.
+
 - **Common ancestors (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* and **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)*, Lords of **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - They were the parents of two sisters:
   1. **Francisca Villamarín Sarmiento** *(Iván's direct ancestor; m. 30 Jun 1700 in Soutolongo to Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(paternal Gen 3)* → ... → **Iván Mosquera Paulo**.
@@ -112,8 +116,14 @@ Francisca González’s 1761 marriage record names her mother, **Doña Magdalena
 ## 4. What do we know about Café "Hornos" and the 1919 *Gaceta Oficial de Cuba* mention?
 
 - According to the family account, **Jesús Mosquera Seijo** (1871–1948) served in the Cuban War. He later bought a dairy farm and delivered milk to the **Havana** hotel where he met **Catalina Vega Alonso** (1885–1963). After marrying, they sold the farm and bought **Café "Hornos"**. Albino places it in **Santiago de Cuba** when describing a visit by Jesús’s brother Ramón (`PDF pp. 14–15, Book pp. 11–12`).
+- **Which intake might he have belonged to?** His daughter recalled the phrase “de la quinta del 70”. His age points to the **1890** intake. Those selected were due to assemble on 5 March 1891. Whether Jesús was among them is unknown. [Testimony and official documents](docs/evidencias/README.en.md#jesús-mosquera-seijo-and-service-in-cuba). The catalogued San Amaro draft books start in 1924. [Where to look for the military copy](docs/evidencias/README.en.md#where-to-look-for-the-draw-record).
+- **Did Jesús sail from Vigo?** His recruitment district does not establish his port of departure. The [embarkation records to look for](docs/evidencias/README.en.md#embarkation-for-cuba) include personal details, certificates and lists. We have yet to find an entry for him.
+- **Could a Galician deed help trace Jesús in Cuba?** Albino says that Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras before returning to Spain (`PDF p. 15, Book p. 12`). The [sale deed](docs/evidencias/README.en.md#the-sale-of-land-in-eiras) might identify where and when the power was granted. Neither document has been located.
 - Albino places his mother **Jesusa’s** birth in **Havana on 14 September 1916** (`PDF p. 9, Book p. 6`). The summary gives 1914 and lists four children, Ramón, Antonio, Benita and Jesusa (`PDF p. 49, Book p. 170`). The reference to “five children” in `PDF p. 15, Book p. 12` remains unexplained. Antonio’s precise birthplace is still unknown.
+- **Could a Spanish record help date the children’s births in Cuba?** The [1924 population register form](docs/evidencias/README.en.md#the-1924-velle-population-register) requested dates of birth and length of residence. For people born abroad, only the country was requested as birthplace. The family’s entry in Velle has yet to be located.
 - **Open location lead ("Calle Hornos"):** Historic **Calle Hornos** exists in **Centro Habana** (the same city where Jesusa was born in 1916), contrasting with the oral recollection of **Santiago de Cuba**. *Unconfirmed hypothesis* to check against 1905–1920 Cuban Commercial Directories.
+- A literal search for “Hornos” and “Mosquera” in the digitised text of the *Standard Guide to Cuba* editions of [1905](https://archive.org/details/standardguideto00cogoog) and [1920](https://archive.org/details/standardguidecu00reyn) returned no matches. Tourist coverage and text recognition errors limit this result. Business directories in both cities still need checking for “Hornos”, “Los Hornos” and the owners’ surnames.
+- **Havana post office.** The list of 25 Jan 1919 published in the *Gaceta* on 27 Feb 1919 ([p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg)) gives “Mosquera Antonio” as entry **732** among letters held for missing or incomplete addresses. With no second surname or address, the notice cannot identify Antonio Mosquera Vega or locate the café. The [digital volume](https://archive.org/details/gacetaoficialdel1919cuba) repeats the page numbers in August. Check the date in the header.
 - **Mention in the *Gaceta Oficial de la República de Cuba* (8 March 1919, p. 2878):**
   - **Local archived scan:** [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive (`gacetaoficialdel1919cuba`)](https://archive.org/details/gacetaoficialdel1919cuba).
   - **Exact content (entry `3437 I 8.`):** A court summons from the *Juzgado de Instrucción de Santiago de Cuba* (dated 3 Mar 1919, case No. 1117 of 1918 for theft/*hurto*, Audiencia de Oriente, calle Saco alta No. 12) calls **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to give testimony.
@@ -126,6 +136,8 @@ Francisca González’s 1761 marriage record names her mother, **Doña Magdalena
 - **1920 purchase:** Returning from Cuba around 1918–1920, Jesús Mosquera Seijo and Catalina Vega Alonso withdrew their savings from **Banca Pedro Romero y Hermanos (Banca Romero)** and bought the ~14-hectare **A Batundeira** estate (Santa Marta de Velle, Ourense) in **1920** from Florentina Cantón Caamaño and Elvira Pereira Cantón. Albino says he kept the purchase document. The 14 hectares were roughly half of the original estate (`PDF pp. 15–17, Book pp. 12–14`).
 - **Banca Romero collapse (18–19 November 1921):** Barely a year after they withdrew their funds, the historic Ourense bank suspended payments and collapsed dramatically (1921–1922 Galician press: *Faro de Vigo*, *La Región*, *La Voz de Galicia*; its manager Daniel Romero was arrested in Tangier in Nov 1922), corroborating the family's oral tradition.
 - **Medieval history of A Batundeira:** Historical records confirm Catalina Vega's oral account of the estate's noble past: from at least the **13th century**, **A Batundeira** served as the Galician administrative headquarters of the **Encomienda de la Batundeira** of the **Military Order of Alcántara**, exercising civil and criminal jurisdiction (explaining the coat of arms, former jail, and right of sanctuary/*cadea*). Decades later, **FENOSA** purchased the lower estate for the **Velle Hydroelectric Dam**, while **Antonio Mosquera Vega** kept the upper parcel (*O Espadañal*).
+- **Was the family land expropriated?** Albino describes a negotiated sale to FENOSA and a move to La Lonia (PDF p. 30, Book p. 27). [The 1964 notice and family evidence](docs/evidencias/README.en.md#the-sale-to-fenosa-in-velle) distinguish the family land from plot 14, listed under another owner at Batundeira. The date of the agreement remains unknown.
+- **Can we see the old house?** Albino points to it on the right of [photo 5](docs/evidencias/velle-p20-foto5.jpg) (PDF pp. 19–20, Book pp. 16–17). The [1956–1957 and 2023 aerial images](docs/evidencias/README.en.md#a-batundeira-before-the-dam) show the changing riverbanks. We have yet to identify the building in the aerial survey.
 - **A lead for archival research.** Albino mentions a lease dated 11 September 1481 that included vineyards in A Batundeira. He also cites a Pereira family living there around 1672 in *Parroquia de Velle* (1936, p. 56). Their possible relationship to the 1920 sellers remains unproven (`PDF pp. 16–17, Book pp. 13–14`).
 
 ---
@@ -136,5 +148,7 @@ Comparing Albino Sanjuán Mosquera’s 2004 *Memorandum* with the reproduced rec
 
 - The 1720 marriage entry names **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). The 1779 baptism names **Bernardo Pérez Mosquera** and **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). Later generations shortened the surname to *Mosquera*.
 - **Antonio Mosquera** died on **16 August 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** was born on **6 December 1885** (`PDF p. 69, Anexo p. 7`). The baptismal entries for **Bernardo’s** children identify Antonio Mosquera and Micaela Sobreira as Bernardo’s parents (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
+- In `PDF p. 28, Book p. 25` Albino calls Maruja “María López López”. Her [death notice](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) identifies her as **María López Pazos**, widow of Antonio Mosquera Vega. Her reported age of 97 on 23 Jul 2018 places her birth between 24 Jul 1920 and 23 Jul 1921 if accurate. [Compare the notice with both mentions of Maruja in the book](docs/evidencias/README.en.md).
+- **Why Joseph?** The same transcription of the 1789 marriage names the groom Joseph Mosquera and witnesses José López and D. Joseph Rafael. Two grandchildren’s baptisms use “Josef” and “Joseph” for their grandfather. These spellings of José coexisted in this family. Whether the groom was the boy baptised José Antonio in 1764 remains open. [See the three transcriptions and the baptism](docs/evidencias/README.en.md#piñeiro-and-eiras).
 
-See the **full 21-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).
+See the **full 27-item verification and discrepancy audit table** in [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md#source-verification--discrepancy-notes).

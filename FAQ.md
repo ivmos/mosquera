@@ -44,7 +44,9 @@ Las genealogías secundarias proponen **dos vías de parentesco** entre **Iván 
 
 La pareja común más reciente de las dos reconstrucciones la forman **Juan Díaz de Cadórniga y Losada** (*Señor de La Mezquita*, hijo de García II Díaz de Cadórniga [1440–c. 1495] y Mayor Álvarez de Losada [† 1516]) y **Doña María Francisca Sarmiento de Arellano** *(finales del s. XV – principios del s. XVI)*.
 
-Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. Según esta reconstrucción, Emilia y Gabriel Mosquera López (1823–antes de 1918), tatarabuelo de Iván, serían **primos décimos**, con cuatro generaciones más hasta Iván.
+Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. Según esta reconstrucción, Emilia y Gabriel Mosquera López (1823–antes de 1921), tatarabuelo de Iván, serían **primos décimos**, con cuatro generaciones más hasta Iván.
+
+> [Iglesias Almeida, pp. 408–409, nota 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) identifica a la esposa de Alonso López de Baamonde como **Beatriz Sarmiento**. No aporta su filiación. Para sostener esta vía hay que demostrar que era hija de la pareja de la fila 0. La pista concreta son los árboles del pleito de Regodeigón de 1763 (Fondo Curia del Archivo Histórico Diocesano de Tui-Vigo).
 
 | Gen. | Rama de Emilia Pardo Bazán *(por Pedro)* | Rama de Iván *(por Beatriz)* |
 |---:|---|---|
@@ -57,9 +59,9 @@ Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. 
 | **6** | Gaspar Antonio Mosquera de Villar y Vera *(1674–1757, Bentraces)* | Francisca Villamarín Sarmiento *(c. 1700 Antonio de Toubes)* |
 | **7** | Manuel José Ignacio Mosquera y Aranda *(n. 1730, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(† 1765)* |
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
-| **9** | Joaquina Mosquera y Ribera *(1805–1848, abuela paterna de Emilia)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **9** | Joaquina Mosquera y Ribera *(1805–1848, abuela paterna de Emilia)* | Joseph Mosquera González *(casado en 1789)* |
 | **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871) |
-| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(tatarabuelo)* |
+| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1921)** *(tatarabuelo)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
 ---
@@ -83,7 +85,7 @@ Desde esta pareja se cuentan **12 generaciones hasta Emilia y 17 hasta Iván**. 
 | **8** | Manuel José Ignacio Mosquera y Aranda *(n. 1730, Bentraces)* | Francisca Villamarín Sarmiento *(c. 1700 Antonio de Toubes)* |
 | **9** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Doña Magdalena de Toubes y Villamarín *(† 1765)* |
 | **10** | Joaquina Mosquera y Ribera *(1805–1848)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
-| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph (José Antonio) Mosquera González *(1764–>1826)* |
+| **11** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Joseph Mosquera González *(casado en 1789)* |
 | **12** | **Emilia Pardo Bazán (1851–1921)** | **Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871)** |
 | **13–17** | — | Gabriel (1823) → Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
@@ -101,6 +103,8 @@ La fecha del enlace de Pedro y Luisa queda abierta. La datación anterior, a com
 
 El acta de matrimonio de Francisca González en 1761 menciona a su madre, **Doña Magdalena Toubes** (`PDF p. 38, Libro p. 159`). Para reconstruir las ramas de los pazos de Dés y Bergazos se recurre también a estudios genealógicos como *A liñaxe dos Toubes* (Carlos de la Peña Vidal, 2004, pp. 47–72).
 
+El [estudio de Peña Vidal](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES) (anexo I, III) añade un dato para comprobar este enlace. En la partición ante Gabriel de Castro del **22 dic 1710**, Antonio ya era viudo de Francisca Villamarín Sarmiento y tutor de Francisco, Juana María y Magdalena.
+
 - **Antepasados comunes (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* y **Doña Luisa Mosquera Nóvoa Puga** *(† >1699)*, Señores de la **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - Fueron padres de dos hermanas:
   1. **Francisca Villamarín Sarmiento** *(antepasada directa de Iván; casó el 30 jun 1700 en Soutolongo con Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(Gen 3 paterna)* → ... → **Iván Mosquera Paulo**.
@@ -112,8 +116,14 @@ El acta de matrimonio de Francisca González en 1761 menciona a su madre, **Doñ
 ## 4. ¿Qué sabemos sobre la Cafetería «Hornos» y la mención en la *Gaceta Oficial de Cuba* (1919)?
 
 - Según el relato familiar, **Jesús Mosquera Seijo** (1871–1948) fue soldado en la Guerra de Cuba. Después adquirió una quinta y repartía leche en el hotel de **La Habana** donde conoció a **Catalina Vega Alonso** (1885–1963). Ya casados, vendieron la quinta y compraron la cafetería **«Hornos»**. Albino la sitúa en **Santiago de Cuba** al narrar la visita de Ramón, hermano de Jesús (`PDF pp. 14–15, Libro pp. 11–12`).
+- **¿En qué quinta pudo servir?** Su hija recordaba la expresión «de la quinta del 70». Por edad le correspondía en principio el reemplazo de **1890**. El 5 de marzo de 1891 era la fecha de concentración para los seleccionados. Se desconoce si Jesús estuvo entre ellos. [Testimonio y documentos oficiales](docs/evidencias/README.md#jesús-mosquera-seijo-y-el-servicio-en-cuba). Los libros de quintas catalogados de San Amaro empiezan en 1924. [Dónde buscar la copia militar](docs/evidencias/README.md#dónde-buscar-el-sorteo-de-jesús).
+- **¿Salió Jesús de Vigo?** La zona de reclutamiento no determina el puerto de salida. Entre los [documentos de embarque que conviene buscar](docs/evidencias/README.md#el-embarque-hacia-cuba) figuran filiaciones, certificaciones y listas. Aún no se ha localizado un asiento a su nombre.
+- **¿Puede una escritura gallega ayudar a localizar a Jesús en Cuba?** Albino cuenta que, antes de regresar, Jesús envió a su hermano Emilio un poder para vender tierras heredadas en Eiras (`PDF p. 15, Libro p. 12`). La [escritura de venta](docs/evidencias/README.md#la-venta-de-las-tierras-de-eiras) podría indicar dónde y cuándo otorgó ese poder. Aún no se ha localizado ninguno de los dos documentos.
 - Albino sitúa el nacimiento de su madre, **Jesusa**, en **La Habana el 14 de septiembre de 1916** (`PDF p. 9, Libro p. 6`). El resumen da 1914 y enumera cuatro hijos, Ramón, Antonio, Benita y Jesusa (`PDF p. 49, Libro p. 170`). La mención de «cinco hijos» en `PDF p. 15, Libro p. 12` queda sin aclarar. El municipio de nacimiento de Antonio sigue por confirmar.
+- **¿Podría un documento español aclarar cuándo nacieron los hijos en Cuba?** El [modelo de padrón de 1924](docs/evidencias/README.md#el-padrón-de-velle-de-1924) pedía fecha de nacimiento y tiempo de residencia. Para los nacidos en el extranjero solo pedía el país como lugar de nacimiento. Falta localizar el asiento familiar de Velle.
 - **Pista abierta sobre la ubicación («Calle Hornos»):** En **Centro Habana** existe la histórica **Calle Hornos** (en la misma ciudad donde nació Jesusa en 1916), frente al recuerdo oral que sitúa la cafetería en **Santiago de Cuba**. *Hipótesis sin confirmar* a contrastar en Directorios Comerciales de Cuba (1905–1920).
+- La búsqueda literal de «Hornos» y «Mosquera» en el texto digital de las guías turísticas *Standard Guide to Cuba* de [1905](https://archive.org/details/standardguideto00cogoog) y [1920](https://archive.org/details/standardguidecu00reyn) no dio coincidencias. Su cobertura y los errores de reconocimiento de texto limitan el resultado. Quedan por revisar los directorios comerciales de ambas ciudades por «Hornos», «Los Hornos» y los apellidos de los propietarios.
+- **Correos, La Habana.** La lista del 25 ene 1919 publicada en la *Gaceta* del 27 feb 1919 ([p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg)) recoge «Mosquera Antonio» en el n.º **732** entre las cartas detenidas por dirección insuficiente o ausente. Sin segundo apellido ni domicilio, el aviso no permite identificar al destinatario con Antonio Mosquera Vega ni localizar el café. En el [volumen digital](https://archive.org/details/gacetaoficialdel1919cuba) la numeración se repite en agosto. Compruébese la fecha del encabezado.
 - **Mención en la *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878):**
   - **Archivo conservado:** [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive (`gacetaoficialdel1919cuba`)](https://archive.org/details/gacetaoficialdel1919cuba).
   - **Contenido exacto (asiento `3437 I 8.`):** Un edicto del *Juzgado de Instrucción de Santiago de Cuba* (fechado el 3 mar 1919, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, calle Saco alta n.º 12) cita a prestar declaración a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*.
@@ -126,6 +136,8 @@ El acta de matrimonio de Francisca González en 1761 menciona a su madre, **Doñ
 - **Compra en 1920:** Al regresar de Cuba hacia 1918–1920, Jesús Mosquera Seijo y Catalina Vega Alonso retiraron sus ahorros de la **Banca Pedro Romero y Hermanos (Banca Romero)** y compraron en **1920** las ~14 hectáreas de **A Batundeira** (Santa Marta de Velle, Ourense) a Florentina Cantón Caamaño y Elvira Pereira Cantón. Albino afirma que conservaba el documento de compra. Las 14 hectáreas eran aproximadamente la mitad de la finca original (`PDF pp. 15–17, Libro pp. 12–14`).
 - **Quiebra de la Banca Romero (18–19 de noviembre de 1921):** Apenas un año después de retirar su dinero, la histórica banca orensana suspendió pagos y quebró de forma estrepitosa (prensa gallega de 1921–1922: *Faro de Vigo*, *La Región*, *La Voz de Galicia*; su gerente Daniel Romero fue detenido en Tánger en nov 1922), confirmando el relato oral familiar.
 - **Pasado medieval de A Batundeira:** La documentación histórica ratifica la tradición oral de Catalina Vega sobre el pasado señorial del lugar: desde al menos el **siglo XIII**, **A Batundeira** fue sede administrativa en Galicia de la **Encomienda de la Batundeira** de la **Orden Militar de Alcántara**, con jurisdicción civil y criminal (lo que explicaba el escudo heráldico, la antigua cárcel y el derecho de asilo o *cadea*). Décadas después, **FENOSA** adquirió la parte baja para el **Embalse de Velle**, conservando **Antonio Mosquera Vega** la zona alta (*O Espadañal*).
+- **¿Expropiaron la finca familiar?** Albino describe una venta por acuerdo a FENOSA y el traslado a La Lonia (PDF p. 30, Libro p. 27). [El anuncio de 1964 y las fuentes familiares](docs/evidencias/README.md#la-venta-a-fenosa-en-velle) permiten distinguir la venta de la mención a la finca 14, que figura a nombre de otro propietario en Batundeira. Falta fechar el acuerdo.
+- **¿Se puede ver la casa vieja?** Albino la señala a la derecha de la [foto 5](docs/evidencias/velle-p20-foto5.jpg) (PDF pp. 19–20, Libro pp. 16–17). Las [imágenes aéreas de 1956–1957 y 2023](docs/evidencias/README.md#a-batundeira-antes-de-la-presa) muestran cómo cambiaron las orillas. Falta identificar el edificio en el vuelo.
 - **Una pista para buscar la finca en los archivos.** Albino menciona un arriendo del 11 de septiembre de 1481 que incluye viñas de A Batundeira. Cita también a una familia Pereira hacia 1672 en *Parroquia de Velle* (1936, p. 56). Su posible parentesco con las vendedoras de 1920 queda por demostrar (`PDF pp. 16–17, Libro pp. 13–14`).
 
 ---
@@ -136,5 +148,7 @@ El cotejo del *Memorandum* de Albino Sanjuán Mosquera (2004) con las reproducci
 
 - El acta matrimonial de 1720 nombra a **Adrián Pérez Mosquera** (`PDF p. 86, Anexo p. 60`). El bautismo de 1779 recoge **Bernardo Pérez Mosquera** y **Antonio Pérez Mosquera** (`PDF p. 88, Anexo p. 63`). En generaciones posteriores se abrevia el apellido a *Mosquera*.
 - **Antonio Mosquera** murió el **16 de agosto de 1765** (`PDF p. 83, Anexo p. 58`). **Catalina Vega Alonso** nació el **6 de diciembre de 1885** (`PDF p. 69, Anexo p. 7`). Los bautismos de los hijos de **Bernardo** identifican a Antonio Mosquera y Micaela Sobreira como padres de Bernardo (`PDF pp. 85, 87–88, Anexos pp. 61–63`).
+- En `PDF p. 28, Libro p. 25` Albino llama a Maruja «María López López». Su [esquela](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) la identifica como **María López Pazos**, viuda de Antonio Mosquera Vega. Los 97 años declarados el 23 jul 2018 sitúan su nacimiento entre el 24 jul 1920 y el 23 jul 1921 si la edad es correcta. [Comparar la esquela con las dos menciones de Maruja en el libro](docs/evidencias/README.md).
+- **¿Por qué Joseph?** En la misma transcripción de la boda de 1789 aparecen el novio Joseph Mosquera y los testigos José López y D. Joseph Rafael. Los bautismos de dos nietos alternan «Josef» y «Joseph» para el abuelo. Estas grafías de José convivían en la familia. Queda por averiguar si el novio fue el niño bautizado como José Antonio en 1764. [Ver las tres transcripciones y el bautismo](docs/evidencias/README.md#piñeiro-y-eiras).
 
-Puedes consultar la **auditoría completa de las 21 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).
+Puedes consultar la **auditoría completa de las 27 verificaciones y discrepancias** en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias).
