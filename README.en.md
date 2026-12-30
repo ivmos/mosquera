@@ -373,6 +373,7 @@ The following research tracks remain open (if you have documentary evidence for 
 
 1. **Modern generations (Generations 8–10):**
    - Complete exact birth/marriage/death dates and places for **Antonio Mosquera Vega**, his five children (**Caty, Toñito, Ramón, Jesús, and Francisco**), and the maternal **Paulo** branch.
+   - Look for the Mosquera Vega household in the [1924 Velle population register](docs/evidencias/README.en.md#the-1924-velle-population-register). Use Antonio’s reported birth year to trace a possible draft entry in Ourense.
    - Look for María López Pazos’s birth between **24 Jul 1920 and 23 Jul 1921**, inferred from her death notice. Check the burial announced for 24 Jul 2018 against the Santa Marta de Velle register.
    - Look for **Benita Mosquera Vega’s power of attorney** for drawing lots in the La Batundeira land partition (1949–1950) and the later deed selling her share of O Espadañal to Antonio. Albino distinguishes the land partition from the division of houses about two years later (`PDF pp. 29–30, Book pp. 26–27`). These documents may give an address and marital status.
 2. **Parish research in Galicia**

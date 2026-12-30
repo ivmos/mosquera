@@ -1001,6 +1001,8 @@
 2 PAGE PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)
 1 SOUR @S4@
 2 PAGE S4 (Esquelas de Galicia 188100, widow’s notice)
+1 SOUR @S14@
+2 PAGE Context only. No confirmed household or recruitment record.
 0 @I69@ INDI
 1 NAME María /López Pazos/
 2 NICK Maruja
@@ -2810,4 +2812,15 @@
 1 NOTE Gaceta de Madrid 14/01/1896 p. 159 - https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1 - docs/evidencias/gaceta-1896-p159-art12.jpg
 1 NOTE Gaceta de Madrid 31/03/1898 p. 1104 - https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1 - docs/evidencias/gaceta-1898-p1104.jpg
 1 NOTE Gaceta de Madrid 31/03/1898 p. 1105 - https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2 - docs/evidencias/gaceta-1898-p1105.jpg
+0 @S14@ SOUR
+1 TITL Ourense. Padrones y quintas. Censo-Guía de Archivos y Gaceta de Madrid
+1 NOTE Catalogue entries, blank forms and municipal jurisdiction only. No household or draft entry has been located for Antonio Mosquera Vega.
+1 NOTE Padrones ES.32054.AMOU/1.15 1894/1981 62 legajos y 11 libros - https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103847
+1 NOTE https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103847 - docs/catalogo/ourense-103847.xml
+1 NOTE Quintas ES.32054.AMOU/1.17 1888/1956 24 legajos - https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103849
+1 NOTE https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103849 - docs/catalogo/ourense-103849.xml
+1 NOTE Arquivo Municipal de Ourense - https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751
+1 NOTE Gaceta de Madrid 22/11/1924 p. 858 - https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6 - docs/evidencias/gaceta-1924-p858.jpg
+1 NOTE Gaceta de Madrid 22/11/1924 p. 859 - https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7 - docs/evidencias/gaceta-1924-p859.jpg
+1 NOTE Gaceta de Madrid 26/07/1925 p. 618 - https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8 - docs/evidencias/gaceta-1925-p618.jpg
 0 TRLR

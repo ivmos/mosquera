@@ -549,6 +549,7 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
 
 1. **Generaciones modernas (Generaciones 8–10):**
    - Añadir fechas y lugares de nacimiento, matrimonio y defunción de **Antonio Mosquera Vega** y sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**), así como la fecha exacta de nacimiento de **María López Pazos («Maruja»)**.
+   - Buscar a la familia Mosquera Vega en el [padrón de Velle de 1924](../docs/evidencias/README.md#el-padrón-de-velle-de-1924). Con el año de nacimiento declarado para Antonio, buscar su posible alistamiento en las quintas de Ourense.
    - Buscar el **poder notarial de Benita Mosquera Vega** para el sorteo de las fincas de La Batundeira (1949–1950) y la escritura posterior de venta de su parte de O Espadañal a Antonio. Albino distingue el reparto de tierras del de las viviendas, unos dos años después (`PDF pp. 29–30, Libro pp. 26–27`). Estos documentos podrían precisar domicilio y estado civil.
    - Añadir el nombre completo de tu madre (**Paulo**), sus padres, fecha de matrimonio y cualquier hermano, cónyuge o descendiente de tu generación.
    - Incorporar la descendencia de tus tíos (ramas Mosquera López) si deseas ampliar el árbol.

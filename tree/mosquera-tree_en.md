@@ -549,6 +549,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 
 1. **Modern generations (Generations 8–10):**
    - Add birth/marriage/death dates and places for **Antonio Mosquera Vega** and his five children (**Caty, Toñito, Ramón, Jesús, Francisco**), plus exact birth date for **María López Pazos ("Maruja")**.
+   - Look for the Mosquera Vega household in the [1924 Velle population register](../docs/evidencias/README.en.md#the-1924-velle-population-register). Use Antonio’s reported birth year to trace a possible draft entry in Ourense.
    - Look for **Benita Mosquera Vega’s power of attorney** for drawing lots in the La Batundeira land partition (1949–1950) and the later deed selling her share of O Espadañal to Antonio. Albino distinguishes the land partition from the division of houses about two years later (`PDF pp. 29–30, Book pp. 26–27`). These documents may give an address and marital status.
    - Add your mother's full name (**Paulo**), parents, marriage date, and any siblings, spouses, or children in your generation.
    - Add any descendants of your aunts and uncles (Mosquera López branches) if you want a broader family tree.

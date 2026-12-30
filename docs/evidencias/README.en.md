@@ -163,6 +163,25 @@ The [reference linking San Amaro to Carballino](gaceta-1881-p579.jpg) suggests s
 
 > Do you hold notarial indexes for Carballino, Boborás or Cea for the years preceding the family’s return from Cuba around 1918–1920? I am looking for a sale of land in Santa Eugenia de Eiras (San Amaro) in which Emilio Mosquera Seijo may have acted under a power of attorney from his brother Jesús Mosquera Seijo, then living in Cuba. Which years are available, and how can I consult the index, deed and attachments?
 
+## The 1924 Velle population register
+
+**When was Antonio Mosquera Vega born?** One way to trace his birth date in Spain is to look for the household at A Batundeira after the family returned from Cuba. The first target is the **1 December 1924** household form. The official templates and archive references (S14) have been located. Whether the Velle form survives is unknown.
+
+- **Household form.** [Form 3 in the Gaceta of 22 November 1924, p. 858](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6) ([excerpt](gaceta-1924-p858.jpg)) requested the parish in Galicia, both surnames, date of birth, relationship and length of residence in the municipality. The year alone sufficed if the day and month were unknown. For people born abroad, only the country was requested as birthplace. Time spent in Ourense could narrow down the move to the municipality without establishing the date of the voyage from Cuba.
+- **Register book.** If the form is missing, [Form 4, p. 859](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7) ([excerpt](gaceta-1924-p859.jpg)) also included date of birth, relationship, residence and household form number. Compare Jesusa’s entry with 14 September 1916 in [PDF p. 9, Book p. 6](memorandum-p09.jpg) and 1914 in [PDF p. 49, Book p. 170](memorandum-p49.jpg). The register reflects the household on that date alone and cannot establish how many children the couple had in all.
+- **Municipality.** A [list of schools dated 26 July 1925, p. 618](https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8) ([excerpt](gaceta-1925-p618.jpg)) places Velle in the municipality of Orense. Its row uses “Ídem” to repeat the municipality and province from the preceding row, Rairo.
+
+The Censo-Guía lists these series for the [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751). The XML gives the outer dates. The entries do not specify which years or parishes survive.
+
+| Series | Reference | Dates and XML copy | Extent |
+|---|---|---|---|
+| [Population registers](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103847) | `ES.32054.AMOU/1.15` | [1894–1981](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103847) · [copy](../catalogo/ourense-103847.xml) | 62 bundles and 11 books |
+| [Military recruitment](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103849) | `ES.32054.AMOU/1.17` | [1888–1956](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103849) · [copy](../catalogo/ourense-103849.xml) | 24 bundles |
+
+**Unsent draft** · `amou@ourense.gal`
+
+> Do you hold the 1924 household form or register book for Santa Marta de Velle, at A Batundeira or La Batundeira? I am looking for Jesús Mosquera Seijo and Catalina Vega Alonso and their children surnamed Mosquera Vega (Ramón, Antonio, Benita and Jesusa). I would appreciate the reference, dates of birth and reported length of residence. If 1924 is missing, which register close to 1920 survives for Velle? Once Antonio’s birth year is known, would it be possible to consult his draft entry in the recruitment series?
+
 ## Galicia and Cuba
 
 | Source | What it establishes |

@@ -373,6 +373,7 @@ Las siguientes líneas de investigación siguen abiertas (si dispones de documen
 
 1. **Generaciones modernas (Generaciones 8–10):**
    - Completar fechas y lugares exactos de nacimiento/matrimonio/defunción de **Antonio Mosquera Vega**, sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**) y la rama materna **Paulo**.
+   - Buscar a la familia Mosquera Vega en el [padrón de Velle de 1924](docs/evidencias/README.md#el-padrón-de-velle-de-1924). Con el año de nacimiento declarado para Antonio, buscar su posible alistamiento en las quintas de Ourense.
    - Buscar el nacimiento de María López Pazos entre el **24 jul 1920 y el 23 jul 1921**, intervalo deducido de su esquela. Cotejar el sepelio anunciado para el 24 jul 2018 con el registro de Santa Marta de Velle.
    - Buscar el **poder notarial de Benita Mosquera Vega** para el sorteo de las fincas de La Batundeira (1949–1950) y la escritura posterior de venta de su parte de O Espadañal a Antonio. Albino distingue el reparto de tierras del de las viviendas, unos dos años después (`PDF pp. 29–30, Libro pp. 26–27`). Estos documentos podrían precisar domicilio y estado civil.
 2. **Investigación parroquial en Galicia**

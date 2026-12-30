@@ -163,6 +163,25 @@ La referencia de [San Amaro a Carballino](gaceta-1881-p579.jpg) orienta la búsq
 
 > ¿Conservan índices de protocolos de Carballino, Boborás o Cea para los años anteriores al regreso de la familia desde Cuba, hacia 1918–1920? Busco una venta de tierras de Santa Eugenia de Eiras (San Amaro) en la que Emilio Mosquera Seijo habría actuado por poder de su hermano Jesús Mosquera Seijo, residente en Cuba. ¿Podrían indicarme los años disponibles y cómo consultar el índice, la escritura y sus documentos anexos?
 
+## El padrón de Velle de 1924
+
+**¿Cuándo nació Antonio Mosquera Vega?** Una vía para buscar la fecha en España es localizar a la familia en A Batundeira tras el regreso de Cuba. El primer objetivo es la hoja del **1 de diciembre de 1924**. Se han localizado los modelos oficiales y las referencias de archivo (S14). Falta confirmar que se conserve la hoja de Velle.
+
+- **Hoja familiar.** El [modelo 3 de la Gaceta del 22 de noviembre de 1924, p. 858](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6) ([recorte](gaceta-1924-p858.jpg)) pedía la parroquia en Galicia, ambos apellidos, fecha de nacimiento, parentesco y tiempo de residencia en el municipio. Si se desconocían el día y el mes, bastaba el año. Para los nacidos en el extranjero solo se pedía el país como lugar de nacimiento. El tiempo en Ourense podría acotar el traslado al municipio, sin fechar por sí solo el viaje desde Cuba.
+- **Libro del padrón.** Si falta la hoja, el [modelo 4, p. 859](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7) ([recorte](gaceta-1924-p859.jpg)) también incluía fecha de nacimiento, parentesco, residencia y número de hoja. Comparar lo declarado para Jesusa con el 14 de septiembre de 1916 de [PDF p. 9, Libro p. 6](memorandum-p09.jpg) y el año 1914 de [PDF p. 49, Libro p. 170](memorandum-p49.jpg). El padrón solo refleja el hogar en esa fecha y no permite contar todos los hijos que tuvo el matrimonio.
+- **Municipio.** Una [relación de escuelas del 26 de julio de 1925, p. 618](https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8) ([recorte](gaceta-1925-p618.jpg)) sitúa Velle en el Ayuntamiento de Orense. La fila repite con «Ídem» el ayuntamiento y la provincia de la fila anterior, Rairo.
+
+El [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751) figura en el Censo-Guía con estas series. Los intervalos del XML son fechas extremas. La ficha no detalla los años ni las parroquias conservadas.
+
+| Serie | Referencia | Fechas y copia del XML | Volumen |
+|---|---|---|---|
+| [Padrones](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103847) | `ES.32054.AMOU/1.15` | [1894–1981](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103847) · [copia](../catalogo/ourense-103847.xml) | 62 legajos y 11 libros |
+| [Quintas](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103849) | `ES.32054.AMOU/1.17` | [1888–1956](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103849) · [copia](../catalogo/ourense-103849.xml) | 24 legajos |
+
+**Borrador sin enviar** · `amou@ourense.gal`
+
+> ¿Conservan la hoja familiar o el libro del padrón de 1924 de Santa Marta de Velle, lugar de A Batundeira o La Batundeira? Busco a Jesús Mosquera Seijo y Catalina Vega Alonso, con sus hijos Mosquera Vega (Ramón, Antonio, Benita y Jesusa). Me interesan la signatura, las fechas de nacimiento y el tiempo de residencia declarado. Si falta 1924, ¿qué padrón próximo a 1920 se conserva para Velle? Una vez conocido el año de nacimiento de Antonio, ¿sería posible consultar su alistamiento en la serie de quintas?
+
 ## Galicia y Cuba
 
 | Fuente | Qué permite comprobar |

@@ -399,6 +399,53 @@
             "excerpt": "docs/evidencias/gaceta-1898-p1105.jpg"
           }
         ]
+      },
+      {
+        "id": "S14",
+        "title": "Ourense. Padrones y quintas. Censo-Guía de Archivos y Gaceta de Madrid",
+        "scope": "Catalogue entries, blank forms and municipal jurisdiction only. No household or draft entry has been located for Antonio Mosquera Vega.",
+        "records": [
+          {
+            "title": "Padrones",
+            "reference": "ES.32054.AMOU/1.15",
+            "dates": "1894/1981",
+            "extent": "62 legajos y 11 libros",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103847",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103847",
+            "file": "docs/catalogo/ourense-103847.xml"
+          },
+          {
+            "title": "Quintas",
+            "reference": "ES.32054.AMOU/1.17",
+            "dates": "1888/1956",
+            "extent": "24 legajos",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103849",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103849",
+            "file": "docs/catalogo/ourense-103849.xml"
+          },
+          {
+            "title": "Arquivo Municipal de Ourense",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751"
+          },
+          {
+            "date": "22/11/1924",
+            "page": "858",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6",
+            "excerpt": "docs/evidencias/gaceta-1924-p858.jpg"
+          },
+          {
+            "date": "22/11/1924",
+            "page": "859",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7",
+            "excerpt": "docs/evidencias/gaceta-1924-p859.jpg"
+          },
+          {
+            "date": "26/07/1925",
+            "page": "618",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8",
+            "excerpt": "docs/evidencias/gaceta-1925-p618.jpg"
+          }
+        ]
       }
     ]
   },
@@ -1754,6 +1801,9 @@
       "sources": [
         "PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)",
         "S4 (Esquelas de Galicia 188100, widow’s notice)"
+      ],
+      "context_sources": [
+        "S14"
       ]
     },
     {
