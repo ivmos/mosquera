@@ -217,7 +217,7 @@ Notices for the [Rega do Cego quarry](https://www.boe.es/boe/dias/1964/07/03/pdf
 |---|---|
 | [![Miño and Velle tracks before the dam](batundeira-1956-1957.jpg)](batundeira-1956-1957.jpg) | [![Velle dam and bridge upstream](batundeira-2023.jpg)](batundeira-2023.jpg) |
 
-To use the [comparison viewer](../batundeira.html), open the HTML file with the `evidencias` folder next to it. Find the bend in the road at bottom right and follow the tracks towards the Miño. North is up. Both images cover the same 1,200 × 1,000 m rectangle. The scale and road alignments help compare the landscape. No individual house has been identified in the aerial survey and no parcel boundaries have been established.
+You can open the [live interactive comparison viewer](https://ivmos.github.io/mosquera/batundeira.html#en) directly in your browser, or use the local file ([`batundeira.html`](../batundeira.html)) with the `evidencias` folder next to it. Find the bend in the road at bottom right and follow the tracks towards the Miño. North is up. Both images cover the same 1,200 × 1,000 m rectangle. The scale and road alignments help compare the landscape. No individual house has been identified in the aerial survey and no parcel boundaries have been established.
 
 **Albino’s landmarks**
 
