@@ -42,6 +42,12 @@
 1 NOTE PDF p. 32 (Book p. 153) - docs/evidencias/jesus-p32.jpg
 1 NOTE PDF p. 67 (Anexo p. 5) - docs/evidencias/jesus-anexo5.jpg
 1 NOTE PDF p. 15 (Book p. 12) - docs/evidencias/eiras-p15.jpg
+1 NOTE PDF p. 13 (Book p. 10) - docs/evidencias/velle-p13.jpg
+1 NOTE PDF p. 17 (Book p. 14) - docs/evidencias/velle-p17.jpg
+1 NOTE PDF p. 18 (Book p. 15) - docs/evidencias/velle-p18.jpg
+1 NOTE PDF p. 18 (Book p. 15, photo 4) - docs/evidencias/velle-p18-foto4.jpg
+1 NOTE PDF p. 30 (Book p. 27) - docs/evidencias/velle-p30.jpg
+1 NOTE PDF p. 69 (Anexo p. 7) - docs/evidencias/velle-p69.jpg
 0 @S2@ SOUR
 1 TITL A liñaxe dos Toubes (No. 3, 2004) & Avoengo dos Mosquera do Pazo de Vilariño (No. 10, 2012)
 1 AUTH Carlos de la Peña Vidal
@@ -1003,6 +1009,8 @@
 2 PAGE S4 (Esquelas de Galicia 188100, widow’s notice)
 1 SOUR @S14@
 2 PAGE Context only. No confirmed household or recruitment record.
+1 SOUR @S15@
+2 PAGE Context only. No individual sale or expropriation confirmed by the BOE.
 0 @I69@ INDI
 1 NAME María /López Pazos/
 2 NICK Maruja
@@ -1038,6 +1046,8 @@
 1 FAMS @F26@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)
+1 SOUR @S15@
+2 PAGE Context only. No individual sale or expropriation confirmed by the BOE.
 0 @I72@ INDI
 1 NAME Jesusa /Mosquera Vega/
 1 SEX F
@@ -2823,4 +2833,15 @@
 1 NOTE Gaceta de Madrid 22/11/1924 p. 858 - https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6 - docs/evidencias/gaceta-1924-p858.jpg
 1 NOTE Gaceta de Madrid 22/11/1924 p. 859 - https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7 - docs/evidencias/gaceta-1924-p859.jpg
 1 NOTE Gaceta de Madrid 26/07/1925 p. 618 - https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8 - docs/evidencias/gaceta-1925-p618.jpg
+0 @S15@ SOUR
+1 TITL Boletín Oficial del Estado. Salto de Velle (Orense), 1960–1965
+1 NOTE Project and parcel notices only. Plot 14 at Batundeira names Pegerto Sánchez González. No Mosquera Vega deed or forced acquisition of the family estate has been identified.
+1 NOTE BOE-A-1960-17634 25/11/1960 p. 16255 - https://www.boe.es/boe/dias/1960/11/25/pdfs/A16255-16256.pdf#page=1 - docs/evidencias/boe-1960-p16255.jpg
+1 NOTE BOE-A-1960-17634 25/11/1960 p. 16255 - https://www.boe.es/boe/dias/1960/11/25/pdfs/A16255-16256.pdf#page=1 - docs/evidencias/boe-1960-p16255-velle.jpg
+1 NOTE BOE-A-1964-2863 18/02/1964 p. 2166 - https://www.boe.es/boe/dias/1964/02/18/pdfs/A02166-02166.pdf#page=1 - docs/evidencias/boe-1964-p2166.jpg
+1 NOTE BOE-A-1964-11581 03/07/1964 p. 8603 - https://www.boe.es/boe/dias/1964/07/03/pdfs/A08603-08603.pdf#page=1
+1 NOTE BOE-A-1964-15845 16/09/1964 p. 12217 - https://www.boe.es/boe/dias/1964/09/16/pdfs/A12217-12217.pdf#page=1 - docs/evidencias/boe-1964-p12217.jpg
+1 NOTE BOE-A-1964-22487 10/12/1964 p. 16490 - https://www.boe.es/boe/dias/1964/12/10/pdfs/A16490-16490.pdf#page=1
+1 NOTE BOE-A-1965-15286 03/08/1965 p. 10929 - https://www.boe.es/boe/dias/1965/08/03/pdfs/A10929-10929.pdf#page=1
+1 NOTE BOE-A-1965-21975 02/12/1965 p. 16330 - https://www.boe.es/boe/dias/1965/12/02/pdfs/A16330-16330.pdf#page=1 - docs/evidencias/boe-1965-p16330.jpg
 0 TRLR

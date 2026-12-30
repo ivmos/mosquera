@@ -39,7 +39,13 @@
         "docs/evidencias/jesus-p14.jpg",
         "docs/evidencias/jesus-p32.jpg",
         "docs/evidencias/jesus-anexo5.jpg",
-        "docs/evidencias/eiras-p15.jpg"
+        "docs/evidencias/eiras-p15.jpg",
+        "docs/evidencias/velle-p13.jpg",
+        "docs/evidencias/velle-p17.jpg",
+        "docs/evidencias/velle-p18.jpg",
+        "docs/evidencias/velle-p18-foto4.jpg",
+        "docs/evidencias/velle-p30.jpg",
+        "docs/evidencias/velle-p69.jpg"
       ]
     },
     "secondary_sources": [
@@ -444,6 +450,66 @@
             "page": "618",
             "url": "https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8",
             "excerpt": "docs/evidencias/gaceta-1925-p618.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S15",
+        "title": "Boletín Oficial del Estado. Salto de Velle (Orense), 1960–1965",
+        "scope": "Project and parcel notices only. Plot 14 at Batundeira names Pegerto Sánchez González. No Mosquera Vega deed or forced acquisition of the family estate has been identified.",
+        "records": [
+          {
+            "date": "25/11/1960",
+            "page": "16255",
+            "reference": "BOE-A-1960-17634",
+            "url": "https://www.boe.es/boe/dias/1960/11/25/pdfs/A16255-16256.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1960-p16255.jpg"
+          },
+          {
+            "date": "25/11/1960",
+            "page": "16255",
+            "reference": "BOE-A-1960-17634",
+            "url": "https://www.boe.es/boe/dias/1960/11/25/pdfs/A16255-16256.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1960-p16255-velle.jpg"
+          },
+          {
+            "date": "18/02/1964",
+            "page": "2166",
+            "reference": "BOE-A-1964-2863",
+            "url": "https://www.boe.es/boe/dias/1964/02/18/pdfs/A02166-02166.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1964-p2166.jpg"
+          },
+          {
+            "date": "03/07/1964",
+            "page": "8603",
+            "reference": "BOE-A-1964-11581",
+            "url": "https://www.boe.es/boe/dias/1964/07/03/pdfs/A08603-08603.pdf#page=1"
+          },
+          {
+            "date": "16/09/1964",
+            "page": "12217",
+            "reference": "BOE-A-1964-15845",
+            "url": "https://www.boe.es/boe/dias/1964/09/16/pdfs/A12217-12217.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1964-p12217.jpg"
+          },
+          {
+            "date": "10/12/1964",
+            "page": "16490",
+            "reference": "BOE-A-1964-22487",
+            "url": "https://www.boe.es/boe/dias/1964/12/10/pdfs/A16490-16490.pdf#page=1"
+          },
+          {
+            "date": "03/08/1965",
+            "page": "10929",
+            "reference": "BOE-A-1965-15286",
+            "url": "https://www.boe.es/boe/dias/1965/08/03/pdfs/A10929-10929.pdf#page=1"
+          },
+          {
+            "date": "02/12/1965",
+            "page": "16330",
+            "reference": "BOE-A-1965-21975",
+            "url": "https://www.boe.es/boe/dias/1965/12/02/pdfs/A16330-16330.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1965-p16330.jpg"
           }
         ]
       }
@@ -1803,7 +1869,8 @@
         "S4 (Esquelas de Galicia 188100, widow’s notice)"
       ],
       "context_sources": [
-        "S14"
+        "S14",
+        "S15"
       ]
     },
     {
@@ -1858,6 +1925,9 @@
       "notes": "Married Juan Cid Prado; emigrated to Buenos Aires, Argentina. Son: Juan 'Chicho' Cid Mosquera. Already deceased when Albino wrote Book p. 10. The start of the memoir in January 2004 does not date this passage. Benita appointed a representative by power of attorney for the Batundeira land partition around 1949-1950 (PDF p. 29, Book p. 26).",
       "sources": [
         "PDF pp. 13, 28-30, 49 (Book pp. 10, 25-27, 170)"
+      ],
+      "context_sources": [
+        "S15"
       ]
     },
     {

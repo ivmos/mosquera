@@ -182,6 +182,35 @@ The Censo-Guía lists these series for the [Arquivo Municipal de Ourense](https:
 
 > Do you hold the 1924 household form or register book for Santa Marta de Velle, at A Batundeira or La Batundeira? I am looking for Jesús Mosquera Seijo and Catalina Vega Alonso and their children surnamed Mosquera Vega (Ramón, Antonio, Benita and Jesusa). I would appreciate the reference, dates of birth and reported length of residence. If 1924 is missing, which register close to 1920 survives for Velle? Once Antonio’s birth year is known, would it be possible to consult his draft entry in the recruitment series?
 
+## The sale to FENOSA in Velle
+
+**Albino describes a negotiated sale in anticipation of possible compulsory purchase.** His [account of the sale (PDF p. 30, Book p. 27)](memorandum-p30.jpg) distinguishes two transactions. FENOSA acquired the lower land. Benita travelled from Argentina to collect her share of the proceeds and sold her brother Antonio her share of the remaining land, O Espadañal. The deeds and dates of both transactions remain unknown.
+
+**A clue to the timing.** Albino next says that [“Antonio y la Abuela” left the house and moved temporarily to La Lonia (PDF p. 30, Book p. 27)](velle-p30.jpg). He identifies his maternal grandmother as [Catalina Vega Alonso (PDF p. 13, Book p. 10)](velle-p13.jpg). The [marginal note on her birth record (PDF p. 69, Anexo p. 7)](velle-p69.jpg) dates her death to **21 August 1963**. If he means Catalina and the events are in chronological order, the family agreement would predate her death. Start with 1960–1963 and widen the search as needed. When the sale was formalised remains unknown.
+
+**How to identify the property.** Albino distinguishes [his grandparents’ 14 hectares from the portion acquired by Manuel Blanco de la Orden (PDF p. 17, Book p. 14)](velle-p17.jpg). He gives these [boundaries (PDF p. 18, Book p. 15)](velle-p18.jpg) to compare with the parcel map.
+
+| North | East | South | West |
+|---|---|---|---|
+| Manuel Blanco de la Orden’s property and the road to La Granja | Cleto Fernández’s vineyards, the La Pousa property and others | Road from Ourense to Puebla de Brollón and Servando Méndez’s woodland | River Miño |
+
+[![Albino’s photo 4. General view of La Batundeira, undated (PDF p. 18, Book p. 15)](velle-p18-foto4.jpg)](../mosquera.pdf)
+
+**What the BOE establishes (S15).** The project’s urgency declaration postdates Catalina’s death. None of these notices establishes compulsory acquisition of the family land.
+
+| Publication | Finding |
+|---|---|
+| [25 Nov 1960, p. 16255](https://www.boe.es/boe/dias/1960/11/25/pdfs/A16255-16256.pdf#page=1) | [Concession to FENOSA](boe-1960-p16255.jpg) for three hydroelectric schemes on the Miño. [Velle is the first](boe-1960-p16255-velle.jpg). |
+| [18 Feb 1964, p. 2166](https://www.boe.es/boe/dias/1964/02/18/pdfs/A02166-02166.pdf#page=1) | The [decision of 10 January 1964](boe-1964-p2166.jpg) declared urgent occupation of the properties affected by the Velle project. |
+| [16 Sep 1964, p. 12217](https://www.boe.es/boe/dias/1964/09/16/pdfs/A12217-12217.pdf#page=1) | [Plot 14 on the left bank in the reservoir plan](boe-1964-p12217.jpg) mentions “Batundeira” and names **Pegerto Sánchez González**. It describes a garden, stable, chicken coop and shed. The published list does not mention the Mosqueras. |
+| [2 Dec 1965, p. 16330](https://www.boe.es/boe/dias/1965/12/02/pdfs/A16330-16330.pdf#page=1) | [Plot 13 on the setting-out plan](boe-1965-p16330.jpg) belongs to Anuncia Blanco Guerra and her husband, “Peguerto Sánchez González” as printed. The notice concerns dam access and easements. Orense Town Hall displayed the plan and list. |
+
+Notices for the [Rega do Cego quarry](https://www.boe.es/boe/dias/1964/07/03/pdfs/A08603-08603.pdf#page=1), [Pesqueiras mill](https://www.boe.es/boe/dias/1964/12/10/pdfs/A16490-16490.pdf#page=1) and [C-546 diversion](https://www.boe.es/boe/dias/1965/08/03/pdfs/A10929-10929.pdf#page=1) were also checked. The family could not be identified in them. Numbers 13 and 14 come from different plans. Neither can be attributed to the Mosqueras, and the surname Blanco alone does not establish kinship.
+
+**Unsent enquiry for the [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751)** · `amou@ourense.gal`
+
+> Do you hold parcel maps and property lists for the Velle project displayed at Orense Town Hall, particularly for the reservoir and dam access in 1964–1965? I am tracing the property of Jesús Mosquera Seijo and Catalina Vega Alonso at A Batundeira on the left bank, bordered to the north by Manuel Blanco de la Orden and the road to La Granja. I am looking for the map references and any mention of negotiated purchases by FENOSA from the Mosquera Vega family before 21 August 1963. If the files were transferred, which archive holds them?
+
 ## Galicia and Cuba
 
 | Source | What it establishes |

@@ -271,6 +271,7 @@ Albino mentions “cinco hijos” (five children) in `PDF p. 15, Book p. 12`, bu
   - **Parents:** Jesús Mosquera Seijo & Catalina Vega Alonso.
   - **Birth.** Cuba. The family summary lists all four children and places their parents’ wedding in Cuba. The estimates of 1910 for Antonio’s birth and 1905 for the wedding remain unverified (`PDF p. 49, Book p. 170`).
   - **Life:** Inherited the *"casa nueva"* (former bodega and hayloft) in the 1949–1952 estate partition of La Batundeira. When **FENOSA** purchased most of La Batundeira to build the Velle hydroelectric power plant, Antonio bought his sister Benita's share of the remaining upper parcel (**O Espadañal**), lived temporarily in La Lonia, and built a new house on the remaining Batundeira/Espadañal land (`PDF pp. 29–30, Book pp. 26–27`). Pictured in **Photo nº 3** (`PDF p. 13, Book p. 10`).
+  - **Timing of the sale.** Albino places the move of “Antonio y la Abuela” to La Lonia after the agreement with FENOSA (PDF p. 30, Book p. 27). If the grandmother was Catalina and the events are in order, the agreement predates her death on 21 August 1963 (PDF p. 69, Anexo p. 7). [Evidence and parcel maps to check](../docs/evidencias/README.en.md#the-sale-to-fenosa-in-velle).
   - **Death.** Albino describes Antonio, Benita and Ramón as already deceased when he wrote this passage (`PDF p. 13, Book p. 10`). January 2004 dates the start of the memoir. The date of the paragraph is unknown. María’s 2018 notice confirms she was widowed.
 - **Spouse:** **María López Pazos ("Maruja")** *(written "María López López" in Albino's 2004 memoir)*
   - **Estimated birth.** 24 Jul 1920 to 23 Jul 1921 if the reported age of 97 was accurate.
@@ -551,6 +552,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
    - Add birth/marriage/death dates and places for **Antonio Mosquera Vega** and his five children (**Caty, Toñito, Ramón, Jesús, Francisco**), plus exact birth date for **María López Pazos ("Maruja")**.
    - Look for the Mosquera Vega household in the [1924 Velle population register](../docs/evidencias/README.en.md#the-1924-velle-population-register). Use Antonio’s reported birth year to trace a possible draft entry in Ourense.
    - Look for **Benita Mosquera Vega’s power of attorney** for drawing lots in the La Batundeira land partition (1949–1950) and the later deed selling her share of O Espadañal to Antonio. Albino distinguishes the land partition from the division of houses about two years later (`PDF pp. 29–30, Book pp. 26–27`). These documents may give an address and marital status.
+   - Trace the [sale to FENOSA](../docs/evidencias/README.en.md#the-sale-to-fenosa-in-velle) starting with 1960–1963. Compare the boundaries in the memoir with the Velle reservoir and access plans. The 1964 notice lists plot 14 under Pegerto Sánchez González.
    - Add your mother's full name (**Paulo**), parents, marriage date, and any siblings, spouses, or children in your generation.
    - Add any descendants of your aunts and uncles (Mosquera López branches) if you want a broader family tree.
 2. **Parish research in Galicia**

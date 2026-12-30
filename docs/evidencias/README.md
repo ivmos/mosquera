@@ -182,6 +182,35 @@ El [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia
 
 > ¿Conservan la hoja familiar o el libro del padrón de 1924 de Santa Marta de Velle, lugar de A Batundeira o La Batundeira? Busco a Jesús Mosquera Seijo y Catalina Vega Alonso, con sus hijos Mosquera Vega (Ramón, Antonio, Benita y Jesusa). Me interesan la signatura, las fechas de nacimiento y el tiempo de residencia declarado. Si falta 1924, ¿qué padrón próximo a 1920 se conserva para Velle? Una vez conocido el año de nacimiento de Antonio, ¿sería posible consultar su alistamiento en la serie de quintas?
 
+## La venta a FENOSA en Velle
+
+**Albino describe una venta por acuerdo ante la posibilidad de expropiación.** En el [relato de la venta (PDF p. 30, Libro p. 27)](memorandum-p30.jpg) distingue dos operaciones. FENOSA adquirió la parte baja. Benita viajó desde Argentina para cobrar su parte y vendió a su hermano Antonio la que le correspondió en el terreno restante, O Espadañal. Faltan las escrituras y las fechas de ambas operaciones.
+
+**Pista para fechar el acuerdo.** A continuación, Albino dice que [«Antonio y la Abuela» dejaron la vivienda y se trasladaron provisionalmente a La Lonia (PDF p. 30, Libro p. 27)](velle-p30.jpg). Identifica a su abuela materna como [Catalina Vega Alonso (PDF p. 13, Libro p. 10)](velle-p13.jpg). La [nota marginal de su nacimiento (PDF p. 69, Anexo p. 7)](velle-p69.jpg) fecha su muerte el **21 de agosto de 1963**. Si se refiere a Catalina y la secuencia es cronológica, el acuerdo familiar sería anterior a esa fecha. Conviene empezar por 1960–1963 y ampliar la búsqueda si hace falta. Se desconoce cuándo se formalizó la venta.
+
+**Cómo reconocer la finca.** Albino distingue las [14 hectáreas de sus abuelos de la parte adquirida por Manuel Blanco de la Orden (PDF p. 17, Libro p. 14)](velle-p17.jpg). Para cotejar el plano, da estos [linderos (PDF p. 18, Libro p. 15)](velle-p18.jpg).
+
+| Norte | Este | Sur | Oeste |
+|---|---|---|---|
+| Finca de Manuel Blanco de la Orden y camino de la Granja | Viñedos de Cleto Fernández, propiedad de la Pousa y otros | Carretera de Ourense a Puebla de Brollón y monte de Servando Méndez | Río Miño |
+
+[![Foto 4 de Albino. Vista general de la Batundeira, sin fecha (PDF p. 18, Libro p. 15)](velle-p18-foto4.jpg)](../mosquera.pdf)
+
+**Qué documenta el BOE (S15).** La declaración de urgencia del proyecto es posterior a la muerte de Catalina. Ninguno de estos anuncios acredita que se expropiara la finca familiar.
+
+| Publicación | Comprobación |
+|---|---|
+| [25 nov 1960, p. 16255](https://www.boe.es/boe/dias/1960/11/25/pdfs/A16255-16256.pdf#page=1) | [Concesión a FENOSA](boe-1960-p16255.jpg) para tres saltos del Miño. El [primero es Velle](boe-1960-p16255-velle.jpg). |
+| [18 feb 1964, p. 2166](https://www.boe.es/boe/dias/1964/02/18/pdfs/A02166-02166.pdf#page=1) | El [acuerdo del 10 de enero de 1964](boe-1964-p2166.jpg) declaró la ocupación urgente de los bienes afectados por el Salto de Velle. |
+| [16 sep 1964, p. 12217](https://www.boe.es/boe/dias/1964/09/16/pdfs/A12217-12217.pdf#page=1) | El [n.º 14 del plano del embalse, margen izquierda](boe-1964-p12217.jpg), dice «Batundeira» y nombra a **Pegerto Sánchez González**. Describe huerta, cuadra, gallinero y alpendre. La relación publicada no menciona a los Mosquera. |
+| [2 dic 1965, p. 16330](https://www.boe.es/boe/dias/1965/12/02/pdfs/A16330-16330.pdf#page=1) | El [n.º 13 del plano de replanteo](boe-1965-p16330.jpg) corresponde a Anuncia Blanco Guerra y su esposo, «Peguerto Sánchez González», según la grafía impresa. Se refiere al acceso a la presa y a las servidumbres. El Ayuntamiento de Orense expuso el plano y la relación. |
+
+También se revisaron la [cantera de Rega do Cego](https://www.boe.es/boe/dias/1964/07/03/pdfs/A08603-08603.pdf#page=1), el [molino de Pesqueiras](https://www.boe.es/boe/dias/1964/12/10/pdfs/A16490-16490.pdf#page=1) y la [variante de la C-546](https://www.boe.es/boe/dias/1965/08/03/pdfs/A10929-10929.pdf#page=1). No se identificó a la familia en esos anuncios. Los números 13 y 14 proceden de planos distintos. No cabe atribuirlos a los Mosquera ni deducir parentesco por el apellido Blanco.
+
+**Consulta sin enviar al [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751)** · `amou@ourense.gal`
+
+> ¿Conservan los planos parcelarios y las relaciones de fincas del Salto de Velle expuestos en el Ayuntamiento de Orense, en particular los del embalse y el acceso a la presa de 1964–1965? Busco en la margen izquierda, en A Batundeira, la finca de Jesús Mosquera Seijo y Catalina Vega Alonso, lindante al norte con Manuel Blanco de la Orden y el camino de la Granja. Me interesan las signaturas de los planos y cualquier referencia a adquisiciones por acuerdo de FENOSA a los Mosquera Vega anteriores al 21 de agosto de 1963. Si se trasladaron los expedientes, ¿qué archivo los custodia?
+
 ## Galicia y Cuba
 
 | Fuente | Qué permite comprobar |
