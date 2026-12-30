@@ -277,7 +277,7 @@ Albino mentions “cinco hijos” (five children) in `PDF p. 15, Book p. 12`, bu
 - **Spouse:** **María López Pazos ("Maruja")** *(written "María López López" in Albino's 2004 memoir)*
   - **Estimated birth.** 24 Jul 1920 to 23 Jul 1921 if the reported age of 97 was accurate.
   - **Marriage.** Albino writes “allá por mediados de 1900” without giving a year or place (`PDF p. 28, Book p. 25`). The previous estimate of 1940 in Ourense remains unverified.
-  - **Death.** The [notice for María López Pazos](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS), “Viuda de Antonio Mosquera Vega”, gives **23 Jul 2018** and announces the funeral and burial for 24 July at 18:00 in Santa Marta de Velle (Ourense). The burial register remains unchecked. [View the capture and book excerpts](../docs/evidencias/README.en.md).
+  - **Death.** The [notice for María López Pazos](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS), “Viuda de Antonio Mosquera Vega”, gives **23 Jul 2018** and announces the funeral and burial for 24 July at 18:00 in Santa Marta de Velle (Ourense). The burial register remains unchecked. [View the visual transcript and book excerpts](../docs/evidencias/README.en.md).
   - **Life:** Pictured in **Photo nº 3** (`PDF p. 13, Book p. 10`) and hosting the 2002 family gathering at her home in La Batundeira in **Photo nº 10** (`PDF p. 29, Book p. 26`).
 - **Children** *(all 5 named on `PDF p. 13, Book p. 10` & `PDF p. 28, Book p. 25`, and pictured as children in **Photo nº 3**)*:
   1. **Catalina Mosquera López ("Caty")** — married **Gonzalo** (already deceased when the passage was written; gifted Albino the 1936 book *Parroquia de Velle*, `PDF p. 8, Book p. 5`); pictured in Photos nº 3 and nº 10.

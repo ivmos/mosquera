@@ -6,7 +6,7 @@
 
 [![Death notice of María López Pazos, widow of Antonio Mosquera Vega](maria-lopez-pazos-188100.png)](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS)
 
-[Esquelas de Galicia, entry 188100](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) · [Open the capture](maria-lopez-pazos-188100.png)
+[Esquelas de Galicia, entry 188100](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) · [Open the visual transcript](maria-lopez-pazos-188100.png)
 
 The notice identifies **María López Pazos** as “Viuda de Antonio Mosquera Vega”. It gives her death date as **23 July 2018** and her age as **97**. It announces the funeral and burial for Tuesday 24 July at 18:00 in Velle (Santa Marta). The service and burial still need to be checked against the register.
 
@@ -26,7 +26,7 @@ If her age was given in completed years, the calculated birth interval runs from
 | ![Jesusa Mosquera Vega, died 24 January 2009](jesusa-mosquera-vega-3001.png) | ![First anniversary notice for Jesusa Mosquera Vega](jesusa-mosquera-vega-12899.png) |
 | Names the widow of Albino Sanjuán and gives her death date as 24 January 2009. | The 30 January announcement appears in the anniversary notice. It cannot date the burial in 2009. |
 
-All three images capture the notices published by *Esquelas de Galicia* (S4). The entry numbers and links allow comparison with the source.
+All three images are visual transcripts rendered from the text published by *Esquelas de Galicia* (S4), rather than direct webpage screenshots. The entry numbers and original links allow direct comparison with the source.
 
 ## Family memoir excerpts
 
@@ -72,23 +72,23 @@ These excerpts come from [Albino’s book](../mosquera.pdf). The book pages cont
 
 | Date and original from BOE | Excerpt | Interpretation |
 |---|---|---|
-| [28/02/1881](https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | The place reference “San Amaro, partido de Carballino” occurs in a notice about someone else. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Registration at 18 where the parents lived and normal enlistment in the year of the 19th birthday. For Jesús these would be 1889 and 1890. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Overseas service included volunteers and reenlisted men. The draw filled shortages. The law prescribed four years from embarkation for non-volunteers. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=7) | [p. 121](gaceta-1885-p121-art139.jpg) | Arts. 139–140. The minutes recorded names and numbers. The head of the recruitment office received a copy of the numbered list. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. The lowest numbers in each recruiting office filled the overseas quota. Jesús’s number and actual posting remain unknown. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Amended arts. 123–124. Provincial commissions sent lists by municipality with both surnames of the recruit and the names of his parents. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art128.jpg) | Art. 128. Two copies of the lists, one for the recruitment office and one for the municipal representative. For men already serving voluntarily, the unit and branch were required. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art130.jpg) | Arts. 130–131. The recruit’s pass bore his draw number. Attendance at registration with the recruitment office was optional. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art134.jpg) | Arts. 133–134. The draw number was entered on the personal record. Unresolved cases were carried over to the following year. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | End of art. 135. The municipal representative had to record each man’s draw number on the list of names. |
-| [05/05/1889](https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | The Galicia military district table places all municipalities in the Carballino judicial district in **Vigo No. 36**. |
-| [24/11/1890](https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | The 1890 intake was scheduled for transfer to the recruiting office on 13 December. |
-| [17/02/1891](https://www.boe.es/datos/pdfs/BOE//1891/048/A00507-00507.pdf#page=1) | [p. 507](gaceta-1891-p507.jpg) | The order dates the draw proceedings from 14 December 1890 and calls men selected for active service to assemble on **5 March 1891**. Row 36, Vigo, lists 1,233 men counted, 566 places in the Peninsula and 113 overseas. |
-| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00861-00863.pdf#page=3) | [p. 863](gaceta-1891-p863.jpg) | Transitional arts. 1–2. The reorganisation scheduled for 1 July 1892 required records to be arranged by judicial district for transfer to the new zones. |
-| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00866-00871.pdf#page=2) | [p. 867](gaceta-1891-p867.jpg) | Table A assigns Carballino, Celanova and Ribadavia to **Ribadavia No. 59**. This gives a second lead for locating the file. |
-| [21/02/1893](https://www.boe.es/datos/pdfs/BOE//1893/052/A00646-00646.pdf#page=1) | [p. 646](gaceta-1893-p646.jpg) | The 1893 table shows Ribadavia operating as zone No. 59. It covers a later intake. |
-| [29/07/1895](https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1) | [p. 367](gaceta-1895-p367.jpg) | The decree on reinforcements for Cuba refers to reservists of the **1891 intake**. Jesús would normally have belonged to the 1890 intake despite assembly in 1891. This decree does not establish his embarkation. |
+| [28/02/1881](https://www.boe.es/datos/pdfs/BOE/1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | The place reference “San Amaro, partido de Carballino” occurs in a notice about someone else. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Registration at 18 where the parents lived and normal enlistment in the year of the 19th birthday. For Jesús these would be 1889 and 1890. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Overseas service included volunteers and reenlisted men. The draw filled shortages. The law prescribed four years from embarkation for non-volunteers. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=7) | [p. 121](gaceta-1885-p121-art139.jpg) | Arts. 139–140. The minutes recorded names and numbers. The head of the recruitment office received a copy of the numbered list. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. The lowest numbers in each recruiting office filled the overseas quota. Jesús’s number and actual posting remain unknown. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Amended arts. 123–124. Provincial commissions sent lists by municipality with both surnames of the recruit and the names of his parents. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art128.jpg) | Art. 128. Two copies of the lists, one for the recruitment office and one for the municipal representative. For men already serving voluntarily, the unit and branch were required. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art130.jpg) | Arts. 130–131. The recruit’s pass bore his draw number. Attendance at registration with the recruitment office was optional. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art134.jpg) | Arts. 133–134. The draw number was entered on the personal record. Unresolved cases were carried over to the following year. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | End of art. 135. The municipal representative had to record each man’s draw number on the list of names. |
+| [05/05/1889](https://www.boe.es/datos/pdfs/BOE/1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | The Galicia military district table places all municipalities in the Carballino judicial district in **Vigo No. 36**. |
+| [24/11/1890](https://www.boe.es/datos/pdfs/BOE/1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | The 1890 intake was scheduled for transfer to the recruiting office on 13 December. |
+| [17/02/1891](https://www.boe.es/datos/pdfs/BOE/1891/048/A00507-00507.pdf#page=1) | [p. 507](gaceta-1891-p507.jpg) | The order dates the draw proceedings from 14 December 1890 and calls men selected for active service to assemble on **5 March 1891**. Row 36, Vigo, lists 1,233 men counted, 566 places in the Peninsula and 113 overseas. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE/1891/353/A00861-00863.pdf#page=3) | [p. 863](gaceta-1891-p863.jpg) | Transitional arts. 1–2. The reorganisation scheduled for 1 July 1892 required records to be arranged by judicial district for transfer to the new zones. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE/1891/353/A00866-00871.pdf#page=2) | [p. 867](gaceta-1891-p867.jpg) | Table A assigns Carballino, Celanova and Ribadavia to **Ribadavia No. 59**. This gives a second lead for locating the file. |
+| [21/02/1893](https://www.boe.es/datos/pdfs/BOE/1893/052/A00646-00646.pdf#page=1) | [p. 646](gaceta-1893-p646.jpg) | The 1893 table shows Ribadavia operating as zone No. 59. It covers a later intake. |
+| [29/07/1895](https://www.boe.es/datos/pdfs/BOE/1895/210/A00367-00367.pdf#page=1) | [p. 367](gaceta-1895-p367.jpg) | The decree on reinforcements for Cuba refers to reservists of the **1891 intake**. Jesús would normally have belonged to the 1890 intake despite assembly in 1891. This decree does not establish his embarkation. |
 
 **The travel date remains open.** Embarking in 1891 would have allowed four years of service to be completed around 1895. The law also allowed voluntary enlistment and the deployment of units in wartime. Overseas destinations included places besides Cuba. Quotas alone cannot distinguish between these possibilities.
 
@@ -118,7 +118,7 @@ The Censo-Guía lists the email address `agm_guadalajara@et.mde.es`.
 
 **Jesús Mosquera Seijo’s port and date of departure remain unknown.** Vigo No. 36 was a recruitment district. The military copy of the 1890 draw list remains the first place to check for his posting. The following sources (S13) offer another way to trace the voyage.
 
-The [Royal Circular Order published on 14 January 1896, p. 159](https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1) covered volunteers put forward by private individuals to serve in Cuba. There is no evidence that Jesús enlisted under this order. It also cannot establish the procedure for a possible sailing in 1891.
+The [Royal Circular Order published on 14 January 1896, p. 159](https://www.boe.es/datos/pdfs/BOE/1896/014/A00159-00159.pdf#page=1) covered volunteers put forward by private individuals to serve in Cuba. There is no evidence that Jesús enlisted under this order. It also cannot establish the procedure for a possible sailing in 1891.
 
 | Excerpt from the *Gaceta de Madrid* | What it establishes |
 |---|---|
@@ -131,7 +131,7 @@ The [Royal Circular Order published on 14 January 1896, p. 159](https://www.boe.
 1. **Segovia.** The [Depósitos de Bandera y Embarque para Ultramar](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579064) (`ES.40194.AGMS/14`) comprise **70 bundles in total** across Barcelona, Cádiz, Coruña, Málaga, Palma, Santander and Valencia. The entry gives no date range or breakdown by port. [Official XML](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579064) · [copy](../catalogo/segovia-579064.xml).
 2. **Madrid.** If a date, ship or unit emerges, consult the typewritten box inventories for the [Capitanía General de Cuba](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579427) (`ES.28079.AGMM/9`). The collection includes correspondence on transport. The dates 1770–1902 and boxes 3308–5127 refer to the entire collection. [Official XML](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579427) · [copy](../catalogo/madrid-579427.xml).
 
-**Excluded match.** Searches for “Jesús Mosquera”, “Mosquera Seijo” and “Mosquera y Seijo” in the [Gaceta](https://www.boe.es/buscar/gazeta.php) for 1891–1898 turned up “Jesús Mosquera V. Pimentel”, No. 525. The [heading on p. 1104](gaceta-1898-p1104.jpg) identifies the list as candidates admitted to the State Lawyers’ Corps entrance examination. The [entry on p. 1105](gaceta-1898-p1105.jpg) has different surnames. See the originals of 31 March 1898 ([p. 1104](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1) and [p. 1105](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2)). Text searches can miss names.
+**Excluded match.** Searches for “Jesús Mosquera”, “Mosquera Seijo” and “Mosquera y Seijo” in the [Gaceta](https://www.boe.es/buscar/gazeta.php) for 1891–1898 turned up “Jesús Mosquera V. Pimentel”, No. 525. The [heading on p. 1104](gaceta-1898-p1104.jpg) identifies the list as candidates admitted to the State Lawyers’ Corps entrance examination. The [entry on p. 1105](gaceta-1898-p1105.jpg) has different surnames. See the originals of 31 March 1898 ([p. 1104](https://www.boe.es/datos/pdfs/BOE/1898/090/A01104-01105.pdf#page=1) and [p. 1105](https://www.boe.es/datos/pdfs/BOE/1898/090/A01104-01105.pdf#page=2)). Text searches can miss names.
 
 **Unsent draft for the [Archivo General Militar de Segovia](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=48705)** (`agmsegovia@et.mde.es`)
 
@@ -149,13 +149,13 @@ The [reference linking San Amaro to Carballino](gaceta-1881-p579.jpg) suggests s
 |---|---|---|
 | [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1a.jpg) | Notarial Act, art. 33. Monthly indexes include protocol numbers. |
 | [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1b.jpg) | Art. 33 continued. Parties, witnesses, date and purpose. |
-| [10/03/1903](https://www.boe.es/datos/pdfs/BOE//1903/069/A01007-01012.pdf#page=5) | [p. 1011](gaceta-1903-p1011.jpg) | Carballino district. One office each in Carballino, Boborás and Cea. |
-| [15/08/1907](https://www.boe.es/datos/pdfs/BOE//1907/227/A00673-00676.pdf#page=3) | [p. 675](gaceta-1907-p675.jpg) | The same three offices. |
-| [01/08/1915](https://www.boe.es/datos/pdfs/BOE//1915/213/A00314-00319.pdf#page=4) | [p. 317](gaceta-1915-p317.jpg) | The same three offices. |
-| [31/03/1915](https://www.boe.es/datos/pdfs/BOE//1915/090/A00953-00954.pdf#page=2) | [p. 954](gaceta-1915-p954.jpg) | Appointment of José Asiaín y Rioja to Boborás. |
-| [27/09/1916](https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2) | [p. 643](gaceta-1916-p643.jpg) | Transfer of José Asiaín y Rioja from Boborás to Rótova. |
-| [18/12/1916](https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1) | [p. 666](gaceta-1916-p666.jpg) | Appointment of José Bermúdez Mosquera to Boborás from Leiro. |
-| [14/04/1917](https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2) | [p. 114](gaceta-1917-p114.jpg) | Provisional regulations, art. 200. Includes place of execution and the parties’ place of residence or usual address. |
+| [10/03/1903](https://www.boe.es/datos/pdfs/BOE/1903/069/A01007-01012.pdf#page=5) | [p. 1011](gaceta-1903-p1011.jpg) | Carballino district. One office each in Carballino, Boborás and Cea. |
+| [15/08/1907](https://www.boe.es/datos/pdfs/BOE/1907/227/A00673-00676.pdf#page=3) | [p. 675](gaceta-1907-p675.jpg) | The same three offices. |
+| [01/08/1915](https://www.boe.es/datos/pdfs/BOE/1915/213/A00314-00319.pdf#page=4) | [p. 317](gaceta-1915-p317.jpg) | The same three offices. |
+| [31/03/1915](https://www.boe.es/datos/pdfs/BOE/1915/090/A00953-00954.pdf#page=2) | [p. 954](gaceta-1915-p954.jpg) | Appointment of José Asiaín y Rioja to Boborás. |
+| [27/09/1916](https://www.boe.es/datos/pdfs/BOE/1916/271/A00642-00643.pdf#page=2) | [p. 643](gaceta-1916-p643.jpg) | Transfer of José Asiaín y Rioja from Boborás to Rótova. |
+| [18/12/1916](https://www.boe.es/datos/pdfs/BOE/1916/353/A00666-00666.pdf#page=1) | [p. 666](gaceta-1916-p666.jpg) | Appointment of José Bermúdez Mosquera to Boborás from Leiro. |
+| [14/04/1917](https://www.boe.es/datos/pdfs/BOE/1917/104/A00113-00116.pdf#page=2) | [p. 114](gaceta-1917-p114.jpg) | Provisional regulations, art. 200. Includes place of execution and the parties’ place of residence or usual address. |
 
 **A second way to narrow the dates.** The Geneanet tree `seixalbo` dates **Emilio’s marriage to Dolores Vázquez** to 1916. Look for the marriage record in San Amaro and Eiras. If it explicitly states whether Gabriel and Benita were living, it could narrow the search for each death. An omission would leave the question open.
 
@@ -167,9 +167,9 @@ The [reference linking San Amaro to Carballino](gaceta-1881-p579.jpg) suggests s
 
 **When was Antonio Mosquera Vega born?** One way to trace his birth date in Spain is to look for the household at A Batundeira after the family returned from Cuba. The first target is the **1 December 1924** household form. The official templates and archive references (S14) have been located. Whether the Velle form survives is unknown.
 
-- **Household form.** [Form 3 in the Gaceta of 22 November 1924, p. 858](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6) ([excerpt](gaceta-1924-p858.jpg)) requested the parish in Galicia, both surnames, date of birth, relationship and length of residence in the municipality. The year alone sufficed if the day and month were unknown. For people born abroad, only the country was requested as birthplace. Time spent in Ourense could narrow down the move to the municipality without establishing the date of the voyage from Cuba.
-- **Register book.** If the form is missing, [Form 4, p. 859](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7) ([excerpt](gaceta-1924-p859.jpg)) also included date of birth, relationship, residence and household form number. Compare Jesusa’s entry with 14 September 1916 in [PDF p. 9, Book p. 6](memorandum-p09.jpg) and 1914 in [PDF p. 49, Book p. 170](memorandum-p49.jpg). The register reflects the household on that date alone and cannot establish how many children the couple had in all.
-- **Municipality.** A [list of schools dated 26 July 1925, p. 618](https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8) ([excerpt](gaceta-1925-p618.jpg)) places Velle in the municipality of Orense. Its row uses “Ídem” to repeat the municipality and province from the preceding row, Rairo.
+- **Household form.** [Form 3 in the Gaceta of 22 November 1924, p. 858](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=6) ([excerpt](gaceta-1924-p858.jpg)) requested the parish in Galicia, both surnames, date of birth, relationship and length of residence in the municipality. The year alone sufficed if the day and month were unknown. For people born abroad, only the country was requested as birthplace. Time spent in Ourense could narrow down the move to the municipality without establishing the date of the voyage from Cuba.
+- **Register book.** If the form is missing, [Form 4, p. 859](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=7) ([excerpt](gaceta-1924-p859.jpg)) also included date of birth, relationship, residence and household form number. Compare Jesusa’s entry with 14 September 1916 in [PDF p. 9, Book p. 6](memorandum-p09.jpg) and 1914 in [PDF p. 49, Book p. 170](memorandum-p49.jpg). The register reflects the household on that date alone and cannot establish how many children the couple had in all.
+- **Municipality.** A [list of schools dated 26 July 1925, p. 618](https://www.boe.es/datos/pdfs/BOE/1925/207/A00611-00622.pdf#page=8) ([excerpt](gaceta-1925-p618.jpg)) places Velle in the municipality of Orense. Its row uses “Ídem” to repeat the municipality and province from the preceding row, Rairo.
 
 The Censo-Guía lists these series for the [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751). The XML gives the outer dates. The entries do not specify which years or parishes survive.
 

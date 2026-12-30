@@ -6,7 +6,7 @@
 
 [![Esquela de María López Pazos, viuda de Antonio Mosquera Vega](maria-lopez-pazos-188100.png)](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS)
 
-[Esquelas de Galicia, ficha 188100](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) · [Abrir la captura](maria-lopez-pazos-188100.png)
+[Esquelas de Galicia, ficha 188100](https://esquelasdegalicia.es/esquelas/188100/MAR%C3%8DA-L%C3%93PEZ-PAZOS) · [Abrir la transcripción visual](maria-lopez-pazos-188100.png)
 
 La esquela identifica a **María López Pazos** como «Viuda de Antonio Mosquera Vega». Da el **23 de julio de 2018** como fecha de defunción y **97 años** como edad. Anuncia el funeral y el sepelio para el martes 24 a las 18:00 en Velle (Santa Marta). La celebración y la sepultura quedan pendientes de cotejo en el registro.
 
@@ -26,7 +26,7 @@ Si la edad se expresó en años cumplidos, el nacimiento queda entre el **24 de 
 | ![Jesusa Mosquera Vega, fallecida el 24 de enero de 2009](jesusa-mosquera-vega-3001.png) | ![Aviso del primer aniversario de Jesusa Mosquera Vega](jesusa-mosquera-vega-12899.png) |
 | Identifica a la viuda de Albino Sanjuán y da el 24 de enero de 2009 como fecha de defunción. | El 30 de enero se anuncia en el aniversario. No permite fechar el entierro de 2009. |
 
-Las tres imágenes son capturas del contenido publicado por *Esquelas de Galicia* (S4). Se conservan los números de ficha y los enlaces para poder cotejarlas.
+Las tres imágenes son transcripciones visuales generadas a partir del texto publicado por *Esquelas de Galicia* (S4), no capturas directas de la web. Se conservan los números de ficha y los enlaces originales para poder cotejarlas.
 
 ## Pasajes del libro familiar
 
@@ -72,23 +72,23 @@ Los recortes proceden del [libro de Albino](../mosquera.pdf). Las páginas del l
 
 | Fecha y original del BOE | Recorte | Lectura |
 |---|---|---|
-| [28/02/1881](https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | La referencia geográfica «San Amaro, partido de Carballino» aparece en un anuncio sobre otra persona. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Inscripción a los 18 años en el municipio de residencia de los padres y alistamiento ordinario el año de cumplir 19. Para Jesús serían 1889 y 1890. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Ultramar admitía voluntarios y reenganchados. Si faltaban hombres se recurría al sorteo. Para los no voluntarios la ley fijaba cuatro años desde el embarque. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=7) | [p. 121](gaceta-1885-p121-art139.jpg) | Arts. 139–140. El acta consignaba nombres y números. El jefe de la caja recibía copia de la lista ordenada por número. |
-| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. Los números más bajos de cada caja cubrían el cupo de Ultramar. Faltan el número de Jesús y su destino efectivo. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Arts. 123–124 reformados. Las comisiones provinciales remitían relaciones por pueblos con los dos apellidos del mozo y los nombres de sus padres. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art128.jpg) | Art. 128. Dos ejemplares de las relaciones, uno para la caja y otro para el comisionado. Si el mozo ya servía voluntariamente, debían constar cuerpo y arma. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art130.jpg) | Arts. 130–131. El pase del mozo llevaba su número de sorteo. Su presencia en la entrega en caja era voluntaria. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art134.jpg) | Arts. 133–134. El número se anotaba en la filiación. Los expedientes pendientes de resolución pasaban al año siguiente. |
-| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | Final del art. 135. El comisionado del ayuntamiento debía anotar en la relación nominal el número obtenido por cada mozo. |
-| [05/05/1889](https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | El cuadro del distrito militar de Galicia agrupa todos los ayuntamientos del partido de Carballino en **Vigo n.º 36**. |
-| [24/11/1890](https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | La entrega en caja del reemplazo de 1890 estaba prevista para el 13 de diciembre. |
-| [17/02/1891](https://www.boe.es/datos/pdfs/BOE//1891/048/A00507-00507.pdf#page=1) | [p. 507](gaceta-1891-p507.jpg) | La orden sitúa las operaciones del sorteo desde el 14 de diciembre de 1890 y convoca a los destinados a servicio activo el **5 de marzo de 1891**. Fila 36, Vigo, sobre 1.233 mozos computados, 566 plazas para la Península y 113 para Ultramar. |
-| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00861-00863.pdf#page=3) | [p. 863](gaceta-1891-p863.jpg) | Arts. transitorios 1–2. La reorganización prevista para el 1 de julio de 1892 ordenó preparar la documentación por partidos judiciales para su entrega a las nuevas zonas. |
-| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00866-00871.pdf#page=2) | [p. 867](gaceta-1891-p867.jpg) | El estado A asigna Carballino, Celanova y Ribadavia a **Ribadavia n.º 59**. Es una segunda pista para localizar el expediente. |
-| [21/02/1893](https://www.boe.es/datos/pdfs/BOE//1893/052/A00646-00646.pdf#page=1) | [p. 646](gaceta-1893-p646.jpg) | El cuadro de 1893 ya incluye la zona de Ribadavia con el n.º 59. Corresponde a otro reemplazo. |
-| [29/07/1895](https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1) | [p. 367](gaceta-1895-p367.jpg) | El decreto sobre refuerzos para Cuba menciona a reservistas del **reemplazo de 1891**. Jesús habría pertenecido ordinariamente al de 1890, aunque la concentración fuese en 1891. Este decreto no documenta su embarque. |
+| [28/02/1881](https://www.boe.es/datos/pdfs/BOE/1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | La referencia geográfica «San Amaro, partido de Carballino» aparece en un anuncio sobre otra persona. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Inscripción a los 18 años en el municipio de residencia de los padres y alistamiento ordinario el año de cumplir 19. Para Jesús serían 1889 y 1890. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Ultramar admitía voluntarios y reenganchados. Si faltaban hombres se recurría al sorteo. Para los no voluntarios la ley fijaba cuatro años desde el embarque. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=7) | [p. 121](gaceta-1885-p121-art139.jpg) | Arts. 139–140. El acta consignaba nombres y números. El jefe de la caja recibía copia de la lista ordenada por número. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE/1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. Los números más bajos de cada caja cubrían el cupo de Ultramar. Faltan el número de Jesús y su destino efectivo. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Arts. 123–124 reformados. Las comisiones provinciales remitían relaciones por pueblos con los dos apellidos del mozo y los nombres de sus padres. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art128.jpg) | Art. 128. Dos ejemplares de las relaciones, uno para la caja y otro para el comisionado. Si el mozo ya servía voluntariamente, debían constar cuerpo y arma. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art130.jpg) | Arts. 130–131. El pase del mozo llevaba su número de sorteo. Su presencia en la entrega en caja era voluntaria. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art134.jpg) | Arts. 133–134. El número se anotaba en la filiación. Los expedientes pendientes de resolución pasaban al año siguiente. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE/1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | Final del art. 135. El comisionado del ayuntamiento debía anotar en la relación nominal el número obtenido por cada mozo. |
+| [05/05/1889](https://www.boe.es/datos/pdfs/BOE/1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | El cuadro del distrito militar de Galicia agrupa todos los ayuntamientos del partido de Carballino en **Vigo n.º 36**. |
+| [24/11/1890](https://www.boe.es/datos/pdfs/BOE/1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | La entrega en caja del reemplazo de 1890 estaba prevista para el 13 de diciembre. |
+| [17/02/1891](https://www.boe.es/datos/pdfs/BOE/1891/048/A00507-00507.pdf#page=1) | [p. 507](gaceta-1891-p507.jpg) | La orden sitúa las operaciones del sorteo desde el 14 de diciembre de 1890 y convoca a los destinados a servicio activo el **5 de marzo de 1891**. Fila 36, Vigo, sobre 1.233 mozos computados, 566 plazas para la Península y 113 para Ultramar. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE/1891/353/A00861-00863.pdf#page=3) | [p. 863](gaceta-1891-p863.jpg) | Arts. transitorios 1–2. La reorganización prevista para el 1 de julio de 1892 ordenó preparar la documentación por partidos judiciales para su entrega a las nuevas zonas. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE/1891/353/A00866-00871.pdf#page=2) | [p. 867](gaceta-1891-p867.jpg) | El estado A asigna Carballino, Celanova y Ribadavia a **Ribadavia n.º 59**. Es una segunda pista para localizar el expediente. |
+| [21/02/1893](https://www.boe.es/datos/pdfs/BOE/1893/052/A00646-00646.pdf#page=1) | [p. 646](gaceta-1893-p646.jpg) | El cuadro de 1893 ya incluye la zona de Ribadavia con el n.º 59. Corresponde a otro reemplazo. |
+| [29/07/1895](https://www.boe.es/datos/pdfs/BOE/1895/210/A00367-00367.pdf#page=1) | [p. 367](gaceta-1895-p367.jpg) | El decreto sobre refuerzos para Cuba menciona a reservistas del **reemplazo de 1891**. Jesús habría pertenecido ordinariamente al de 1890, aunque la concentración fuese en 1891. Este decreto no documenta su embarque. |
 
 **La fecha del viaje sigue abierta.** Un embarque en 1891 habría permitido cumplir cuatro años de servicio hacia 1895. La ley también admitía el enganche voluntario y el envío de unidades en guerra. Ultramar incluía otros destinos además de Cuba. Los cupos por sí solos no permiten elegir entre esas posibilidades.
 
@@ -118,7 +118,7 @@ El Censo-Guía indica el correo `agm_guadalajara@et.mde.es`.
 
 **Se desconoce desde dónde y cuándo salió Jesús Mosquera Seijo.** Vigo n.º 36 era una zona de reclutamiento. Para averiguar el destino individual sigue siendo prioritaria la copia militar del sorteo de 1890. Las fuentes siguientes (S13) permiten buscar el viaje por otra vía.
 
-La [Real orden circular publicada el 14 de enero de 1896, p. 159](https://www.boe.es/datos/pdfs/BOE//1896/014/A00159-00159.pdf#page=1) regulaba la presentación de voluntarios por particulares para servir en Cuba. No consta que Jesús se acogiera a ella. Tampoco permite reconstruir un posible embarque de 1891.
+La [Real orden circular publicada el 14 de enero de 1896, p. 159](https://www.boe.es/datos/pdfs/BOE/1896/014/A00159-00159.pdf#page=1) regulaba la presentación de voluntarios por particulares para servir en Cuba. No consta que Jesús se acogiera a ella. Tampoco permite reconstruir un posible embarque de 1891.
 
 | Recorte de la *Gaceta de Madrid* | Qué se puede comprobar |
 |---|---|
@@ -131,7 +131,7 @@ La [Real orden circular publicada el 14 de enero de 1896, p. 159](https://www.bo
 1. **Segovia.** Los [Depósitos de Bandera y Embarque para Ultramar](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579064) (`ES.40194.AGMS/14`) reúnen **70 legajos en total** para Barcelona, Cádiz, Coruña, Málaga, Palma, Santander y Valencia. La ficha no da fechas extremas ni reparte los legajos por puerto. [XML oficial](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579064) · [copia](../catalogo/segovia-579064.xml).
 2. **Madrid.** Si aparece una fecha, un buque o una unidad, consultar las relaciones mecanografiadas de las cajas de la [Capitanía General de Cuba](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=579427) (`ES.28079.AGMM/9`). El fondo incluye correspondencia sobre transportes. Los años 1770–1902 y las cajas 3308–5127 corresponden al fondo completo. [XML oficial](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=579427) · [copia](../catalogo/madrid-579427.xml).
 
-**Coincidencia descartada.** Al buscar «Jesús Mosquera», «Mosquera Seijo» y «Mosquera y Seijo» en la [Gaceta](https://www.boe.es/buscar/gazeta.php) entre 1891 y 1898 apareció «Jesús Mosquera V. Pimentel», n.º 525. El [encabezado de la p. 1104](gaceta-1898-p1104.jpg) identifica la lista como aspirantes admitidos a las oposiciones al Cuerpo de Abogados del Estado. El [nombre de la p. 1105](gaceta-1898-p1105.jpg) no coincide en los apellidos. Véanse los originales del 31 de marzo de 1898 ([p. 1104](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=1) y [p. 1105](https://www.boe.es/datos/pdfs/BOE//1898/090/A01104-01105.pdf#page=2)). La búsqueda de texto puede omitir nombres.
+**Coincidencia descartada.** Al buscar «Jesús Mosquera», «Mosquera Seijo» y «Mosquera y Seijo» en la [Gaceta](https://www.boe.es/buscar/gazeta.php) entre 1891 y 1898 apareció «Jesús Mosquera V. Pimentel», n.º 525. El [encabezado de la p. 1104](gaceta-1898-p1104.jpg) identifica la lista como aspirantes admitidos a las oposiciones al Cuerpo de Abogados del Estado. El [nombre de la p. 1105](gaceta-1898-p1105.jpg) no coincide en los apellidos. Véanse los originales del 31 de marzo de 1898 ([p. 1104](https://www.boe.es/datos/pdfs/BOE/1898/090/A01104-01105.pdf#page=1) y [p. 1105](https://www.boe.es/datos/pdfs/BOE/1898/090/A01104-01105.pdf#page=2)). La búsqueda de texto puede omitir nombres.
 
 **Borrador sin enviar para el [Archivo General Militar de Segovia](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=48705)** (`agmsegovia@et.mde.es`)
 
@@ -149,13 +149,13 @@ La referencia de [San Amaro a Carballino](gaceta-1881-p579.jpg) orienta la búsq
 |---|---|---|
 | [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1a.jpg) | Ley del Notariado, art. 33. Índices mensuales con el número de protocolo. |
 | [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1b.jpg) | Continuación del art. 33. Otorgantes, testigos, fecha y objeto del acto. |
-| [10/03/1903](https://www.boe.es/datos/pdfs/BOE//1903/069/A01007-01012.pdf#page=5) | [p. 1011](gaceta-1903-p1011.jpg) | Distrito de Carballino. Una notaría en Carballino, otra en Boborás y otra en Cea. |
-| [15/08/1907](https://www.boe.es/datos/pdfs/BOE//1907/227/A00673-00676.pdf#page=3) | [p. 675](gaceta-1907-p675.jpg) | Se mantienen las tres plazas. |
-| [01/08/1915](https://www.boe.es/datos/pdfs/BOE//1915/213/A00314-00319.pdf#page=4) | [p. 317](gaceta-1915-p317.jpg) | Se mantienen las tres plazas. |
-| [31/03/1915](https://www.boe.es/datos/pdfs/BOE//1915/090/A00953-00954.pdf#page=2) | [p. 954](gaceta-1915-p954.jpg) | Nombramiento de José Asiaín y Rioja para Boborás. |
-| [27/09/1916](https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2) | [p. 643](gaceta-1916-p643.jpg) | Traslado de José Asiaín y Rioja de Boborás a Rótova. |
-| [18/12/1916](https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1) | [p. 666](gaceta-1916-p666.jpg) | Nombramiento de José Bermúdez Mosquera para Boborás, procedente de Leiro. |
-| [14/04/1917](https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2) | [p. 114](gaceta-1917-p114.jpg) | Reglamento provisional, art. 200. Incluye lugar de otorgamiento y vecindad o domicilio habitual de los otorgantes. |
+| [10/03/1903](https://www.boe.es/datos/pdfs/BOE/1903/069/A01007-01012.pdf#page=5) | [p. 1011](gaceta-1903-p1011.jpg) | Distrito de Carballino. Una notaría en Carballino, otra en Boborás y otra en Cea. |
+| [15/08/1907](https://www.boe.es/datos/pdfs/BOE/1907/227/A00673-00676.pdf#page=3) | [p. 675](gaceta-1907-p675.jpg) | Se mantienen las tres plazas. |
+| [01/08/1915](https://www.boe.es/datos/pdfs/BOE/1915/213/A00314-00319.pdf#page=4) | [p. 317](gaceta-1915-p317.jpg) | Se mantienen las tres plazas. |
+| [31/03/1915](https://www.boe.es/datos/pdfs/BOE/1915/090/A00953-00954.pdf#page=2) | [p. 954](gaceta-1915-p954.jpg) | Nombramiento de José Asiaín y Rioja para Boborás. |
+| [27/09/1916](https://www.boe.es/datos/pdfs/BOE/1916/271/A00642-00643.pdf#page=2) | [p. 643](gaceta-1916-p643.jpg) | Traslado de José Asiaín y Rioja de Boborás a Rótova. |
+| [18/12/1916](https://www.boe.es/datos/pdfs/BOE/1916/353/A00666-00666.pdf#page=1) | [p. 666](gaceta-1916-p666.jpg) | Nombramiento de José Bermúdez Mosquera para Boborás, procedente de Leiro. |
+| [14/04/1917](https://www.boe.es/datos/pdfs/BOE/1917/104/A00113-00116.pdf#page=2) | [p. 114](gaceta-1917-p114.jpg) | Reglamento provisional, art. 200. Incluye lugar de otorgamiento y vecindad o domicilio habitual de los otorgantes. |
 
 **Otra forma de acotar las fechas.** El árbol de Geneanet `seixalbo` sitúa en 1916 la **boda de Emilio y Dolores Vázquez**. Conviene buscar la partida en San Amaro y Eiras. Si indica expresamente si Gabriel y Benita vivían, permitiría acotar la búsqueda de cada defunción. El silencio de la partida dejaría abierta la cuestión.
 
@@ -167,9 +167,9 @@ La referencia de [San Amaro a Carballino](gaceta-1881-p579.jpg) orienta la búsq
 
 **¿Cuándo nació Antonio Mosquera Vega?** Una vía para buscar la fecha en España es localizar a la familia en A Batundeira tras el regreso de Cuba. El primer objetivo es la hoja del **1 de diciembre de 1924**. Se han localizado los modelos oficiales y las referencias de archivo (S14). Falta confirmar que se conserve la hoja de Velle.
 
-- **Hoja familiar.** El [modelo 3 de la Gaceta del 22 de noviembre de 1924, p. 858](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=6) ([recorte](gaceta-1924-p858.jpg)) pedía la parroquia en Galicia, ambos apellidos, fecha de nacimiento, parentesco y tiempo de residencia en el municipio. Si se desconocían el día y el mes, bastaba el año. Para los nacidos en el extranjero solo se pedía el país como lugar de nacimiento. El tiempo en Ourense podría acotar el traslado al municipio, sin fechar por sí solo el viaje desde Cuba.
-- **Libro del padrón.** Si falta la hoja, el [modelo 4, p. 859](https://www.boe.es/datos/pdfs/BOE//1924/327/A00853-00861.pdf#page=7) ([recorte](gaceta-1924-p859.jpg)) también incluía fecha de nacimiento, parentesco, residencia y número de hoja. Comparar lo declarado para Jesusa con el 14 de septiembre de 1916 de [PDF p. 9, Libro p. 6](memorandum-p09.jpg) y el año 1914 de [PDF p. 49, Libro p. 170](memorandum-p49.jpg). El padrón solo refleja el hogar en esa fecha y no permite contar todos los hijos que tuvo el matrimonio.
-- **Municipio.** Una [relación de escuelas del 26 de julio de 1925, p. 618](https://www.boe.es/datos/pdfs/BOE//1925/207/A00611-00622.pdf#page=8) ([recorte](gaceta-1925-p618.jpg)) sitúa Velle en el Ayuntamiento de Orense. La fila repite con «Ídem» el ayuntamiento y la provincia de la fila anterior, Rairo.
+- **Hoja familiar.** El [modelo 3 de la Gaceta del 22 de noviembre de 1924, p. 858](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=6) ([recorte](gaceta-1924-p858.jpg)) pedía la parroquia en Galicia, ambos apellidos, fecha de nacimiento, parentesco y tiempo de residencia en el municipio. Si se desconocían el día y el mes, bastaba el año. Para los nacidos en el extranjero solo se pedía el país como lugar de nacimiento. El tiempo en Ourense podría acotar el traslado al municipio, sin fechar por sí solo el viaje desde Cuba.
+- **Libro del padrón.** Si falta la hoja, el [modelo 4, p. 859](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=7) ([recorte](gaceta-1924-p859.jpg)) también incluía fecha de nacimiento, parentesco, residencia y número de hoja. Comparar lo declarado para Jesusa con el 14 de septiembre de 1916 de [PDF p. 9, Libro p. 6](memorandum-p09.jpg) y el año 1914 de [PDF p. 49, Libro p. 170](memorandum-p49.jpg). El padrón solo refleja el hogar en esa fecha y no permite contar todos los hijos que tuvo el matrimonio.
+- **Municipio.** Una [relación de escuelas del 26 de julio de 1925, p. 618](https://www.boe.es/datos/pdfs/BOE/1925/207/A00611-00622.pdf#page=8) ([recorte](gaceta-1925-p618.jpg)) sitúa Velle en el Ayuntamiento de Orense. La fila repite con «Ídem» el ayuntamiento y la provincia de la fila anterior, Rairo.
 
 El [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751) figura en el Censo-Guía con estas series. Los intervalos del XML son fechas extremas. La ficha no detalla los años ni las parroquias conservadas.
 

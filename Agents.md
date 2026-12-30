@@ -2,7 +2,7 @@
 
 ## Bilingual Synchronization (Required)
 
-Both the narrative genealogy tree, the repository README, and the FAQ are maintained in two parallel language editions:
+Both the narrative genealogy tree, the repository README, the FAQ, and the documentary evidence index are maintained in two parallel language editions:
 
 - **Genealogy Tree:**
   - **English:** `tree/mosquera-tree_en.md`
@@ -13,8 +13,11 @@ Both the narrative genealogy tree, the repository README, and the FAQ are mainta
 - **Frequently Asked Questions (FAQ):**
   - **Spanish (primary):** `FAQ.md`
   - **English:** `FAQ.en.md`
+- **Documentary Evidence Index:**
+  - **Spanish (primary):** `docs/evidencias/README.md`
+  - **English:** `docs/evidencias/README.en.md`
 
-**Rule:** Whenever you add, edit, correct, or restructure any content in one language edition of the tree, README, or FAQ (new individuals, dates, places, biographical notes, Mermaid diagrams, citations, discrepancy notes, or research next steps), you **MUST** apply the exact same semantic change to its counterpart file in the same update so that all pairs always remain 100% in sync.
+**Rule:** Whenever you add, edit, correct, or restructure any content in one language edition of the tree, README, FAQ, or evidence index (new individuals, dates, places, biographical notes, Mermaid diagrams, citations, discrepancy notes, or research next steps), you **MUST** apply the exact same semantic change to its counterpart file in the same update so that all pairs always remain 100% in sync.
 
 ## Structured Data Consistency
 
