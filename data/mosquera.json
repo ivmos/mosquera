@@ -142,6 +142,12 @@
           },
           {
             "date": "13/07/1885",
+            "page": "121",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=7",
+            "excerpt": "docs/evidencias/gaceta-1885-p121-art139.jpg"
+          },
+          {
+            "date": "13/07/1885",
             "page": "122",
             "url": "https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8",
             "excerpt": "docs/evidencias/gaceta-1885-p122.jpg"
@@ -151,6 +157,24 @@
             "page": "564",
             "url": "https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1",
             "excerpt": "docs/evidencias/gaceta-1888-p564.jpg"
+          },
+          {
+            "date": "22/11/1888",
+            "page": "564",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1888-p564-art128.jpg"
+          },
+          {
+            "date": "22/11/1888",
+            "page": "564",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1888-p564-art130.jpg"
+          },
+          {
+            "date": "22/11/1888",
+            "page": "564",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1888-p564-art134.jpg"
           },
           {
             "date": "22/11/1888",
@@ -260,6 +284,61 @@
             "page": "114",
             "url": "https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2",
             "excerpt": "docs/evidencias/gaceta-1917-p114.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S12",
+        "title": "Censo-Guía de Archivos de España e Iberoamérica. San Amaro y Archivo General Militar de Guadalajara",
+        "author": "Ministerio de Cultura",
+        "scope": "Catalogue descriptions only. The listed San Amaro draft series starts in 1924. Survival of the 1890 records remains unconfirmed.",
+        "records": [
+          {
+            "title": "LIBROS DE QUINTAS",
+            "reference": "ES.32074.AM/1.7",
+            "dates": "1924/1990",
+            "extent": "65 legajos",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113116&eventDescendiente=descendienteDetail",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113116",
+            "file": "docs/catalogo/san-amaro-113116.xml"
+          },
+          {
+            "title": "PADRONES",
+            "reference": "ES.32074.AM/1.5",
+            "dates": "1924/1989",
+            "extent": "12 libros, 64 legajos",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113114&eventDescendiente=descendienteDetail",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113114",
+            "file": "docs/catalogo/san-amaro-113114.xml"
+          },
+          {
+            "title": "LIBROS DE ACTAS DEL PLENO",
+            "reference": "ES.32074.AM/1.2",
+            "dates": "1901/1989",
+            "extent": "25 libros, 1 legajo",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113112&eventDescendiente=descendienteDetail",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113112",
+            "file": "docs/catalogo/san-amaro-113112.xml"
+          },
+          {
+            "title": "2.1.31 CAJA DE RECLUTA. ORENSE",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758231&eventDescendiente=descendienteDetail"
+          },
+          {
+            "title": "2.2.32 ZONA DE RECLUTAMIENTO. ORENSE",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758309&eventDescendiente=descendienteDetail"
+          },
+          {
+            "title": "2.1.32 CAJA DE RECLUTA. PONTEVEDRA",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758232&eventDescendiente=descendienteDetail"
+          },
+          {
+            "title": "2.2.36 ZONA DE RECLUTAMIENTO. PONTEVEDRA",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758313&eventDescendiente=descendienteDetail"
+          },
+          {
+            "title": "Archivo General Militar de Guadalajara",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=49349"
           }
         ]
       }
@@ -1415,7 +1494,7 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located.",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
         "PDF pp. 67-68 (Anexos pp. 5-6)",
@@ -1423,7 +1502,8 @@
       ],
       "context_sources": [
         "S10",
-        "S11"
+        "S11",
+        "S12"
       ]
     },
     {

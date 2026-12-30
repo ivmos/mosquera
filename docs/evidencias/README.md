@@ -75,8 +75,12 @@ Los recortes proceden del [libro de Albino](../mosquera.pdf). Las páginas del l
 | [28/02/1881](https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | La referencia geográfica «San Amaro, partido de Carballino» aparece en un anuncio sobre otra persona. |
 | [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Inscripción a los 18 años en el municipio de residencia de los padres y alistamiento ordinario el año de cumplir 19. Para Jesús serían 1889 y 1890. |
 | [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Ultramar admitía voluntarios y reenganchados. Si faltaban hombres se recurría al sorteo. Para los no voluntarios la ley fijaba cuatro años desde el embarque. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=7) | [p. 121](gaceta-1885-p121-art139.jpg) | Arts. 139–140. El acta consignaba nombres y números. El jefe de la caja recibía copia de la lista ordenada por número. |
 | [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. Los números más bajos de cada caja cubrían el cupo de Ultramar. Faltan el número de Jesús y su destino efectivo. |
 | [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Arts. 123–124 reformados. Las comisiones provinciales remitían relaciones por pueblos con los dos apellidos del mozo y los nombres de sus padres. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art128.jpg) | Art. 128. Dos ejemplares de las relaciones, uno para la caja y otro para el comisionado. Si el mozo ya servía voluntariamente, debían constar cuerpo y arma. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art130.jpg) | Arts. 130–131. El pase del mozo llevaba su número de sorteo. Su presencia en la entrega en caja era voluntaria. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art134.jpg) | Arts. 133–134. El número se anotaba en la filiación. Los expedientes pendientes de resolución pasaban al año siguiente. |
 | [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | Final del art. 135. El comisionado del ayuntamiento debía anotar en la relación nominal el número obtenido por cada mozo. |
 | [05/05/1889](https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | El cuadro del distrito militar de Galicia agrupa todos los ayuntamientos del partido de Carballino en **Vigo n.º 36**. |
 | [24/11/1890](https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | La entrega en caja del reemplazo de 1890 estaba prevista para el 13 de diciembre. |
@@ -90,11 +94,25 @@ Los recortes proceden del [libro de Albino](../mosquera.pdf). Las páginas del l
 
 **Búsqueda nominal.** En el [buscador histórico del BOE](https://www.boe.es/buscar/gazeta.php) se buscaron «Jesús Mosquera Seijo», «Jesús Mosquera y Seijo», «Mosquera Seijo», «Mosquera Seyjo» y «Mosquera Seixo» entre 1880 y 1949. No se localizó una coincidencia verificable. El reconocimiento automático del texto puede omitir nombres.
 
-**Documento prioritario.** Localizar, si se conserva, la relación nominal de San Amaro para el reemplazo de 1890 con el número anotado por el comisionado. Cotejarla con la filiación de la caja y buscar la unidad, las fechas de alta y baja y las anotaciones de embarque. La orden de traslado de expedientes permite seguir la pista hacia Ribadavia, aunque se desconoce dónde se conserva hoy la ficha de Jesús.
+### Dónde buscar el sorteo de Jesús
 
-### Texto para solicitar la búsqueda al archivo
+**La serie de quintas catalogada empieza en 1924.** El Censo-Guía del Ministerio de Cultura describe estas series del Archivo Municipal de San Amaro. La ficha indica el volumen y el campo `unitdate` del XML da las fechas. Ninguna de las tres series cubre 1890. La descripción de 2003 deja abierta la posibilidad de documentación anterior sin catalogar o trasladada.
 
-> Busco la relación de mozos del reemplazo de 1890 y el número de sorteo de Jesús Mosquera Seijo (también Jesús Mosquera y Seijo), nacido el 26 o 27 de enero de 1871 en Santa Eugenia de Eiras, San Amaro, partido de Carballino, provincia de Orense. Era hijo de Gabriel Mosquera y Benita Seijo. ¿Podrían comprobar los expedientes municipales, incluida la inscripción de 1889, e indicarme la signatura o facilitarme copia del asiento si se conserva? Me interesan en particular la caja, el cuerpo de destino, la asignación a Ultramar y cualquier anotación de embarque o licencia. En caso de traslado de la documentación, agradecería conocer el archivo de destino.
+| Serie y ficha | Código de referencia | Fechas según el XML | Volumen |
+|---|---|---|---|
+| [Libros de quintas](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113116&eventDescendiente=descendienteDetail) | `ES.32074.AM/1.7` | [1924–1990](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113116) · [copia](../catalogo/san-amaro-113116.xml) | 65 legajos |
+| [Padrones](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113114&eventDescendiente=descendienteDetail) | `ES.32074.AM/1.5` | [1924–1989](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113114) · [copia](../catalogo/san-amaro-113114.xml) | 12 libros, 64 legajos |
+| [Libros de actas del pleno](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113112&eventDescendiente=descendienteDetail) | `ES.32074.AM/1.2` | [1901–1989](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113112) · [copia](../catalogo/san-amaro-113112.xml) | 25 libros, 1 legajo |
+
+**Primera consulta.** El [Archivo General Militar de Guadalajara](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=49349) describe cuatro fondos de reclutamiento de interés, [Orense, caja](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758231&eventDescendiente=descendienteDetail), [Orense, zona](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758309&eventDescendiente=descendienteDetail), [Pontevedra, caja](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758232&eventDescendiente=descendienteDetail) y [Pontevedra, zona](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758313&eventDescendiente=descendienteDetail). Las cuatro fichas carecen de fechas. Conviene preguntar si conservan documentación de **Vigo n.º 36** o de su posible traslado a **Ribadavia n.º 59**. Los números de clasificación del catálogo son distintos de los números históricos de zona.
+
+**Cómo comprobar la identidad.** Si Jesús entró en el sorteo de diciembre de 1890, la copia de la lista de la caja permitiría buscar su número y cotejarlo con la filiación del mismo sorteo. Comprobar ambos apellidos, el municipio y los padres antes de atribuirle una unidad. El mozo podía figurar en la lista sin acudir a Vigo. El destino asignado y el viaje efectivo deben comprobarse por separado, por ejemplo con la filiación y una lista de embarque.
+
+### Consulta preparada para Guadalajara
+
+El Censo-Guía indica el correo `agm_guadalajara@et.mde.es`.
+
+> Busco la filiación de Jesús Mosquera Seijo (también Mosquera y Seijo), hijo de Gabriel Mosquera y Benita Seijo, nacido el 26 o 27 de enero de 1871 en Santa Eugenia de Eiras, San Amaro, partido de Carballino, Orense. ¿Conservan la relación de San Amaro, el acta o la lista numerada del sorteo de diciembre de 1890 de la zona de Vigo n.º 36, o expedientes trasladados a Ribadavia n.º 59? Si figura como voluntario, me interesan el cuerpo y el arma. Agradecería la signatura, las anotaciones de destino, embarque y licencia o, si la documentación se transfirió, el archivo de destino.
 
 ## La venta de las tierras de Eiras
 

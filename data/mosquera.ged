@@ -89,8 +89,12 @@
 1 NOTE 28/02/1881 p. 579 - docs/evidencias/gaceta-1881-p579.jpg - https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2
 1 NOTE 13/07/1885 p. 116 - docs/evidencias/gaceta-1885-p116.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2
 1 NOTE 13/07/1885 p. 116 - docs/evidencias/gaceta-1885-p116-servicio.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2
+1 NOTE 13/07/1885 p. 121 - docs/evidencias/gaceta-1885-p121-art139.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=7
 1 NOTE 13/07/1885 p. 122 - docs/evidencias/gaceta-1885-p122.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8
 1 NOTE 22/11/1888 p. 564 - docs/evidencias/gaceta-1888-p564.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1
+1 NOTE 22/11/1888 p. 564 - docs/evidencias/gaceta-1888-p564-art128.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1
+1 NOTE 22/11/1888 p. 564 - docs/evidencias/gaceta-1888-p564-art130.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1
+1 NOTE 22/11/1888 p. 564 - docs/evidencias/gaceta-1888-p564-art134.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1
 1 NOTE 22/11/1888 p. 565 - docs/evidencias/gaceta-1888-p565.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2
 1 NOTE 05/05/1889 p. 381 - docs/evidencias/gaceta-1889-p381.jpg - https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2
 1 NOTE 24/11/1890 p. 633 - docs/evidencias/gaceta-1890-p633.jpg - https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1
@@ -849,7 +853,8 @@
 2 CONC ck Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bo
 2 CONC ught Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús with
 2 CONC drew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albi
-2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located.
+2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
+2 CONC d. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).
 1 FAMC @F21@
 1 FAMS @F23@
 1 SOUR @S1@
@@ -859,6 +864,8 @@
 2 PAGE PDF pp. 67-68 (Anexos pp. 5-6)
 1 SOUR @S10@
 2 PAGE Recruitment context only. See 1885 arts. 26-27, 1889 p. 381, 1891 pp. 507, 863, 867.
+1 SOUR @S12@
+2 PAGE Catalogue context only. San Amaro ES.32074.AM/1.7 and Guadalajara recruitment collections.
 1 SOUR @S11@
 2 PAGE Context only. Notarial indexes and offices, no individual deed.
 0 @I60@ INDI
@@ -2770,4 +2777,22 @@
 1 NOTE 27/09/1916 p. 643 - docs/evidencias/gaceta-1916-p643.jpg - https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2
 1 NOTE 18/12/1916 p. 666 - docs/evidencias/gaceta-1916-p666.jpg - https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1
 1 NOTE 14/04/1917 p. 114 - docs/evidencias/gaceta-1917-p114.jpg - https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2
+0 @S12@ SOUR
+1 TITL Censo-Guía de Archivos de España e Iberoamérica. San Amaro y Archivo General Militar de Guadalajara
+1 AUTH Ministerio de Cultura
+1 NOTE Catalogue descriptions only. The listed San Amaro draft series starts in 1924. Survival of the 1890 records remains unconfirmed.
+1 NOTE LIBROS DE QUINTAS - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113116&eventDescendiente=descendienteDetail
+1 NOTE ES.32074.AM/1.7 - 1924/1990 - 65 legajos - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113116
+1 NOTE docs/catalogo/san-amaro-113116.xml
+1 NOTE PADRONES - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113114&eventDescendiente=descendienteDetail
+1 NOTE ES.32074.AM/1.5 - 1924/1989 - 12 libros, 64 legajos - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113114
+1 NOTE docs/catalogo/san-amaro-113114.xml
+1 NOTE LIBROS DE ACTAS DEL PLENO - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113112&eventDescendiente=descendienteDetail
+1 NOTE ES.32074.AM/1.2 - 1901/1989 - 25 libros, 1 legajo - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113112
+1 NOTE docs/catalogo/san-amaro-113112.xml
+1 NOTE 2.1.31 CAJA DE RECLUTA. ORENSE - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758231&eventDescendiente=descendienteDetail
+1 NOTE 2.2.32 ZONA DE RECLUTAMIENTO. ORENSE - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758309&eventDescendiente=descendienteDetail
+1 NOTE 2.1.32 CAJA DE RECLUTA. PONTEVEDRA - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758232&eventDescendiente=descendienteDetail
+1 NOTE 2.2.36 ZONA DE RECLUTAMIENTO. PONTEVEDRA - https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758313&eventDescendiente=descendienteDetail
+1 NOTE Archivo General Militar de Guadalajara - https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=49349
 0 TRLR

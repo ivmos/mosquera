@@ -75,8 +75,12 @@ These excerpts come from [Albino’s book](../mosquera.pdf). The book pages cont
 | [28/02/1881](https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | The place reference “San Amaro, partido de Carballino” occurs in a notice about someone else. |
 | [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Registration at 18 where the parents lived and normal enlistment in the year of the 19th birthday. For Jesús these would be 1889 and 1890. |
 | [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Overseas service included volunteers and reenlisted men. The draw filled shortages. The law prescribed four years from embarkation for non-volunteers. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=7) | [p. 121](gaceta-1885-p121-art139.jpg) | Arts. 139–140. The minutes recorded names and numbers. The head of the recruitment office received a copy of the numbered list. |
 | [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. The lowest numbers in each recruiting office filled the overseas quota. Jesús’s number and actual posting remain unknown. |
 | [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Amended arts. 123–124. Provincial commissions sent lists by municipality with both surnames of the recruit and the names of his parents. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art128.jpg) | Art. 128. Two copies of the lists, one for the recruitment office and one for the municipal representative. For men already serving voluntarily, the unit and branch were required. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art130.jpg) | Arts. 130–131. The recruit’s pass bore his draw number. Attendance at registration with the recruitment office was optional. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564-art134.jpg) | Arts. 133–134. The draw number was entered on the personal record. Unresolved cases were carried over to the following year. |
 | [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | End of art. 135. The municipal representative had to record each man’s draw number on the list of names. |
 | [05/05/1889](https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | The Galicia military district table places all municipalities in the Carballino judicial district in **Vigo No. 36**. |
 | [24/11/1890](https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | The 1890 intake was scheduled for transfer to the recruiting office on 13 December. |
@@ -90,11 +94,25 @@ These excerpts come from [Albino’s book](../mosquera.pdf). The book pages cont
 
 **Name search.** The [historical BOE search](https://www.boe.es/buscar/gazeta.php) was queried for “Jesús Mosquera Seijo”, “Jesús Mosquera y Seijo”, “Mosquera Seijo”, “Mosquera Seyjo” and “Mosquera Seixo” between 1880 and 1949. No verifiable match was found. Automated text recognition can miss names.
 
-**Priority record.** Locate the San Amaro list for the 1890 intake, if it survives, with the draw number entered by the municipal representative. Compare it with the recruiting office’s personal record and look for the unit, enlistment, discharge and embarkation details. The transfer order points to Ribadavia, although the present whereabouts of Jesús’s record remain unknown.
+### Where to look for the draw record
 
-### Suggested archive enquiry
+**The catalogued draft series starts too late.** Spain’s Ministry of Culture lists the following series at the San Amaro municipal archive. The catalogue entry gives the extent and the XML `unitdate` field gives the dates. None of the three series covers 1890. The 2003 description leaves open the possibility of earlier uncatalogued or transferred records.
 
-> I am seeking the 1890 recruitment list and draw number for Jesús Mosquera Seijo (also Jesús Mosquera y Seijo), born on 26 or 27 January 1871 in Santa Eugenia de Eiras, San Amaro, judicial district of Carballino, province of Orense. His parents were Gabriel Mosquera and Benita Seijo. Could you check the municipal records, including registration in 1889, and provide a reference or copy of his entry if it survives? I am particularly interested in the recruiting office, unit, overseas posting and any record of embarkation or discharge. If the records were transferred, I would appreciate the name of the receiving archive.
+| Series and catalogue entry | Reference code | Dates in the XML | Extent |
+|---|---|---|---|
+| [Libros de quintas](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113116&eventDescendiente=descendienteDetail) | `ES.32074.AM/1.7` | [1924–1990](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113116) · [copy](../catalogo/san-amaro-113116.xml) | 65 bundles |
+| [Padrones](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113114&eventDescendiente=descendienteDetail) | `ES.32074.AM/1.5` | [1924–1989](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113114) · [copy](../catalogo/san-amaro-113114.xml) | 12 volumes, 64 bundles |
+| [Libros de actas del pleno](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=24638&id=113112&eventDescendiente=descendienteDetail) | `ES.32074.AM/1.2` | [1901–1989](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113112) · [copy](../catalogo/san-amaro-113112.xml) | 25 volumes, 1 bundle |
+
+**First enquiry.** The [Archivo General Militar de Guadalajara](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=49349) lists the recruitment [office in Orense](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758231&eventDescendiente=descendienteDetail), [Orense zone](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758309&eventDescendiente=descendienteDetail), [office in Pontevedra](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758232&eventDescendiente=descendienteDetail) and [Pontevedra zone](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?archivoId=49349&id=1758313&eventDescendiente=descendienteDetail). All four entries lack dates. Ask whether they include records from **Vigo No. 36** or files possibly transferred to **Ribadavia No. 59**. The catalogue classification numbers differ from the historical zone numbers.
+
+**How to verify identity.** If Jesús entered the December 1890 draw, the office copy of the list could provide his number for comparison with the personal record from that draw. Check both surnames, municipality and parents before assigning a unit. A man could appear on the list without attending in Vigo. Check the posting and the actual voyage separately, for example against the personal record and an embarkation list.
+
+### Draft enquiry for Guadalajara
+
+The Censo-Guía lists the email address `agm_guadalajara@et.mde.es`.
+
+> I am seeking the military record of Jesús Mosquera Seijo (also Mosquera y Seijo), son of Gabriel Mosquera and Benita Seijo, born on 26 or 27 January 1871 in Santa Eugenia de Eiras, San Amaro, Carballino district, Orense. Do you hold the San Amaro list, minutes or numbered list for the December 1890 draw in Vigo zone No. 36, or files transferred to Ribadavia No. 59? If listed as a volunteer, I would like to know his unit and branch. Please provide the reference, any posting, embarkation and discharge entries or, if transferred, the receiving archive.
 
 ## The sale of land in Eiras
 
