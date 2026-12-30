@@ -217,7 +217,7 @@ También se revisaron la [cantera de Rega do Cego](https://www.boe.es/boe/dias/1
 |---|---|
 | [![Miño y caminos de Velle antes de la presa](batundeira-1956-1957.jpg)](batundeira-1956-1957.jpg) | [![Presa de Velle y puente aguas arriba](batundeira-2023.jpg)](batundeira-2023.jpg) |
 
-Para usar el [comparador](../batundeira.html), abre el archivo HTML con la carpeta `evidencias` a su lado. Localiza la curva de la carretera abajo a la derecha y sigue los caminos hacia el Miño. El norte está arriba. Las imágenes cubren el mismo rectángulo de 1.200 × 1.000 m. La escala y el trazado de los caminos ayudan a comparar el paisaje. No se ha identificado una casa concreta en el vuelo ni se han delimitado las parcelas.
+Puedes abrir el [comparador interactivo online](https://ivmos.github.io/mosquera/batundeira.html) directamente en el navegador, o usar la copia local ([`batundeira.html`](../batundeira.html)) con la carpeta `evidencias` a su lado. Localiza la curva de la carretera abajo a la derecha y sigue los caminos hacia el Miño. El norte está arriba. Las imágenes cubren el mismo rectángulo de 1.200 × 1.000 m. La escala y el trazado de los caminos ayudan a comparar el paisaje. No se ha identificado una casa concreta en el vuelo ni se han delimitado las parcelas.
 
 **Las referencias de Albino**
 

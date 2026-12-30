@@ -1,7 +1,7 @@
 # Mosquera Family Tree
 
 > 🌐 **Language / Idioma:** English (current) · [Versión en español (README.md)](README.md)  
-> 🌳 **Interactive Tree on Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · ❓ **FAQ:** [FAQ.en.md](FAQ.en.md) · 🗂️ **Documentary evidence:** [docs/evidencias/README.en.md](docs/evidencias/README.en.md)  
+> 🌳 **Interactive Tree on Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · 🗺️ **A Batundeira Aerial Viewer:** [ivmos.github.io/mosquera/batundeira.html#en](https://ivmos.github.io/mosquera/batundeira.html#en) · ❓ **FAQ:** [FAQ.en.md](FAQ.en.md) · 🗂️ **Evidence:** [docs/evidencias/README.en.md](docs/evidencias/README.en.md)  
 > 🧭 **Quick jump:** [Find yourself](#-how-to-find-yourself-in-this-tree-for-relatives--researchers) · [Direct line](#-direct-paternal-line-path-to-repository-owner--connected-branches) · [Contents](#-repository-contents) · [Highlights](#-key-verification--research-highlights) · [Stats & heritage](#-statistics-timeline-map--family-heritage) · [Next steps](#-next-steps--future-research)
 
 > [!TIP]
@@ -40,7 +40,7 @@ There are **three ways** to explore the complete tree and find where you connect
 2. **Import the full tree into your own genealogy software (`GEDCOM` / `JSON`):**  
    Download [**data/mosquera.ged**](data/mosquera.ged) (standard GEDCOM 5.5.1 UTF-8, 198 people & 68 families) and import it into **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage**, or **MacFamilyTree** to match it against your own tree — or query [**data/mosquera.json**](data/mosquera.json) directly.
 3. **Read the branches and documentary evidence right here on GitHub:**  
-   Explore the full narrative genealogy ([tree/mosquera-tree_en.md](tree/mosquera-tree_en.md)), browse the [FAQ and kinship tables](FAQ.en.md), or open the [documentary evidence index](docs/evidencias/README.en.md) (parish excerpts, BOE, Gaceta de Madrid, and the [1944–2023 A Batundeira aerial comparison viewer](docs/batundeira.html)).
+   Explore the full narrative genealogy ([tree/mosquera-tree_en.md](tree/mosquera-tree_en.md)), browse the [FAQ and kinship tables](FAQ.en.md), open the [live 1944–2023 A Batundeira aerial comparison viewer](https://ivmos.github.io/mosquera/batundeira.html#en), or check the [documentary evidence index](docs/evidencias/README.en.md) (parish excerpts, BOE, and Gaceta de Madrid).
 
 **Quick branch finder by area & surnames — where might your family connect?**
 
@@ -119,7 +119,8 @@ flowchart TD
 | [Agents.md](Agents.md) | Repository instructions ensuring all four bilingual pairs (`README`, `tree/`, `FAQ`, `docs/evidencias/README`) and structured data stay synchronized. |
 | [docs/mosquera.pdf](docs/mosquera.pdf) | Scanned copy of Albino Sanjuán Mosquera's *Memorandum de Antecedentes Familiares* (90 pages). |
 | [Documentary evidence](docs/evidencias/README.en.md) · [ES](docs/evidencias/README.md) | Visual transcripts of Maruja's and Jesusa's notices, parish excerpts, BOE, Gaceta de Madrid, Censo-Guía (`docs/catalogo/`), and Galicia/Cuba archival sources. |
-| [docs/batundeira.html](docs/batundeira.html) | Interactive visual comparison viewer (open locally alongside `docs/evidencias/`) of **A Batundeira** across the 1944 MTN50 map, 1956–1957 American aerial survey, and 2023 PNOA orthophoto. |
+| [docs/batundeira.html](docs/batundeira.html) · [Open online](https://ivmos.github.io/mosquera/batundeira.html#en) | Interactive visual comparison viewer (published on GitHub Pages and also usable locally alongside `docs/evidencias/`) of **A Batundeira** across the 1944 MTN50 map, 1956–1957 American aerial survey, and 2023 PNOA orthophoto. |
+| [scripts/validate.py](scripts/validate.py) · [CI](.github/workflows/validate.yml) | Automated GitHub Actions validator checking `mosquera.json` / `mosquera.ged` integrity, links & anchors, GeoJSON validity, and bilingual parity on every Pull Request. |
 | [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) | Scanned copy of page 2878 of the *Gaceta Oficial de la República de Cuba* (8 Mar 1919, Internet Archive) with the Santiago de Cuba summons naming *Jesús Mosquera* (unconfirmed lead). |
 | [*Gaceta*, p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Havana post office, 27 Feb 1919 (`732 Mosquera Antonio`, unidentified). Source [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba) ([n163](https://archive.org/download/gacetaoficialdel1919cuba/page/n163.jpg), [n167](https://archive.org/download/gacetaoficialdel1919cuba/page/n167.jpg)). |
 

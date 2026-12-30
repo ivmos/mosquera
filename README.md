@@ -1,7 +1,7 @@
 # Árbol Genealógico de la Familia Mosquera
 
 > 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)  
-> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · ❓ **Preguntas frecuentes:** [FAQ.md](FAQ.md) · 🗂️ **Evidencias documentales:** [docs/evidencias/README.md](docs/evidencias/README.md)  
+> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · 🗺️ **Visor aéreo A Batundeira:** [ivmos.github.io/mosquera/batundeira.html](https://ivmos.github.io/mosquera/batundeira.html) · ❓ **FAQ:** [FAQ.md](FAQ.md) · 🗂️ **Evidencias:** [docs/evidencias/README.md](docs/evidencias/README.md)  
 > 🧭 **Acceso rápido:** [Cómo ubicarte](#-cómo-ubicarte-en-este-árbol-para-familiares-e-investigadores) · [Línea directa](#-línea-paterna-directa-recorrido-hacia-el-titular-y-ramas-conectadas) · [Contenido](#-contenido-del-repositorio) · [Hitos](#-hitos-de-verificación-y-hallazgos-destacados) · [Estadísticas y patrimonio](#-estadísticas-cronología-mapa-y-patrimonio-familiar) · [Próximos pasos](#-próximos-pasos-y-trabajo-futuro)
 
 > [!TIP]
@@ -40,7 +40,7 @@ Tienes **tres formas** de explorar el árbol completo y ubicarte en él:
 2. **Importar el árbol completo en tu propio programa de genealogía (`GEDCOM` / `JSON`):**  
    Descarga [**data/mosquera.ged**](data/mosquera.ged) (estándar GEDCOM 5.5.1 UTF-8, 198 personas y 68 familias) e impórtalo en **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage** o **MacFamilyTree** para cruzarlo con tu propio árbol; o consulta [**data/mosquera.json**](data/mosquera.json) directamente.
 3. **Explorar las ramas y documentos directamente aquí en GitHub:**  
-   Lee el árbol narrativo completo ([tree/mosquera-tree_es.md](tree/mosquera-tree_es.md)), consulta las [preguntas frecuentes y tablas de parentesco](FAQ.md) o revisa el [índice de evidencias documentales](docs/evidencias/README.md) (con extractos de partidas, BOE, Gaceta de Madrid y el [comparador aéreo de A Batundeira 1944–2023](docs/batundeira.html)).
+   Lee el árbol narrativo completo ([tree/mosquera-tree_es.md](tree/mosquera-tree_es.md)), consulta las [preguntas frecuentes y tablas de parentesco](FAQ.md), abre el [comparador aéreo online de A Batundeira 1944–2023](https://ivmos.github.io/mosquera/batundeira.html) o revisa el [índice de evidencias documentales](docs/evidencias/README.md) (extractos de partidas, BOE y Gaceta de Madrid).
 
 **Guía rápida por zona y apellidos — ¿desde qué punto del árbol puedes ubicarte?**
 
@@ -119,7 +119,8 @@ flowchart TD
 | [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las cuatro parejas bilingües (`README`, `tree/`, `FAQ`, `docs/evidencias/README`) y los archivos de datos estructurados. |
 | [docs/mosquera.pdf](docs/mosquera.pdf) | Copia escaneada del *Memorandum de Antecedentes Familiares* de Albino Sanjuán Mosquera (90 páginas). |
 | [Evidencias documentales](docs/evidencias/README.md) · [EN](docs/evidencias/README.en.md) | Transcripciones visuales de las esquelas de Maruja y Jesusa, extractos de partidas, BOE, Gaceta de Madrid, Censo-Guía (`docs/catalogo/`) y fuentes de Galicia y Cuba. |
-| [docs/batundeira.html](docs/batundeira.html) | Comparador visual interactivo (abrir en navegador local junto a `docs/evidencias/`) de **A Batundeira** entre el mapa MTN50 de 1944, el vuelo americano de 1956–1957 y la ortofoto PNOA de 2023. |
+| [docs/batundeira.html](docs/batundeira.html) · [Ver online](https://ivmos.github.io/mosquera/batundeira.html) | Comparador visual interactivo (publicado en GitHub Pages y utilizable en local junto a `docs/evidencias/`) de **A Batundeira** entre el mapa MTN50 de 1944, el vuelo americano de 1956–1957 y la ortofoto PNOA de 2023. |
+| [scripts/validate.py](scripts/validate.py) · [CI](.github/workflows/validate.yml) | Validador automático en GitHub Actions que comprueba en cada PR la integridad de `mosquera.json` y `mosquera.ged`, los enlaces/anclas, el GeoJSON y la paridad bilingüe. |
 | [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) | Copia de la página 2878 de la *Gaceta Oficial de la República de Cuba* (8 mar 1919, Internet Archive) con el edicto de Santiago de Cuba que cita a *Jesús Mosquera* (pista abierta sin confirmar). |
 | [*Gaceta*, p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Correos de La Habana, 27 feb 1919 (`732 Mosquera Antonio`, sin identificar). Procedencia [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba) ([n163](https://archive.org/download/gacetaoficialdel1919cuba/page/n163.jpg), [n167](https://archive.org/download/gacetaoficialdel1919cuba/page/n167.jpg)). |
 
