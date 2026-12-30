@@ -1,11 +1,12 @@
 # Árbol Genealógico de la Familia Mosquera
 
 > 🌐 **Idioma / Language:** Español (actual) · [English version (README.en.md)](README.en.md)  
-> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · ❓ **Preguntas frecuentes y parentescos detallados:** [FAQ.md](FAQ.md)
+> 🌳 **Árbol interactivo en Geneanet:** [gw.geneanet.org/ivmosquera](https://gw.geneanet.org/ivmosquera) · ❓ **Preguntas frecuentes:** [FAQ.md](FAQ.md) · 🗂️ **Evidencias documentales:** [docs/evidencias/README.md](docs/evidencias/README.md)  
+> 🧭 **Acceso rápido:** [Cómo ubicarte](#-cómo-ubicarte-en-este-árbol-para-familiares-e-investigadores) · [Línea directa](#-línea-paterna-directa-recorrido-hacia-el-titular-y-ramas-conectadas) · [Contenido](#-contenido-del-repositorio) · [Hitos](#-hitos-de-verificación-y-hallazgos-destacados) · [Estadísticas y patrimonio](#-estadísticas-cronología-mapa-y-patrimonio-familiar) · [Próximos pasos](#-próximos-pasos-y-trabajo-futuro)
 
 > [!TIP]
 > **🤝 ¡Contribuciones y Pull Requests bienvenidas!**  
-> Si tienes datos, correcciones o nuevas ramas familiares que amplíen este árbol, **las Pull Requests (y los Issues) son muy bienvenidas** siempre que incluyan **evidencia documental** (partidas parroquiales o del Registro Civil, protocolos notariales, Catastro de Ensenada, esquelas, fotografías antiguas o estudios genealógicos publicados). Por favor, consulta [Agents.md](Agents.md) para mantener sincronizadas las ediciones en español e inglés junto con `data/mosquera.json` y `data/mosquera.ged`.
+> La rama `main` está protegida y todas las mejoras entran mediante **Pull Request**. Si eres familiar o investigador y tienes datos, correcciones o nuevas ramas que amplíen este árbol, **las Pull Requests (y los Issues) son muy bienvenidas** siempre que incluyan **evidencia documental** (partidas parroquiales o del Registro Civil, protocolos notariales, Catastro de Ensenada, esquelas, fotografías antiguas o estudios genealógicos publicados). Por favor, consulta [Agents.md](Agents.md) para mantener sincronizadas las ediciones en español e inglés junto con `data/mosquera.json` y `data/mosquera.ged`.
 
 ---
 
@@ -23,64 +24,106 @@
 
 ---
 
-Repositorio genealógico de la línea paterna **Mosquera** de **Iván Mosquera Paulo**, documentada a lo largo de **10 generaciones directas** desde el siglo XVII en **San Miguel de Vilar de Rey (Cenlle, Ourense)** pasando por **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba** y **La Batundeira / Velle (Ourense)** hasta la actualidad — ampliada por sus líneas maternas conectadas: **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (siglos XV–XVIII), **López–Pérez–Gallego** (6 generaciones hasta mediados del s. XVII) y **Vega–Alonso** (Xares / Sobrado de Trives).
+Repositorio genealógico abierto de la familia **Mosquera** y sus linajes conectados (**198 personas** y **68 unidades familiares** documentadas), estructurado a partir de la línea paterna del titular del repositorio (**Iván Mosquera Paulo**) a lo largo de **10 generaciones directas** desde el siglo XVII en **San Miguel de Vilar de Rey (Cenlle, Ourense)** pasando por **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba** y **La Batundeira / Velle (Ourense)** hasta la actualidad — ampliada con las ramas colaterales de **Vilar de Rei**, **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (siglos XV–XVIII, incluyendo Banga y Navío), **López–Pérez–Gallego** (6 generaciones hasta mediados del s. XVII) y **Vega–Alonso / Yáñez Vega** (Xares / Sobrado de Trives / O Bolo).
 
-## Fuentes Principales
+---
+
+## 🧭 ¿Cómo ubicarte en este árbol? (Para familiares e investigadores)
+
+> [!NOTE]
+> **Sobre el recorrido del diagrama principal:** El esquema de 10 generaciones que aparece más abajo muestra la **línea paterna directa hasta el titular del repositorio (Iván Mosquera Paulo)** como columna vertebral visual. **No representa a toda la familia:** el repositorio reúne **198 personas y 68 familias** en ramas hermanas, primas y colaterales, pensadas para que **cualquier pariente o investigador pueda localizar su propia rama** y conectar su historia.
+
+Tienes **tres formas** de explorar el árbol completo y ubicarte en él:
+
+1. **Navegar de forma visual e interactiva en Geneanet (recomendado para familiares):**  
+   Entra en [**gw.geneanet.org/ivmosquera**](https://gw.geneanet.org/ivmosquera), busca cualquier apellido o antepasado común y recorre padres, hermanos, cónyuges y descendientes con un clic.
+2. **Importar el árbol completo en tu propio programa de genealogía (`GEDCOM` / `JSON`):**  
+   Descarga [**data/mosquera.ged**](data/mosquera.ged) (estándar GEDCOM 5.5.1 UTF-8, 198 personas y 68 familias) e impórtalo en **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage** o **MacFamilyTree** para cruzarlo con tu propio árbol; o consulta [**data/mosquera.json**](data/mosquera.json) directamente.
+3. **Explorar las ramas y documentos directamente aquí en GitHub:**  
+   Lee el árbol narrativo completo ([tree/mosquera-tree_es.md](tree/mosquera-tree_es.md)), consulta las [preguntas frecuentes y tablas de parentesco](FAQ.md) o revisa el [índice de evidencias documentales](docs/evidencias/README.md) (con extractos de partidas, BOE, Gaceta de Madrid y el [comparador aéreo de A Batundeira 1944–2023](docs/batundeira.html)).
+
+**Guía rápida por zona y apellidos — ¿desde qué punto del árbol puedes ubicarte?**
+
+| Parroquia / Zona | Apellidos clave en el repositorio | Punto de enlace en el árbol |
+|---|---|---|
+| **Vilar de Rei / Cenlle** *(Ourense)* | *Mosquera Rodríguez*, *Pérez Mosquera*, *de la Iglesia*, *Rodríguez* | **Bernardo Mosquera** (Gen 2) · [ver rama](tree/mosquera-tree_es.md#generación-2--inicios-del-siglo-xviii-6ºs-tatarabuelos-de-iván) |
+| **Piñeiro / San Cibrao de Lás / Alemparte** *(San Amaro)* | *Mosquera Sobreira*, *Mosquera González*, *Fernández González*, *González Toubes* | **Antonio, Manuel y Joseph Mosquera** (Gen 2–4) · [ver rama](tree/mosquera-tree_es.md#generación-3--mediados-del-siglo-xviii-5ºs-tatarabuelos-de-iván) |
+| **Osmo, Navío, Banga, Laias y Soutolongo** *(O Ribeiro / Lalín)* | *Vázquez de Toubes*, *Villamarín Sarmiento*, *Mosquera Nóvoa Puga*, *Gil Taboada*, *Rodríguez de Castro* | **Doña Magdalena de Toubes** (Gen 3) · [ver rama hidalga](tree/mosquera-tree_es.md#ascendencia-hidalga-conectada-líneas-toubes-villamarín-sarmiento-y-mosquera-bahamonde-y-puga-siglos-xvxviii) |
+| **Santa Ouxea de Eiras / Freás** *(San Amaro / Punxín)* | *Mosquera López*, *Mosquera Seijo*, *Mosquera Álvarez* (`seixalbo`), *López Pérez*, *Gallego* | **Ignacio y Gabriel Mosquera** (Gen 5–6) · [ver rama](tree/mosquera-tree_es.md#generación-5--1795--ant-1871-3ºs-tatarabuelos-de-iván) |
+| **Xares (A Veiga) / Sobrado de Trives / O Bolo** | *Vega Barrio*, *Vega Fernández*, *Vega Pérez*, *Yáñez Vega*, *Alonso Vázquez*, *Sanjuán Rodríguez* | **Catalina Vega Alonso** (Gen 7) · [ver rama Vega–Alonso](tree/mosquera-tree_es.md#ascendencia-materna-conectada-línea-vegaalonso) |
+| **Velle / A Batundeira (Ourense), Cuba y Buenos Aires** | *Mosquera Vega*, *Cid Mosquera*, *Sanjuán Mosquera*, *Mosquera López*, *López Pazos* | **Jesús Mosquera Seijo y Catalina Vega** (Gen 7–9) · [ver rama](tree/mosquera-tree_es.md#generación-7--1871--1948-bisabuelos-paternos-de-iván) |
+
+---
+
+## 📚 Fuentes Principales
 
 - [docs/mosquera.pdf](docs/mosquera.pdf) — *Memorandum de Antecedentes Familiares*, redactado desde enero de 2004 por **Albino Sanjuán Mosquera** (1937–2022), primo hermano de **Ramón Mosquera López** (hijo de su tía Jesusa Mosquera Vega), con transcripciones y fotocopias de partidas parroquiales y del Registro Civil de los siglos XVIII–XX.
 - **Fuentes historiográficas y documentales externas contrastadas:**
   - Carlos de la Peña Vidal, *«[A liñaxe dos Toubes](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_TOUBES)»* (n.º 3, 2004, pp. 47–72) y *«[Avoengo dos Mosquera do Pazo de Vilariño](https://www.academia.edu/83871239/AVOENGO_DOS_MOSQUERA_DO_PAZO_DE_VILARI%C3%91O)»* (n.º 10, 2012), en *Estudios de Genealogía, Heráldica y Nobiliaria de Galicia* (indexados en `alvarez.page`), junto con estudios sobre la **Casa / Pazo de Dés** (Soutolongo, Lalín) y el **Pazo de Bergazos**.
   - Ernesto Iglesias Almeida, [*La casa de Regodeigón, en tierras «do Ribeiro»*](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2), pp. 408–409, nota 4.
   - Base de datos prima en Geneanet (`seixalbo`, *«Las raíces genealógicas de Leo»* de Juan Manuel Fernández López — descendiente de **Antonio Mosquera López**, nacido en 1832, hermano de Gabriel Mosquera López), con transcripciones parroquiales literales y del **Catastro de Ensenada (1752)**.
-  - Hemeroteca y registros necrológicos de Galicia (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`) y documentación histórica sobre la **Encomienda de la Batundeira** (Orden de Alcántara) y la quiebra de la **Banca Pedro Romero y Hermanos** (noviembre de 1921).
+  - Fuentes oficiales y archivos históricos recopilados en [docs/evidencias/README.md](docs/evidencias/README.md): **Gaceta de Madrid / BOE** (1862–1998), **INE** ([data/censos.csv](data/censos.csv), 1842–1920), **Censo-Guía de Archivos** (`docs/catalogo/`), **IGN / SCNE** (cartografía 1944–2023), *Gaceta Oficial de la República de Cuba* (1919), hemeroteca y registros necrológicos de Galicia (`esquelasdegalicia.es`, `deourense.com`, `laregion.es`), además de la historia de la **Encomienda de la Batundeira** (Orden de Alcántara) y la quiebra de la **Banca Pedro Romero y Hermanos** (noviembre de 1921).
 
-## Línea Paterna Directa (10 Generaciones) y Ramas Conectadas
+---
+
+## 🌳 Línea Paterna Directa (Recorrido hacia el titular) y Ramas Conectadas
+
+*(Este diagrama resume el recorrido directo de 10 generaciones hasta **Iván Mosquera Paulo**, titular del repositorio. Las cajas azules discontinuas señalan las principales ramas conectadas —ascendentes y colaterales— desde las que pueden ubicarse otros familiares.)*
 
 ```mermaid
 flowchart TD
     G1["Gen 1 · c. 1660–ant. 1720<br/><b>Adrián (Pérez) Mosquera</b><br/>c. Isabel García de Retorta<br/><i>Vilar de Rey (Cenlle, Ourense)</i>"]
     G2["Gen 2 · c. 1695–1765<br/><b>Antonio (Pérez) Mosquera García</b><br/>c. 1720 Micaela Sobreira López (1702–1769)<br/><i>Piñeiro, San Ciprián de Las</i>"]
+    B2["<i>Rama colateral de Vilar de Rei / Cenlle</i><br/>Bernardo (Pérez) Mosquera c. Rosa Rodríguez<br/>4 hijos (1771–1779) y 3 nietos (1810–1819)"]
     G3["Gen 3 · c. 1720–1801<br/><b>Manuel Mosquera Sobreira</b><br/>c. 1761 Francisca González Toubes (f. 1794)<br/><i>Piñeiro, San Ciprián de Las</i>"]
-    B3["<i>Rama hidalga Toubes / Villamarín / Mosquera Puga</i><br/>Diego González (1704–1787) y<br/>D.ª Magdalena de Toubes (f. 1765) → Casa da Touza,<br/>Pazo de Dés, cruceiro de Laias (1661) → s. XV–XVI"]
+    B3["<i>Rama hidalga Toubes / Villamarín / Mosquera Puga</i><br/>Diego González (1704–1787) y D.ª Magdalena de Toubes (f. 1765)<br/>→ Navío/Banga (5 hijos de Francisco), Casa da Touza,<br/>Pazo de Dés, cruceiro de Laias (1661) → s. XV–XVI"]
     G4["Gen 4 · Piñeiro<br/><b>Joseph (¿José Antonio?) Mosquera González</b><br/>c. 1789 Josefa Fernández González (f. 1818)<br/><i>Suegros: Bartolomé Fernández e Inés González (c. 1743)</i>"]
     G5["Gen 5 · 1795–ant. 1871<br/><b>Ignacio Mosquera Fernández ('Sacristán')</b><br/>c. María Antonia López Pérez (1791–desp. 1871)<br/><i>Piñeiro → Santa Eugenia de Eiras</i>"]
     B5["<i>Rama López–Pérez–Gallego (6 generaciones)</i><br/>Eiras, San Ciprián de Las y Freás (Punxín)<br/>hasta Francisco Gallego y Catalina Pérez (s. XVII)"]
     G6["Gen 6 · 1823–ant. 1921<br/><b>Gabriel Mosquera López</b><br/>c. Benita Seijo Puga (Beariz)<br/><i>Santa Eugenia de Eiras · Hermano Antonio (1832) → rama seixalbo</i>"]
     G7["Gen 7 · 1871–1948<br/><b>Jesús Mosquera Seijo</b><br/>c. Catalina Vega Alonso (1885–1963)<br/><i>Eiras → Cuba → La Batundeira (Velle, Ourense)</i>"]
-    B7["<i>Rama Vega–Alonso (4 generaciones)</i><br/>Xares (A Veiga) y Sobrado de Trives<br/>hasta Benito Vega y Josefa Barrio (s. XVIII)"]
-    G8["Gen 8 · s. XX<br/><b>Antonio Mosquera Vega</b><br/>c. María López Pazos ('Maruja', c. 1921–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
-    G9["Gen 9 · s. XX<br/><b>Ramón Mosquera López</b><br/>c. [Madre — Paulo]"]
-    G10["Gen 10<br/><b>Iván Mosquera Paulo</b><br/><i>Barakaldo / Santurtzi (Bizkaia)</i>"]
+    B7["<i>Rama Vega–Alonso y Yáñez Vega (Xares / Trives)</i><br/>Benito Vega y Josefa Barrio → Juan Antonio (1771–1852)<br/>→ 6 hermanos Yáñez Vega y hermanos Vega Pérez"]
+    B7C["<i>Ramas hermanas de Cuba, Velle y Buenos Aires</i><br/>Ramón · Benita (c. Juan Cid → Buenos Aires)<br/>Jesusa (1916–2009) → Albino Sanjuán Mosquera (autor)"]
+    G8["Gen 8 · s. XX<br/><b>Antonio Mosquera Vega</b><br/>c. María López Pazos ('Maruja', c. 1920/21–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
+    G9["Gen 9 · s. XX<br/><b>Ramón Mosquera López</b><br/>c. [Madre — Paulo]<br/><i>Hermanos: Caty, Toñito, Jesús y Francisco</i>"]
+    G10["Gen 10 · Titular del repo<br/><b>Iván Mosquera Paulo</b><br/><i>Barakaldo / Santurtzi (Bizkaia)</i>"]
 
     G1 --> G2 --> G3 --> G4 --> G5 --> G6 --> G7 --> G8 --> G9 --> G10
+    G2 -.-> B2
     B3 -.-> G3
     B5 -.-> G5
     B7 -.-> G7
+    G7 -.-> B7C
 
+    style B2 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
     style B3 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
     style B5 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
     style B7 fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
+    style B7C fill:#eef4fb,stroke:#2c5282,stroke-dasharray: 4 2
     style G10 fill:#e6f4ea,stroke:#1e7e34,stroke-width:3px
 ```
 
-## Contenido del Repositorio
+---
+
+## 📂 Contenido del Repositorio
 
 | Archivo | Descripción |
 |---|---|
-| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, ascendencia hidalga **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (s. XV–XVIII), línea **López–Pérez–Gallego** (6 gen., s. XVII–XVIII), línea **Vega–Alonso** (Xares/Trives), citas documentales y auditoría de discrepancias. |
+| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, ascendencia hidalga **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (s. XV–XVIII), línea **López–Pérez–Gallego** (6 gen., s. XVII–XVIII), línea **Vega–Alonso y Yáñez Vega** (Xares/Trives), citas documentales y auditoría de 27 discrepancias. |
 | [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English), synchronized with the Spanish edition. |
 | [README.en.md](README.en.md) | Versión en inglés de este README. |
 | [FAQ.md](FAQ.md) · [FAQ.en.md](FAQ.en.md) | Preguntas frecuentes con tablas generacionales detalladas (Pazo de Bentraces, posible doble parentesco con Emilia Pardo Bazán, Virrey Gil de Taboada, Cuba 1919 y Batundeira). |
-| [data/mosquera.json](data/mosquera.json) | Conjunto de datos estructurado en JSON con todos los individuos, familias, eventos y fuentes documentadas. |
-| [data/mosquera.ged](data/mosquera.ged) | Archivo estándar GEDCOM 5.5.1 (UTF-8) listo para importar en Gramps, FamilySearch, Ancestry, Geneanet o MacFamilyTree. |
+| [data/mosquera.json](data/mosquera.json) | Conjunto de datos estructurado en JSON con las **198 personas**, **68 familias**, eventos y fuentes documentadas. |
+| [data/mosquera.ged](data/mosquera.ged) | Archivo estándar **GEDCOM 5.5.1 (UTF-8)** listo para importar en Gramps, FamilySearch, Ancestry, Geneanet, MyHeritage o MacFamilyTree. |
 | [data/censos.csv](data/censos.csv) | 87 registros de 10 municipios vinculados a la investigación, con denominaciones históricas, población, hogares y enlaces al INE (1842–1920). |
-| [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las versiones bilingües y los archivos de datos estructurados. |
+| [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las cuatro parejas bilingües (`README`, `tree/`, `FAQ`, `docs/evidencias/README`) y los archivos de datos estructurados. |
 | [docs/mosquera.pdf](docs/mosquera.pdf) | Copia escaneada del *Memorandum de Antecedentes Familiares* de Albino Sanjuán Mosquera (90 páginas). |
-| [Evidencias documentales](docs/evidencias/README.md) | [Esquela de Maruja](docs/evidencias/maria-lopez-pazos-188100.png), esquelas de Jesusa, extractos del libro y fuentes de Galicia y Cuba. |
+| [Evidencias documentales](docs/evidencias/README.md) · [EN](docs/evidencias/README.en.md) | Transcripciones visuales de las esquelas de Maruja y Jesusa, extractos de partidas, BOE, Gaceta de Madrid, Censo-Guía (`docs/catalogo/`) y fuentes de Galicia y Cuba. |
+| [docs/batundeira.html](docs/batundeira.html) | Comparador visual interactivo (abrir en navegador local junto a `docs/evidencias/`) de **A Batundeira** entre el mapa MTN50 de 1944, el vuelo americano de 1956–1957 y la ortofoto PNOA de 2023. |
 | [docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg](docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) | Copia de la página 2878 de la *Gaceta Oficial de la República de Cuba* (8 mar 1919, Internet Archive) con el edicto de Santiago de Cuba que cita a *Jesús Mosquera* (pista abierta sin confirmar). |
-| [*Gaceta*, p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Correos, 27 feb 1919. Procedencia [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba) ([n163](https://archive.org/download/gacetaoficialdel1919cuba/page/n163.jpg), [n167](https://archive.org/download/gacetaoficialdel1919cuba/page/n167.jpg)). |
+| [*Gaceta*, p. 2230](docs/gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](docs/gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Correos de La Habana, 27 feb 1919 (`732 Mosquera Antonio`, sin identificar). Procedencia [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba) ([n163](https://archive.org/download/gacetaoficialdel1919cuba/page/n163.jpg), [n167](https://archive.org/download/gacetaoficialdel1919cuba/page/n167.jpg)). |
 
-## Hitos de Verificación y Hallazgos Destacados
+## 🔍 Hitos de Verificación y Hallazgos Destacados
 
 El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos originales de los anexos y las fuentes archivísticas externas permitió verificar y ampliar datos clave (detallados en [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md#verificación-de-fuentes-y-notas-de-discrepancias)):
 
