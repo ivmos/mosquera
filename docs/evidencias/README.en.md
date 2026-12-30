@@ -96,6 +96,32 @@ These excerpts come from [Albino’s book](../mosquera.pdf). The book pages cont
 
 > I am seeking the 1890 recruitment list and draw number for Jesús Mosquera Seijo (also Jesús Mosquera y Seijo), born on 26 or 27 January 1871 in Santa Eugenia de Eiras, San Amaro, judicial district of Carballino, province of Orense. His parents were Gabriel Mosquera and Benita Seijo. Could you check the municipal records, including registration in 1889, and provide a reference or copy of his entry if it survives? I am particularly interested in the recruiting office, unit, overseas posting and any record of embarkation or discharge. If the records were transferred, I would appreciate the name of the receiving archive.
 
+## The sale of land in Eiras
+
+Albino writes that Ramón visited his brother Jesús in Santiago de Cuba after the deaths of their parents, Gabriel Mosquera López and Benita Seijo Puga. Jesús later sent Emilio a power of attorney to sell inherited land in Eiras. Albino places the sale before the family’s return and the purchase of the estate in Velle in 1920 ([PDF p. 15, Book p. 12](eiras-p15.jpg)). He describes the return as “around 1918” in his summary ([PDF p. 49, Book p. 170](memorandum-p49.jpg)). The upper bound “before 1921” for both deaths is therefore an inference from the memoir. The death records are still missing and the places of death are unknown.
+
+**Finding the deed.** If the sale was executed before a Galician notary, look first for **Emilio Mosquera Seijo**, who would have appeared in person, then for **Jesús Mosquera Seijo**, who might be listed as the principal. The index may give the date and protocol number. Check the deed for the place, date and official who certified the power of attorney, or an attached copy. Ramón visited Santiago de Cuba. Where Jesús granted the power remains unknown.
+
+The [reference linking San Amaro to Carballino](gaceta-1881-p579.jpg) suggests starting with these three offices. Others are possible. Dates refer to publication in the *Gaceta de Madrid*. Appointments help locate records by notary. None of these documents identifies the notary who handled the sale or establishes kinship with José Bermúdez Mosquera.
+
+| BOE original | Excerpt | Finding |
+|---|---|---|
+| [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1a.jpg) | Notarial Act, art. 33. Monthly indexes include protocol numbers. |
+| [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1b.jpg) | Art. 33 continued. Parties, witnesses, date and purpose. |
+| [10/03/1903](https://www.boe.es/datos/pdfs/BOE//1903/069/A01007-01012.pdf#page=5) | [p. 1011](gaceta-1903-p1011.jpg) | Carballino district. One office each in Carballino, Boborás and Cea. |
+| [15/08/1907](https://www.boe.es/datos/pdfs/BOE//1907/227/A00673-00676.pdf#page=3) | [p. 675](gaceta-1907-p675.jpg) | The same three offices. |
+| [01/08/1915](https://www.boe.es/datos/pdfs/BOE//1915/213/A00314-00319.pdf#page=4) | [p. 317](gaceta-1915-p317.jpg) | The same three offices. |
+| [31/03/1915](https://www.boe.es/datos/pdfs/BOE//1915/090/A00953-00954.pdf#page=2) | [p. 954](gaceta-1915-p954.jpg) | Appointment of José Asiaín y Rioja to Boborás. |
+| [27/09/1916](https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2) | [p. 643](gaceta-1916-p643.jpg) | Transfer of José Asiaín y Rioja from Boborás to Rótova. |
+| [18/12/1916](https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1) | [p. 666](gaceta-1916-p666.jpg) | Appointment of José Bermúdez Mosquera to Boborás from Leiro. |
+| [14/04/1917](https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2) | [p. 114](gaceta-1917-p114.jpg) | Provisional regulations, art. 200. Includes place of execution and the parties’ place of residence or usual address. |
+
+**A second way to narrow the dates.** The Geneanet tree `seixalbo` dates **Emilio’s marriage to Dolores Vázquez** to 1916. Look for the marriage record in San Amaro and Eiras. If it explicitly states whether Gabriel and Benita were living, it could narrow the search for each death. An omission would leave the question open.
+
+**Draft enquiry for the [Arquivo Histórico Provincial de Ourense](https://arquivosdegalicia.xunta.gal/gl/arquivo-provincial-ourense)** · `arq.prov.ourense@xunta.gal`. Coverage and index availability remain unconfirmed.
+
+> Do you hold notarial indexes for Carballino, Boborás or Cea for the years preceding the family’s return from Cuba around 1918–1920? I am looking for a sale of land in Santa Eugenia de Eiras (San Amaro) in which Emilio Mosquera Seijo may have acted under a power of attorney from his brother Jesús Mosquera Seijo, then living in Cuba. Which years are available, and how can I consult the index, deed and attachments?
+
 ## Galicia and Cuba
 
 | Source | What it establishes |

@@ -38,7 +38,8 @@
         "docs/evidencias/jesus-p12.jpg",
         "docs/evidencias/jesus-p14.jpg",
         "docs/evidencias/jesus-p32.jpg",
-        "docs/evidencias/jesus-anexo5.jpg"
+        "docs/evidencias/jesus-anexo5.jpg",
+        "docs/evidencias/eiras-p15.jpg"
       ]
     },
     "secondary_sources": [
@@ -198,6 +199,67 @@
             "page": "367",
             "url": "https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1",
             "excerpt": "docs/evidencias/gaceta-1895-p367.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S11",
+        "title": "Gaceta de Madrid. Índices notariales, distrito de Carballino y nombramientos de Boborás (1862–1917)",
+        "scope": "Index rules, offices and appointments only. Neither the sale in Eiras nor the power of attorney has been located.",
+        "records": [
+          {
+            "date": "29/05/1862",
+            "page": "1",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1862-p1a.jpg"
+          },
+          {
+            "date": "29/05/1862",
+            "page": "1",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1862-p1b.jpg"
+          },
+          {
+            "date": "10/03/1903",
+            "page": "1011",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1903/069/A01007-01012.pdf#page=5",
+            "excerpt": "docs/evidencias/gaceta-1903-p1011.jpg"
+          },
+          {
+            "date": "15/08/1907",
+            "page": "675",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1907/227/A00673-00676.pdf#page=3",
+            "excerpt": "docs/evidencias/gaceta-1907-p675.jpg"
+          },
+          {
+            "date": "01/08/1915",
+            "page": "317",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1915/213/A00314-00319.pdf#page=4",
+            "excerpt": "docs/evidencias/gaceta-1915-p317.jpg"
+          },
+          {
+            "date": "31/03/1915",
+            "page": "954",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1915/090/A00953-00954.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1915-p954.jpg"
+          },
+          {
+            "date": "27/09/1916",
+            "page": "643",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1916-p643.jpg"
+          },
+          {
+            "date": "18/12/1916",
+            "page": "666",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1916-p666.jpg"
+          },
+          {
+            "date": "14/04/1917",
+            "page": "114",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1917-p114.jpg"
           }
         ]
       }
@@ -1137,13 +1199,15 @@
         "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
       },
       "death": {
-        "date": "BEF 1918",
-        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+        "date": "BEF 1921",
+        "place": null
       },
       "occupation": "Labrador (farmer)",
       "sources": [
-        "PDF pp. 12, 33, 48 (Book pp. 9, 154, 169)"
-      ]
+        "PDF pp. 12, 33, 48 (Book pp. 9, 154, 169)",
+        "PDF pp. 15, 49 (Book pp. 12, 170)"
+      ],
+      "notes": "According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subsequent return and land purchase in 1920. Exact date and place of death unknown."
     },
     {
       "id": "I006S",
@@ -1158,12 +1222,13 @@
         "place": "San Martín de Beariz, San Amaro, Ourense, Spain"
       },
       "death": {
-        "date": "BEF 1918",
-        "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+        "date": "BEF 1921",
+        "place": null
       },
-      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga.",
+      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subsequent return and land purchase in 1920. Exact date and place of death unknown.",
       "sources": [
-        "PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)"
+        "PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)",
+        "PDF pp. 15, 49 (Book pp. 12, 170)"
       ]
     },
     {
@@ -1350,14 +1415,15 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located.",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
         "PDF pp. 67-68 (Anexos pp. 5-6)",
         "S4"
       ],
       "context_sources": [
-        "S10"
+        "S10",
+        "S11"
       ]
     },
     {
@@ -1524,7 +1590,10 @@
         "date": "1948-10-22",
         "place": "Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
       },
-      "notes": "Died age 83 (3 months after brother Jesús); married 1916 Dolores Vázquez (seixalbo)."
+      "notes": "Died age 83 (3 months after brother Jesús); married 1916 Dolores Vázquez (seixalbo). Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. Albino also reports that Jesús never received the proceeds. Payment is unverified.",
+      "context_sources": [
+        "S11"
+      ]
     },
     {
       "id": "I008",

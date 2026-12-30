@@ -44,7 +44,7 @@ Secondary genealogies suggest **two lines of kinship** between **Iván Mosquera 
 
 The more recent of the two proposed ancestral couples consists of **Juan Díaz de Cadórniga y Losada** (*Lord of La Mezquita*, son of García II Díaz de Cadórniga [1440–c. 1495] and Mayor Álvarez de Losada [d. 1516]) and **Doña María Francisca Sarmiento de Arellano** *(late 15th – early 16th c.)*.
 
-Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In this reconstruction, Emilia and Iván’s great-great-grandfather Gabriel Mosquera López (1823–before 1918) would be tenth cousins, making Emilia and Iván **10th cousins, 4 times removed**.
+Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In this reconstruction, Emilia and Iván’s great-great-grandfather Gabriel Mosquera López (1823–before 1921) would be tenth cousins, making Emilia and Iván **10th cousins, 4 times removed**.
 
 > [Iglesias Almeida, pp. 408–409, note 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) names Alonso López de Baamonde’s wife as **Beatriz Sarmiento**. He gives no parentage for her. This route depends on showing that she was a daughter of the couple in row 0. The next records to examine are the pedigrees in the 1763 Regodeigón case (Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo).
 
@@ -61,7 +61,7 @@ Counting from this couple gives **11 generations to Emilia and 15 to Iván**. In
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(d. 1794; m. 1761 Manuel Mosquera Sobreira)* |
 | **9** | Joaquina Mosquera y Ribera *(1805–1848, Emilia's paternal grandmother)* | Joseph Mosquera González *(married in 1789)* |
 | **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández ("Sacristán", b. 1795, d. before 28 Jan 1871) |
-| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(great-great-grandfather)* |
+| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1921)** *(great-great-grandfather)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
 ---
@@ -117,6 +117,7 @@ Francisca González’s 1761 marriage record names her mother, **Doña Magdalena
 
 - According to the family account, **Jesús Mosquera Seijo** (1871–1948) served in the Cuban War. He later bought a dairy farm and delivered milk to the **Havana** hotel where he met **Catalina Vega Alonso** (1885–1963). After marrying, they sold the farm and bought **Café "Hornos"**. Albino places it in **Santiago de Cuba** when describing a visit by Jesús’s brother Ramón (`PDF pp. 14–15, Book pp. 11–12`).
 - **Which intake might he have belonged to?** His daughter recalled the phrase “de la quinta del 70”. His age points to the **1890** intake. Those selected were due to assemble on 5 March 1891. Whether Jesús was among them is unknown. [Testimony and official documents](docs/evidencias/README.en.md#jesús-mosquera-seijo-and-service-in-cuba).
+- **Could a Galician deed help trace Jesús in Cuba?** Albino says that Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras before returning to Spain (`PDF p. 15, Book p. 12`). The [sale deed](docs/evidencias/README.en.md#the-sale-of-land-in-eiras) might identify where and when the power was granted. Neither document has been located.
 - Albino places his mother **Jesusa’s** birth in **Havana on 14 September 1916** (`PDF p. 9, Book p. 6`). The summary gives 1914 and lists four children, Ramón, Antonio, Benita and Jesusa (`PDF p. 49, Book p. 170`). The reference to “five children” in `PDF p. 15, Book p. 12` remains unexplained. Antonio’s precise birthplace is still unknown.
 - **Open location lead ("Calle Hornos"):** Historic **Calle Hornos** exists in **Centro Habana** (the same city where Jesusa was born in 1916), contrasting with the oral recollection of **Santiago de Cuba**. *Unconfirmed hypothesis* to check against 1905–1920 Cuban Commercial Directories.
 - A literal search for “Hornos” and “Mosquera” in the digitised text of the *Standard Guide to Cuba* editions of [1905](https://archive.org/details/standardguideto00cogoog) and [1920](https://archive.org/details/standardguidecu00reyn) returned no matches. Tourist coverage and text recognition errors limit this result. Business directories in both cities still need checking for “Hornos”, “Los Hornos” and the owners’ surnames.

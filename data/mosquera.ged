@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR MOSQUERA_REPO
 2 NAME Mosquera Family Tree Repository
-1 DATE 29 DEC 2026
+1 DATE 30 DEC 2026
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -41,6 +41,7 @@
 1 NOTE PDF p. 14 (Book p. 11) - docs/evidencias/jesus-p14.jpg
 1 NOTE PDF p. 32 (Book p. 153) - docs/evidencias/jesus-p32.jpg
 1 NOTE PDF p. 67 (Anexo p. 5) - docs/evidencias/jesus-anexo5.jpg
+1 NOTE PDF p. 15 (Book p. 12) - docs/evidencias/eiras-p15.jpg
 0 @S2@ SOUR
 1 TITL A liñaxe dos Toubes (No. 3, 2004) & Avoengo dos Mosquera do Pazo de Vilariño (No. 10, 2012)
 1 AUTH Carlos de la Peña Vidal
@@ -709,26 +710,31 @@
 2 DATE 16 MAR 1823
 2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
 1 DEAT
-2 DATE BEF 1918
-2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
+2 DATE BEF 1921
 1 OCCU Labrador (farmer)
+1 NOTE According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subsequent return and land purchase in 1920. Exact date and place of death unkno
+2 CONC wn.
 1 FAMC @F19@
 1 FAMS @F21@
 1 SOUR @S1@
 2 PAGE PDF pp. 12, 33, 48 (Book pp. 9, 154, 169)
+1 SOUR @S1@
+2 PAGE PDF pp. 15, 49 (Book pp. 12, 170)
 0 @I49@ INDI
 1 NAME Benita /Seijo Puga/
 1 SEX F
 1 BIRT
 2 PLAC San Martín de Beariz, San Amaro, Ourense, Spain
 1 DEAT
-2 DATE BEF 1918
-2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
-1 NOTE Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga.
+2 DATE BEF 1921
+1 NOTE Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subseq
+2 CONC uent return and land purchase in 1920. Exact date and place of death unknown.
 1 FAMC @F20@
 1 FAMS @F21@
 1 SOUR @S1@
 2 PAGE PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)
+1 SOUR @S1@
+2 PAGE PDF pp. 15, 49 (Book pp. 12, 170)
 0 @I50@ INDI
 1 NAME José /Seijo/
 1 SEX M
@@ -838,12 +844,12 @@
 2 PLAC Ourense, Spain
 1 BURI
 2 PLAC Panteón familiar, Velle, Ourense, Spain
-1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself "de la quinta de
-2 CONC l 70", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in Sa
-2 CONC n Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jes
-2 CONC ús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15
-2 CONC , Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara i
-2 CONC n Velle, Ourense) in 1920.
+1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself "de la quinta del 70"
+2 CONC , went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, che
+2 CONC ck Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bo
+2 CONC ught Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús with
+2 CONC drew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albi
+2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located.
 1 FAMC @F21@
 1 FAMS @F23@
 1 SOUR @S1@
@@ -853,6 +859,8 @@
 2 PAGE PDF pp. 67-68 (Anexos pp. 5-6)
 1 SOUR @S10@
 2 PAGE Recruitment context only. See 1885 arts. 26-27, 1889 p. 381, 1891 pp. 507, 863, 867.
+1 SOUR @S11@
+2 PAGE Context only. Notarial indexes and offices, no individual deed.
 0 @I60@ INDI
 1 NAME Catalina /Vega Alonso/
 1 SEX F
@@ -961,10 +969,13 @@
 2 DATE 22 OCT 1948
 2 PLAC Santa Eugenia de Eiras, San Amaro, Ourense, Spain
 1 OCCU Labrador (farmer)
-1 NOTE Died age 83 (3 months after brother Jesús); married 1916 Dolores Vázquez (seixalbo).
+1 NOTE Died age 83 (3 months after brother Jesús); married 1916 Dolores Vázquez (seixalbo). Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorne
+2 CONC y to sell inherited land in Eiras. Neither document has been located. Albino also reports that Jesús never received the proceeds. Payment is unverified.
 1 FAMC @F21@
 1 SOUR @S1@
 2 PAGE PDF pp. 15, 33 (Book pp. 12, 154)
+1 SOUR @S11@
+2 PAGE Context only. Notarial indexes and offices, no individual deed.
 0 @I68@ INDI
 1 NAME Antonio /Mosquera Vega/
 1 SEX M
@@ -2747,4 +2758,16 @@
 1 NOTE Reported paternity only. No marriage inferred.
 1 SOUR @S1@
 2 PAGE PDF p. 42 (Book p. 163)
+0 @S11@ SOUR
+1 TITL Gaceta de Madrid. Índices notariales, distrito de Carballino y nombramientos de Boborás (1862–1917)
+1 NOTE Index rules, offices and appointments only. Neither the sale in Eiras nor the power of attorney has been located.
+1 NOTE 29/05/1862 p. 1 - docs/evidencias/gaceta-1862-p1a.jpg - https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1
+1 NOTE 29/05/1862 p. 1 - docs/evidencias/gaceta-1862-p1b.jpg - https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1
+1 NOTE 10/03/1903 p. 1011 - docs/evidencias/gaceta-1903-p1011.jpg - https://www.boe.es/datos/pdfs/BOE//1903/069/A01007-01012.pdf#page=5
+1 NOTE 15/08/1907 p. 675 - docs/evidencias/gaceta-1907-p675.jpg - https://www.boe.es/datos/pdfs/BOE//1907/227/A00673-00676.pdf#page=3
+1 NOTE 01/08/1915 p. 317 - docs/evidencias/gaceta-1915-p317.jpg - https://www.boe.es/datos/pdfs/BOE//1915/213/A00314-00319.pdf#page=4
+1 NOTE 31/03/1915 p. 954 - docs/evidencias/gaceta-1915-p954.jpg - https://www.boe.es/datos/pdfs/BOE//1915/090/A00953-00954.pdf#page=2
+1 NOTE 27/09/1916 p. 643 - docs/evidencias/gaceta-1916-p643.jpg - https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2
+1 NOTE 18/12/1916 p. 666 - docs/evidencias/gaceta-1916-p666.jpg - https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1
+1 NOTE 14/04/1917 p. 114 - docs/evidencias/gaceta-1917-p114.jpg - https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2
 0 TRLR

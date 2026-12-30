@@ -44,7 +44,7 @@ Las genealogías secundarias proponen **dos vías de parentesco** entre **Iván 
 
 La pareja común más reciente de las dos reconstrucciones la forman **Juan Díaz de Cadórniga y Losada** (*Señor de La Mezquita*, hijo de García II Díaz de Cadórniga [1440–c. 1495] y Mayor Álvarez de Losada [† 1516]) y **Doña María Francisca Sarmiento de Arellano** *(finales del s. XV – principios del s. XVI)*.
 
-Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. Según esta reconstrucción, Emilia y Gabriel Mosquera López (1823–antes de 1918), tatarabuelo de Iván, serían **primos décimos**, con cuatro generaciones más hasta Iván.
+Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. Según esta reconstrucción, Emilia y Gabriel Mosquera López (1823–antes de 1921), tatarabuelo de Iván, serían **primos décimos**, con cuatro generaciones más hasta Iván.
 
 > [Iglesias Almeida, pp. 408–409, nota 4](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) identifica a la esposa de Alonso López de Baamonde como **Beatriz Sarmiento**. No aporta su filiación. Para sostener esta vía hay que demostrar que era hija de la pareja de la fila 0. La pista concreta son los árboles del pleito de Regodeigón de 1763 (Fondo Curia del Archivo Histórico Diocesano de Tui-Vigo).
 
@@ -61,7 +61,7 @@ Desde esta pareja se cuentan **11 generaciones hasta Emilia y 15 hasta Iván**. 
 | **8** | Gonzalo Mosquera Arias-Conde *(1775–1836, Bentraces)* | Francisca González Toubes *(† 1794; c. 1761 Manuel Mosquera Sobreira)* |
 | **9** | Joaquina Mosquera y Ribera *(1805–1848, abuela paterna de Emilia)* | Joseph Mosquera González *(casado en 1789)* |
 | **10** | José María Pardo-Bazán y Mosquera *(1827–1890)* | Ignacio Mosquera Fernández («Sacristán», n. 1795, f. antes del 28 ene 1871) |
-| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1918)** *(tatarabuelo)* |
+| **11** | **Emilia Pardo Bazán (1851–1921)** | **Gabriel Mosquera López (1823–<1921)** *(tatarabuelo)* |
 | **12–15** | — | Jesús (1871) → Antonio → Ramón → **Iván Mosquera Paulo** |
 
 ---
@@ -117,6 +117,7 @@ El [estudio de Peña Vidal](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_
 
 - Según el relato familiar, **Jesús Mosquera Seijo** (1871–1948) fue soldado en la Guerra de Cuba. Después adquirió una quinta y repartía leche en el hotel de **La Habana** donde conoció a **Catalina Vega Alonso** (1885–1963). Ya casados, vendieron la quinta y compraron la cafetería **«Hornos»**. Albino la sitúa en **Santiago de Cuba** al narrar la visita de Ramón, hermano de Jesús (`PDF pp. 14–15, Libro pp. 11–12`).
 - **¿En qué quinta pudo servir?** Su hija recordaba la expresión «de la quinta del 70». Por edad le correspondía en principio el reemplazo de **1890**. El 5 de marzo de 1891 era la fecha de concentración para los seleccionados. Se desconoce si Jesús estuvo entre ellos. [Testimonio y documentos oficiales](docs/evidencias/README.md#jesús-mosquera-seijo-y-el-servicio-en-cuba).
+- **¿Puede una escritura gallega ayudar a localizar a Jesús en Cuba?** Albino cuenta que, antes de regresar, Jesús envió a su hermano Emilio un poder para vender tierras heredadas en Eiras (`PDF p. 15, Libro p. 12`). La [escritura de venta](docs/evidencias/README.md#la-venta-de-las-tierras-de-eiras) podría indicar dónde y cuándo otorgó ese poder. Aún no se ha localizado ninguno de los dos documentos.
 - Albino sitúa el nacimiento de su madre, **Jesusa**, en **La Habana el 14 de septiembre de 1916** (`PDF p. 9, Libro p. 6`). El resumen da 1914 y enumera cuatro hijos, Ramón, Antonio, Benita y Jesusa (`PDF p. 49, Libro p. 170`). La mención de «cinco hijos» en `PDF p. 15, Libro p. 12` queda sin aclarar. El municipio de nacimiento de Antonio sigue por confirmar.
 - **Pista abierta sobre la ubicación («Calle Hornos»):** En **Centro Habana** existe la histórica **Calle Hornos** (en la misma ciudad donde nació Jesusa en 1916), frente al recuerdo oral que sitúa la cafetería en **Santiago de Cuba**. *Hipótesis sin confirmar* a contrastar en Directorios Comerciales de Cuba (1905–1920).
 - La búsqueda literal de «Hornos» y «Mosquera» en el texto digital de las guías turísticas *Standard Guide to Cuba* de [1905](https://archive.org/details/standardguideto00cogoog) y [1920](https://archive.org/details/standardguidecu00reyn) no dio coincidencias. Su cobertura y los errores de reconocimiento de texto limitan el resultado. Quedan por revisar los directorios comerciales de ambas ciudades por «Hornos», «Los Hornos» y los apellidos de los propietarios.

@@ -96,6 +96,32 @@ Los recortes proceden del [libro de Albino](../mosquera.pdf). Las páginas del l
 
 > Busco la relación de mozos del reemplazo de 1890 y el número de sorteo de Jesús Mosquera Seijo (también Jesús Mosquera y Seijo), nacido el 26 o 27 de enero de 1871 en Santa Eugenia de Eiras, San Amaro, partido de Carballino, provincia de Orense. Era hijo de Gabriel Mosquera y Benita Seijo. ¿Podrían comprobar los expedientes municipales, incluida la inscripción de 1889, e indicarme la signatura o facilitarme copia del asiento si se conserva? Me interesan en particular la caja, el cuerpo de destino, la asignación a Ultramar y cualquier anotación de embarque o licencia. En caso de traslado de la documentación, agradecería conocer el archivo de destino.
 
+## La venta de las tierras de Eiras
+
+Albino cuenta que Ramón visitó a su hermano Jesús en Santiago de Cuba cuando ya habían fallecido sus padres, Gabriel Mosquera López y Benita Seijo Puga. Después, Jesús envió a Emilio un poder para vender tierras heredadas en Eiras. Albino sitúa la venta antes del regreso y de la compra de la finca de Velle en 1920 ([PDF p. 15, Libro p. 12](eiras-p15.jpg)). Escribe «sobre 1918» al resumir el regreso ([PDF p. 49, Libro p. 170](memorandum-p49.jpg)). Por eso el límite «antes de 1921» para ambas defunciones es una deducción del relato. Faltan las partidas y se desconoce dónde murieron.
+
+**Cómo buscar la escritura.** Si la venta se formalizó ante notario en Galicia, conviene buscar primero a **Emilio Mosquera Seijo**, que habría comparecido en persona, y después a **Jesús Mosquera Seijo**, que podría figurar como representado. El índice puede dar la fecha y el número de protocolo. En la escritura interesa comprobar si se cita el lugar, la fecha y el autorizante del poder o si se incorporó una copia. Santiago de Cuba es el lugar de la visita de Ramón. Desconocemos dónde se otorgó el poder.
+
+La referencia de [San Amaro a Carballino](gaceta-1881-p579.jpg) orienta la búsqueda hacia estas tres notarías, sin excluir otras. Las fechas son de publicación en la *Gaceta de Madrid*. Los nombramientos ayudan a buscar protocolos por notario. Ninguno de estos documentos identifica al notario de la venta ni acredita parentesco con José Bermúdez Mosquera.
+
+| Original del BOE | Recorte | Dato útil |
+|---|---|---|
+| [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1a.jpg) | Ley del Notariado, art. 33. Índices mensuales con el número de protocolo. |
+| [29/05/1862](https://www.boe.es/datos/pdfs/BOE/1862/149/A00001-00001.pdf#page=1) | [p. 1](gaceta-1862-p1b.jpg) | Continuación del art. 33. Otorgantes, testigos, fecha y objeto del acto. |
+| [10/03/1903](https://www.boe.es/datos/pdfs/BOE//1903/069/A01007-01012.pdf#page=5) | [p. 1011](gaceta-1903-p1011.jpg) | Distrito de Carballino. Una notaría en Carballino, otra en Boborás y otra en Cea. |
+| [15/08/1907](https://www.boe.es/datos/pdfs/BOE//1907/227/A00673-00676.pdf#page=3) | [p. 675](gaceta-1907-p675.jpg) | Se mantienen las tres plazas. |
+| [01/08/1915](https://www.boe.es/datos/pdfs/BOE//1915/213/A00314-00319.pdf#page=4) | [p. 317](gaceta-1915-p317.jpg) | Se mantienen las tres plazas. |
+| [31/03/1915](https://www.boe.es/datos/pdfs/BOE//1915/090/A00953-00954.pdf#page=2) | [p. 954](gaceta-1915-p954.jpg) | Nombramiento de José Asiaín y Rioja para Boborás. |
+| [27/09/1916](https://www.boe.es/datos/pdfs/BOE//1916/271/A00642-00643.pdf#page=2) | [p. 643](gaceta-1916-p643.jpg) | Traslado de José Asiaín y Rioja de Boborás a Rótova. |
+| [18/12/1916](https://www.boe.es/datos/pdfs/BOE//1916/353/A00666-00666.pdf#page=1) | [p. 666](gaceta-1916-p666.jpg) | Nombramiento de José Bermúdez Mosquera para Boborás, procedente de Leiro. |
+| [14/04/1917](https://www.boe.es/datos/pdfs/BOE//1917/104/A00113-00116.pdf#page=2) | [p. 114](gaceta-1917-p114.jpg) | Reglamento provisional, art. 200. Incluye lugar de otorgamiento y vecindad o domicilio habitual de los otorgantes. |
+
+**Otra forma de acotar las fechas.** El árbol de Geneanet `seixalbo` sitúa en 1916 la **boda de Emilio y Dolores Vázquez**. Conviene buscar la partida en San Amaro y Eiras. Si indica expresamente si Gabriel y Benita vivían, permitiría acotar la búsqueda de cada defunción. El silencio de la partida dejaría abierta la cuestión.
+
+**Consulta preparada para el [Arquivo Histórico Provincial de Ourense](https://arquivosdegalicia.xunta.gal/gl/arquivo-provincial-ourense)** · `arq.prov.ourense@xunta.gal`. Pendiente de confirmar qué años e índices se conservan.
+
+> ¿Conservan índices de protocolos de Carballino, Boborás o Cea para los años anteriores al regreso de la familia desde Cuba, hacia 1918–1920? Busco una venta de tierras de Santa Eugenia de Eiras (San Amaro) en la que Emilio Mosquera Seijo habría actuado por poder de su hermano Jesús Mosquera Seijo, residente en Cuba. ¿Podrían indicarme los años disponibles y cómo consultar el índice, la escritura y sus documentos anexos?
+
 ## Galicia y Cuba
 
 | Fuente | Qué permite comprobar |

@@ -32,7 +32,7 @@ flowchart TD
     J_SIBS["Hermanos:<br/>Gabriela (1793, seixalbo), Rosa (1800), Benito"]
 
     %% Gen 6
-    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 mar 1823 – ant. 1918 · Eiras<br/>c. Benita Seijo Puga (Beariz)"]
+    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 mar 1823 – ant. 1921 · Eiras<br/>c. Benita Seijo Puga (Beariz)"]
     I_SIBS["Hermanos (Eiras):<br/>Benito Hilario (1815), Castor/Carlos Mª (1818),<br/>José (1820), Mª Cayetana (1822), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832 → seixalbo)"]
 
     %% Gen 7
@@ -218,22 +218,22 @@ En la rama Sobreira, Manuel y Juana Rosa López ya actuaron juntos como padrinos
 
 ---
 
-### Generación 6 — 1823 – ant. 1918 (Tatarabuelos de Iván)
+### Generación 6 — 1823 – ant. 1921 (Tatarabuelos de Iván)
 
 - **Gabriel Mosquera López**
   - **Nacimiento / Bautismo:** Nacido el **15 de marzo de 1823**, bautizado el **16 de marzo de 1823**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 44v; oficiante Juan Benito Domínguez; `PDF p. 33, Libro p. 154`).
   - **Oficio:** Labrador, Santa Eugenia de Eiras.
-  - **Defunción:** Anterior al viaje de su hijo Ramón a Cuba (antes de 1918); probablemente sepultado en Eiras (`PDF pp. 12, 15, Libro pp. 9, 12`).
+  - **Defunción:** Según Albino, Gabriel y Benita ya habían fallecido cuando Ramón viajó a Cuba. Por tanto, ambas muertes serían anteriores a la compra de la finca en 1920. Se desconocen las fechas y los lugares de defunción de ambos (`PDF pp. 15, 49, Libro pp. 12, 170`).
 - **Cónyuge:** **Benita Seijo Puga** *(también anotada como Benita Seijo López en el Registro Civil)*
   - **Origen:** Santa Eugenia de Eiras / San Martín de Beariz (`PDF pp. 12, 32, Libro pp. 9, 153`).
   - **Padres:** **José Seijo** y **María de Puga**, labradores de Santa Eugenia de Eiras (ambos difuntos antes de feb 1861).
-  - **Defunción:** Anterior al viaje de su hijo Ramón a Cuba.
+  - **Defunción:** Anterior a la visita de Ramón a Cuba, según Albino (`PDF p. 15, Libro p. 12`).
 - **Hijos documentados** *(Santa Eugenia de Eiras, Tomo 14.5.5 y Geneanet `seixalbo`; `PDF pp. 15, 32–33, Libro pp. 12, 153–154`)*:
   1. **Domingo Antonio Mosquera Seijo** — nac. **3 dic 1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; nacido antes del corte de 1853 del Tomo 14.5.5 de Eiras consultado por Albino).
   2. **Gregoria Mosquera Seijo** — nac. 26 oct 1854, baut. 29 oct 1854 (fol. 10v).
   3. **Antonio (o Antonia) Mosquera Seijo** — nac. 12/13 abr 1858, f. 13/14 sep 1858 (fol. 27; citado como *«Antonia»* en los resúmenes de Libro pp. 154, 169 y en `seixalbo`).
   4. **Ramón Mosquera Seijo** — nac. 26 feb 1861 (9 de la noche), baut. 28 feb 1861 (fol. 28v; padrinos sus tíos paternos Antonio Mosquera y Juana Álvarez). Ganadero que comerciaba carne con Cuba y visitó a su hermano Jesús en Santiago de Cuba.
-  5. **Emilio Mosquera Seijo** — nac. **6 dic 1864**, f. **22 oct 1948**, Santa Eugenia de Eiras (83 años — ¡falleció apenas 3 meses después que su hermano Jesús! Casado en **1916** con **Dolores Vázquez**; `seixalbo`). Labrador en Eiras; vendió las tierras heredadas por Jesús en Eiras mediante poder notarial, aunque nunca le remitió el importe (`PDF p. 15, Libro p. 12`).
+  5. **Emilio Mosquera Seijo** — nac. **6 dic 1864**, f. **22 oct 1948**, Santa Eugenia de Eiras (83 años — ¡falleció apenas 3 meses después que su hermano Jesús! Casado en **1916** con **Dolores Vázquez**; `seixalbo`). Labrador en Eiras. Según Albino, Emilio vendió por poder tierras heredadas por Jesús y este nunca recibió el importe. La escritura y el pago siguen sin verificar (`PDF p. 15, Libro p. 12`).
   6. **Jesús Mosquera Seijo** *(línea directa — véase Generación 7)* — nac. **26/27 de enero de 1871**.
 
 ---
@@ -560,6 +560,7 @@ Una auditoría directa de las síntesis narrativas de Albino Sanjuán Mosquera (
    - Contrastar con documentación primaria las ramas medievales secundarias de los siglos XV–XVI (líneas *Toubes / Taboada / Puga–Mosquera*).
 3. **Etapa de Cuba (hasta 1920) — Pistas abiertas pendientes de verificación:**
    - Buscar la **relación nominal de San Amaro del reemplazo de 1890**. Cotejar el número del sorteo y la filiación de Jesús Mosquera Seijo en Vigo n.º 36 y seguir el posible traslado a Ribadavia n.º 59. [Documentos de reclutamiento](../docs/evidencias/README.md#jesús-mosquera-seijo-y-el-servicio-en-cuba).
+   - Buscar a Emilio y Jesús Mosquera Seijo en los [índices notariales de Carballino, Boborás y Cea](../docs/evidencias/README.md#la-venta-de-las-tierras-de-eiras). La escritura de venta de las tierras de Eiras podría indicar dónde y cuándo otorgó Jesús el poder.
    - Consultar los **registros civiles y parroquiales de Cuba** (La Habana y Santiago de Cuba, c. 1898–1920), listas de pasajeros España–Cuba y los **Directorios Comerciales de Cuba / *Diario de la Marina*** (dLOC / Biblioteca Nacional José Martí) para localizar la boda exacta de **Jesús Mosquera Seijo** y **Catalina Vega Alonso**, las partidas de nacimiento de sus hijos y la dirección real de la **Cafetería «Hornos»**.
    - **Pista sin confirmar — *Gaceta Oficial de la República de Cuba* (8 de marzo de 1919, p. 2878 — [copia en `docs/`](../docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** Aparece un edicto del **Juzgado de Instrucción de Santiago de Cuba** (fechado el 3 mar 1919, asiento `3437`, causa n.º 1117 de 1918 por hurto, Audiencia de Oriente, Saco alta n.º 12) citando a **Jesús Mosquera** y *Andrés Cortés*, vecinos de la finca *La Ceiba*, para prestar declaración.
      - **Identificación pendiente.** El edicto da tres días para comparecer. Omite el segundo apellido y la condición procesal de Jesús. Para identificarlo con Jesús Mosquera Seijo habría que cotejar la causa 1117 de 1918. La citación por sí sola tampoco permite fechar su regreso a España.

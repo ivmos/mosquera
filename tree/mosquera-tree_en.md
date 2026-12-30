@@ -32,7 +32,7 @@ flowchart TD
     J_SIBS["Siblings:<br/>Gabriela (1793, seixalbo), Rosa (1800), Benito"]
 
     %% Gen 6
-    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 Mar 1823 – bef. 1918 · Eiras<br/>m. Benita Seijo Puga (Beariz)"]
+    GABRIEL["<b>Gen 6: Gabriel Mosquera López</b><br/>15/16 Mar 1823 – bef. 1921 · Eiras<br/>m. Benita Seijo Puga (Beariz)"]
     I_SIBS["Siblings (Eiras):<br/>Benito Hilario (1815), Castor/Carlos Mª (1818),<br/>José (1820), Mª Cayetana (1822), Buenaventura (1826),<br/>Pascua (1829), Manuel (1831), Antonio (1832 → seixalbo)"]
 
     %% Gen 7
@@ -218,22 +218,22 @@ On the Sobreira side, Manuel and Juana Rosa López acted together as godparents 
 
 ---
 
-### Generation 6 — 1823 – bef. 1918 (2nd Great-Grandparents of Iván)
+### Generation 6 — 1823 – bef. 1921 (2nd Great-Grandparents of Iván)
 
 - **Gabriel Mosquera López**
   - **Birth / Baptism:** Born **15 March 1823**, baptized **16 March 1823**, Santa Eugenia de Eiras (Tomo 14.5.3, fol. 44v; officiant Juan Benito Domínguez; `PDF p. 33, Book p. 154`).
   - **Occupation:** Farmer (*labrador*), Santa Eugenia de Eiras.
-  - **Death:** Before son Ramón's trip to Cuba (prior to 1918); presumed buried in Eiras (`PDF pp. 12, 15, Book pp. 9, 12`).
+  - **Death:** According to Albino, Gabriel and Benita had both died by the time Ramón visited Cuba. This places their deaths before the family bought land in 1920. Neither date nor place of death is known for either parent (`PDF pp. 15, 49, Book pp. 12, 170`).
 - **Spouse:** **Benita Seijo Puga** *(also written Benita Seijo López in civil birth record)*
   - **Origin:** Santa Eugenia de Eiras / San Martín de Beariz (`PDF pp. 12, 32, Book pp. 9, 153`).
   - **Parents:** **José Seijo** and **María de Puga**, labradores of Santa Eugenia de Eiras (both deceased before Feb 1861).
-  - **Death:** Before son Ramón's trip to Cuba.
+  - **Death:** Before Ramón’s visit to Cuba, according to Albino (`PDF p. 15, Book p. 12`).
 - **Known Children** *(Santa Eugenia de Eiras, Tomo 14.5.5 & Geneanet `seixalbo`; `PDF pp. 15, 32–33, Book pp. 12, 153–154`)*:
   1. **Domingo Antonio Mosquera Seijo** — b. **3 Dec 1850**, Santa Eugenia de Eiras (Geneanet `seixalbo`; born prior to the 1853 start date of Eiras Tomo 14.5.5 consulted by Albino).
   2. **Gregoria Mosquera Seijo** — b. 26 Oct 1854, bapt. 29 Oct 1854 (fol. 10v).
   3. **Antonio (or Antonia) Mosquera Seijo** — b. 12/13 Apr 1858, d. 13/14 Sep 1858 (fol. 27; referred to as *"Antonia"* in summaries on Book pp. 154, 169 and `seixalbo`).
   4. **Ramón Mosquera Seijo** — b. 26 Feb 1861 (9 PM), bapt. 28 Feb 1861 (fol. 28v; godparents uncle Antonio Mosquera & Juana Álvarez). Livestock dealer (*ganadero*) who traded meat with Cuba and visited his brother Jesús in Santiago de Cuba.
-  5. **Emilio Mosquera Seijo** — b. **6 Dec 1864**, d. **22 Oct 1948**, Santa Eugenia de Eiras (age 83 — just 3 months after brother Jesús! Married **1916** **Dolores Vázquez**; `seixalbo`). Farmer (*labrador*) in Eiras; sold Jesús's inherited lands in Eiras under power of attorney, though the proceeds were never remitted (`PDF p. 15, Book p. 12`).
+  5. **Emilio Mosquera Seijo** — b. **6 Dec 1864**, d. **22 Oct 1948**, Santa Eugenia de Eiras (age 83 — just 3 months after brother Jesús! Married **1916** **Dolores Vázquez**; `seixalbo`). A farmer in Eiras. Albino writes that Emilio sold land inherited by Jesús under a power of attorney and that Jesús never received the proceeds. The deed and payment remain unverified (`PDF p. 15, Book p. 12`).
   6. **Jesús Mosquera Seijo** *(direct line — see Generation 7)* — b. **26/27 January 1871**.
 
 ---
@@ -560,6 +560,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
    - Cross-check the secondary 15th–16th century medieval extensions (*Toubes / Taboada / Puga–Mosquera*) against primary archival sources.
 3. **Cuban chapter (up to 1920) — Open leads pending verification:**
    - Look for **San Amaro’s list for the 1890 intake**. Check Jesús Mosquera Seijo’s draw number and personal details in Vigo No. 36, then trace a possible transfer to Ribadavia No. 59. [Recruitment documents](../docs/evidencias/README.en.md#jesús-mosquera-seijo-and-service-in-cuba).
+   - Search the [notarial indexes for Carballino, Boborás and Cea](../docs/evidencias/README.en.md#the-sale-of-land-in-eiras) under Emilio and Jesús Mosquera Seijo. The sale deed for the land in Eiras may identify where and when Jesús granted the power of attorney.
    - Search **Cuban civil/parish records** (Havana & Santiago de Cuba, c. 1898–1920), Spain–Cuba passenger lists, and **Cuban Commercial Directories / *Diario de la Marina*** (dLOC / Biblioteca Nacional José Martí) to locate the exact marriage of **Jesús Mosquera Seijo** & **Catalina Vega Alonso**, their children's birth entries, and the exact address of **Café "Hornos"**.
    - **Unconfirmed lead — *Gaceta Oficial de la República de Cuba* (8 March 1919, p. 2878 — [local copy in `docs/`](../docs/gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Internet Archive](https://archive.org/details/gacetaoficialdel1919cuba)):** A court summons issued by the *Juzgado de Instrucción de Santiago de Cuba* (dated 3 Mar 1919, entry `3437`, case No. 1117 of 1918 for theft/*hurto*, Audiencia de Oriente, Saco alta No. 12) orders **Jesús Mosquera** and *Andrés Cortés*, residents of the *La Ceiba* farm, to appear and give testimony.
      - **Identity unconfirmed.** The notice gives three days to appear. It omits Jesús’s second surname and his role in the proceedings. Identifying him as Jesús Mosquera Seijo would require checking case 1117 of 1918. The summons alone cannot establish when he returned to Spain.
