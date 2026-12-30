@@ -60,6 +60,42 @@ These excerpts come from [Albino’s book](../mosquera.pdf). The book pages cont
 | [PDF p. 42, Book p. 163](las-p42.jpg) | Albino cites Benita’s death in 1800 (fol. 431) and Juana Pérez’s declaration in 1803 (fol. 161v). He transcribes the 1820 marriage and flags conflicting names. |
 | [PDF p. 82, Anexo p. 57](las-anexo57.jpg) | On 30 Oct 1820 Andrés is described as “viudo de Francisca Fernández”. The bride’s name appears to include María, but “Benita” also occurs. Look for the certificate of freedom to marry mentioned in the entry, from Santa María de Salamonde. |
 
+## Jesús Mosquera Seijo and service in Cuba
+
+**His daughter’s account.** Jesusa remembered her father describing himself as “de la quinta del 70”. Her son Albino quotes this phrase while explaining how he located Jesús’s birth in San Amaro ([PDF p. 12, Book p. 9](jesus-p12.jpg)). Later, when describing the journey to Cuba, Albino identifies the source of the story ([PDF p. 14, Book p. 11](jesus-p14.jpg)).
+
+> According to my mother, my grandfather had gone to Cuba as a soldier and fought in what was known as the “Cuban War”. Once the war was over and he had completed his military service, he stayed there.
+
+**How to identify him.** San Amaro civil entry No. 9 places his birth on 27 January 1871 ([PDF p. 67, Anexo p. 5](jesus-anexo5.jpg)). The transcription of his baptism on the 27th in Eiras says “nació el día de ayer” (born yesterday) ([PDF p. 32, Book p. 153](jesus-p32.jpg)). Both agree on the year. Look for **Jesús Mosquera Seijo**, also “Mosquera y Seijo”, son of **Gabriel Mosquera** and **Benita Seijo**. Check both Puga and López as his mother’s second surname.
+
+**What the Gaceta de Madrid adds.** The official documents below (S10) narrow the search. None identifies Jesús personally. The family reference to “70” remains unexplained.
+
+| Date and original from BOE | Excerpt | Interpretation |
+|---|---|---|
+| [28/02/1881](https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | The place reference “San Amaro, partido de Carballino” occurs in a notice about someone else. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Registration at 18 where the parents lived and normal enlistment in the year of the 19th birthday. For Jesús these would be 1889 and 1890. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Overseas service included volunteers and reenlisted men. The draw filled shortages. The law prescribed four years from embarkation for non-volunteers. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. The lowest numbers in each recruiting office filled the overseas quota. Jesús’s number and actual posting remain unknown. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Amended arts. 123–124. Provincial commissions sent lists by municipality with both surnames of the recruit and the names of his parents. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | End of art. 135. The municipal representative had to record each man’s draw number on the list of names. |
+| [05/05/1889](https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | The Galicia military district table places all municipalities in the Carballino judicial district in **Vigo No. 36**. |
+| [24/11/1890](https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | The 1890 intake was scheduled for transfer to the recruiting office on 13 December. |
+| [17/02/1891](https://www.boe.es/datos/pdfs/BOE//1891/048/A00507-00507.pdf#page=1) | [p. 507](gaceta-1891-p507.jpg) | The order dates the draw proceedings from 14 December 1890 and calls men selected for active service to assemble on **5 March 1891**. Row 36, Vigo, lists 1,233 men counted, 566 places in the Peninsula and 113 overseas. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00861-00863.pdf#page=3) | [p. 863](gaceta-1891-p863.jpg) | Transitional arts. 1–2. The reorganisation scheduled for 1 July 1892 required records to be arranged by judicial district for transfer to the new zones. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00866-00871.pdf#page=2) | [p. 867](gaceta-1891-p867.jpg) | Table A assigns Carballino, Celanova and Ribadavia to **Ribadavia No. 59**. This gives a second lead for locating the file. |
+| [21/02/1893](https://www.boe.es/datos/pdfs/BOE//1893/052/A00646-00646.pdf#page=1) | [p. 646](gaceta-1893-p646.jpg) | The 1893 table shows Ribadavia operating as zone No. 59. It covers a later intake. |
+| [29/07/1895](https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1) | [p. 367](gaceta-1895-p367.jpg) | The decree on reinforcements for Cuba refers to reservists of the **1891 intake**. Jesús would normally have belonged to the 1890 intake despite assembly in 1891. This decree does not establish his embarkation. |
+
+**The travel date remains open.** Embarking in 1891 would have allowed four years of service to be completed around 1895. The law also allowed voluntary enlistment and the deployment of units in wartime. Overseas destinations included places besides Cuba. Quotas alone cannot distinguish between these possibilities.
+
+**Name search.** The [historical BOE search](https://www.boe.es/buscar/gazeta.php) was queried for “Jesús Mosquera Seijo”, “Jesús Mosquera y Seijo”, “Mosquera Seijo”, “Mosquera Seyjo” and “Mosquera Seixo” between 1880 and 1949. No verifiable match was found. Automated text recognition can miss names.
+
+**Priority record.** Locate the San Amaro list for the 1890 intake, if it survives, with the draw number entered by the municipal representative. Compare it with the recruiting office’s personal record and look for the unit, enlistment, discharge and embarkation details. The transfer order points to Ribadavia, although the present whereabouts of Jesús’s record remain unknown.
+
+### Suggested archive enquiry
+
+> I am seeking the 1890 recruitment list and draw number for Jesús Mosquera Seijo (also Jesús Mosquera y Seijo), born on 26 or 27 January 1871 in Santa Eugenia de Eiras, San Amaro, judicial district of Carballino, province of Orense. His parents were Gabriel Mosquera and Benita Seijo. Could you check the municipal records, including registration in 1889, and provide a reference or copy of his entry if it survives? I am particularly interested in the recruiting office, unit, overseas posting and any record of embarkation or discharge. If the records were transferred, I would appreciate the name of the receiving archive.
+
 ## Galicia and Cuba
 
 | Source | What it establishes |

@@ -60,6 +60,42 @@ Los recortes proceden del [libro de Albino](../mosquera.pdf). Las páginas del l
 | [PDF p. 42, Libro p. 163](las-p42.jpg) | Albino cita la muerte de Benita en 1800 (fol. 431) y la declaración de Juana Pérez en 1803 (fol. 161v). Transcribe la boda de 1820 y advierte la contradicción entre los nombres. |
 | [PDF p. 82, Anexo p. 57](las-anexo57.jpg) | El 30 oct 1820 Andrés figura como «viudo de Francisca Fernández». El nombre de la novia parece incluir María, pero se lee también «Benita». Conviene buscar la certificación de libertad mencionada en la partida, en Santa María de Salamonde. |
 
+## Jesús Mosquera Seijo y el servicio en Cuba
+
+**La voz de su hija.** Jesusa recordaba que su padre decía ser «de la quinta del 70». Su hijo Albino recoge esa frase al explicar cómo localizó el nacimiento de Jesús en San Amaro ([PDF p. 12, Libro p. 9](jesus-p12.jpg)). Más adelante, al contar cómo llegó a Cuba, Albino precisa quién le transmitió la historia ([PDF p. 14, Libro p. 11](jesus-p14.jpg)).
+
+> Según datos de mi madre, el abuelo había marchado a Cuba como soldado participando en la llamada “guerra de Cuba” pero una vez terminada aquella y cumplido su servicio de armas se quedó allí.
+
+**Cómo identificarlo.** El asiento civil n.º 9 de San Amaro sitúa el nacimiento el 27 de enero de 1871 ([PDF p. 67, Anexo p. 5](jesus-anexo5.jpg)). La transcripción del bautismo del 27 en Eiras dice «nació el día de ayer» ([PDF p. 32, Libro p. 153](jesus-p32.jpg)). Ambos coinciden en el año. Buscar a **Jesús Mosquera Seijo**, también «Mosquera y Seijo», hijo de **Gabriel Mosquera** y **Benita Seijo**. Comprobar las variantes Puga y López para el segundo apellido de la madre.
+
+**Qué aporta la Gaceta de Madrid.** Los documentos oficiales de la tabla (S10) acotan la búsqueda. Ninguno identifica personalmente a Jesús. La referencia familiar al «70» queda sin explicar.
+
+| Fecha y original del BOE | Recorte | Lectura |
+|---|---|---|
+| [28/02/1881](https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2) | [p. 579](gaceta-1881-p579.jpg) | La referencia geográfica «San Amaro, partido de Carballino» aparece en un anuncio sobre otra persona. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116.jpg) | Arts. 26–27. Inscripción a los 18 años en el municipio de residencia de los padres y alistamiento ordinario el año de cumplir 19. Para Jesús serían 1889 y 1890. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2) | [p. 116](gaceta-1885-p116-servicio.jpg) | Arts. 18–19. Ultramar admitía voluntarios y reenganchados. Si faltaban hombres se recurría al sorteo. Para los no voluntarios la ley fijaba cuatro años desde el embarque. |
+| [13/07/1885](https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8) | [p. 122](gaceta-1885-p122.jpg) | Art. 147. Los números más bajos de cada caja cubrían el cupo de Ultramar. Faltan el número de Jesús y su destino efectivo. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1) | [p. 564](gaceta-1888-p564.jpg) | Arts. 123–124 reformados. Las comisiones provinciales remitían relaciones por pueblos con los dos apellidos del mozo y los nombres de sus padres. |
+| [22/11/1888](https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2) | [p. 565](gaceta-1888-p565.jpg) | Final del art. 135. El comisionado del ayuntamiento debía anotar en la relación nominal el número obtenido por cada mozo. |
+| [05/05/1889](https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2) | [p. 381](gaceta-1889-p381.jpg) | El cuadro del distrito militar de Galicia agrupa todos los ayuntamientos del partido de Carballino en **Vigo n.º 36**. |
+| [24/11/1890](https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1) | [p. 633](gaceta-1890-p633.jpg) | La entrega en caja del reemplazo de 1890 estaba prevista para el 13 de diciembre. |
+| [17/02/1891](https://www.boe.es/datos/pdfs/BOE//1891/048/A00507-00507.pdf#page=1) | [p. 507](gaceta-1891-p507.jpg) | La orden sitúa las operaciones del sorteo desde el 14 de diciembre de 1890 y convoca a los destinados a servicio activo el **5 de marzo de 1891**. Fila 36, Vigo, sobre 1.233 mozos computados, 566 plazas para la Península y 113 para Ultramar. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00861-00863.pdf#page=3) | [p. 863](gaceta-1891-p863.jpg) | Arts. transitorios 1–2. La reorganización prevista para el 1 de julio de 1892 ordenó preparar la documentación por partidos judiciales para su entrega a las nuevas zonas. |
+| [19/12/1891](https://www.boe.es/datos/pdfs/BOE//1891/353/A00866-00871.pdf#page=2) | [p. 867](gaceta-1891-p867.jpg) | El estado A asigna Carballino, Celanova y Ribadavia a **Ribadavia n.º 59**. Es una segunda pista para localizar el expediente. |
+| [21/02/1893](https://www.boe.es/datos/pdfs/BOE//1893/052/A00646-00646.pdf#page=1) | [p. 646](gaceta-1893-p646.jpg) | El cuadro de 1893 ya incluye la zona de Ribadavia con el n.º 59. Corresponde a otro reemplazo. |
+| [29/07/1895](https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1) | [p. 367](gaceta-1895-p367.jpg) | El decreto sobre refuerzos para Cuba menciona a reservistas del **reemplazo de 1891**. Jesús habría pertenecido ordinariamente al de 1890, aunque la concentración fuese en 1891. Este decreto no documenta su embarque. |
+
+**La fecha del viaje sigue abierta.** Un embarque en 1891 habría permitido cumplir cuatro años de servicio hacia 1895. La ley también admitía el enganche voluntario y el envío de unidades en guerra. Ultramar incluía otros destinos además de Cuba. Los cupos por sí solos no permiten elegir entre esas posibilidades.
+
+**Búsqueda nominal.** En el [buscador histórico del BOE](https://www.boe.es/buscar/gazeta.php) se buscaron «Jesús Mosquera Seijo», «Jesús Mosquera y Seijo», «Mosquera Seijo», «Mosquera Seyjo» y «Mosquera Seixo» entre 1880 y 1949. No se localizó una coincidencia verificable. El reconocimiento automático del texto puede omitir nombres.
+
+**Documento prioritario.** Localizar, si se conserva, la relación nominal de San Amaro para el reemplazo de 1890 con el número anotado por el comisionado. Cotejarla con la filiación de la caja y buscar la unidad, las fechas de alta y baja y las anotaciones de embarque. La orden de traslado de expedientes permite seguir la pista hacia Ribadavia, aunque se desconoce dónde se conserva hoy la ficha de Jesús.
+
+### Texto para solicitar la búsqueda al archivo
+
+> Busco la relación de mozos del reemplazo de 1890 y el número de sorteo de Jesús Mosquera Seijo (también Jesús Mosquera y Seijo), nacido el 26 o 27 de enero de 1871 en Santa Eugenia de Eiras, San Amaro, partido de Carballino, provincia de Orense. Era hijo de Gabriel Mosquera y Benita Seijo. ¿Podrían comprobar los expedientes municipales, incluida la inscripción de 1889, e indicarme la signatura o facilitarme copia del asiento si se conserva? Me interesan en particular la caja, el cuerpo de destino, la asignación a Ultramar y cualquier anotación de embarque o licencia. En caso de traslado de la documentación, agradecería conocer el archivo de destino.
+
 ## Galicia y Cuba
 
 | Fuente | Qué permite comprobar |

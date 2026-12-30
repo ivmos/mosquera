@@ -34,7 +34,11 @@
         "docs/evidencias/las-p48.jpg",
         "docs/evidencias/las-p60.jpg",
         "docs/evidencias/las-anexo56.jpg",
-        "docs/evidencias/las-anexo57.jpg"
+        "docs/evidencias/las-anexo57.jpg",
+        "docs/evidencias/jesus-p12.jpg",
+        "docs/evidencias/jesus-p14.jpg",
+        "docs/evidencias/jesus-p32.jpg",
+        "docs/evidencias/jesus-anexo5.jpg"
       ]
     },
     "secondary_sources": [
@@ -103,7 +107,7 @@
         "excerpt": "docs/evidencias/regodeigon-p409.jpg"
       }
     ],
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "context_sources": [
       {
         "id": "S7",
@@ -111,6 +115,91 @@
         "author": "Instituto Nacional de Estadística (INE)",
         "file": "data/censos.csv",
         "scope": "Municipal totals and names, 1842-1920. No individual identifications."
+      },
+      {
+        "id": "S10",
+        "title": "Gaceta de Madrid. Reclutamiento, zonas militares y cupos de Ultramar (1881–1895)",
+        "scope": "Recruitment law and district tables only. No individual service record for Jesús Mosquera Seijo.",
+        "records": [
+          {
+            "date": "28/02/1881",
+            "page": "579",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1881-p579.jpg"
+          },
+          {
+            "date": "13/07/1885",
+            "page": "116",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1885-p116.jpg"
+          },
+          {
+            "date": "13/07/1885",
+            "page": "116",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1885-p116-servicio.jpg"
+          },
+          {
+            "date": "13/07/1885",
+            "page": "122",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8",
+            "excerpt": "docs/evidencias/gaceta-1885-p122.jpg"
+          },
+          {
+            "date": "22/11/1888",
+            "page": "564",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1888-p564.jpg"
+          },
+          {
+            "date": "22/11/1888",
+            "page": "565",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1888-p565.jpg"
+          },
+          {
+            "date": "05/05/1889",
+            "page": "381",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1889-p381.jpg"
+          },
+          {
+            "date": "24/11/1890",
+            "page": "633",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1890-p633.jpg"
+          },
+          {
+            "date": "17/02/1891",
+            "page": "507",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1891/048/A00507-00507.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1891-p507.jpg"
+          },
+          {
+            "date": "19/12/1891",
+            "page": "863",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1891/353/A00861-00863.pdf#page=3",
+            "excerpt": "docs/evidencias/gaceta-1891-p863.jpg"
+          },
+          {
+            "date": "19/12/1891",
+            "page": "867",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1891/353/A00866-00871.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1891-p867.jpg"
+          },
+          {
+            "date": "21/02/1893",
+            "page": "646",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1893/052/A00646-00646.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1893-p646.jpg"
+          },
+          {
+            "date": "29/07/1895",
+            "page": "367",
+            "url": "https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1895-p367.jpg"
+          }
+        ]
       }
     ]
   },
@@ -1261,11 +1350,14 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in the Cuban War and ran a dairy farm. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
         "PDF pp. 67-68 (Anexos pp. 5-6)",
         "S4"
+      ],
+      "context_sources": [
+        "S10"
       ]
     },
     {

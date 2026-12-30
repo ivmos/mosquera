@@ -37,6 +37,10 @@
 1 NOTE PDF p. 60 (Book p. 181) - docs/evidencias/las-p60.jpg
 1 NOTE PDF p. 81 (Anexo p. 56) - docs/evidencias/las-anexo56.jpg
 1 NOTE PDF p. 82 (Anexo p. 57) - docs/evidencias/las-anexo57.jpg
+1 NOTE PDF p. 12 (Book p. 9) - docs/evidencias/jesus-p12.jpg
+1 NOTE PDF p. 14 (Book p. 11) - docs/evidencias/jesus-p14.jpg
+1 NOTE PDF p. 32 (Book p. 153) - docs/evidencias/jesus-p32.jpg
+1 NOTE PDF p. 67 (Anexo p. 5) - docs/evidencias/jesus-anexo5.jpg
 0 @S2@ SOUR
 1 TITL A liñaxe dos Toubes (No. 3, 2004) & Avoengo dos Mosquera do Pazo de Vilariño (No. 10, 2012)
 1 AUTH Carlos de la Peña Vidal
@@ -78,6 +82,22 @@
 1 NOTE https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2
 1 NOTE docs/evidencias/regodeigon-p409.jpg
 1 NOTE pp. 408-409, note 4. Secondary account citing the 1763 Regodeigón case, Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo.
+0 @S10@ SOUR
+1 TITL Gaceta de Madrid. Reclutamiento, zonas militares y cupos de Ultramar (1881–1895)
+1 NOTE Recruitment law and district tables only. No individual service record for Jesús Mosquera Seijo.
+1 NOTE 28/02/1881 p. 579 - docs/evidencias/gaceta-1881-p579.jpg - https://www.boe.es/datos/pdfs/BOE//1881/059/A00578-00579.pdf#page=2
+1 NOTE 13/07/1885 p. 116 - docs/evidencias/gaceta-1885-p116.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2
+1 NOTE 13/07/1885 p. 116 - docs/evidencias/gaceta-1885-p116-servicio.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=2
+1 NOTE 13/07/1885 p. 122 - docs/evidencias/gaceta-1885-p122.jpg - https://www.boe.es/datos/pdfs/BOE//1885/194/A00115-00123.pdf#page=8
+1 NOTE 22/11/1888 p. 564 - docs/evidencias/gaceta-1888-p564.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=1
+1 NOTE 22/11/1888 p. 565 - docs/evidencias/gaceta-1888-p565.jpg - https://www.boe.es/datos/pdfs/BOE//1888/327/A00564-00565.pdf#page=2
+1 NOTE 05/05/1889 p. 381 - docs/evidencias/gaceta-1889-p381.jpg - https://www.boe.es/datos/pdfs/BOE//1889/125/A00380-00383.pdf#page=2
+1 NOTE 24/11/1890 p. 633 - docs/evidencias/gaceta-1890-p633.jpg - https://www.boe.es/datos/pdfs/BOE//1890/328/A00633-00633.pdf#page=1
+1 NOTE 17/02/1891 p. 507 - docs/evidencias/gaceta-1891-p507.jpg - https://www.boe.es/datos/pdfs/BOE//1891/048/A00507-00507.pdf#page=1
+1 NOTE 19/12/1891 p. 863 - docs/evidencias/gaceta-1891-p863.jpg - https://www.boe.es/datos/pdfs/BOE//1891/353/A00861-00863.pdf#page=3
+1 NOTE 19/12/1891 p. 867 - docs/evidencias/gaceta-1891-p867.jpg - https://www.boe.es/datos/pdfs/BOE//1891/353/A00866-00871.pdf#page=2
+1 NOTE 21/02/1893 p. 646 - docs/evidencias/gaceta-1893-p646.jpg - https://www.boe.es/datos/pdfs/BOE//1893/052/A00646-00646.pdf#page=1
+1 NOTE 29/07/1895 p. 367 - docs/evidencias/gaceta-1895-p367.jpg - https://www.boe.es/datos/pdfs/BOE//1895/210/A00367-00367.pdf#page=1
 0 @I1@ INDI
 1 NAME Adrián /Pérez Mosquera/
 1 SEX M
@@ -818,9 +838,12 @@
 2 PLAC Ourense, Spain
 1 BURI
 2 PLAC Panteón familiar, Velle, Ourense, Spain
-1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. Served in the Cuban War and ran a dairy farm. Albino recounts that Jesús and Catalina bou
-2 CONC ght Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds fro
-2 CONC m Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920.
+1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself "de la quinta de
+2 CONC l 70", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in Sa
+2 CONC n Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jes
+2 CONC ús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15
+2 CONC , Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara i
+2 CONC n Velle, Ourense) in 1920.
 1 FAMC @F21@
 1 FAMS @F23@
 1 SOUR @S1@
@@ -828,6 +851,8 @@
 1 SOUR @S4@
 1 SOUR @S1@
 2 PAGE PDF pp. 67-68 (Anexos pp. 5-6)
+1 SOUR @S10@
+2 PAGE Recruitment context only. See 1885 arts. 26-27, 1889 p. 381, 1891 pp. 507, 863, 867.
 0 @I60@ INDI
 1 NAME Catalina /Vega Alonso/
 1 SEX F
