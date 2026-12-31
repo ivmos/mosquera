@@ -128,9 +128,23 @@
         "url": "https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2",
         "scope": "pp. 408-409, note 4. Secondary account citing the 1763 Regodeigón case, Fondo Curia, Archivo Histórico Diocesano de Tui-Vigo.",
         "excerpt": "docs/evidencias/regodeigon-p409.jpg"
+      },
+      {
+        "id": "S17",
+        "title": "Fernández de Valdoseira y Regoufe (Velle, Ourense)",
+        "author": "seixalbo",
+        "date": "2020-06-11",
+        "url": "https://foros.xenealoxia.org/viewtopic.php?t=13597",
+        "notes": "Genealogical account, section 4 and Documentación. Original registers and police service records have not been checked."
+      },
+      {
+        "id": "S18",
+        "title": "Family testimony on the introduction at A Batundeira",
+        "author": "seixalbo",
+        "notes": "Private correspondence. Identifies the unnamed officer in Albino’s account as the writer’s great-grandfather. Same informant as S3 and S17."
       }
     ],
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "context_sources": [
       {
         "id": "S7",
@@ -1705,7 +1719,8 @@
       },
       "notes": "Married Juana Magdalena Álvarez de Seijo (b. 20 Jul 1835, Reguenga, Eiras); 7 children incl. Florinda Mosquera Álvarez (1868-1944), direct ancestor of Geneanet researcher 'seixalbo' (Juan Manuel Fernández López).",
       "sources": [
-        "PDF pp. 32-33, 35 (Book pp. 153-154, 156)"
+        "PDF pp. 32-33, 35 (Book pp. 153-154, 156)",
+        "S3"
       ],
       "baptism": {
         "date": "1832-11-04",
@@ -1737,11 +1752,13 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140). According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
+        "PDF p. 33 (Book p. 154)",
         "PDF pp. 67-68 (Anexos pp. 5-6)",
-        "S4"
+        "S4",
+        "S18"
       ],
       "context_sources": [
         "S10",
@@ -4107,6 +4124,71 @@
       "sources": [
         "PDF p. 42 (Book p. 163)"
       ]
+    },
+    {
+      "id": "I006B7S",
+      "name": "Juana Magdalena Álvarez de Seijo",
+      "given_name": "Juana Magdalena",
+      "surname": "Álvarez de Seijo",
+      "sex": "F",
+      "generation": 6,
+      "direct_line": false,
+      "birth": {
+        "date": "1835-07-20",
+        "place": "Reguenga, Santa Eugenia de Eiras, San Amaro, Ourense, Spain"
+      },
+      "sources": [
+        "PDF pp. 33, 35 (Book pp. 154, 156)",
+        "S3"
+      ],
+      "notes": "Albino names Antonio’s wife as Juana Álvarez. S3 gives her full name and birth details."
+    },
+    {
+      "id": "I007C1",
+      "name": "Florinda Mosquera Álvarez",
+      "given_name": "Florinda",
+      "surname": "Mosquera Álvarez",
+      "sex": "F",
+      "generation": 7,
+      "direct_line": false,
+      "birth": {
+        "date": "1868",
+        "place": null
+      },
+      "death": {
+        "date": "1944",
+        "place": null
+      },
+      "notes": "First cousin of Jesús Mosquera Seijo through their fathers Antonio and Gabriel Mosquera López. Dates and parentage from S3.",
+      "sources": [
+        "S3",
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "I007C1S",
+      "name": "Juan María Fernández Lorenzo",
+      "given_name": "Juan María",
+      "surname": "Fernández Lorenzo",
+      "sex": "M",
+      "generation": 7,
+      "direct_line": false,
+      "birth": {
+        "date": "1870",
+        "place": "Regoufe, Santa Marta de Velle, Ourense, Spain"
+      },
+      "death": {
+        "date": null,
+        "place": "Cangos, Santa Marta de Velle, Ourense, Spain"
+      },
+      "occupation": "Ourense municipal police officer (seixalbo, service dates unverified)",
+      "notes": "A resident of Velle, identified by seixalbo (S18) as the officer who introduced Jesús Mosquera Seijo to the family selling A Batundeira. Albino gives no name. S17 reports employment in 1902 and farming in 1910. Check the municipal payroll for 1918–1920.",
+      "sources": [
+        "S17",
+        "S18",
+        "PDF p. 15 (Book p. 12)"
+      ]
     }
   ],
   "families": [
@@ -4852,6 +4934,38 @@
       "notes": "Reported paternity only. No marriage inferred.",
       "sources": [
         "PDF p. 42 (Book p. 163)"
+      ]
+    },
+    {
+      "id": "F006B7",
+      "husband": "I006B7",
+      "wife": "I006B7S",
+      "marriage": {
+        "date": null,
+        "place": null
+      },
+      "children": [
+        "I007C1"
+      ],
+      "notes": "Seven children according to S3. Only Florinda is listed here.",
+      "sources": [
+        "PDF pp. 33, 35 (Book pp. 154, 156)",
+        "S3"
+      ]
+    },
+    {
+      "id": "F007C1",
+      "husband": "I007C1S",
+      "wife": "I007C1",
+      "marriage": {
+        "date": null,
+        "place": null
+      },
+      "children": [],
+      "notes": "S17 reports seven children in the 1910 As Lagoas household. Their individual entries are outside this branch extract.",
+      "sources": [
+        "S17",
+        "S18"
       ]
     }
   ]

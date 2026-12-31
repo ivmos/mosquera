@@ -24,21 +24,21 @@
 
 ---
 
-Repositorio genealógico abierto de la familia **Mosquera** y sus linajes conectados (**198 personas** y **68 unidades familiares** documentadas), estructurado a partir de la línea paterna del titular del repositorio (**Iván Mosquera Paulo**) a lo largo de **10 generaciones directas** desde el siglo XVII en **San Miguel de Vilar de Rey (Cenlle, Ourense)** pasando por **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba** y **La Batundeira / Velle (Ourense)** hasta la actualidad — ampliada con las ramas colaterales de **Vilar de Rei**, **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (siglos XV–XVIII, incluyendo Banga y Navío), **López–Pérez–Gallego** (6 generaciones hasta mediados del s. XVII) y **Vega–Alonso / Yáñez Vega** (Xares / Sobrado de Trives / O Bolo).
+Repositorio genealógico abierto de la familia **Mosquera** y sus linajes conectados (**201 personas** y **70 unidades familiares** documentadas), estructurado a partir de la línea paterna del titular del repositorio (**Iván Mosquera Paulo**) a lo largo de **10 generaciones directas** desde el siglo XVII en **San Miguel de Vilar de Rey (Cenlle, Ourense)** pasando por **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba** y **La Batundeira / Velle (Ourense)** hasta la actualidad — ampliada con las ramas colaterales de **Vilar de Rei**, **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (siglos XV–XVIII, incluyendo Banga y Navío), **López–Pérez–Gallego** (6 generaciones hasta mediados del s. XVII) y **Vega–Alonso / Yáñez Vega** (Xares / Sobrado de Trives / O Bolo).
 
 ---
 
 ## 🧭 ¿Cómo ubicarte en este árbol? (Para familiares e investigadores)
 
 > [!NOTE]
-> **Sobre el recorrido del diagrama principal:** El esquema de 10 generaciones que aparece más abajo muestra la **línea paterna directa hasta el titular del repositorio (Iván Mosquera Paulo)** como columna vertebral visual. **No representa a toda la familia:** el repositorio reúne **198 personas y 68 familias** en ramas hermanas, primas y colaterales, pensadas para que **cualquier pariente o investigador pueda localizar su propia rama** y conectar su historia.
+> **Sobre el recorrido del diagrama principal:** El esquema de 10 generaciones que aparece más abajo muestra la **línea paterna directa hasta el titular del repositorio (Iván Mosquera Paulo)** como columna vertebral visual. **No representa a toda la familia:** el repositorio reúne **201 personas y 70 familias** en ramas hermanas, primas y colaterales, pensadas para que **cualquier pariente o investigador pueda localizar su propia rama** y conectar su historia.
 
 Tienes **tres formas** de explorar el árbol completo y ubicarte en él:
 
 1. **Navegar de forma visual e interactiva en Geneanet (recomendado para familiares):**  
    Entra en [**gw.geneanet.org/ivmosquera**](https://gw.geneanet.org/ivmosquera), busca cualquier apellido o antepasado común y recorre padres, hermanos, cónyuges y descendientes con un clic.
 2. **Importar el árbol completo en tu propio programa de genealogía (`GEDCOM` / `JSON`):**  
-   Descarga [**data/mosquera.ged**](data/mosquera.ged) (estándar GEDCOM 5.5.1 UTF-8, 198 personas y 68 familias) e impórtalo en **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage** o **MacFamilyTree** para cruzarlo con tu propio árbol; o consulta [**data/mosquera.json**](data/mosquera.json) directamente.
+   Descarga [**data/mosquera.ged**](data/mosquera.ged) (estándar GEDCOM 5.5.1 UTF-8, 201 personas y 70 familias) e impórtalo en **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage** o **MacFamilyTree** para cruzarlo con tu propio árbol; o consulta [**data/mosquera.json**](data/mosquera.json) directamente.
 3. **Explorar las ramas y documentos directamente aquí en GitHub:**  
    Lee el árbol narrativo completo ([tree/mosquera-tree_es.md](tree/mosquera-tree_es.md)), consulta las [preguntas frecuentes y tablas de parentesco](FAQ.md), abre el [comparador aéreo online de A Batundeira 1944–2023](https://ivmos.github.io/mosquera/batundeira.html) o revisa el [índice de evidencias documentales](docs/evidencias/README.md) (extractos de partidas, BOE y Gaceta de Madrid).
 
@@ -113,7 +113,7 @@ flowchart TD
 | [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English), synchronized with the Spanish edition. |
 | [README.en.md](README.en.md) | Versión en inglés de este README. |
 | [FAQ.md](FAQ.md) · [FAQ.en.md](FAQ.en.md) | Preguntas frecuentes con tablas generacionales detalladas (Pazo de Bentraces, posible doble parentesco con Emilia Pardo Bazán, Virrey Gil de Taboada, Cuba 1919 y Batundeira). |
-| [data/mosquera.json](data/mosquera.json) | Conjunto de datos estructurado en JSON con las **198 personas**, **68 familias**, eventos y fuentes documentadas. |
+| [data/mosquera.json](data/mosquera.json) | Conjunto de datos estructurado en JSON con las **201 personas**, **70 familias**, eventos y fuentes documentadas. |
 | [data/mosquera.ged](data/mosquera.ged) | Archivo estándar **GEDCOM 5.5.1 (UTF-8)** listo para importar en Gramps, FamilySearch, Ancestry, Geneanet, MyHeritage o MacFamilyTree. |
 | [data/censos.csv](data/censos.csv) | 87 registros de 10 municipios vinculados a la investigación, con denominaciones históricas, población, hogares y enlaces al INE (1842–1920). |
 | [Agents.md](Agents.md) | Reglas del repositorio para mantener sincronizadas las cuatro parejas bilingües (`README`, `tree/`, `FAQ`, `docs/evidencias/README`) y los archivos de datos estructurados. |
@@ -130,6 +130,7 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 - **Extensión hasta los siglos XV–XVI y nuevos linajes conectados:** La suegra de Manuel Mosquera Sobreira (**Doña Magdalena de Toubes y Villamarín**, f. 7 jun 1765) conecta el árbol con la **Casa da Touza** (San Fiz de Navío), la **Casa / Pazo de Dés** (Soutolongo, Lalín), el **cruceiro de Santa Baia de Laias (1661)** costeado por **Don Juan López Mosquera Bahamonde y Puga** (test. 14 sep 1669), y —en compilaciones nobiliarias secundarias— hasta el siglo XV (**Pedro IV Vázquez de Puga** y **Sancha Bella Mosquera**, † >1516, Santo Domingo de Ribadavia).
 - **Parentesco con `seixalbo` y 6 generaciones de López–Pérez–Gallego (s. XVII–XVIII):** El árbol `seixalbo` resulta ser rama prima por **Antonio Mosquera López («Sacristán», 1832)**, aportando la transcripción sin cotejar del **Catastro de Ensenada (1752)** de Diego González en Alemparte, los **4 padres** de Bartolomé Fernández González e Inés González González (Piñeiro, 1724/1743), fechas exactas de los hermanos (como **Emilio Mosquera Seijo**, 1864–1948) y **6 generaciones** de **María Antonia López Pérez (1791)** hasta mediados del s. XVII en Eiras y Santa María de Freás (Punxín).
+- **El «primo» de A Batundeira.** Según [el testimonio de `seixalbo`](docs/evidencias/README.md#el-primo-de-la-policía-municipal-de-ourense), **Juan María Fernández Lorenzo**, policía municipal de Ourense, presentó a Jesús Mosquera Seijo a la familia vendedora. Estaba casado con **Florinda Mosquera Álvarez**, prima hermana de Jesús. Albino relata la presentación sin dar el nombre del agente (`PDF p. 15, Libro p. 12`).
 - **Apellido compuesto *Pérez Mosquera*:** El acta matrimonial original de 1720 (Anexo p. 60) y el bautismo de 1779 (Anexo p. 63) demuestran el uso del apellido compuesto *Pérez Mosquera*, posteriormente simplificado en *Mosquera*.
 - **Ubicación correcta de Bernardo Mosquera:** Los bautismos de Vilar de Rey (Anexos pp. 61–63) prueban que Bernardo Mosquera era **hijo** de Antonio Mosquera y Micaela Sobreira (hermano de Manuel), y no hermano de Antonio como figuraba en el resumen de la Libro p. 168.
 - **Joseph Mosquera González** figura como «Josef» en el bautismo de Gabriel (1823) y «Joseph» en el de Buenaventura (1826). Su identificación con José Antonio, nacido en 1764, es provisional. [Comparar las transcripciones y los manuscritos](docs/evidencias/README.md#piñeiro-y-eiras).
@@ -150,14 +151,14 @@ El cotejo entre el resumen de Albino Sanjuán Mosquera, los manuscritos original
 
 | Indicador | Valor |
 |---|---|
-| **Individuos registrados** | **198** en [data/mosquera.json](data/mosquera.json) · **198** en [data/mosquera.ged](data/mosquera.ged) |
-| **Unidades familiares** | **68** familias (JSON) · **68** familias (GEDCOM) |
+| **Individuos registrados** | **201** en [data/mosquera.json](data/mosquera.json) · **201** en [data/mosquera.ged](data/mosquera.ged) |
+| **Unidades familiares** | **70** familias (JSON) · **70** familias (GEDCOM) |
 | **Generaciones directas (línea Mosquera)** | **10 generaciones** ininterrumpidas (s. XVII – presente) |
 | **Profundidad histórica total** | **~580 años** (desde c. 1440 vía ramas hidalgas secundarias; desde 1661/1682 con actas directas) |
 | **Edad del padre al nacer el hijo en la línea Mosquera** | Ignacio tenía 27 años cuando nació Gabriel y Gabriel tenía 47 cuando nació Jesús. Son los dos pares con fechas completas sin identificación provisional. |
 | **Países de residencia documentados** | **3** (España/Galicia, Cuba y Argentina) |
-| **Nombres propios más repetidos** | María (24), Antonio (16), Juan (13), Francisco (11), Benito (8), Teresa (8), Benita (6), Catalina (6), Juana (6), Manuel (6), Alonso (5), José (5), Josefa (5) |
-| **Apellidos más frecuentes** | Mosquera (61), González (34), López (29), Rodríguez (25), Toubes (22), Vega (21), Pérez (20), Fernández (18), Vázquez (11), Seijo (8) |
+| **Nombres propios más repetidos** | María (25), Antonio (16), Juan (14), Francisco (11), Benito (8), Teresa (8), Juana (7), Benita (6), Catalina (6), Manuel (6), Alonso (5), José (5), Josefa (5) |
+| **Apellidos más frecuentes** | Mosquera (62), González (34), López (29), Rodríguez (25), Toubes (22), Vega (21), Pérez (20), Fernández (19), Vázquez (11), Seijo (9) |
 
 Cada componente de nombre o apellido cuenta una vez por persona en el JSON. Se incluyen nombres compuestos y variantes consignadas en `given_name` y `surname`.
 
@@ -362,35 +363,35 @@ Las cifras son municipales y no identifican a personas. *Población de hecho* cu
 
 ### 6. Oficios, Ocupaciones y Estadísticas Laborales
 
-La tabla recoge **25 menciones de oficios y funciones** de **22 personas**. Incluye apodos y atribuciones del memorándum. Jesús Mosquera Seijo aparece en tres categorías y Francisco Vega Pérez en dos.
+La tabla recoge **26 menciones de oficios y funciones** de **23 personas**. Incluye apodos y atribuciones del memorándum y del testimonio familiar. Jesús Mosquera Seijo aparece en tres categorías y Francisco Vega Pérez en dos.
 
 | Categoría profesional | Roles doc. | % de roles | Personas y funciones |
 |---|---:|---:|---|
-| **Agricultura y ganadería** | 8 | 32 % | Isidoro Yáñez Vega (*labrador*, Xares, 1883), Diego González (*propietario rural, Catastro 1752 según seixalbo*), Gabriel Mosquera López (*labrador*), José Seijo y María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero*, comercio de carne con Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*quinta ganadera lechera* en Cuba y finca de La Batundeira). |
-| **Iglesia y servicio parroquial** | 7 | 28 % | Benito de Toubes (*prior de Baíñas*), D. Andrés González Toubes (*presbítero / cura en vacante*, San Cibrao de Lás, seixalbo), Dr. Agustín Cayetano de Toubes (*canónigo penitenciario y arcediano*), Ignacio Mosquera Fernández (*«Sacristán»*), Antonio Mosquera López (*«Sacristán»*), Ángel Mosquera (*sacristán* de Eiras), Francisco Vega Pérez (posible *sacristán* de Xares desde 1876). |
-| **Hidalguía, administración real y milicia** | 3 | 12 % | Francisco II Vázquez de Toubes (*capitán*, Navío), Don Diego Oxea Sarmiento Vilamarín (*señor jurisdiccional* del Coto de Dés), Jesús Mosquera Seijo (*soldado* en la Guerra de Cuba según su hija). |
-| **Artesanía (madera y textil)** | 3 | 12 % | Bartolomé Fernández González (*sastre*, Piñeiro), Francisco Vega Pérez (*carpintero*, Xares), Ramón Mosquera Vega (*ebanista* en La Lonia, tallador de muebles). |
-| **Hostelería y comercio (emigración a Cuba)** | 2 | 8 % | Jesús Mosquera Seijo y Catalina Vega Alonso (*hotel en La Habana* y propietarios de la *Cafetería «Hornos»* en Santiago de Cuba según Albino). |
-| **Función pública y educación (s. XX)** | 2 | 8 % | Albino Sanjuán Rodríguez (*Maestro*, Xares/Ourense) y Albino Sanjuán Mosquera (*Inspector Jefe de la Brigada de Policía Judicial*, Ourense). |
+| **Agricultura y ganadería** | 8 | 30,77 % | Isidoro Yáñez Vega (*labrador*, Xares, 1883), Diego González (*propietario rural, Catastro 1752 según seixalbo*), Gabriel Mosquera López (*labrador*), José Seijo y María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero*, comercio de carne con Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*quinta ganadera lechera* en Cuba y finca de La Batundeira). |
+| **Iglesia y servicio parroquial** | 7 | 26,92 % | Benito de Toubes (*prior de Baíñas*), D. Andrés González Toubes (*presbítero / cura en vacante*, San Cibrao de Lás, seixalbo), Dr. Agustín Cayetano de Toubes (*canónigo penitenciario y arcediano*), Ignacio Mosquera Fernández (*«Sacristán»*), Antonio Mosquera López (*«Sacristán»*), Ángel Mosquera (*sacristán* de Eiras), Francisco Vega Pérez (posible *sacristán* de Xares desde 1876). |
+| **Hidalguía, administración real y milicia** | 3 | 11,54 % | Francisco II Vázquez de Toubes (*capitán*, Navío), Don Diego Oxea Sarmiento Vilamarín (*señor jurisdiccional* del Coto de Dés), Jesús Mosquera Seijo (*soldado* en la Guerra de Cuba según su hija). |
+| **Artesanía (madera y textil)** | 3 | 11,54 % | Bartolomé Fernández González (*sastre*, Piñeiro), Francisco Vega Pérez (*carpintero*, Xares), Ramón Mosquera Vega (*ebanista* en La Lonia, tallador de muebles). |
+| **Hostelería y comercio (emigración a Cuba)** | 2 | 7,69 % | Jesús Mosquera Seijo y Catalina Vega Alonso (*hotel en La Habana* y propietarios de la *Cafetería «Hornos»* en Santiago de Cuba según Albino). |
+| **Función pública y educación (s. XX)** | 3 | 11,54 % | Juan María Fernández Lorenzo (*guardia municipal de Ourense* según `seixalbo`, S17 y S18), Albino Sanjuán Rodríguez (*Maestro*, Xares/Ourense) y Albino Sanjuán Mosquera (*Inspector Jefe de la Brigada de Policía Judicial*, Ourense). |
 
 ```mermaid
 xychart-beta
-    title "Distribución de menciones de oficios y funciones (n = 25)"
+    title "Distribución de menciones de oficios y funciones (n = 26)"
     x-axis ["Agro/Ganad.", "Iglesia/Sacr.", "Hidal./Mil.", "Artesanía", "Hostelería", "Func. Púb."]
     y-axis "Número de roles" 0 --> 8
-    bar [8, 7, 3, 3, 2, 2]
+    bar [8, 7, 3, 3, 2, 3]
 ```
 
 ---
 
 ### 7. Longevidad y Percentiles de Años de Vida
 
-El JSON contiene **17 personas** con año de nacimiento o bautismo y año de defunción, incluidos los aproximados (`ABT`). Se excluye el bautismo dudoso de 1572. Para Francisco de Toubes y María Rodríguez se usan sus bautismos de 1702 y 1700. Se excluyen intervalos y límites. Con fechas completas se calculan años cumplidos. En los demás casos se restan los años. Los percentiles usan interpolación lineal. La muestra es pequeña y las edades son en parte estimadas.
+El JSON contiene **18 personas** con año de nacimiento o bautismo y año de defunción, incluidos los aproximados (`ABT`). Se excluye el bautismo dudoso de 1572. Para Francisco de Toubes y María Rodríguez se usan sus bautismos de 1702 y 1700. Se excluyen intervalos y límites. Con fechas completas se calculan años cumplidos. En los demás casos se restan los años. Los percentiles usan interpolación lineal. La muestra es pequeña y las edades son en parte estimadas.
 
 | Muestra | n | Mín | P10 | P25 | Mediana (P50) | Media | P75 | P90 | Máx |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Todos los registros** *(incl. 2 fallecimientos infantiles)* | 17 | 0 | 30,0 | 67,0 | **77,0** | 68,3 | 83,0 | 89,0 | 97 |
-| **Personas de 5 años o más** | 15 | 50 | 64,6 | 70,5 | **78,0** | **77,4** | 84,0 | 90,0 | **97** |
+| **Todos los registros** *(incl. 2 fallecimientos infantiles)* | 18 | 0 | 35,0 | 67,8 | **77,0** | 68,7 | 83,0 | 88,5 | 97 |
+| **Personas de 5 años o más** | 16 | 50 | 65,0 | 70,8 | **77,5** | **77,3** | 83,5 | 89,5 | **97** |
 
 **Longevidad por siglo de nacimiento a partir de los 5 años**
 
@@ -398,7 +399,7 @@ El JSON contiene **17 personas** con año de nacimiento o bautismo y año de def
 |---|---:|---:|---:|---|
 | **Siglos XVI–XVII** (1500–1699) | 2 | 58,5 | 58,5 | 50 – 67 |
 | **Siglo XVIII** (1700–1799) | 5 | 80,0 | 81,0 | 71 – 87 |
-| **Siglo XIX** (1800–1899) | 4 | 76,75 | 77,0 | 70 – 83 |
+| **Siglo XIX** (1800–1899) | 5 | 76,6 | 77,0 | 70 – 83 |
 | **Siglo XX** (1900–1999) | 4 | **84,25** | **88,5** | 63 – 97 |
 
 ```mermaid
@@ -406,7 +407,7 @@ xychart-beta
     title "Edad media y mediana (≥5 años) por siglo de nacimiento"
     x-axis ["s. XVI-XVII", "s. XVIII", "s. XIX", "s. XX"]
     y-axis "Años de vida" 50 --> 95
-    bar [58.5, 80.0, 76.75, 84.25]
+    bar [58.5, 80.0, 76.6, 84.25]
     line [58.5, 81.0, 77.0, 88.5]
 ```
 
@@ -421,7 +422,7 @@ Las siguientes líneas de investigación siguen abiertas (si dispones de documen
 1. **Generaciones modernas (Generaciones 8–10):**
    - Completar fechas y lugares exactos de nacimiento/matrimonio/defunción de **Antonio Mosquera Vega**, sus cinco hijos (**Caty, Toñito, Ramón, Jesús y Francisco**) y la rama materna **Paulo**.
    - Buscar a la familia Mosquera Vega en el [padrón de Velle de 1924](docs/evidencias/README.md#el-padrón-de-velle-de-1924). Con el año de nacimiento declarado para Antonio, buscar su posible alistamiento en las quintas de Ourense.
-   - Buscar al [primo que intervino en la compra de A Batundeira](docs/evidencias/README.md#el-primo-de-la-policía-municipal-de-ourense) en las nóminas de la Guardia Municipal de Ourense de 1918–1920. Albino no precisa de quién era primo.
+   - Buscar a [Juan María Fernández Lorenzo](docs/evidencias/README.md#el-primo-de-la-policía-municipal-de-ourense) en las nóminas de la Guardia Municipal de Ourense de 1918–1920 y cotejar su expediente con el padrón de As Lagoas de 1910.
    - Buscar el nacimiento de María López Pazos entre el **24 jul 1920 y el 23 jul 1921**, intervalo deducido de su esquela. Cotejar el sepelio anunciado para el 24 jul 2018 con el registro de Santa Marta de Velle.
    - Buscar el **poder notarial de Benita Mosquera Vega** para el sorteo de las fincas de La Batundeira (1949–1950) y la escritura posterior de venta de su parte de O Espadañal a Antonio. Albino distingue el reparto de tierras del de las viviendas, unos dos años después (`PDF pp. 29–30, Libro pp. 26–27`). Estos documentos podrían precisar domicilio y estado civil.
    - Buscar la [venta a FENOSA](docs/evidencias/README.md#la-venta-a-fenosa-en-velle) empezando por 1960–1963. Cotejar los linderos del libro con los planos del embalse de Velle y sus accesos. La finca 14 del anuncio de 1964 figura a nombre de Pegerto Sánchez González.
