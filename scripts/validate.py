@@ -139,8 +139,22 @@ def validate_gedcom(errors: list[str]) -> tuple[int, int]:
     fams: dict[str, dict[str, set[str]]] = {}
     cur_type: str | None = None
     cur_id: str | None = None
+    inline_note_level: int | None = None
 
     for lineno, line in enumerate(lines, 1):
+        # GEDCOM 5.5.1, p. 37. Inline notes only allow CONC and CONT.
+        # Standalone level-0 NOTE records can have their own citations.
+        tag_match = re.match(r"^(\d+) (\S+)", line)
+        if tag_match:
+            level, tag = int(tag_match[1]), tag_match[2]
+            if inline_note_level is not None:
+                if level <= inline_note_level:
+                    inline_note_level = None
+                elif level != inline_note_level + 1 or tag not in {"CONC", "CONT"}:
+                    errors.append(f"data/mosquera.ged:{lineno}: invalid {tag} under inline NOTE")
+            if level > 0 and tag == "NOTE":
+                inline_note_level = level
+
         m_indi = re.match(r"^0 (@[^@]+@) INDI$", line)
         m_fam = re.match(r"^0 (@[^@]+@) FAM$", line)
         if m_indi:

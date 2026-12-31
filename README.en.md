@@ -24,21 +24,21 @@
 
 ---
 
-Open genealogical repository for the **Mosquera** family and its connected lineages (**198 people** and **68 family units** documented), anchored along the paternal line of the repository owner (**Iván Mosquera Paulo**) across **10 direct generations** from the 17th century in **San Miguel de Vilar de Rey (Cenlle, Ourense, Galicia)** through **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba**, and **La Batundeira / Velle (Ourense)** to the present day — expanded through collateral and connected branches in **Vilar de Rei**, **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (15th–18th c., including Banga & Navío), **López–Pérez–Gallego** (6 generations back to the mid-17th c.), and **Vega–Alonso / Yáñez Vega** (Xares / Sobrado de Trives / O Bolo).
+Open genealogical repository for the **Mosquera** family and its connected lineages (**201 people** and **70 family units** documented), anchored along the paternal line of the repository owner (**Iván Mosquera Paulo**) across **10 direct generations** from the 17th century in **San Miguel de Vilar de Rey (Cenlle, Ourense, Galicia)** through **San Ciprián de Las (San Amaro)**, **Santa Eugenia de Eiras (San Amaro)**, **Cuba**, and **La Batundeira / Velle (Ourense)** to the present day — expanded through collateral and connected branches in **Vilar de Rei**, **Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga** (15th–18th c., including Banga & Navío), **López–Pérez–Gallego** (6 generations back to the mid-17th c.), and **Vega–Alonso / Yáñez Vega** (Xares / Sobrado de Trives / O Bolo).
 
 ---
 
 ## 🧭 How to Find Yourself in This Tree (For Relatives & Researchers)
 
 > [!NOTE]
-> **About the main diagram's perspective:** The 10-generation chart below traces the **direct paternal path to the repository owner (Iván Mosquera Paulo)** as a visual spine. **It does not show the entire family:** the repository actually documents **198 people and 68 family units** across sibling, cousin, and collateral branches, built so that **any relative or researcher can locate their own branch** and connect their family story.
+> **About the main diagram's perspective:** The 10-generation chart below traces the **direct paternal path to the repository owner (Iván Mosquera Paulo)** as a visual spine. **It does not show the entire family:** the repository actually documents **201 people and 70 family units** across sibling, cousin, and collateral branches, built so that **any relative or researcher can locate their own branch** and connect their family story.
 
 There are **three ways** to explore the complete tree and find where you connect:
 
 1. **Browse visually and interactively on Geneanet (easiest for relatives):**  
    Open [**gw.geneanet.org/ivmosquera**](https://gw.geneanet.org/ivmosquera), search any surname or shared ancestor, and click through parents, siblings, spouses, and descendants.
 2. **Import the full tree into your own genealogy software (`GEDCOM` / `JSON`):**  
-   Download [**data/mosquera.ged**](data/mosquera.ged) (standard GEDCOM 5.5.1 UTF-8, 198 people & 68 families) and import it into **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage**, or **MacFamilyTree** to match it against your own tree — or query [**data/mosquera.json**](data/mosquera.json) directly.
+   Download [**data/mosquera.ged**](data/mosquera.ged) (standard GEDCOM 5.5.1 UTF-8, 201 people & 70 families) and import it into **Gramps**, **FamilySearch**, **Ancestry**, **Geneanet**, **MyHeritage**, or **MacFamilyTree** to match it against your own tree — or query [**data/mosquera.json**](data/mosquera.json) directly.
 3. **Read the branches and documentary evidence right here on GitHub:**  
    Explore the full narrative genealogy ([tree/mosquera-tree_en.md](tree/mosquera-tree_en.md)), browse the [FAQ and kinship tables](FAQ.en.md), open the [live 1944–2023 A Batundeira aerial comparison viewer](https://ivmos.github.io/mosquera/batundeira.html#en), or check the [documentary evidence index](docs/evidencias/README.en.md) (parish excerpts, BOE, and Gaceta de Madrid).
 
@@ -82,7 +82,7 @@ flowchart TD
     B5["<i>López–Pérez–Gallego line (6 generations)</i><br/>Eiras, San Ciprián de Las & Freás (Punxín)<br/>back to Francisco Gallego & Catalina Pérez (mid-1600s)"]
     G6["Gen 6 · 1823–bef. 1921<br/><b>Gabriel Mosquera López</b><br/>m. Benita Seijo Puga (Beariz)<br/><i>Santa Eugenia de Eiras · Brother Antonio (1832) → seixalbo branch</i>"]
     G7["Gen 7 · 1871–1948<br/><b>Jesús Mosquera Seijo</b><br/>m. Catalina Vega Alonso (1885–1963)<br/><i>Eiras → Cuba → La Batundeira (Velle, Ourense)</i>"]
-    B7["<i>Vega–Alonso & Yáñez Vega lines (Xares / Trives)</i><br/>Benito Vega & Josefa Barrio → Juan Antonio (1771–1852)<br/>→ 6 Yáñez Vega siblings & Vega Pérez brothers"]
+    B7["<i>Vega–Alonso & Yáñez Vega lines (Xares / Trives)</i><br/>Benito Vega & Josefa Barrio → Juan Antonio (c. 1771–1852)<br/>→ 6 Yáñez Vega siblings & Vega Pérez brothers"]
     B7C["<i>Sibling branches in Cuba, Velle & Buenos Aires</i><br/>Ramón · Benita (m. Juan Cid → Buenos Aires)<br/>Jesusa (1916–2009) → Albino Sanjuán Mosquera (author)"]
     G8["Gen 8 · 20th c.<br/><b>Antonio Mosquera Vega</b><br/>m. María López Pazos ('Maruja', c. 1920/21–2018)<br/><i>Cuba / La Batundeira (Velle, Ourense)</i>"]
     G9["Gen 9 · 20th c.<br/><b>Ramón Mosquera López</b><br/>m. [Mother — Paulo]<br/><i>Siblings: Caty, Toñito, Jesús & Francisco</i>"]
@@ -109,11 +109,11 @@ flowchart TD
 
 | File | Description |
 |---|---|
-| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, línea hidalga Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga (s. XV–XVIII), línea López–Pérez–Gallego (6 gen.), línea Vega–Alonso y Yáñez Vega, y auditoría de 27 discrepancias. |
-| [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English) with siblings, collateral branches, the 15th–18th c. Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga lines, the 6-generation López–Pérez–Gallego line, Catalina Vega Alonso's Xares/Trives & Yáñez Vega ancestry, citations, and 27 verification notes. |
+| [tree/mosquera-tree_es.md](tree/mosquera-tree_es.md) | Genealogía completa (Español) de 10 generaciones directas, ramas colaterales, línea hidalga Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga (s. XV–XVIII), línea López–Pérez–Gallego (6 gen.), línea Vega–Alonso y Yáñez Vega, y auditoría de 31 discrepancias. |
+| [tree/mosquera-tree_en.md](tree/mosquera-tree_en.md) | Complete 10-generation genealogy (English) with siblings, collateral branches, the 15th–18th c. Toubes / Villamarín Sarmiento / Mosquera Bahamonde y Puga lines, the 6-generation López–Pérez–Gallego line, Catalina Vega Alonso's Xares/Trives & Yáñez Vega ancestry, citations, and 31 verification notes. |
 | [README.md](README.md) | Spanish primary README. |
 | [FAQ.md](FAQ.md) · [FAQ.en.md](FAQ.en.md) | Frequently Asked Questions with full generation-by-generation kinship tables (Pazo de Bentraces, proposed double kinship with Emilia Pardo Bazán, Viceroy Gil de Taboada, Cuba 1919 & Batundeira). |
-| [data/mosquera.json](data/mosquera.json) | Structured JSON dataset of all **198 people**, **68 family units**, events, and source references. |
+| [data/mosquera.json](data/mosquera.json) | Structured JSON dataset of all **201 people**, **70 family units**, events, and source references. |
 | [data/mosquera.ged](data/mosquera.ged) | Standard **GEDCOM 5.5.1 (UTF-8)** file ready to import into Gramps, FamilySearch, Ancestry, Geneanet, MyHeritage, or MacFamilyTree. |
 | [data/censos.csv](data/censos.csv) | 87 entries for 10 municipalities relevant to this research, with historical names, population, households and links to INE tables (1842–1920). |
 | [Agents.md](Agents.md) | Repository instructions ensuring all four bilingual pairs (`README`, `tree/`, `FAQ`, `docs/evidencias/README`) and structured data stay synchronized. |
@@ -130,12 +130,13 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 
 - **Extension back to the 15th–16th centuries & connected noble lines:** Manuel Mosquera Sobreira's mother-in-law (**Doña Magdalena de Toubes y Villamarín**, d. 7 Jun 1765) links the tree to **Casa da Touza** (San Fiz de Navío), **Casa / Pazo de Dés** (Soutolongo, Lalín), the **1661 stone *cruceiro* of Santa Baia de Laias** commissioned by **Don Juan López Mosquera Bahamonde y Puga** (will 14 Sep 1669), and—via secondary nobiliary compilations—back to the 15th century (**Pedro IV Vázquez de Puga** & **Sancha Bella Mosquera**, d. >1516, Santo Domingo de Ribadavia).
 - **Cousin kinship with `seixalbo` & 6 generations of López–Pérez–Gallego (17th–18th c.):** Geneanet tree `seixalbo` proved to be a direct cousin branch through **Antonio Mosquera López («Sacristán», 1832)**, contributing an unchecked transcript of Diego González's **1752 Catastro de Ensenada** record in Alemparte, **all 4 parents** of Bartolomé Fernández González & Inés González González (Piñeiro, 1724/1743), exact sibling dates (including **Emilio Mosquera Seijo**, 1864–1948), and **6 generations** of **María Antonia López Pérez (1791)** back to the mid-1600s in Eiras and Santa María de Freás (Punxín).
+- **The A Batundeira “cousin”.** According to [`seixalbo`’s family account](docs/evidencias/README.en.md#the-cousin-in-the-ourense-municipal-police), **Juan María Fernández Lorenzo**, an Ourense municipal police officer, introduced Jesús Mosquera Seijo to the family selling the estate. He was married to **Florinda Mosquera Álvarez**, Jesús’s first cousin. Albino recounts the introduction without naming the officer (`PDF p. 15, Book p. 12`).
 - **Compound surname *Pérez Mosquera*:** Original 1720 marriage scan (Anexo p. 60) and 1779 baptism (Anexo p. 63) show the early family used the compound surname *Pérez Mosquera* before standardizing on *Mosquera*.
 - **Bernardo Mosquera's placement:** Parish baptisms in Vilar de Rey (Anexos pp. 61–63) prove Bernardo Mosquera was the **son** of Antonio Mosquera & Micaela Sobreira (brother of Manuel), rather than Antonio's brother as summarized on Book p. 168.
 - **Joseph Mosquera González** appears as “Josef” at Gabriel’s baptism (1823) and “Joseph” at Buenaventura’s (1826). His identification with José Antonio, born in 1764, is provisional. [Compare the transcriptions and manuscripts](docs/evidencias/README.en.md#piñeiro-and-eiras).
 - **Exact dates verified from original scans:** Antonio Mosquera died **16 Aug 1765** (Anexo p. 58, not 6 Aug); Micaela Sobreira's funeral was **17 Jan 1769** (Anexo p. 59); Catalina Vega Alonso was born **6 Dec 1885** (Anexo p. 7, not 13 Dec).
 - **Vilar de Rei and Cenlle.** The import files include Bernardo’s four documented children and three grandchildren. Manuel Antonio’s 1819 baptism identifies San Miguel de Villar de Rey as a dependent church of Santa María de Cenlle (`PDF p. 90, Anexo p. 65`).
-- **Xares and O Bolo.** Juan Antonio Vega’s burial entry mentions his will before Manuel Lucas Martínez. His daughter María Ángeles’s death record identifies the six Yáñez Vega siblings. See [the family’s records and leases](tree/mosquera-tree_en.md#three-generations-in-the-xares-registers) (`PDF pp. 75–77, Anexos pp. 44–46`).
+- **Xares and O Bolo.** Juan Antonio Vega’s burial entry mentions his will before Manuel Lucas Martínez. His daughter María Ángela’s death record identifies the six Yáñez Vega siblings and points to [Xares as a possible birthplace for her parents](docs/evidencias/README.en.md#the-baptism-of-juan-antonio-vega). See [the family’s records and leases](tree/mosquera-tree_en.md#three-generations-in-the-xares-registers) (`PDF pp. 75–77, Anexos pp. 44–46`).
 - **Villar de Payo Muñiz.** The attribution of the 1336 grant to Infante Felipe requires checking the original charter. The [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe) dates his death to 1327. See discrepancy 20 in the tree.
 - **Ignacio Mosquera’s death.** Already deceased on **28 Jan 1871** (`PDF pp. 67–68, Anexos pp. 5–6`). On 28 Jul 1868 he would still have been 72. Eiras vol. 14.5.5 remains to be checked.
 - **Jesús Mosquera Seijo in Cuba.** His daughter’s account and the [recruitment orders](docs/evidencias/README.en.md#jesús-mosquera-seijo-and-service-in-cuba) point to the 1890 intake, Vigo zone No. 36. His unit and embarkation date remain unknown.
@@ -150,14 +151,14 @@ Cross-checking Albino Sanjuán Mosquera's summaries against original manuscript 
 
 | Metric | Value |
 |---|---|
-| **Individuals recorded** | **198** in [data/mosquera.json](data/mosquera.json) · **198** in [data/mosquera.ged](data/mosquera.ged) |
-| **Family units** | **68** families (JSON) · **68** families (GEDCOM) |
+| **Individuals recorded** | **201** in [data/mosquera.json](data/mosquera.json) · **201** in [data/mosquera.ged](data/mosquera.ged) |
+| **Family units** | **70** families (JSON) · **70** families (GEDCOM) |
 | **Direct paternal generations (Mosquera line)** | **10 unbroken generations** (17th c. – present) |
 | **Total historical time span** | **~580 years** (from c. 1440 via secondary nobiliary lines; from 1661/1682 via direct records) |
 | **Father’s age at the birth of his son in the Mosquera line** | Ignacio was 27 when Gabriel was born and Gabriel was 47 when Jesús was born. These are the two pairs with complete dates and no provisional identification. |
 | **Countries of documented residence** | **3** (Spain/Galicia, Cuba, and Argentina) |
-| **Most frequent given names** | María (24), Antonio (16), Juan (13), Francisco (11), Benito (8), Teresa (8), Benita (6), Catalina (6), Juana (6), Manuel (6), Alonso (5), José (5), Josefa (5) |
-| **Most frequent surnames** | Mosquera (61), González (34), López (29), Rodríguez (25), Toubes (22), Vega (21), Pérez (20), Fernández (18), Vázquez (11), Seijo (8) |
+| **Most frequent given names** | María (25), Antonio (16), Juan (14), Francisco (11), Benito (8), Teresa (8), Juana (7), Benita (6), Catalina (6), Manuel (6), Alonso (5), José (5), Josefa (5) |
+| **Most frequent surnames** | Mosquera (62), González (34), López (29), Rodríguez (25), Toubes (22), Vega (21), Pérez (20), Fernández (19), Vázquez (11), Seijo (9) |
 
 Each component of a given name or surname counts once per person in the JSON, including compound names and variants in `given_name` and `surname`.
 
@@ -362,35 +363,35 @@ Municipal totals do not identify individuals. *Población de hecho* counts peopl
 
 ### 6. Occupations, Trades & Career Statistics
 
-The table lists **25 references to occupations and roles** for **22 people**. It includes nicknames and attributions in the memoir. Jesús Mosquera Seijo appears in three categories and Francisco Vega Pérez in two.
+The table lists **26 references to occupations and roles** for **23 people**. It includes nicknames and attributions in the memoir and family testimony. Jesús Mosquera Seijo appears in three categories and Francisco Vega Pérez in two.
 
 | Occupational Category | Roles | % of Roles | People and roles |
 |---|---:|---:|---|
-| **Agriculture & livestock** | 8 | 32 % | Isidoro Yáñez Vega (*farmer*, Xares, 1883), Diego González (*rural landholder, 1752 Catastro per seixalbo*), Gabriel Mosquera López (*labrador* / farmer), José Seijo & María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero* / cattle trader with Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*dairy quinta* in Cuba & 14-ha La Batundeira estate). |
-| **Church & parish service** | 7 | 28 % | Benito de Toubes (*prior of Baíñas*), D. Andrés González Toubes (*presbyter / interim parish priest*, San Cibrao de Lás, seixalbo), Dr. Agustín Cayetano de Toubes (*Canon Penitentiary & Archdeacon*), Ignacio Mosquera Fernández (*"Sacristán"*), Antonio Mosquera López (*"Sacristán"*), Ángel Mosquera (*sacristan* of Eiras), Francisco Vega Pérez (possible *sacristan* of Xares from 1876). |
-| **Hidalguía, royal office & military** | 3 | 12 % | Francisco II Vázquez de Toubes (*captain*, Navío), Don Diego Oxea Sarmiento Vilamarín (*Jurisdictional Lord* of Coto de Dés), Jesús Mosquera Seijo (*soldier* in the Cuban War according to his daughter). |
-| **Artisans (woodworking & tailoring)** | 3 | 12 % | Bartolomé Fernández González (*sastre* / tailor, Piñeiro), Francisco Vega Pérez (*carpenter*, Xares), Ramón Mosquera Vega (*ebanista* / master cabinetmaker in La Lonia). |
-| **Hospitality & commerce (Cuba)** | 2 | 8 % | Jesús Mosquera Seijo & Catalina Vega Alonso (*Havana hotel* & co-owners of *Café "Hornos"* in Santiago de Cuba according to Albino). |
-| **Public service & education (20th c.)** | 2 | 8 % | Albino Sanjuán Rodríguez (*Maestro* / schoolteacher, Xares/Ourense) and Albino Sanjuán Mosquera (*Chief Inspector, Judicial Police Brigade*, Ourense). |
+| **Agriculture & livestock** | 8 | 30.77 % | Isidoro Yáñez Vega (*farmer*, Xares, 1883), Diego González (*rural landholder, 1752 Catastro per seixalbo*), Gabriel Mosquera López (*labrador* / farmer), José Seijo & María de Puga (*labradores*), Ramón Mosquera Seijo (*ganadero* / cattle trader with Cuba), Emilio Mosquera Seijo (*labrador*), Jesús Mosquera Seijo (*dairy quinta* in Cuba & 14-ha La Batundeira estate). |
+| **Church & parish service** | 7 | 26.92 % | Benito de Toubes (*prior of Baíñas*), D. Andrés González Toubes (*presbyter / interim parish priest*, San Cibrao de Lás, seixalbo), Dr. Agustín Cayetano de Toubes (*Canon Penitentiary & Archdeacon*), Ignacio Mosquera Fernández (*"Sacristán"*), Antonio Mosquera López (*"Sacristán"*), Ángel Mosquera (*sacristan* of Eiras), Francisco Vega Pérez (possible *sacristan* of Xares from 1876). |
+| **Hidalguía, royal office & military** | 3 | 11.54 % | Francisco II Vázquez de Toubes (*captain*, Navío), Don Diego Oxea Sarmiento Vilamarín (*Jurisdictional Lord* of Coto de Dés), Jesús Mosquera Seijo (*soldier* in the Cuban War according to his daughter). |
+| **Artisans (woodworking & tailoring)** | 3 | 11.54 % | Bartolomé Fernández González (*sastre* / tailor, Piñeiro), Francisco Vega Pérez (*carpenter*, Xares), Ramón Mosquera Vega (*ebanista* / master cabinetmaker in La Lonia). |
+| **Hospitality & commerce (Cuba)** | 2 | 7.69 % | Jesús Mosquera Seijo & Catalina Vega Alonso (*Havana hotel* & co-owners of *Café "Hornos"* in Santiago de Cuba according to Albino). |
+| **Public service & education (20th c.)** | 3 | 11.54 % | Juan María Fernández Lorenzo (*Ourense municipal police officer* according to `seixalbo`, S17 and S18), Albino Sanjuán Rodríguez (*Maestro* / schoolteacher, Xares/Ourense) and Albino Sanjuán Mosquera (*Chief Inspector, Judicial Police Brigade*, Ourense). |
 
 ```mermaid
 xychart-beta
-    title "Distribution of references to occupations and roles (n = 25)"
+    title "Distribution of references to occupations and roles (n = 26)"
     x-axis ["Farm/Cattle", "Church/Sacr.", "Hidal./Mil.", "Artisan", "Hospitality", "Civil Serv."]
     y-axis "Number of roles" 0 --> 8
-    bar [8, 7, 3, 3, 2, 2]
+    bar [8, 7, 3, 3, 2, 3]
 ```
 
 ---
 
 ### 7. Lifespan Statistics & Percentiles Across History
 
-The JSON contains **17 people** with a birth or baptism year and a death year, including estimates (`ABT`). The uncertain 1572 baptism is excluded. The 1702 and 1700 baptisms stand in for the births of Francisco de Toubes and María Rodríguez. Ranges and bounds are excluded. Ages use completed years for full dates and the difference between years otherwise. Percentiles use linear interpolation. This is a small sample with some estimated ages.
+The JSON contains **18 people** with a birth or baptism year and a death year, including estimates (`ABT`). The uncertain 1572 baptism is excluded. The 1702 and 1700 baptisms stand in for the births of Francisco de Toubes and María Rodríguez. Ranges and bounds are excluded. Ages use completed years for full dates and the difference between years otherwise. Percentiles use linear interpolation. This is a small sample with some estimated ages.
 
 | Cohort | n | Min | P10 | P25 | Median (P50) | Mean | P75 | P90 | Max |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **All records** *(incl. 2 infant deaths)* | 17 | 0 | 30.0 | 67.0 | **77.0** | 68.3 | 83.0 | 89.0 | 97 |
-| **Ages 5 and over** | 15 | 50 | 64.6 | 70.5 | **78.0** | **77.4** | 84.0 | 90.0 | **97** |
+| **All records** *(incl. 2 infant deaths)* | 18 | 0 | 35.0 | 67.8 | **77.0** | 68.7 | 83.0 | 88.5 | 97 |
+| **Ages 5 and over** | 16 | 50 | 65.0 | 70.8 | **77.5** | **77.3** | 83.5 | 89.5 | **97** |
 
 **Lifespan by century of birth for ages 5 and over**
 
@@ -398,7 +399,7 @@ The JSON contains **17 people** with a birth or baptism year and a death year, i
 |---|---:|---:|---:|---|
 | **16th–17th centuries** (1500–1699) | 2 | 58.5 | 58.5 | 50 – 67 |
 | **18th century** (1700–1799) | 5 | 80.0 | 81.0 | 71 – 87 |
-| **19th century** (1800–1899) | 4 | 76.75 | 77.0 | 70 – 83 |
+| **19th century** (1800–1899) | 5 | 76.6 | 77.0 | 70 – 83 |
 | **20th century** (1900–1999) | 4 | **84.25** | **88.5** | 63 – 97 |
 
 ```mermaid
@@ -406,7 +407,7 @@ xychart-beta
     title "Mean & median lifespan (≥5 yrs) by century of birth"
     x-axis ["16th-17th c.", "18th c.", "19th c.", "20th c."]
     y-axis "Years lived" 50 --> 95
-    bar [58.5, 80.0, 76.75, 84.25]
+    bar [58.5, 80.0, 76.6, 84.25]
     line [58.5, 81.0, 77.0, 88.5]
 ```
 
@@ -421,14 +422,23 @@ The following research tracks remain open (if you have documentary evidence for 
 1. **Modern generations (Generations 8–10):**
    - Complete exact birth/marriage/death dates and places for **Antonio Mosquera Vega**, his five children (**Caty, Toñito, Ramón, Jesús, and Francisco**), and the maternal **Paulo** branch.
    - Look for the Mosquera Vega household in the [1924 Velle population register](docs/evidencias/README.en.md#the-1924-velle-population-register). Use Antonio’s reported birth year to trace a possible draft entry in Ourense.
+   - Check the 1918–1920 Ourense municipal police payroll for [Juan María Fernández Lorenzo](docs/evidencias/README.en.md#the-cousin-in-the-ourense-municipal-police) and compare his personnel file with the 1910 As Lagoas population register.
    - Look for María López Pazos’s birth between **24 Jul 1920 and 23 Jul 1921**, inferred from her death notice. Check the burial announced for 24 Jul 2018 against the Santa Marta de Velle register.
    - Look for **Benita Mosquera Vega’s power of attorney** for drawing lots in the La Batundeira land partition (1949–1950) and the later deed selling her share of O Espadañal to Antonio. Albino distinguishes the land partition from the division of houses about two years later (`PDF pp. 29–30, Book pp. 26–27`). These documents may give an address and marital status.
    - Trace the [sale to FENOSA](docs/evidencias/README.en.md#the-sale-to-fenosa-in-velle) starting with 1960–1963. Compare the boundaries in the memoir with the Velle reservoir and access plans. The 1964 notice lists plot 14 under Pegerto Sánchez González.
 2. **Parish research in Galicia**
+   - Look for **Domingo Vega** in the [1892 Xares parish census](docs/evidencias/README.en.md#domingo-vegas-household-in-xares). Check household members against the marriage and baptism registers before assigning children to him.
+   - Check whether the [1824 and 1833 censuses](docs/evidencias/README.en.md#xares-in-1824-and-1833) cover Santa María de Jares (Xares). Ask the researcher for references and check the dates of the O Bolo bundle before looking for the Vega and Alonso families.
+   - Look for [Juan Antonio Vega’s will](docs/evidencias/README.en.md#the-will-of-juan-antonio-vega) in the protocol books of Manuel Lucas Martínez for 1852 and earlier years. Start with the Viana do Bolo district at the Arquivo Histórico Provincial de Ourense.
+   - Look for [María Ángela Vega Fernández’s baptism](docs/evidencias/README.en.md#maría-ángela-vega-fernández-in-1883) in Xares, starting with July 1812 to July 1813. Check Valdeorras for any notarial recording of her will after 22 July 1883.
+   - Ask Astorga for the [1770–1771 baptism inventory](docs/evidencias/README.en.md#the-baptism-of-juan-antonio-vega). Look for Juan Antonio, son of Benito Vega and Josefa Barrio, first in Xares and then in Sobrado de Trives. Include the variant Barrios.
+   - Look for a [possible marriage of Benito Vega and Josefa Barrio](docs/evidencias/README.en.md#the-possible-marriage-of-benito-vega-and-josefa-barrio) from 1771 backwards. Check whether the entry names both sets of parents.
+   - To trace Benito before 1771, check the [Ensenada reassessment in Sobrado de Trives](docs/evidencias/README.en.md#benito-vega-and-josefa-barrio-in-the-catastro-de-ensenada) and the [priory account book](docs/evidencias/README.en.md#the-accounts-of-the-sobrado-de-trives-priory) (C-55, no. 3361, 1724–1835).
+   - Look for [Cecilia Vázquez’s baptism](docs/evidencias/README.en.md#cecilia-vázquezs-birthplace) in Xares and Edreira. Her granddaughter’s birth record gives Jares and bears a note reading “Edreira” in another hand.
    - At the [Ourense Diocesan Historical Archive](https://obispadodeourense.com/guiadiocesana/archivohistorico/), compare the January 1764 and February 1767 baptisms in San Ciprián de Las (vol. 14.7.1, both attributed to fol. 92v). Check the 1789 marriage (fol. 158 according to Albino) and search for Joseph’s death from 1826 to 1850, then earlier if needed. Look for age, spouse and parents to distinguish possible brothers.
    - To locate Antonio Mosquera and Micaela Sobreira’s household in Piñeiro, seek the **libros personales y reales de legos** for San Cibrao de Las at the Arquivo Histórico Provincial de Ourense. The Respuestas Generales in PARES provide context. The [partial Álvarez index](https://alvarez.page/research/census/) places a candidate named Antonio Mosquera (2 Nov 1752, book 1576, `CAT1576-EL02`) in **Labego**. A link to Piñeiro remains unproven.
    - For Adrián Pérez Mosquera and Isabel García de Retorta, check Santa María de Cenlle and pre-1720 notarial records in Cenlle, Ribadavia and Carballiño. Albino’s Vilar de Rei books start in 1771 (`PDF p. 45, Book p. 166`). Peña Vidal (Osmo II.B) names an **Antonio Mosquera** as godfather to Constanza Vázquez de Toubes on 4 Apr 1574 in Osmo. Kinship is unknown.
-   - Compare unpublished notes with cousin tree **`seixalbo`** regarding earlier ancestors of **Manuel Sobreira**, **Diego González (1704)**, and **José Seijo / María de Puga**.
+   - Search primary records for earlier ancestors of **Manuel Sobreira**, **Diego González (1704)**, and **José Seijo / María de Puga** (Beariz), and compare notes with cousin tree **`seixalbo`** on any additional leads for the Seijo–Puga line.
 3. **Cuban chapter (up to 1920) — Open unconfirmed leads:**
    - Ask the [Archivo General Militar de Guadalajara](docs/evidencias/README.en.md#where-to-look-for-the-draw-record) about the office copy of the December 1890 draw list for Vigo No. 36 and possible transfers to Ribadavia No. 59. Check the number against Jesús Mosquera Seijo’s personal record. The catalogued San Amaro draft books start in 1924.
    - Ask Segovia which [embarkation records for Cuba](docs/evidencias/README.en.md#embarkation-for-cuba) survive for 1891–1898. If a date, ship or unit emerges, check transport correspondence in Madrid.

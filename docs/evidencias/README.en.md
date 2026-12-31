@@ -165,10 +165,10 @@ The [reference linking San Amaro to Carballino](gaceta-1881-p579.jpg) suggests s
 
 ## The 1924 Velle population register
 
-**When was Antonio Mosquera Vega born?** One way to trace his birth date in Spain is to look for the household at A Batundeira after the family returned from Cuba. The first target is the **1 December 1924** household form. The official templates and archive references (S14) have been located. Whether the Velle form survives is unknown.
+**When was Antonio Mosquera Vega born?** Start with the register book for **1 December 1924** and look for the household at A Batundeira after the family returned from Cuba. The official templates and archive references (S14) are known. The Velle entry has yet to be located.
 
 - **Household form.** [Form 3 in the Gaceta of 22 November 1924, p. 858](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=6) ([excerpt](gaceta-1924-p858.jpg)) requested the parish in Galicia, both surnames, date of birth, relationship and length of residence in the municipality. The year alone sufficed if the day and month were unknown. For people born abroad, only the country was requested as birthplace. Time spent in Ourense could narrow down the move to the municipality without establishing the date of the voyage from Cuba.
-- **Register book.** If the form is missing, [Form 4, p. 859](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=7) ([excerpt](gaceta-1924-p859.jpg)) also included date of birth, relationship, residence and household form number. Compare Jesusa’s entry with 14 September 1916 in [PDF p. 9, Book p. 6](memorandum-p09.jpg) and 1914 in [PDF p. 49, Book p. 170](memorandum-p49.jpg). The register reflects the household on that date alone and cannot establish how many children the couple had in all.
+- **Register book.** [Form 4, p. 859](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=7) ([excerpt](gaceta-1924-p859.jpg)) also included date of birth, relationship, residence and household form number. Compare Jesusa’s entry with 14 September 1916 in [PDF p. 9, Book p. 6](memorandum-p09.jpg) and 1914 in [PDF p. 49, Book p. 170](memorandum-p49.jpg). The register reflects the household on that date alone and cannot establish how many children the couple had in all.
 - **Municipality.** A [list of schools dated 26 July 1925, p. 618](https://www.boe.es/datos/pdfs/BOE/1925/207/A00611-00622.pdf#page=8) ([excerpt](gaceta-1925-p618.jpg)) places Velle in the municipality of Orense. Its row uses “Ídem” to repeat the municipality and province from the preceding row, Rairo.
 
 The Censo-Guía lists these series for the [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751). The XML gives the outer dates. The entries do not specify which years or parishes survive.
@@ -178,9 +178,263 @@ The Censo-Guía lists these series for the [Arquivo Municipal de Ourense](https:
 | [Population registers](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103847) | `ES.32054.AMOU/1.15` | [1894–1981](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103847) · [copy](../catalogo/ourense-103847.xml) | 62 bundles and 11 books |
 | [Military recruitment](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103849) | `ES.32054.AMOU/1.17` | [1888–1956](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103849) · [copy](../catalogo/ourense-103849.xml) | 24 bundles |
 
-**Unsent draft** · `amou@ourense.gal`
+**What to request first.** The [Xunta’s classification scheme](https://arquivosdegalicia.xunta.gal/es/sistema-arquivos-galicia/arquivos-de-galicia/arquivo-municipal-de-ourense/cuadro-clasificacion) distinguishes the following series. These are classification codes. The archive needs to confirm the shelfmark and surviving years for Velle.
 
-> Do you hold the 1924 household form or register book for Santa Marta de Velle, at A Batundeira or La Batundeira? I am looking for Jesús Mosquera Seijo and Catalina Vega Alonso and their children surnamed Mosquera Vega (Ramón, Antonio, Benita and Jesusa). I would appreciate the reference, dates of birth and reported length of residence. If 1924 is missing, which register close to 1920 survives for Velle? Once Antonio’s birth year is known, would it be possible to consult his draft entry in the recruitment series?
+| Series | Code | Date range | Use |
+|---|---|---|---|
+| Padróns municipais de habitantes | `1.3.11.5.1.11` | 1827–1966 | Look for the 1924 register book and note the household form number. |
+| Rectificacións anuais do padrón municipal de habitantes | `1.3.11.5.1.12` | 1891–1967 | Check annual amendments for the family’s registration in 1918–1924, including at another Ourense address. |
+| Follas declaratorias do padrón municipal de habitantes | `1.3.11.5.1.9` | 1969 | Only 1969 is listed. Ask if any 1924 forms were kept with the book. |
+
+**Unsent enquiry for the [Arquivo Municipal de Ourense](https://arquivosdegalicia.xunta.gal/es/sistema-archivos-galicia/archivos-de-galicia/arquivo-municipal-de-ourense)** · `amou@ourense.gal`
+
+> Do you hold the 1924 register book for Santa Marta de Velle, at A Batundeira or La Batundeira? I am looking for Jesús Mosquera Seijo, Catalina Vega Alonso and their children surnamed Mosquera Vega (Ramón, Antonio, Benita and Jesusa). Could you provide the shelfmark and a copy of the entry and any surviving household form? I am interested in dates of birth and length of residence. If the book is missing, do you hold annual amendments for 1918–1924 or a nearby register for Velle? Once Antonio’s birth year is known, would it be possible to consult his draft entry?
+
+## The purchase of A Batundeira in 1920
+
+**Start with Albino’s papers.** In his account of the purchase, Albino writes “documento que todavía conservo en mi poder” (a document I still have in my possession, [PDF p. 15, Book p. 12](eiras-p15.jpg)). Look for it among his papers and check both sides for a date, notary, protocol number or land registry details. He does not specify whether it was a notarial deed or a private agreement.
+
+According to Albino, **Florentina Cantón Caamaño** sold as heir to her daughter **María Pereira Cantón** and **Elvira Pereira Cantón** as heir to her father **César Pereira Gayón**. These names can help trace earlier titles. The previous sale to **Manuel Blanco de la Orden** concerned a different part of the estate. Albino’s grandparents acquired about 14 hectares ([PDF p. 17, Book p. 14](velle-p17.jpg)).
+
+**Checking the names.** In 2021 [*La Región*’s retrospective column](https://www.laregion.es/comarca-de-ourense/hemeroteca_1_20210420-2204579.html) reproduced a list dated 20 April 1921. Florentina and Elvira appear consecutively among those who signed up for the pilgrimage to Limpias. [Galiciana identifies the issue](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1921-04-20) (year XII, no. 3352, `NUM00000210235`). The original page remains unchecked. The list does not establish ownership, inheritance or the sale.
+
+**Unsent enquiry for the [Arquivo Histórico Provincial de Ourense](https://arquivosdegalicia.xunta.gal/gl/arquivo-provincial-ourense)** · `arq.prov.ourense@xunta.gal`. The [2013 classification scheme, p. 1, section 1.2.1](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=1) lists the Ourense notarial district up to 1912. Later transfers still need checking.
+
+> Have you received the 1920 notarial records and indexes for the Ourense district? I am looking for a possible deed for the sale of A Batundeira (Santa Marta de Velle). According to the family memoir, Florentina Cantón Caamaño and Elvira Pereira Cantón sold the property to Jesús Mosquera Seijo and Catalina Vega Alonso. How can I consult the indexes of parties to identify the date, notary and protocol number? If another archive holds these records, which one should I contact?
+
+### The cousin in the Ourense municipal police
+
+**Albino’s account.** After returning from Cuba around 1918 ([PDF p. 49, Book p. 170](memorandum-p49.jpg)), the family met the people who offered them the estate through “un primo que desempeñaba el cargo de Policía Municipal en Ourense” (a cousin who served in the Ourense municipal police, [PDF p. 15, Book p. 12](eiras-p15.jpg)). Albino gives no name and does not say whose cousin he was. He dates the purchase to 1920. The introduction may have been earlier.
+
+**Family identification (S18).** According to the family account provided by `seixalbo`, the officer who introduced **Jesús Mosquera Seijo** to the family selling A Batundeira was **Juan María Fernández Lorenzo**, a resident of Velle. His wife, **Florinda Mosquera Álvarez**, was Jesús’s first cousin. This relationship by marriage explains Albino’s use of the word “cousin”.
+
+**How the branches connect.** Albino lists Antonio among Gabriel Mosquera López’s brothers ([PDF p. 35, Book p. 156](las-p35.jpg)). The baptismal transcription for Gabriel’s son Ramón names Antonio Mosquera and his wife Juana Álvarez as the child’s godparents and paternal uncle and aunt ([PDF p. 33, Book p. 154](las-p33.jpg)). On the same page Albino lists Jesús among Gabriel’s children. The Geneanet tree by `seixalbo` (S3) places Florinda among Antonio and Juana’s children.
+
+**An earlier reference (S17).** On 11 June 2020, `seixalbo` had already described Juan María as a municipal police officer and Florinda’s husband in [*Fernández de Valdoseira y Regoufe*, section 4 and “Documentación”](https://foros.xenealoxia.org/viewtopic.php?t=13597). He places Juan María’s birth in Regoufe in 1870 and his death in Cangos, both in Santa Marta de Velle. The tree (S3), the post (S17) and the family account (S18) come from the same researcher. Only the family account identifies the intermediary in the purchase.
+
+**Two records to locate the family.** According to that post, the birth registration of **Manuel Fernández Mosquera** (Ourense, 19 April 1902) describes his father Juan María as an employee. The 1910 As Lagoas population register lists the couple with seven children and gives the occupation as “labradores” (farmers). Both originals remain unchecked. These occupations predate the purchase. Municipal personnel records are needed to establish when he served as an officer.
+
+**The nephew in Xares remains unidentified.** On 12 May 1887 the parish priest recorded a loan to Francisco Vega Pérez, Catalina’s father. Albino transcribes “para mandar a Orense a un sobrino”, mentioning a nephew and Orense, and suggests the nephew might have been a son of Francisco’s brother Domingo ([PDF p. 57, Book p. 178](memorandum-p57.jpg) and [PDF p. 51, Book p. 172](../mosquera.pdf#page=51)). If so, he would have been Catalina’s first cousin. The entry gives neither his name nor his occupation. None of the records examined links him to the municipal police. Document no. 15 on that page shows a different account ([PDF pp. 56–57, Book pp. 177–178](../mosquera.pdf#page=56)). Page 63 verso of the notebook still needs checking.
+
+**How to verify service.** Search for Juan María Fernández Lorenzo under Juan Fernández Lorenzo as well. Compare age, birthplace and address to distinguish namesakes. The [Arquivo Municipal de Ourense classification scheme](https://arquivosdegalicia.xunta.gal/es/sistema-arquivos-galicia/arquivos-de-galicia/arquivo-municipal-de-ourense/cuadro-clasificacion) narrows the search. The date ranges do not guarantee that each year survives.
+
+| Series | Code | Date range | What to check |
+|---|---|---|---|
+| Libros rexistro de nóminas do persoal | `1.2.4.3.4` | 1880–1925 | Juan María’s name and months of service in 1918–1920. |
+| Cadros de persoal | `1.2.4.2.1` | 1854–1989 | Whether staffing lists name the people holding each post. |
+| Expedientes de nomeamentos do persoal | `1.2.4.2.8` | 1876–1986 | Juan María’s appointment date, possibly before 1918. |
+| Expedientes persoais | `1.2.4.1.1` | 1887–1982 | Birthplace, age, posting and dates of entry and departure. |
+| Padróns municipais de habitantes | `1.3.11.5.1.11` | 1827–1966 | Locate Juan María and Florinda’s household in As Lagoas in 1910. |
+
+**Press check.** [Enrique Carballo Gende, p. 101, note 500](https://minerva.usc.gal/bitstreams/8117b42b-c4b6-4add-98b3-7fedf5f05083/download#page=105), quotes the mayor on night duty in [*La Región*, 2 July 1920, no. 3119](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1920-07-02), p. 3. The quotation gives no names. The newspaper page remains unchecked. One officer who also spent time in Cuba, [Segundo Caride López](https://www.laregion.es/comarca-de-ourense/hemeroteca-segundo-caride-lopez-guardia-municipal-antes_1_20220318-2283703.html), dated his return to 1923 and his appointment to early 1925. Those dates rule him out as the intermediary in Albino’s account.
+
+**Unsent enquiry for the Arquivo Municipal de Ourense** · `amou@ourense.gal`
+
+> Does Juan María Fernández Lorenzo, possibly listed as Juan Fernández Lorenzo, appear on the Guardia Municipal de Orense payroll or staff lists for 1918–1920? According to family information, he was born in Regoufe (Santa Marta de Velle) in 1870 and married Florinda Mosquera Álvarez. Could you provide the shelfmarks for his appointment or personnel file and the couple’s household entry in the 1910 As Lagoas population register, if they survive?
+
+## Domingo Vega’s household in Xares
+
+**Start with the 1892 parish census.** The Censo-Guía lists one book for Santa María de Xares (Jares) for that year. The book remains unchecked. It is unknown whether Domingo married or had children. The census may omit people who had already left.
+
+**How to distinguish Domingo from a namesake.** Juan Vega’s burial entry of 22 February 1872 names Domingo and Francisco as sons of his first marriage to Teresa Pérez ([PDF p. 74, Anexo p. 42](../mosquera.pdf#page=74)). Their parents married on 3 February 1844 ([PDF p. 73, Anexo p. 43](../mosquera.pdf#page=73)). The *Corredoira* lease of 12 December 1880 identifies the local resident as “Domingo Vega” ([PDF p. 71, Anexo p. 22](../mosquera.pdf#page=71)). Search without the second surname as well.
+
+**Censo-Guía series.** The 2003 catalogue entries give the extent and the XML files give the date ranges. The surviving years, current location and shelfmarks of individual books still need confirmation.
+
+| Series | Reference code | Dates and XML | Extent |
+|---|---|---|---|
+| [Xares parish census](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671843) | `ES.32083. APSM/1.11` | [1892](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671843) · [copy](../catalogo/xares-671843.xml) | 1 book |
+| [Xares marriages](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113153) | `ES.32083. APSM/1.2` | [1621–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113153) · [copy](../catalogo/xares-113153.xml) | 4 books |
+| [Xares baptisms](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113152) | `ES.32083. APSM/1.1` | [1583–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113152) · [copy](../catalogo/xares-113152.xml) | 5 books |
+| [Xares deaths](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113154) | `ES.32083. APSM/1.3` | [1620–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113154) · [copy](../catalogo/xares-113154.xml) | 4 books |
+| [Xares marriage files](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671842) | `ES.32083. APSM/1.8` | [1943–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671842) · [copy](../catalogo/xares-671842.xml) | 1 bundle |
+| [A Veiga municipal censuses and registers](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=111794) | `ES.32083.AM/1.15` | [1901–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=111794) · [copy](../catalogo/veiga-111794.xml) | 10 books and 45 bundles |
+| [A Veiga military recruitment](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=111796) | `ES.32083.AM/1.17` | [1895–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=111796) · [copy](../catalogo/veiga-111796.xml) | 35 bundles |
+
+**Search order.** Once the household is located, look for the wedding in the marriage registers and check the names of Domingo’s parents. Search for baptisms using both parents’ names. To investigate the [nephew mentioned in the loan of 12 May 1887](memorandum-p57.jpg) (PDF p. 57, Book p. 178), start with children born by that date. Albino only suggests that Domingo might have been his father. There is no evidence identifying the nephew as Juan María Fernández Lorenzo.
+
+**If the household is missing.** Look for Domingo’s death in Xares and, if he died in the municipality, in the La Vega civil register. [Article 79 of the 1870 law, *Gaceta de Madrid*, 20 June, p. 2](https://www.boe.es/gazeta/dias/1870/06/20/pdfs/GMD-1870-171.pdf#page=2) called for details of the spouse and children where available. A local example is the entry for María Ángela Vega Fernández, which lists her children ([PDF pp. 76–77, Anexos pp. 45–46](../mosquera.pdf#page=76)). For any sons identified, check parentage against [A Veiga recruitment records](https://arquivosdegalicia.xunta.gal/es/sistema-archivos-galicia/archivos-de-galicia/arquivo-municipal-de-veiga) if their intake fell in 1895 or later.
+
+**Unsent enquiry about custody for the [Astorga Diocesan Archive](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano)** · `archivo@diocesisastorga.es`
+
+> Where is the 1892 parish census of [Santa María de Xares](https://www.diocesisastorga.es/parroquias/xares-santa-maria-2209), A Veiga (Ourense), listed in the Censo-Guía under `ES.32083. APSM/1.11`? I am looking for the household of Domingo Vega, also Vega Pérez, son of Juan Vega and Teresa Pérez and brother of Francisco. Could you provide the shelfmark, instructions for consulting the entry and details of the marriage and baptism registers that survive for 1860–1887?
+
+## Xares in 1824 and 1833
+
+**It remains unclear whether the censuses cover Xares.** In [“Documentación A Veiga,” 10 Oct 2025](https://foros.xenealoxia.org/viewtopic.php?p=49950#p49950), DiegoXenealoxico mentions censuses from 1824 and 1833. The post focuses on Seoane and lists Xares among other villages under investigation. It gives no archive, reference code or list of parishes covered.
+
+**Why also search O Bolo.** In 1826, Miñano placed Santa María de **Jares** in the jurisdiction of El Bollo and the diocese of Astorga. The entry counts 62 *vecinos* (householders) and mentions looms but names no families. The [Enciclopedia Galega Universal](https://egu.xunta.gal/gl/termo/197469/veiga) dates the merger of Castromarigo and Espiño to form A Veiga to 1835. Both names are also worth searching in archival inventories.
+
+[![Entry for Jares in Miñano’s dictionary](minano-1826-jares-p94.png)](https://sirio.ua.es/libros/BGeografia/dicci_geogr_est_05/ima0097.htm)
+
+Sebastián de Miñano, *Diccionario geográfico-estadístico de España y Portugal*, [vol. V, Madrid, 1826](https://sirio.ua.es/libros/BGeografia/dicci_geogr_est_05/ima0001.htm), [p. 94](https://sirio.ua.es/libros/BGeografia/dicci_geogr_est_05/ima0097.htm) · [Source of the clipping, PDF p. 104](https://www.artaj.es/archivos/Diccionario-Mi%C3%B1ano/tomo05.pdf#page=104).
+
+The [A Veiga municipal series](../catalogo/veiga-111794.xml) starts in 1901. The O Bolo Municipal Archive lists a [bundle of population registers predating 1900](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=654903) under `ES.32015.AM/1.17`. The [series record](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=654903) ([copy](../catalogo/bolo-654903.xml)) leaves the dates blank and lists no localities. The [fonds record](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61520) ([copy](../catalogo/bolo-61520.xml)) gives 1870 as the creation date. Historical jurisdiction alone does not establish where the censuses are held.
+
+**Draft enquiries, unsent**
+
+1. For the forum researcher. Could you share the heading and archival reference for each census? Does Santa María de Jares or Xares appear? Does it list all residents or only heads of household?
+2. For the [Concello do Bolo](https://www.obolo.es/contacto/). Which years and parishes does bundle `ES.32015.AM/1.17` cover? Does it include a register from 1824 or 1833 for the former jurisdiction of El Bollo mentioning Jares, now Xares in A Veiga?
+
+**How to distinguish the families if lists of names turn up**
+
+- **Vega.** Look for Juan Antonio Vega and Vicenta Fernández with their son Juan Inocencio. His [Xares baptismal record (PDF p. 72, Anexo p. 41)](../mosquera.pdf#page=72) gives his birth date as 1 July 1820. He would have been 3–4 in 1824 and 12–13 in 1833, depending on the census date.
+- **Alonso.** Search for Pedro Alonso and Cecilia Vázquez separately, without assuming they were already married. According to [Albino (PDF p. 58, Book p. 179)](../mosquera.pdf#page=58), their daughter Sebastiana’s paternal grandparents were Domingo Alonso and Sebastiana Fernández. Her maternal grandparents were Felipe Vázquez and Josefa López of Edreira. Cross-check [Catalina’s birth record (PDF pp. 69–70, Anexos pp. 7–8)](../mosquera.pdf#page=69).
+
+If only heads of household appear, check each candidate against a register entry or will before assigning children. For Juan Antonio, the [death record (PDF p. 75, Anexo p. 44)](../mosquera.pdf#page=75) mentions a will made before Manuel Lucas Martínez of the town of El Bollo prior to Juan Antonio’s death on 28 November 1852.
+
+## The will of Juan Antonio Vega
+
+The [Xares death record (PDF p. 75, Anexo p. 44)](../mosquera.pdf#page=75) names **Manuel Lucas Martínez** of El Bollo as the notary. It identifies the deceased’s son Juan as executor. The list of Juan Antonio and Vicenta’s children reads “María, Ángela”. The [1883 death record (PDF pp. 76–77, Anexos pp. 45–46)](../mosquera.pdf#page=76) documents María Ángela. Check whether the will mentions **two separate daughters** with their respective spouses or bequests.
+
+[![Detail of the 1852 list of children and Juan’s appointment as executor](xares-anexo44-detalle.png)](../mosquera.pdf#page=75)
+
+Independent evidence places the notary in El Bollo. Miguel Ángel González García transcribes a copy issued there on **27 June 1851** in [“Los ciriales de As Ermitas,” PDF p. 165, journal p. 239](https://publicacions.depourense.es/wp-content/uploads/2024/06/portadaaira-07.pdf#page=165). The reference to folio 142 belongs to that other deed. **The will remains unlocated.**
+
+The [*Gaceta de Madrid*, 11 Nov 1874, PDF p. 4, printed p. 378, middle column](https://www.boe.es/gazeta/dias/1874/11/11/pdfs/GMD-1874-315.pdf#page=4) lists the Bollo notary’s office in the district of Viana del Bollo. This district listing postdates Juan Antonio’s death. It points to the [Arquivo Histórico Provincial de Ourense](https://arquivosdegalicia.xunta.gal/gl/arquivo-provincial-ourense), whose [holdings guide, p. 1, section 1.2.1](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=1) lists 1,450 volumes for Viana do Bolo spanning 1572–1899, without dates for individual notaries.
+
+The Censo-Guía identifies the [notarial fonds](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=565580) as `ES.32054.AHPO/8` ([2003 XML record](../catalogo/ahpo-565580.xml)). This reference covers the province. The shelfmark for the individual protocol book is still unknown.
+
+**Unsent enquiry** · `arq.prov.ourense@xunta.gal`
+
+> Do you hold indexes or protocol books for Manuel Lucas Martínez, notary of El Bollo (O Bolo), for 1852 and earlier years? I am looking for the will of Juan Antonio Vega, also indexed in the family history as Vega Barrio or Vega Barrios, a resident of Santa María de Jares (Xares) who died on 28 November 1852. His son Juan was executor. Could you provide the reference numbers, years available and instructions for consulting the name index or requesting a copy of the will?
+
+## María Ángela Vega Fernández in 1883
+
+The **La Vega civil register** gives “María Ángela” both in the margin and in the body of the same entry (section 3, vol. 15, fol. 14, no. 90). Her son Isidoro reported the death on 23 July 1883. The record identifies her parents, Juan Antonio Vega and Vicenta Fernández, and her husband, Jerónimo Yáñez.
+
+| Margin of the entry | Isidoro’s declaration |
+|---|---|
+| [![Number 90 and the name María Ángela](xares-1883-margen.jpg)](xares-1883-margen.jpg) | [![Name of the deceased, a native of Jares aged seventy](xares-1883-nombre.jpg)](xares-1883-nombre.jpg) |
+
+[PDF p. 76, Anexo p. 45](../mosquera.pdf#page=76) · [Parentage and mention of the will, PDF p. 77, Anexo p. 46](../mosquera.pdf#page=77)
+
+**The two forms of the name.** Albino writes “María Ángeles” when transcribing the abbot’s notebook and summarising the civil record ([PDF pp. 54–55, Book pp. 175–176](../mosquera.pdf#page=54)). When discussing her son Juan he uses “María Ángela” ([PDF p. 59, Book p. 180](../mosquera.pdf#page=59)). The tree follows the civil record and keeps the variant in the same profile. The comma in the [1852 list](xares-anexo44-detalle.png) leaves open the possibility of another daughter.
+
+**How to find the baptism.** If she was 70 in completed years when she died on 22 July 1883, she was born between **23 July 1812 and 22 July 1813**. Start with that interval in the [Xares baptism registers](../catalogo/xares-113152.xml) and expand to adjacent years. Record the parents and folio for each María, Ángela or María Ángela. Cross-check the marriage to Jerónimo Yáñez and look for evidence of two distinct lives.
+
+[![Parents and reference to a will on the second page of the entry](xares-1883-filiacion.jpg)](xares-1883-filiacion.jpg)
+
+**María Ángela’s estate.** The words “Que según noticias” introduce what appears to be a reference to a will made before witnesses. The entry names no notary and does not establish that the will was recorded in a notarial register. If it was made orally, articles 1943, 1953 and 1955 of the [1881 Civil Procedure Act, *Gaceta de Madrid*, 22 Feb, PDF pp. 2–3, printed pp. 512–513](https://www.boe.es/gazeta/dias/1881/02/22/pdfs/GMD-1881-53.pdf#page=2) allowed an interested party to request a public deed and provided for the judge, where appropriate, to order the proceedings entered in a notarial register at the district seat.
+
+The [1881 notarial district list, *Gaceta de Madrid*, 23 Jan, PDF p. 3, printed p. 207](https://www.boe.es/gazeta/dias/1881/01/23/pdfs/GMD-1881-23.pdf#page=3) places Vega and Barco de Valdeorras in the same district. The [provincial archive guide, p. 1, sections 1.1.3 and 1.2.1](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=1) lists court records for O Barco de Valdeorras (1837–1896) and notarial registers for Valdeorras (1582–1906). These are overall date ranges. Coverage of 1883 remains unconfirmed.
+
+**Unsent enquiry to the Arquivo Histórico Provincial de Ourense**
+
+> Do the [first-instance court holdings](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=600020) (`ES.32054.AHPO/3`, [XML copy](../catalogo/ahpo-600020.xml)) for O Barco de Valdeorras include proceedings to formalise a will made before witnesses, or is there a corresponding entry in the Valdeorras notarial registers? I am looking for María Ángela or María Ángeles Vega Fernández, wife of Jerónimo Yáñez, who died in Jares (La Vega) on 22 July 1883. I am interested in proceedings and indexes from that date onwards and the reference for any earlier will.
+
+## The registers of Xares and Sobrado de Trives
+
+**Xares.** The [1997 index of diocesan deposits (PDF pp. 82–85, printed pp. 35–38)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=82) lists neither Jares nor Xares. The [*Guía de los Archivos de la Iglesia en España*, 2001, PDF p. 90, printed p. 43](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) does include Jares in its parish table. These are separate lists. The [introduction, PDF p. 3, printed p. II](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=3) explains that the table gives dates for the earliest books. It does not specify where each volume is held today.
+
+To locate [María Ángela’s](#maría-ángela-vega-fernández-in-1883) baptism and her marriage to Jerónimo Yáñez, use two known entries for her brother to identify the registers. Book and folio numbers come from [Albino, PDF pp. 58–59, Book pp. 179–180](../mosquera.pdf#page=58).
+
+| Baptism of Juan Inocencio, 4 Jul 1820 | Marriage of Juan Vega and Teresa Pérez, 3 Feb 1844 |
+|---|---|
+| [![Baptism of Juan Inocencio naming his grandparents](xares-1820-bautismo.jpg)](xares-1820-bautismo.jpg) | [![Marriage of Juan Vega and Teresa Pérez](xares-1844-matrimonio.jpg)](xares-1844-matrimonio.jpg) |
+| [PDF p. 72, Anexo p. 41](../mosquera.pdf#page=72) · Baptisms, book 2, fol. 25 | [PDF p. 73, Anexo p. 43](../mosquera.pdf#page=73) · Marriages, book 2, fol. 118v |
+
+The guide and the [Censo-Guía](../catalogo/xares-113152.xml) agree on 1583 for baptisms. It remains unclear whether the volume containing 1820 goes back to 1812–1813 or whether the preceding volume is needed. For marriages the guide gives 1852 and the [Censo-Guía](../catalogo/xares-113153.xml) gives 1621–1991. The 1844 copy establishes that earlier entries existed. The volume and any index of spouses remain to be located.
+
+**Sobrado de Trives.** The 1820 baptism names Benito Vega and Josefa Barrio as paternal grandparents and records Benito as a resident of Sobrado. Albino calls him a native of Trives ([PDF p. 59, Book p. 180](../mosquera.pdf#page=59)). The birthplaces of Benito and his son Juan Antonio remain unverified.
+
+The [1997 index, PDF p. 84, printed p. 37](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=84) lists one Sobrado de Trives baptism register in Astorga without dates. The [2021 diocesan report, PDF pp. 4–5](https://www.diocesisastorga.es/recursos/memoria-del-archivo-diocesano-de-astorga-2021.pdf#page=4) lists Sobrado de Trives among the parishes from which it received documents and reports that their holdings were catalogued electronically. It does not specify which years were received.
+
+| Sobrado series | Censo-Guía code | Overall dates | Volumes |
+|---|---|---|---|
+| [Baptisms](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663877) | `ES.32063.AISS/1.1` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663877) · [copy](../catalogo/sobrado-663877.xml) | 10 |
+| [Marriages](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109633) | `ES.32063.AISS/1.2` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109633) · [copy](../catalogo/sobrado-109633.xml) | 6 |
+| [Deaths](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663878) | `ES.32063.AISS/1.4` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663878) · [copy](../catalogo/sobrado-663878.xml) | 7 |
+
+The [2001 guide, PDF p. 93, printed p. 46](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) gives different starting dates for Sobrado, 1677 for baptisms, 1696 for marriages and 1670 for deaths. The Censo-Guía totals describe the parish series without specifying how many volumes Astorga holds today.
+
+### The baptism of Juan Antonio Vega
+
+**Start in Xares.** In [María Ángela’s 1883 death record (PDF p. 77, Anexo p. 46)](xares-1883-filiacion.jpg), the clerk left the father’s birthplace field blank. After Vicenta’s name he added “es” to the printed “natural”. The phrase appears to read “naturales y difuntos” and ends with “Jares”. The plural suggests that both Juan Antonio and Vicenta were described as natives of Jares who had died there. This is a later report about the deceased’s parents. Their own baptismal records are still needed.
+
+Their [son Juan’s burial entry in 1872 (PDF p. 74, Anexo p. 42)](xares-1872-vecindad.jpg) says “de esta vecindad” (residents of this parish) after naming the parents. The [1820 baptism (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg) records **Benito**, the child’s grandfather, as a resident of Sobrado. Both references are consistent with Juan Antonio having been born in Xares.
+
+**Dates and names.** Juan Antonio died aged 81 on 28 November 1852 ([PDF p. 75, Anexo p. 44](../mosquera.pdf#page=75)). If the age was exact, he was born between **29 November 1770 and 28 November 1771**. Check baptisms immediately after that interval too, expanding to adjacent years if needed. Look for **Juan or Juan Antonio**, son of **Benito Vega and Josefa Barrio**, in Xares and then Sobrado. Cross-check the parents’ marriage and, if it lists his parents, Juan Antonio’s own marriage to Vicenta Fernández.
+
+**Barrio and Barrios.** [Albino’s summary (PDF p. 60, Book p. 181)](las-p60.jpg) reads “Juan Antonio Vega Barrios”. On the [previous page (PDF p. 59, Book p. 180)](../mosquera.pdf#page=59) he names Josefa Barrio, as in the 1820 baptism. The tree keeps Barrio as the reconstructed maternal surname and Barrios as a search variant.
+
+### The possible marriage of Benito Vega and Josefa Barrio
+
+**What the records establish.** In [Juan Inocencio’s baptism (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg), “hijo legítimo” refers to Juan Inocencio, son of Juan Antonio and Vicenta. Benito and Josefa appear as paternal grandparents. Albino names them when summarising Juan Antonio’s burial ([PDF p. 59, Book p. 180](../mosquera.pdf#page=59)), but the [1852 entry (PDF p. 75, Anexo p. 44)](../mosquera.pdf#page=75) mentions his wife and children and omits his parents. Benito and Josefa’s marriage record remains to be found.
+
+**Where to start.** Check the marriage registers of [Xares](../catalogo/xares-113153.xml) and then [Sobrado de Trives](../catalogo/sobrado-109633.xml) from 1771 backwards. That year is a starting point based on Juan Antonio’s age. Extend the search to later years if needed. Also search for “de Vega” and “Barrios”. To distinguish namesakes, compare each party’s residence and birthplace with Juan Antonio’s baptism once found. Record both sets of parents and any references to another parish.
+
+**Marriage files.** The [Xares parish bundle](../catalogo/xares-671842.xml) covers 1943–1991. Another lead is the [Astorga diocesan collection](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=588082) (`ES.24008.AHD-As/1`, [XML copy](../catalogo/astorga-588082.xml)). The catalogue lists marriages among several series totalling 3,310 bundles. The [2021 report, PDF p. 4](https://www.diocesisastorga.es/recursos/memoria-del-archivo-diocesano-de-astorga-2021.pdf#page=4) records the start of electronic cataloguing of marriage files. Coverage of these parishes around 1771 remains unconfirmed.
+
+**If entries are missing.** Check whether the confraternity books list members and whether the accounts or visitations identify residents. The marriage licence record gives only 1763. It does not say whether Benito and Josefa appear. The overall dates of the other series do not guarantee coverage of every year.
+
+| Parish and series | Reference code | Catalogue dates | Volumes |
+|---|---|---|---|
+| [Xares, marriage licences](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113156) | `ES.32083. APSM/1.7` | [1763](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113156) · [copy](../catalogo/xares-113156.xml) | 1 |
+| [Xares, confraternities](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671841) | `ES.32083. APSM/1.5` | [1772–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671841) · [copy](../catalogo/xares-671841.xml) | 5 |
+| [Xares, church accounts](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671840) | `ES.32083. APSM/1.4` | [1504–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671840) · [copy](../catalogo/xares-671840.xml) | 3 |
+| [Sobrado, Vera Cruz confraternity](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109635) | `ES.32063.AISS/1.5` | [1649–1911](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109635) · [copy](../catalogo/sobrado-109635.xml) | 4 |
+| [Sobrado, priory visitations](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109806) | `ES.32063.AISS/1.10` | [1684–1815](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109806) · [copy](../catalogo/sobrado-109806.xml) | 2 |
+| [Sobrado, church and rectory accounts](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663879) | `ES.32063.AISS/1.6` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663879) · [copy](../catalogo/sobrado-663879.xml) | 6 |
+
+**Unsent inventory enquiry to the [Diocesan Archive of Astorga](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano)** · `archivo@diocesisastorga.es`
+
+The archive describes its [parish catalogue in *Archivo Vivo*, no. 13, January 2022, p. 1](https://www.diocesisastorga.es/recursos/publicaciones/c7233c05686089de1ca507f0d72d79bb.pdf#page=1). The notes indicate whether a volume covers several sacraments or parishes. The [*Varia* section, no. 14, February 2022, p. 1](https://www.diocesisastorga.es/recursos/publicaciones/4065623eab0fe6c7693f20723ab8d014.pdf#page=1) may contain marriage files and wills. There is a [diocesan form](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano/formulario) for requesting an individual record.
+
+> Could you provide dates, shelfmarks and consultation locations for the 1770–1771 and 1812–1813 baptisms and pre-1852 marriages of [Santa María de Xares or Jares](https://www.diocesisastorga.es/parroquias/xares-santa-maria-2209)? I have references to a baptism on 4 July 1820 and a marriage on 3 February 1844. Are there name indexes or gaps in these books? For [El Salvador de Sobrado de Trives](https://www.diocesisastorga.es/parroquias/sobrado-de-trives-el-salvador-2001), which baptism registers cover 1770–1771 and which marriage registers survive for 1771 and the preceding years?
+>
+> For either parish, are there marriage entries in mixed registers or files in *Varia* around 1771? Is there a diocesan index of marriage files for those years in which to look for Benito Vega and Josefa Barrio?
+
+### Cecilia Vázquez’s birthplace
+
+[![Catalina Vega Alonso’s maternal grandparents and annotations on the copy of her birth record](catalina-1885-abuelos-maternos.jpg)](../mosquera.pdf#page=70)
+
+**Catalina’s 1885 birth record, no. 197.** The text of the [entry (PDF pp. 69–70, Anexos pp. 7–8)](../mosquera.pdf#page=69) gives Jares as the birthplace of both Pedro Alonso and Cecilia Vázquez. A different hand added “Edreira” beside Cecilia’s “Jares”. The margin names Felipe Vázquez and Josefa López alongside “Edreira”. The copy does not establish when the notes were added or whether they constitute an official correction.
+
+[Albino’s summary (PDF p. 58, Book p. 179)](../mosquera.pdf#page=58) describes Pedro and Cecilia as natives of Jares and Cecilia’s parents as natives of Edreira. First check the baptism of **Sebastiana Alonso**, born on 28 November 1847 according to Albino (Jares, second register). Then look in Xares and Edreira for her parents’ marriage and the baptism of Cecilia, daughter of Felipe Vázquez and Josefa López. Record birthplace and residence separately for each person.
+
+**Edreira registers.** The [Astorga directory](https://www.diocesisastorga.es/parroquias/edreira-santa-maria-1404) uses “Edreira (Santa María)” and the [Xunta list](https://ficheiros-web.xunta.gal/transparencia/normativa-tramitacion/facenda/FAC_orde_parroquias_gal.pdf#page=157) records “Hedreira (Santa Comba)”, code `320831000`, in A Veiga. The [church archive guide, PDF p. 90, printed p. 43](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) gives **1715** as the first year for baptisms, marriages and deaths. The Censo-Guía XML records for [Santa María de Edreira](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55883) give **1852–1991** for all three series. The entries describe [four baptism registers](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=112974) ([XML](../catalogo/edreira-112974.xml)), [three marriage registers](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=112975) ([XML](../catalogo/edreira-112975.xml)) and [three death registers](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113145) ([XML](../catalogo/edreira-113145.xml)).
+
+**Unsent enquiry to the [Diocesan Archive of Astorga](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano)**
+
+> Are the pre-1852 Edreira (A Veiga) registers listed in the 2001 guide held in Astorga or at the parish? I am looking for the baptism of Cecilia Vázquez, daughter of Felipe Vázquez and Josefa López, and her marriage to Pedro Alonso. Which shelfmarks and indexes should I consult in Edreira and Jares for the years before their daughter Sebastiana’s birth on 28 November 1847?
+
+### The accounts of the Sobrado de Trives priory
+
+**Request C-55, no. 3361 first.** [María Mercedes Buján Rodríguez’s catalogue, PDF p. 189, printed p. 197](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=189) dates the account book to **1724–1835**. The [Censo-Guía](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=358742) lists one volume in the Sobrado accounts series (`ES.15078. /1.112`). It remains to be seen whether the years around 1771 survive and whether the entries identify individual payers or give only totals.
+
+[![San Paio de Antealtares catalogue entry for the Sobrado account book, C-55, no. 3361](sobrado-c55-3361.png)](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=189)
+
+**If the accounts omit names**, check [C-57, PDF p. 192, printed p. 200](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=192). No. **3427** lists tenants paying rent in grain, **3431** contains leases (*foros*) and **3432** concerns rent collection for the priory. The catalogue gives no dates for these three entries. No. **3430** lists places within the jurisdiction and may help identify the village.
+
+Look for Benito Vega or de Vega and Josefa Barrio or Barrios. Record the year, folio, locality, property, holder and any explicit family ties. If the holder changes, check the lease and parish registers before inferring inheritance. [The 1820 baptism (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg) explicitly links only Benito to Sobrado. Only the catalogues have been consulted. Whether Benito or Josefa appears in the book is unknown.
+
+**Litigation and debts.** In her study of rent collection in Sobrado, M. Concepción Burgo cites [litigation register A-18, fols. 48–52, particularly fol. 49 (PDF p. 11, journal p. 145, notes 25–26)](https://revistas.uned.es/index.php/ETFIV/article/download/3203/3061#page=11). This is [catalogue no. 2334, PDF p. 143, printed p. 151](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=143). In [C-56, PDF p. 191, printed p. 199](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=191), look for tenants owing rent in 1834 (no. 3409) and the *cabezaleros* who owed money for rent in 1835 (no. 3410). These documents postdate the reference to Benito in 1820. Whether they identify anyone named Vega remains unknown.
+
+**Place-name caution.** C-56, no. 3403 mentions a rent apportionment in Pedreira and Edreira in 1831–1833. [Burgo, PDF p. 8, journal p. 142](https://revistas.uned.es/index.php/ETFIV/article/download/3203/3061#page=8), reports that the Sobrado estate extended across 17 parishes. The catalogue entry gives no municipality. Check the parish and property boundaries in the deed before linking it to [Cecilia Vázquez’s family](#cecilia-vázquezs-birthplace).
+
+**Unsent enquiry to the [San Paio de Antealtares Archive](https://monasteriosanpelayo.org/index.php/archivo-historico/)** · `sanpelayo.archivo@gmail.com`
+
+> María Mercedes Buján Rodríguez’s catalogue lists the Sobrado de Trives account book as C-55, no. 3361 (1724–1835). Does it contain entries naming tenants between 1760 and 1780? What are the dates of C-57, nos. 3427, 3431 and 3432? Could you provide current shelfmarks and the conditions for consulting or obtaining copies of the relevant folios?
+>
+> Does the rent apportionment in C-56, no. 3403, identify the parish to which Edreira belongs? Do nos. 3409 and 3410 identify debtors by name and locality?
+
+### Benito Vega and Josefa Barrio in the Catastro de Ensenada
+
+**Start in Sobrado when looking for Benito.** The only direct clue to his residence comes from [his grandson’s baptism (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg). Where he lived around 1760 remains unknown. Check both parishes for Josefa.
+
+[Rubén Castro Redondo’s map for 1753](https://8225fe6b-e8b0-47cc-af32-750b50451c9e.filesusr.com/ugd/12e791_986fb18229154753ae7f6112e9f56390.pdf) distinguishes the jurisdictions of Sobrado de Trives and Pobra de Trives. According to the [Censo-Guía](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1438939) ([XML copy](../catalogo/simancas-1438939.xml)), the reassessment file titles retain the historical jurisdiction and the access points use the present-day locality.
+
+| Search the title, province of Orense | Search the access points, province of Ourense |
+|---|---|
+| San Salvador de Sobrado, jurisdiction of Sobrado de Trives | [Sobrado, A Pobra de Trives](https://egu.xunta.gal/es/termo/169160/pobra-de-trives) |
+| Santa María de Jares, jurisdiction of El Bollo | [Xares, A Veiga](https://egu.xunta.gal/gl/termo/197469/veiga) |
+
+1. **Simancas, 1760–1764 reassessment.** Open the [Galicia series in PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/6087969) from the [Archivo General de Simancas](https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/destacados/2019/comprobaciones-galicia.html). Check the lay property registers (*lo real*) for land and rents and the occupational registers (*lo personal*) for occupations and earnings. Note the place, folio, adjoining landholders and any explicit family ties. See [Joaquín Pérez Melero, 2020, pp. 822 and 827](https://doi.org/10.24197/ihemc.40.2020.815-828). The shelfmarks for both parishes and a review of the images remain pending.
+2. **Ourense, initial survey of 1751–1754.** Request shelfmarks for the [Real Intendencia de Galicia collection, section 1.3.1, p. 2](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=2) using the [1989 provincial catalogue](https://arquivosdegalicia.xunta.gal/es/arquivo-provincial-ourense/publicaciones/el-catastro-de-ensenada-de-la-provincia-de-orense-catalogo). The [lay household registers, *Fronda* 11, pp. 1–2](https://arquivosdegalicia.xunta.gal/sites/default/files/publicacion/documentos/fronda-11-libros_personais-catastro-de-ensenada.pdf#page=1) are arranged by the **given name** of the head of household. Check B for Benito and J for Josefa, then look for possible parents heading Vega and Barrio or Barrios households. Entries sometimes record relationships and the number of children without naming them. An omission does not rule out residence there.
+
+**Unsent enquiry to the [Archivo General de Simancas](https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/portada.html)** · `ags@cultura.gob.es`
+
+> Could you provide the shelfmarks and PARES links for the 1760–1764 Única Contribución reassessments of San Salvador de Sobrado de Trives and Santa María de Jares (El Bollo), province of Orense? I am interested in the lay registers of *lo real* and *lo personal*. If either parish was grouped with another, under which title can I consult it?
 
 ## The sale to FENOSA in Velle
 

@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR MOSQUERA_REPO
 2 NAME Mosquera Family Tree Repository
-1 DATE 30 DEC 2026
+1 DATE 31 DEC 2026
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -24,6 +24,15 @@
 1 NOTE PDF p. 38 - docs/evidencias/memorandum-p38.jpg
 1 NOTE PDF p. 39 - docs/evidencias/memorandum-p39.jpg
 1 NOTE PDF p. 49 - docs/evidencias/memorandum-p49.jpg
+1 NOTE PDF p. 57 (Book p. 178) - docs/evidencias/memorandum-p57.jpg
+1 NOTE PDF p. 70 (Anexo p. 8) - docs/evidencias/catalina-1885-abuelos-maternos.jpg
+1 NOTE PDF p. 72 (Anexo p. 41) - docs/evidencias/xares-1820-bautismo.jpg
+1 NOTE PDF p. 73 (Anexo p. 43) - docs/evidencias/xares-1844-matrimonio.jpg
+1 NOTE PDF p. 74 (Anexo p. 42) - docs/evidencias/xares-1872-vecindad.jpg
+1 NOTE PDF p. 75 (Anexo p. 44) - docs/evidencias/xares-anexo44-detalle.png
+1 NOTE PDF p. 76 (Anexo p. 45) - docs/evidencias/xares-1883-margen.jpg
+1 NOTE PDF p. 76 (Anexo p. 45) - docs/evidencias/xares-1883-nombre.jpg
+1 NOTE PDF p. 77 (Anexo p. 46) - docs/evidencias/xares-1883-filiacion.jpg
 1 NOTE PDF p. 33 (Book p. 154) - docs/evidencias/las-p33.jpg
 1 NOTE PDF p. 34 (Book p. 155) - docs/evidencias/las-p34.jpg
 1 NOTE PDF p. 35 (Book p. 156) - docs/evidencias/las-p35.jpg
@@ -847,6 +856,8 @@
 1 FAMC @F19@
 1 SOUR @S1@
 2 PAGE PDF pp. 32-33, 35 (Book pp. 153-154, 156)
+1 SOUR @S3@
+1 FAMS @F69@
 0 @I59@ INDI
 1 NAME Jesús /Mosquera Seijo/
 1 SEX M
@@ -868,11 +879,15 @@
 2 CONC drew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albi
 2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
 2 CONC d. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).
+1 NOTE According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.
 1 FAMC @F21@
 1 FAMS @F23@
 1 SOUR @S1@
 2 PAGE PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)
+1 SOUR @S1@
+2 PAGE PDF p. 33 (Book p. 154)
 1 SOUR @S4@
+1 SOUR @S18@
 1 SOUR @S1@
 2 PAGE PDF pp. 67-68 (Anexos pp. 5-6)
 1 SOUR @S10@
@@ -910,10 +925,13 @@
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
 1 OCCU Carpintero
 1 NOTE Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890.
+1 NOTE On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.
 1 FAMC @F48@
 1 FAMS @F22@
 1 SOUR @S1@
 2 PAGE PDF pp. 13, 49-59 (Book pp. 10, 170-180)
+1 SOUR @S1@
+2 PAGE PDF p. 57 (Book p. 178), notebook p. 63 verso, transcribed by Albino
 1 SOUR @S1@
 2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
 1 SOUR @S1@
@@ -1576,7 +1594,9 @@
 1 BURI
 2 DATE 29 NOV 1852
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
-1 NOTE Died at 5 a.m., aged 81. Burial entry mentions colic and a will before Manuel Lucas Martínez of O Bolo. His son Juan was executor. The will itself has not been examined.
+1 NOTE Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry cites a will before Manuel Lucas Martínez of O Bolo. His son Juan was executor. Will not yet locate
+2 CONC d. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Juan Antonio Vega Barrios on Book p. 181. His son’s 1872 burial entry refers to local residence. His daughter’s 1883 dea
+2 CONC th record appears to describe both parents as natives of Jares (Xares). Birthplace unconfirmed.
 1 FAMC @F51@
 1 FAMS @F49@
 1 SOUR @S1@
@@ -1587,13 +1607,20 @@
 2 PAGE PDF p. 59 (Book p. 180)
 1 SOUR @S1@
 2 PAGE PDF p. 75 (Anexo p. 44)
+1 SOUR @S1@
+2 PAGE PDF p. 60 (Book p. 181)
+1 SOUR @S1@
+2 PAGE PDF p. 74 (Anexo p. 42)
+1 SOUR @S1@
+2 PAGE PDF p. 77 (Anexo p. 46)
 0 @I129@ INDI
 1 NAME Vicenta /Fernández Diéguez/
 1 SEX F
 1 DEAT
 2 DATE BEF 24 JUL 1883
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
-1 NOTE Named Vicenta Fernández. Diéguez is reconstructed from her mother’s surname. Both parents are listed as deceased in the 1883 entry.
+1 NOTE Named Vicenta Fernández. Diéguez is reconstructed from her mother’s surname. Her son’s 1872 burial entry refers to local residence. Her daughter’s 1883 death record lists both parents as dec
+2 CONC eased and apparently native to Jares (Xares). Birthplace unconfirmed.
 1 FAMC @F52@
 1 FAMS @F49@
 1 SOUR @S1@
@@ -1606,6 +1633,8 @@
 2 PAGE PDF p. 75 (Anexo p. 44)
 1 SOUR @S1@
 2 PAGE PDF p. 77 (Anexo p. 46)
+1 SOUR @S1@
+2 PAGE PDF p. 74 (Anexo p. 42)
 0 @I130@ INDI
 1 NAME Juan /Cid Prado/
 1 SEX M
@@ -1645,7 +1674,7 @@
 0 @I134@ INDI
 1 NAME Benito /Vega/
 1 SEX M
-1 NOTE Resident of Sobrado de Trives according to the baptism of his grandson Juan Inocencio.
+1 NOTE His grandson Juan Inocencio’s 1820 baptism identifies him as a resident of Sobrado de Trives. Albino calls him a native of Trives on Book p. 180. Birthplace unverified.
 1 FAMS @F51@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
@@ -1704,47 +1733,49 @@
 0 @I141@ INDI
 1 NAME Cecilia /Vázquez López/
 1 SEX F
-1 NOTE Of Xares. Second surname reconstructed from maternal line.
+1 NOTE Catalina’s birth record gives Jares. Another hand added Edreira. Albino places Cecilia in Jares and her parents in Edreira. Birthplace unverified. López inferred from her mother.
 1 FAMC @F56@
 1 FAMS @F54@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
 1 SOUR @S1@
-2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+2 PAGE PDF p. 70 (Anexo p. 8)
 0 @I142@ INDI
 1 NAME Domingo /Alonso/
 1 SEX M
+1 NOTE Named in Albino’s account of Sebastiana’s birth and in handwritten notes on the copy of Catalina’s birth record.
 1 FAMS @F55@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
 1 SOUR @S1@
-2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+2 PAGE PDF p. 70 (Anexo p. 8, handwritten notes)
 0 @I143@ INDI
 1 NAME Sebastiana /Fernández/
 1 SEX F
+1 NOTE Named in Albino’s account of Sebastiana’s birth and in handwritten notes on the copy of Catalina’s birth record.
 1 FAMS @F55@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
 1 SOUR @S1@
-2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+2 PAGE PDF p. 70 (Anexo p. 8, handwritten notes)
 0 @I144@ INDI
 1 NAME Felipe /Vázquez/
 1 SEX M
-1 NOTE Of Edreira, La Vega.
+1 NOTE From Edreira, La Vega, according to Albino. Named in handwritten notes on the copy of Catalina’s birth record.
 1 FAMS @F56@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
 1 SOUR @S1@
-2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+2 PAGE PDF p. 70 (Anexo p. 8, handwritten notes)
 0 @I145@ INDI
 1 NAME Josefa /López/
 1 SEX F
-1 NOTE Of Edreira, La Vega.
+1 NOTE From Edreira, La Vega, according to Albino. Named in handwritten notes on the copy of Catalina’s birth record.
 1 FAMS @F56@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
 1 SOUR @S1@
-2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+2 PAGE PDF p. 70 (Anexo p. 8, handwritten notes)
 0 @I146@ INDI
 1 NAME Domingo /Vega Pérez/
 1 SEX M
@@ -1784,7 +1815,7 @@
 1 SOUR @S1@
 2 PAGE PDF p. 74 (Anexo p. 42)
 0 @I150@ INDI
-1 NAME María Ángeles /Vega Fernández/
+1 NAME María Ángela /Vega Fernández/
 1 SEX F
 1 BIRT
 2 DATE ABT 1813
@@ -1795,11 +1826,17 @@
 1 BURI
 2 DATE 23 JUL 1883
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
-1 NOTE La Vega death register, vol. 15, fol. 14, no. 90. Died at home at 3 p.m., aged 70, of hidropesía. Her son Isidoro reported the death the following day. The 1852 list reads María, Ángela. Birth year estimated from age at death.
+1 NOTE La Vega death register, vol. 15, fol. 14, no. 90. Both the margin and body read María Ángela. Albino uses María Ángeles on Book pp. 175-176 and María Ángela on p. 180. The 1852 list reads Ma
+2 CONC ría, Ángela. A second daughter remains unconfirmed. Died at home at 3 p.m., aged 70, of hidropesía. Her son Isidoro reported the death the following day. The entry refers to a reported will be
+2 CONC fore witnesses, still unlocated. Birth year estimated from age at death.
 1 FAMC @F49@
 1 FAMS @F58@
 1 SOUR @S1@
 2 PAGE PDF pp. 54-55 (Book pp. 175-176)
+1 SOUR @S1@
+2 PAGE PDF p. 59 (Book p. 180)
+1 SOUR @S1@
+2 PAGE PDF p. 75 (Anexo p. 44)
 1 SOUR @S1@
 2 PAGE PDF pp. 76-77 (Anexos pp. 45-46)
 0 @I151@ INDI
@@ -2337,6 +2374,53 @@
 2 NOTE Paternity reported by the mother. Maternity is documented.
 1 SOUR @S1@
 2 PAGE PDF p. 42 (Book p. 163)
+0 @I199@ INDI
+1 NAME Juana Magdalena /Álvarez de Seijo/
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1835
+2 PLAC Reguenga, Santa Eugenia de Eiras, San Amaro, Ourense, Spain
+1 NOTE Albino names Antonio’s wife as Juana Álvarez. S3 gives her full name and birth details.
+1 FAMS @F69@
+1 SOUR @S1@
+2 PAGE PDF pp. 33, 35 (Book pp. 154, 156)
+1 SOUR @S3@
+0 @I200@ INDI
+1 NAME Florinda /Mosquera Álvarez/
+1 SEX F
+1 BIRT
+2 DATE 1868
+1 DEAT
+2 DATE 1944
+1 NOTE First cousin of Jesús Mosquera Seijo through their fathers Antonio and Gabriel Mosquera López. Dates and parentage from S3.
+1 FAMC @F69@
+1 FAMS @F70@
+1 SOUR @S3@
+1 SOUR @S17@
+1 SOUR @S18@
+0 @I201@ INDI
+1 NAME Juan María /Fernández Lorenzo/
+1 SEX M
+1 BIRT
+2 DATE 1870
+2 PLAC Regoufe, Santa Marta de Velle, Ourense, Spain
+2 SOUR @S17@
+1 DEAT
+2 PLAC Cangos, Santa Marta de Velle, Ourense, Spain
+2 SOUR @S17@
+1 RESI
+2 PLAC Velle, Ourense, Spain
+2 SOUR @S18@
+1 OCCU Ourense municipal police officer (seixalbo, service dates unverified)
+2 SOUR @S17@
+2 SOUR @S18@
+1 NOTE A resident of Velle, identified by seixalbo (S18) as the officer who introduced Jesús Mosquera Seijo to the family selling A Batundeira. Albino gives no name.
+1 NOTE S17 reports employment in 1902 and farming in 1910. Check the municipal payroll for 1918–1920.
+1 FAMS @F70@
+1 SOUR @S17@
+1 SOUR @S18@
+1 SOUR @S1@
+2 PAGE PDF p. 15 (Book p. 12)
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -2671,6 +2755,7 @@
 1 HUSB @I134@
 1 WIFE @I135@
 1 CHIL @I128@
+1 NOTE Juan Inocencio’s baptism names Benito and Josefa as paternal grandparents (PDF p. 72, Anexo p. 41). Juan Antonio’s burial omits his parents (PDF p. 75, Anexo p. 44). No marriage record located for Benito and Josefa.
 0 @F52@ FAM
 1 HUSB @I136@
 1 WIFE @I137@
@@ -2788,6 +2873,22 @@
 1 NOTE Reported paternity only. No marriage inferred.
 1 SOUR @S1@
 2 PAGE PDF p. 42 (Book p. 163)
+0 @F69@ FAM
+1 HUSB @I58@
+1 WIFE @I199@
+1 CHIL @I200@
+1 MARR Y
+1 NOTE Seven children according to S3. Only Florinda is listed here.
+1 SOUR @S1@
+2 PAGE PDF pp. 33, 35 (Book pp. 154, 156)
+1 SOUR @S3@
+0 @F70@ FAM
+1 HUSB @I201@
+1 WIFE @I200@
+1 MARR Y
+1 NOTE S17 reports seven children in the 1910 As Lagoas household. Their individual entries are outside this branch extract.
+1 SOUR @S17@
+1 SOUR @S18@
 0 @S11@ SOUR
 1 TITL Gaceta de Madrid. Índices notariales, distrito de Carballino y nombramientos de Boborás (1862–1917)
 1 NOTE Index rules, offices and appointments only. Neither the sale in Eiras nor the power of attorney has been located.
@@ -2879,4 +2980,13 @@
 1 NOTE ES.32054.AHPO/15 - docs/catalogo/ahpo-602947.xml
 1 NOTE https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=602947
 1 NOTE https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=602947
+0 @S17@ SOUR
+1 TITL Fernández de Valdoseira y Regoufe (Velle, Ourense)
+1 AUTH seixalbo
+1 PUBL Xenealoxía.org, 11 Jun 2020. https://foros.xenealoxia.org/viewtopic.php?t=13597
+1 NOTE Genealogical account, section 4 and Documentación. Original registers and police service records have not been checked.
+0 @S18@ SOUR
+1 TITL Family testimony on the introduction at A Batundeira
+1 AUTH seixalbo
+1 NOTE Identifies Juan María Fernández Lorenzo as the unnamed officer in Albino’s account. Same researcher as S3 and S17.
 0 TRLR

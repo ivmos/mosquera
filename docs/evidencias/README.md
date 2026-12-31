@@ -165,10 +165,10 @@ La referencia de [San Amaro a Carballino](gaceta-1881-p579.jpg) orienta la búsq
 
 ## El padrón de Velle de 1924
 
-**¿Cuándo nació Antonio Mosquera Vega?** Una vía para buscar la fecha en España es localizar a la familia en A Batundeira tras el regreso de Cuba. El primer objetivo es la hoja del **1 de diciembre de 1924**. Se han localizado los modelos oficiales y las referencias de archivo (S14). Falta confirmar que se conserve la hoja de Velle.
+**¿Cuándo nació Antonio Mosquera Vega?** Conviene empezar por el libro del padrón del **1 de diciembre de 1924** y buscar a la familia en A Batundeira tras el regreso de Cuba. Se conocen los modelos oficiales y las referencias de archivo (S14). Falta localizar el asiento de Velle.
 
 - **Hoja familiar.** El [modelo 3 de la Gaceta del 22 de noviembre de 1924, p. 858](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=6) ([recorte](gaceta-1924-p858.jpg)) pedía la parroquia en Galicia, ambos apellidos, fecha de nacimiento, parentesco y tiempo de residencia en el municipio. Si se desconocían el día y el mes, bastaba el año. Para los nacidos en el extranjero solo se pedía el país como lugar de nacimiento. El tiempo en Ourense podría acotar el traslado al municipio, sin fechar por sí solo el viaje desde Cuba.
-- **Libro del padrón.** Si falta la hoja, el [modelo 4, p. 859](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=7) ([recorte](gaceta-1924-p859.jpg)) también incluía fecha de nacimiento, parentesco, residencia y número de hoja. Comparar lo declarado para Jesusa con el 14 de septiembre de 1916 de [PDF p. 9, Libro p. 6](memorandum-p09.jpg) y el año 1914 de [PDF p. 49, Libro p. 170](memorandum-p49.jpg). El padrón solo refleja el hogar en esa fecha y no permite contar todos los hijos que tuvo el matrimonio.
+- **Libro del padrón.** El [modelo 4, p. 859](https://www.boe.es/datos/pdfs/BOE/1924/327/A00853-00861.pdf#page=7) ([recorte](gaceta-1924-p859.jpg)) también incluía fecha de nacimiento, parentesco, residencia y número de hoja. Comparar lo declarado para Jesusa con el 14 de septiembre de 1916 de [PDF p. 9, Libro p. 6](memorandum-p09.jpg) y el año 1914 de [PDF p. 49, Libro p. 170](memorandum-p49.jpg). El padrón solo refleja el hogar en esa fecha y no permite contar todos los hijos que tuvo el matrimonio.
 - **Municipio.** Una [relación de escuelas del 26 de julio de 1925, p. 618](https://www.boe.es/datos/pdfs/BOE/1925/207/A00611-00622.pdf#page=8) ([recorte](gaceta-1925-p618.jpg)) sitúa Velle en el Ayuntamiento de Orense. La fila repite con «Ídem» el ayuntamiento y la provincia de la fila anterior, Rairo.
 
 El [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55751) figura en el Censo-Guía con estas series. Los intervalos del XML son fechas extremas. La ficha no detalla los años ni las parroquias conservadas.
@@ -178,9 +178,263 @@ El [Arquivo Municipal de Ourense](https://censoarchivos.cultura.gob.es/CensoGuia
 | [Padrones](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103847) | `ES.32054.AMOU/1.15` | [1894–1981](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103847) · [copia](../catalogo/ourense-103847.xml) | 62 legajos y 11 libros |
 | [Quintas](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=103849) | `ES.32054.AMOU/1.17` | [1888–1956](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=103849) · [copia](../catalogo/ourense-103849.xml) | 24 legajos |
 
-**Borrador sin enviar** · `amou@ourense.gal`
+**Qué pedir primero.** El [cuadro de clasificación de la Xunta](https://arquivosdegalicia.xunta.gal/es/sistema-arquivos-galicia/arquivos-de-galicia/arquivo-municipal-de-ourense/cuadro-clasificacion) distingue las series siguientes. Los códigos son de clasificación. El archivo debe confirmar la signatura y los años conservados para Velle.
 
-> ¿Conservan la hoja familiar o el libro del padrón de 1924 de Santa Marta de Velle, lugar de A Batundeira o La Batundeira? Busco a Jesús Mosquera Seijo y Catalina Vega Alonso, con sus hijos Mosquera Vega (Ramón, Antonio, Benita y Jesusa). Me interesan la signatura, las fechas de nacimiento y el tiempo de residencia declarado. Si falta 1924, ¿qué padrón próximo a 1920 se conserva para Velle? Una vez conocido el año de nacimiento de Antonio, ¿sería posible consultar su alistamiento en la serie de quintas?
+| Serie | Código | Fechas extremas | Utilidad |
+|---|---|---|---|
+| Padróns municipais de habitantes | `1.3.11.5.1.11` | 1827–1966 | Buscar el libro de 1924 y anotar el número de hoja. |
+| Rectificacións anuais do padrón municipal de habitantes | `1.3.11.5.1.12` | 1891–1967 | Buscar la incorporación de la familia entre 1918 y 1924, incluso en otro domicilio de Ourense. |
+| Follas declaratorias do padrón municipal de habitantes | `1.3.11.5.1.9` | 1969 | Solo figura 1969. Preguntar si se guardan hojas de 1924 con el libro. |
+
+**Consulta sin enviar al [Arquivo Municipal de Ourense](https://arquivosdegalicia.xunta.gal/es/sistema-archivos-galicia/archivos-de-galicia/arquivo-municipal-de-ourense)** · `amou@ourense.gal`
+
+> ¿Conservan el libro del padrón de 1924 de Santa Marta de Velle, lugar de A Batundeira o La Batundeira? Busco a Jesús Mosquera Seijo, Catalina Vega Alonso y sus hijos Mosquera Vega (Ramón, Antonio, Benita y Jesusa). ¿Podrían indicarme la signatura y facilitarme copia del asiento y de la hoja familiar si se conserva? Me interesan las fechas de nacimiento y el tiempo de residencia. Si falta el libro, ¿hay rectificaciones de 1918–1924 o algún padrón cercano para Velle? Una vez conocido el año de nacimiento de Antonio, ¿sería posible consultar su alistamiento?
+
+## La compra de A Batundeira en 1920
+
+**Primera pista en los papeles de Albino.** Al relatar la compra, Albino escribe «documento que todavía conservo en mi poder» ([PDF p. 15, Libro p. 12](eiras-p15.jpg)). Conviene buscar ese documento entre sus papeles y revisar ambas caras por si constan fecha, notario, número de protocolo o datos registrales. El pasaje no precisa si era una escritura pública o un contrato privado.
+
+Según Albino, **Florentina Cantón Caamaño** vendía como heredera de su hija **María Pereira Cantón** y **Elvira Pereira Cantón** como heredera de su padre **César Pereira Gayón**. Estos nombres permiten rastrear los títulos anteriores. La venta previa a **Manuel Blanco de la Orden** correspondía a otra parte de la finca. Los abuelos adquirieron unas 14 hectáreas ([PDF p. 17, Libro p. 14](velle-p17.jpg)).
+
+**Contraste de nombres.** La [hemeroteca de *La Región*](https://www.laregion.es/comarca-de-ourense/hemeroteca_1_20210420-2204579.html) reproduce en 2021 una lista del 20 de abril de 1921 en la que Florentina y Elvira figuran seguidas entre las personas inscritas para la peregrinación a Limpias. [Galiciana identifica el ejemplar](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1921-04-20) (año XII, n.º 3352, `NUM00000210235`). Falta cotejar la página original. La lista no acredita la propiedad, las herencias ni la venta.
+
+**Consulta sin enviar al [Arquivo Histórico Provincial de Ourense](https://arquivosdegalicia.xunta.gal/gl/arquivo-provincial-ourense)** · `arq.prov.ourense@xunta.gal`. El [cuadro de 2013, p. 1, apartado 1.2.1](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=1) llega hasta 1912 para el distrito notarial de Ourense. Queda por comprobar si hubo ingresos posteriores.
+
+> ¿Han ingresado los protocolos e índices de 1920 del distrito de Ourense? Busco una posible escritura de compraventa de A Batundeira (Santa Marta de Velle). Según la memoria familiar, vendieron Florentina Cantón Caamaño y Elvira Pereira Cantón y compraron Jesús Mosquera Seijo y Catalina Vega Alonso. ¿Cómo podría consultar los índices de otorgantes para localizar la fecha, el notario y el número de protocolo? Si los conserva otro archivo, ¿a cuál debo dirigirme?
+
+### El primo de la Policía Municipal de Ourense
+
+**Lo que dice Albino.** Después del regreso de Cuba, que sitúa «sobre 1918» ([PDF p. 49, Libro p. 170](memorandum-p49.jpg)), la familia conoció a quienes le propusieron la compra «por mediación de un primo que desempeñaba el cargo de Policía Municipal en Ourense» ([PDF p. 15, Libro p. 12](eiras-p15.jpg)). Albino no da su nombre ni precisa de quién era primo. El año 1920 corresponde a la compra. La presentación pudo ser anterior.
+
+**La identificación familiar (S18).** Según el testimonio familiar aportado por `seixalbo`, el agente que puso a **Jesús Mosquera Seijo** en contacto con la familia que vendía A Batundeira fue **Juan María Fernández Lorenzo**, vecino de Velle. Su esposa, **Florinda Mosquera Álvarez**, era prima hermana de Jesús. Este parentesco por afinidad explica el término «primo» empleado por Albino.
+
+**Cómo se enlazan las dos ramas.** Albino incluye a Antonio entre los hermanos de Gabriel Mosquera López ([PDF p. 35, Libro p. 156](las-p35.jpg)). En la transcripción del bautismo de Ramón, hijo de Gabriel, figuran Antonio Mosquera y su mujer Juana Álvarez como padrinos y tíos paternos del niño ([PDF p. 33, Libro p. 154](las-p33.jpg)). En esa misma página Albino incluye a Jesús entre los hijos de Gabriel. El árbol de Geneanet de `seixalbo` (S3) sitúa a Florinda entre los hijos de Antonio y Juana.
+
+**Una referencia anterior (S17).** El 11 de junio de 2020, `seixalbo` ya describía a Juan María como guardia municipal y esposo de Florinda en [*Fernández de Valdoseira y Regoufe*, apartado 4 y «Documentación»](https://foros.xenealoxia.org/viewtopic.php?t=13597). Sitúa su nacimiento en Regoufe en 1870 y su muerte en Cangos, ambos en Santa Marta de Velle. El árbol (S3), la publicación (S17) y el testimonio familiar (S18) proceden del mismo investigador. Solo el testimonio identifica al intermediario de la compra.
+
+**Dos documentos para localizar a la familia.** Según esa publicación, la inscripción de nacimiento de **Manuel Fernández Mosquera** (Ourense, 19 de abril de 1902) describe a su padre Juan María como empleado. El padrón de As Lagoas de 1910 recoge al matrimonio con siete hijos y consigna «labradores». Falta cotejar ambos originales. Esas ocupaciones corresponden a fechas anteriores a la compra. Para comprobar cuándo ejerció de guardia hace falta la documentación municipal de personal.
+
+**El sobrino de Xares sigue sin identificar.** El 12 de mayo de 1887, el abad anotó un préstamo a Francisco Vega Pérez, padre de Catalina. Albino transcribe «para mandar a Orense a un sobrino» y añade que podría tratarse de un hijo de Domingo, hermano de Francisco ([PDF p. 57, Libro p. 178](memorandum-p57.jpg) y [PDF p. 51, Libro p. 172](../mosquera.pdf#page=51)). De confirmarse esa filiación, el sobrino sería primo hermano de Catalina. La anotación no da su nombre ni su oficio. Ningún documento consultado lo vincula con la Policía Municipal. El documento n.º 15 de esa página reproduce otra cuenta ([PDF pp. 56–57, Libro pp. 177–178](../mosquera.pdf#page=56)). Falta cotejar la p. 63 vuelta de la libreta.
+
+**Cómo comprobar el servicio.** Buscar a Juan María Fernández Lorenzo también como Juan Fernández Lorenzo. Cotejar edad, naturaleza y domicilio para distinguir homónimos. El [cuadro del Arquivo Municipal de Ourense](https://arquivosdegalicia.xunta.gal/es/sistema-arquivos-galicia/arquivos-de-galicia/arquivo-municipal-de-ourense/cuadro-clasificacion) permite acotar la búsqueda. Las fechas extremas no garantizan la conservación de cada año.
+
+| Serie | Código | Fechas extremas | Qué comprobar |
+|---|---|---|---|
+| Libros rexistro de nóminas do persoal | `1.2.4.3.4` | 1880–1925 | Presencia de Juan María y meses de servicio en 1918–1920. |
+| Cadros de persoal | `1.2.4.2.1` | 1854–1989 | Si la plantilla identifica a los titulares de las plazas. |
+| Expedientes de nomeamentos do persoal | `1.2.4.2.8` | 1876–1986 | Fecha de nombramiento de Juan María, incluso antes de 1918. |
+| Expedientes persoais | `1.2.4.1.1` | 1887–1982 | Naturaleza, edad, destino y fechas de alta y baja. |
+| Padróns municipais de habitantes | `1.3.11.5.1.11` | 1827–1966 | Localizar el hogar de Juan María y Florinda en As Lagoas en 1910. |
+
+**Contraste con la prensa.** [Enrique Carballo Gende, p. 101, nota 500](https://minerva.usc.gal/bitstreams/8117b42b-c4b6-4add-98b3-7fedf5f05083/download#page=105), cita una declaración del alcalde sobre el servicio nocturno en [*La Región*, 2 de julio de 1920, n.º 3119](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1920-07-02), p. 3. La cita no da nombres. Falta cotejar el periódico. Un guardia que también pasó por Cuba, [Segundo Caride López](https://www.laregion.es/comarca-de-ourense/hemeroteca-segundo-caride-lopez-guardia-municipal-antes_1_20220318-2283703.html), situó su regreso en 1923 y su ingreso a principios de 1925. Esas fechas lo descartan para la mediación relatada.
+
+**Consulta sin enviar al Arquivo Municipal de Ourense** · `amou@ourense.gal`
+
+> ¿Figura Juan María Fernández Lorenzo, quizá como Juan Fernández Lorenzo, en las nóminas o plantillas de la Guardia Municipal de Orense entre 1918 y 1920? Según la información familiar, nació en Regoufe (Santa Marta de Velle) en 1870 y estaba casado con Florinda Mosquera Álvarez. ¿Podrían indicarme las signaturas de su nombramiento o expediente personal y de la hoja de este matrimonio en el padrón de As Lagoas de 1910, si se conservan?
+
+## La familia de Domingo Vega en Xares
+
+**Empezar por el padrón parroquial de 1892.** El Censo-Guía describe un libro de Santa María de Xares (Jares) de ese año. Falta consultar el libro. Se desconoce si Domingo se casó o tuvo hijos. El padrón podría omitir a quienes ya se habían marchado.
+
+**Cómo distinguir a Domingo de un homónimo.** La partida de sepultura de Juan Vega del 22 de febrero de 1872 nombra a Domingo y Francisco como hijos de su primer matrimonio con Teresa Pérez ([PDF p. 74, Anexo p. 42](../mosquera.pdf#page=74)). La boda de los padres consta el 3 de febrero de 1844 ([PDF p. 73, Anexo p. 43](../mosquera.pdf#page=73)). El arrendamiento de *Corredoira* del 12 de diciembre de 1880 identifica al vecino como «Domingo Vega» ([PDF p. 71, Anexo p. 22](../mosquera.pdf#page=71)). Conviene buscar también sin el segundo apellido.
+
+**Series del Censo-Guía.** Las fichas de 2003 dan el volumen y sus XML las fechas extremas. Falta confirmar los años concretos disponibles, la custodia actual y las signaturas de los libros.
+
+| Serie | Código de referencia | Fechas y XML | Volumen |
+|---|---|---|---|
+| [Padrón parroquial de Xares](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671843) | `ES.32083. APSM/1.11` | [1892](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671843) · [copia](../catalogo/xares-671843.xml) | 1 libro |
+| [Matrimonios de Xares](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113153) | `ES.32083. APSM/1.2` | [1621–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113153) · [copia](../catalogo/xares-113153.xml) | 4 libros |
+| [Bautizados de Xares](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113152) | `ES.32083. APSM/1.1` | [1583–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113152) · [copia](../catalogo/xares-113152.xml) | 5 libros |
+| [Defunciones de Xares](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113154) | `ES.32083. APSM/1.3` | [1620–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113154) · [copia](../catalogo/xares-113154.xml) | 4 libros |
+| [Expedientes matrimoniales de Xares](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671842) | `ES.32083. APSM/1.8` | [1943–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671842) · [copia](../catalogo/xares-671842.xml) | 1 legajo |
+| [Censos y padrones de A Veiga](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=111794) | `ES.32083.AM/1.15` | [1901–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=111794) · [copia](../catalogo/veiga-111794.xml) | 10 libros y 45 legajos |
+| [Quintas de A Veiga](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=111796) | `ES.32083.AM/1.17` | [1895–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=111796) · [copia](../catalogo/veiga-111796.xml) | 35 legajos |
+
+**Orden de búsqueda.** Una vez localizado el hogar, buscar la boda en los libros de matrimonios y comprobar los nombres de los padres de Domingo. Revisar los bautismos de los hijos por ambos progenitores. Para investigar al [sobrino mencionado en el préstamo del 12 de mayo de 1887](memorandum-p57.jpg) (PDF p. 57, Libro p. 178), interesan primero los nacidos hasta esa fecha. Albino solo propone que fuera hijo de Domingo. No hay indicios que permitan identificar al sobrino con Juan María Fernández Lorenzo.
+
+**Si el hogar no aparece.** Buscar la defunción de Domingo en Xares y, si murió en el municipio, en el Registro Civil de La Vega. El [art. 79 de la ley de 1870, *Gaceta de Madrid*, 20 de junio, p. 2](https://www.boe.es/gazeta/dias/1870/06/20/pdfs/GMD-1870-171.pdf#page=2) preveía anotar, cuando fuera posible, datos del cónyuge y de los hijos. Un ejemplo local es la inscripción de María Ángela Vega Fernández, que enumera a sus hijos ([PDF pp. 76–77, Anexos pp. 45–46](../mosquera.pdf#page=76)). Para los varones identificados, cotejar la filiación con las [quintas de A Veiga](https://arquivosdegalicia.xunta.gal/es/sistema-archivos-galicia/archivos-de-galicia/arquivo-municipal-de-veiga) si el reemplazo corresponde a 1895 o después.
+
+**Consulta de custodia sin enviar al [Archivo Diocesano de Astorga](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano)** · `archivo@diocesisastorga.es`
+
+> ¿Dónde se conserva el padrón de 1892 de [Santa María de Xares](https://www.diocesisastorga.es/parroquias/xares-santa-maria-2209), A Veiga (Ourense), que el Censo-Guía describe con el código `ES.32083. APSM/1.11`? Busco el hogar de Domingo Vega, también Vega Pérez, hijo de Juan Vega y Teresa Pérez y hermano de Francisco. ¿Podrían indicarme la signatura, cómo consultar ese asiento y qué libros de matrimonios y bautismos se conservan para 1860–1887?
+
+## Xares en 1824 y 1833
+
+**Falta confirmar si los censos incluyen Xares.** En [«Documentación A Veiga», 10 oct 2025](https://foros.xenealoxia.org/viewtopic.php?p=49950#p49950), DiegoXenealoxico menciona censos de 1824 y 1833. Su consulta se centra en Seoane y cita Xares entre otras aldeas que investiga. No indica archivo, signatura ni parroquias cubiertas.
+
+**Por qué buscar también en O Bolo.** En 1826, Miñano situó a Santa María de **Jares** en la jurisdicción del Bollo y el obispado de Astorga. La entrada cuenta 62 *vecinos* y menciona telares, pero no identifica a las familias. La [Enciclopedia Galega Universal](https://egu.xunta.gal/gl/termo/197469/veiga) fecha en 1835 la unión de Castromarigo y Espiño para formar A Veiga. Ambos nombres sirven también para buscar en los inventarios.
+
+[![Entrada de Jares en el diccionario de Miñano](minano-1826-jares-p94.png)](https://sirio.ua.es/libros/BGeografia/dicci_geogr_est_05/ima0097.htm)
+
+Sebastián de Miñano, *Diccionario geográfico-estadístico de España y Portugal*, [tomo V, Madrid, 1826](https://sirio.ua.es/libros/BGeografia/dicci_geogr_est_05/ima0001.htm), [p. 94](https://sirio.ua.es/libros/BGeografia/dicci_geogr_est_05/ima0097.htm) · [Ejemplar del recorte, PDF p. 104](https://www.artaj.es/archivos/Diccionario-Mi%C3%B1ano/tomo05.pdf#page=104).
+
+La [serie municipal de A Veiga](../catalogo/veiga-111794.xml) empieza en 1901. El Archivo Municipal de O Bolo describe un [legajo de padrones anteriores a 1900](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=654903) con el código `ES.32015.AM/1.17`. La [ficha de la serie](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=654903) ([copia](../catalogo/bolo-654903.xml)) deja en blanco las fechas y no enumera localidades. La [ficha del fondo](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61520) ([copia](../catalogo/bolo-61520.xml)) da 1870 como fecha de creación. La jurisdicción histórica por sí sola no demuestra dónde se guardan los censos.
+
+**Consultas preparadas, sin enviar**
+
+1. Al investigador del foro. ¿Podrías compartir el encabezamiento y la referencia de archivo de cada censo? ¿Figura Santa María de Jares o Xares? ¿Aparecen todos los habitantes o solo los cabezas de familia?
+2. Al [Concello do Bolo](https://www.obolo.es/contacto/). ¿Qué años y parroquias abarca el legajo `ES.32015.AM/1.17`? ¿Incluye algún padrón de 1824 o 1833 de la antigua jurisdicción del Bollo que mencione Jares, hoy Xares, en A Veiga?
+
+**Cómo distinguir a las familias si aparecen listas nominales**
+
+- **Vega.** Buscar a Juan Antonio Vega y Vicenta Fernández con su hijo Juan Inocencio. Según su [bautismo en Xares (PDF p. 72, Anexo p. 41)](../mosquera.pdf#page=72), nació el 1 de julio de 1820. Tendría 3–4 años en 1824 y 12–13 en 1833, según la fecha del recuento.
+- **Alonso.** Buscar a Pedro Alonso y Cecilia Vázquez por separado, sin dar por hecho que ya estaban casados. Según [Albino (PDF p. 58, Libro p. 179)](../mosquera.pdf#page=58), los abuelos paternos de su hija Sebastiana eran Domingo Alonso y Sebastiana Fernández, y los maternos, Felipe Vázquez y Josefa López, de Edreira. Cotejar también el [acta de nacimiento de Catalina (PDF pp. 69–70, Anexos pp. 7–8)](../mosquera.pdf#page=69).
+
+Si solo constan los cabezas de familia, comprobar cada candidato con una partida o un testamento antes de atribuirle hijos. Para Juan Antonio, la [partida de defunción (PDF p. 75, Anexo p. 44)](../mosquera.pdf#page=75) cita un testamento ante Manuel Lucas Martínez, de la villa del Bollo, anterior a su muerte el 28 de noviembre de 1852.
+
+## El testamento de Juan Antonio Vega
+
+La [partida de defunción de Xares (PDF p. 75, Anexo p. 44)](../mosquera.pdf#page=75) nombra al escribano **Manuel Lucas Martínez**, de la villa del Bollo. Identifica a Juan, hijo del difunto, como testamentario. En la lista de hijos de Juan Antonio y Vicenta se lee «María, Ángela». El [acta de 1883 (PDF pp. 76–77, Anexos pp. 45–46)](../mosquera.pdf#page=76) acredita a María Ángela. Conviene comprobar si el testamento menciona a **dos hijas distintas** con sus respectivos cónyuges o legados.
+
+[![Detalle de la lista de hijos de 1852 y del nombramiento de Juan como testamentario](xares-anexo44-detalle.png)](../mosquera.pdf#page=75)
+
+Hay constancia independiente de la actividad del escribano en El Bollo. Miguel Ángel González García transcribe una copia expedida allí el **27 de junio de 1851** en [«Los ciriales de As Ermitas», PDF p. 165, revista p. 239](https://publicacions.depourense.es/wp-content/uploads/2024/06/portadaaira-07.pdf#page=165). El folio 142 citado en ella corresponde a esa otra escritura. **El testamento sigue sin localizar.**
+
+La [*Gaceta de Madrid*, 11 nov 1874, PDF p. 4, p. 378, columna central](https://www.boe.es/gazeta/dias/1874/11/11/pdfs/GMD-1874-315.pdf#page=4) sitúa la notaría de Bollo en el distrito de Viana del Bollo. Es una demarcación posterior a la muerte de Juan Antonio. Sirve para orientar la consulta al [Arquivo Histórico Provincial de Ourense](https://arquivosdegalicia.xunta.gal/gl/arquivo-provincial-ourense), cuyo [cuadro de fondos, p. 1, apartado 1.2.1](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=1) registra 1.450 libros de Viana do Bolo entre 1572 y 1899, sin detallar los años de cada escribano.
+
+El Censo-Guía identifica el [fondo de Protocolos Notariales](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=565580) como `ES.32054.AHPO/8` ([XML de 2003](../catalogo/ahpo-565580.xml)). Es la referencia del conjunto provincial. Falta la signatura del protocolo concreto.
+
+**Consulta sin enviar** · `arq.prov.ourense@xunta.gal`
+
+> ¿Conservan los índices o protocolos de Manuel Lucas Martínez, escribano de la villa del Bollo (O Bolo), para 1852 y años anteriores? Busco el testamento de Juan Antonio Vega, también Vega Barrio o Vega Barrios, vecino de Santa María de Jares (Xares), fallecido el 28 de noviembre de 1852. Su hijo Juan fue testamentario. ¿Podrían indicarme las signaturas, los años disponibles y cómo consultar el índice de otorgantes o solicitar una copia del testamento?
+
+## María Ángela Vega Fernández en 1883
+
+El **Registro Civil de La Vega** escribió «María Ángela» en el margen y en el cuerpo de la misma inscripción (sección 3.ª, tomo 15, fol. 14, n.º 90). Su hijo Isidoro declaró la muerte el 23 de julio de 1883. El acta identifica a los padres, Juan Antonio Vega y Vicenta Fernández, y al marido, Jerónimo Yáñez.
+
+| Margen de la inscripción | Declaración de Isidoro |
+|---|---|
+| [![Número 90 y nombre de María Ángela](xares-1883-margen.jpg)](xares-1883-margen.jpg) | [![Nombre de la fallecida, natural de Jares, de setenta años](xares-1883-nombre.jpg)](xares-1883-nombre.jpg) |
+
+[PDF p. 76, Anexo p. 45](../mosquera.pdf#page=76) · [Filiación y mención del testamento, PDF p. 77, Anexo p. 46](../mosquera.pdf#page=77)
+
+**Las dos formas del nombre.** Albino escribe «María Ángeles» al transcribir la libreta del abad y resumir el acta ([PDF pp. 54–55, Libro pp. 175–176](../mosquera.pdf#page=54)). Al hablar de su hijo Juan usa «María Ángela» ([PDF p. 59, Libro p. 180](../mosquera.pdf#page=59)). El árbol sigue el acta y conserva la otra forma en la misma ficha. La coma de la [lista de 1852](xares-anexo44-detalle.png) deja abierta la posibilidad de otra hija.
+
+**Cómo buscar el bautismo.** Si tenía 70 años cumplidos al morir el 22 de julio de 1883, habría nacido entre el **23 de julio de 1812 y el 22 de julio de 1813**. Empezar por ese intervalo en los [bautismos de Xares](../catalogo/xares-113152.xml) y ampliar a los años contiguos. Anotar los padres y el folio de cada María, Ángela o María Ángela. Cotejar con el matrimonio con Jerónimo Yáñez y comprobar si hay dos trayectorias distintas.
+
+[![Padres y cláusula testamentaria en la segunda página del acta](xares-1883-filiacion.jpg)](xares-1883-filiacion.jpg)
+
+**La herencia de María Ángela.** Tras «Que según noticias» se distingue una referencia a un testamento ante testigos. La inscripción no identifica notario ni acredita que se protocolizara. Si se otorgó de palabra, los artículos 1943, 1953 y 1955 de la [Ley de Enjuiciamiento Civil de 1881, *Gaceta de Madrid*, 22 feb, PDF pp. 2–3, pp. 512–513](https://www.boe.es/gazeta/dias/1881/02/22/pdfs/GMD-1881-53.pdf#page=2) preveían que un interesado pudiera solicitar su elevación a escritura pública y que el juez ordenara, en su caso, protocolizar el expediente en la cabecera del partido.
+
+La [demarcación notarial de 1881, *Gaceta de Madrid*, 23 ene, PDF p. 3, p. 207](https://www.boe.es/gazeta/dias/1881/01/23/pdfs/GMD-1881-23.pdf#page=3) sitúa a Vega y Barco de Valdeorras en el mismo distrito. El [cuadro del archivo provincial, p. 1, apartados 1.1.3 y 1.2.1](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=1) incluye documentación del juzgado de O Barco de Valdeorras (1837–1896) y protocolos de Valdeorras (1582–1906). Son fechas extremas de los fondos. Falta comprobar qué se conserva de 1883.
+
+**Consulta sin enviar al Arquivo Histórico Provincial de Ourense**
+
+> ¿Conservan diligencias para elevar a escritura pública un testamento ante testigos en el [fondo de juzgados de primera instancia](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=600020) (`ES.32054.AHPO/3`, [copia XML](../catalogo/ahpo-600020.xml)) de O Barco de Valdeorras, o su protocolización en el distrito de Valdeorras? Busco a María Ángela o María Ángeles Vega Fernández, esposa de Jerónimo Yáñez, fallecida en Jares (La Vega) el 22 de julio de 1883. Me interesan los expedientes e índices desde esa fecha y, si figura un testamento anterior, su signatura.
+
+## Los libros de Xares y Sobrado de Trives
+
+**Xares.** El [índice de depósitos diocesanos de 1997 (PDF pp. 82–85, pp. 35–38)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=82) no enumera Jares ni Xares. La [*Guía de los Archivos de la Iglesia en España*, 2001, PDF p. 90, p. 43](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) sí incluye Jares en la tabla de parroquias. Son dos listas distintas. La [introducción, PDF p. 3, p. II](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=3) explica que la tabla da las fechas de los primeros libros. No indica la ubicación actual de cada volumen.
+
+Para localizar el bautismo de [María Ángela](#maría-ángela-vega-fernández-en-1883) y su boda con Jerónimo Yáñez, conviene identificar los libros por dos asientos conocidos de su hermano. Los números de libro y folio proceden de [Albino, PDF pp. 58–59, Libro pp. 179–180](../mosquera.pdf#page=58).
+
+| Bautismo de Juan Inocencio, 4 jul 1820 | Matrimonio de Juan Vega y Teresa Pérez, 3 feb 1844 |
+|---|---|
+| [![Bautismo de Juan Inocencio y nombres de sus abuelos](xares-1820-bautismo.jpg)](xares-1820-bautismo.jpg) | [![Matrimonio de Juan Vega y Teresa Pérez](xares-1844-matrimonio.jpg)](xares-1844-matrimonio.jpg) |
+| [PDF p. 72, Anexo p. 41](../mosquera.pdf#page=72) · Bautismos, libro 2.º, fol. 25 | [PDF p. 73, Anexo p. 43](../mosquera.pdf#page=73) · Matrimonios, libro 2.º, fol. 118v |
+
+La guía y el [Censo-Guía](../catalogo/xares-113152.xml) coinciden en 1583 para los bautismos. Falta saber si el libro que contiene 1820 alcanza hacia atrás hasta 1812–1813 o si hace falta el anterior. Para matrimonios la guía señala 1852 y el [Censo-Guía](../catalogo/xares-113153.xml) da 1621–1991. La copia de 1844 demuestra que hubo asientos anteriores a 1852. Queda por localizar el volumen y comprobar si tiene índice de contrayentes.
+
+**Sobrado de Trives.** El bautismo de 1820 nombra a Benito Vega y Josefa Barrio como abuelos paternos y atribuye a Benito la vecindad de Sobrado. Albino lo llama natural de Trives ([PDF p. 59, Libro p. 180](../mosquera.pdf#page=59)). El lugar de nacimiento de Benito y el de su hijo Juan Antonio siguen pendientes de prueba.
+
+El [índice de 1997, PDF p. 84, p. 37](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=84) registra en Astorga un libro de bautizados de Sobrado de Trives, sin fechas. La [memoria diocesana de 2021, PDF pp. 4–5](https://www.diocesisastorga.es/recursos/memoria-del-archivo-diocesano-de-astorga-2021.pdf#page=4) incluye Sobrado de Trives entre las parroquias de las que recibió documentación e informa de su catalogación informática. No detalla qué años ingresaron.
+
+| Serie de Sobrado | Código del Censo-Guía | Fechas extremas | Libros |
+|---|---|---|---|
+| [Bautizados](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663877) | `ES.32063.AISS/1.1` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663877) · [copia](../catalogo/sobrado-663877.xml) | 10 |
+| [Matrimonios](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109633) | `ES.32063.AISS/1.2` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109633) · [copia](../catalogo/sobrado-109633.xml) | 6 |
+| [Defunciones](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663878) | `ES.32063.AISS/1.4` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663878) · [copia](../catalogo/sobrado-663878.xml) | 7 |
+
+La [guía de 2001, PDF p. 93, p. 46](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) da otras fechas iniciales para Sobrado, 1677 para bautismos, 1696 para matrimonios y 1670 para defunciones. Los totales del Censo-Guía describen las series parroquiales, sin precisar cuántos volúmenes se conservan hoy en Astorga.
+
+### El bautismo de Juan Antonio Vega
+
+**Buscar primero en Xares.** En el [acta de defunción de María Ángela de 1883 (PDF p. 77, Anexo p. 46)](xares-1883-filiacion.jpg), el escribiente dejó en blanco la casilla de naturaleza del padre. Tras el nombre de Vicenta añadió «es» al «natural» impreso. La frase parece decir «naturales y difuntos» y termina en «Jares». El plural sugiere que tanto Juan Antonio como Vicenta eran naturales de Jares y habían fallecido allí. Es una declaración tardía sobre los padres de la fallecida, pendiente de cotejo con sus propios bautismos.
+
+La [sepultura de su hijo Juan en 1872 (PDF p. 74, Anexo p. 42)](xares-1872-vecindad.jpg) dice «de esta vecindad» tras nombrar a los padres. El [bautismo de 1820 (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg) atribuye la vecindad de Sobrado a **Benito**, abuelo del bautizado. Las dos referencias son compatibles con un nacimiento de Juan Antonio en Xares.
+
+**Fechas y nombres.** Juan Antonio murió con 81 años el 28 de noviembre de 1852 ([PDF p. 75, Anexo p. 44](../mosquera.pdf#page=75)). Si la edad era exacta, nació entre el **29 de noviembre de 1770 y el 28 de noviembre de 1771**. Revisar también los bautismos inmediatamente posteriores y ampliar a los años contiguos si hace falta. Buscar a **Juan o Juan Antonio**, hijo de **Benito Vega y Josefa Barrio**, en Xares y luego en Sobrado. Cotejar el matrimonio de los padres y, si figura la filiación, la boda del propio Juan Antonio con Vicenta Fernández.
+
+**Barrio y Barrios.** La [síntesis de Albino (PDF p. 60, Libro p. 181)](las-p60.jpg) dice «Juan Antonio Vega Barrios». En la [página anterior (PDF p. 59, Libro p. 180)](../mosquera.pdf#page=59) nombra a Josefa Barrio, como en el bautismo de 1820. Se conserva Barrio como apellido materno reconstruido y Barrios como variante de búsqueda.
+
+### La posible boda de Benito Vega y Josefa Barrio
+
+**Qué acredita cada partida.** En el [bautismo de Juan Inocencio (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg), «hijo legítimo» se refiere a Juan Inocencio, hijo de Juan Antonio y Vicenta. Benito y Josefa figuran como abuelos paternos. Albino los nombra al resumir el entierro de Juan Antonio ([PDF p. 59, Libro p. 180](../mosquera.pdf#page=59)), pero el [asiento de 1852 (PDF p. 75, Anexo p. 44)](../mosquera.pdf#page=75) menciona a su esposa e hijos y omite a sus padres. La boda de Benito y Josefa sigue sin localizar.
+
+**Por dónde empezar.** Revisar los libros de casados de [Xares](../catalogo/xares-113153.xml) y después los de [Sobrado de Trives](../catalogo/sobrado-109633.xml) desde 1771 hacia atrás. Ese año es una orientación basada en la edad de Juan Antonio. Ampliar a años posteriores si hace falta. Buscar también «de Vega» y «Barrios». Para distinguir homónimos, cotejar la vecindad y la naturaleza de cada contrayente con el bautismo de Juan Antonio cuando se localice. Anotar los padres de ambos y cualquier remisión a otra parroquia.
+
+**Expedientes.** El [legajo parroquial de Xares](../catalogo/xares-671842.xml) cubre 1943–1991. Hay otra vía en el [fondo diocesano de Astorga](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=588082) (`ES.24008.AHD-As/1`, [copia XML](../catalogo/astorga-588082.xml)). El catálogo menciona matrimonios entre varias series de 3.310 legajos en total. La [memoria de 2021, PDF p. 4](https://www.diocesisastorga.es/recursos/memoria-del-archivo-diocesano-de-astorga-2021.pdf#page=4) documenta el inicio de la catalogación informática de expedientes matrimoniales. Falta confirmar si cubren estas parroquias hacia 1771.
+
+**Si faltan partidas.** Comprobar si los libros de cofradías conservan listas de miembros y si las cuentas o visitas identifican vecinos. La ficha de licencias matrimoniales solo indica 1763. No consta que incluya a Benito y Josefa. Las fechas extremas de las demás series tampoco garantizan que se conserven todos los años.
+
+| Parroquia y serie | Código de referencia | Fechas del catálogo | Libros |
+|---|---|---|---|
+| [Xares, licencias matrimoniales](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113156) | `ES.32083. APSM/1.7` | [1763](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=113156) · [copia](../catalogo/xares-113156.xml) | 1 |
+| [Xares, cofradías](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671841) | `ES.32083. APSM/1.5` | [1772–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671841) · [copia](../catalogo/xares-671841.xml) | 5 |
+| [Xares, fábrica](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=671840) | `ES.32083. APSM/1.4` | [1504–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=671840) · [copia](../catalogo/xares-671840.xml) | 3 |
+| [Sobrado, cofradía de la Vera Cruz](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109635) | `ES.32063.AISS/1.5` | [1649–1911](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109635) · [copia](../catalogo/sobrado-109635.xml) | 4 |
+| [Sobrado, visitas del priorato](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109806) | `ES.32063.AISS/1.10` | [1684–1815](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109806) · [copia](../catalogo/sobrado-109806.xml) | 2 |
+| [Sobrado, fábrica y casa rectoral](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663879) | `ES.32063.AISS/1.6` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663879) · [copia](../catalogo/sobrado-663879.xml) | 6 |
+
+**Consulta de inventario sin enviar al [Archivo Diocesano de Astorga](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano)** · `archivo@diocesisastorga.es`
+
+El archivo describe su [fichero de parroquias en *Archivo Vivo*, n.º 13, enero de 2022, p. 1](https://www.diocesisastorga.es/recursos/publicaciones/c7233c05686089de1ca507f0d72d79bb.pdf#page=1). Las observaciones indican si un libro reúne varios sacramentos o parroquias. La [sección *Varia*, n.º 14, febrero de 2022, p. 1](https://www.diocesisastorga.es/recursos/publicaciones/4065623eab0fe6c7693f20723ab8d014.pdf#page=1) puede contener expedientes matrimoniales y testamentos. Para una partida concreta existe un [formulario diocesano](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano/formulario).
+
+> ¿Podrían indicarme las fechas, signaturas y lugar de consulta de los bautismos de [Santa María de Xares o Jares](https://www.diocesisastorga.es/parroquias/xares-santa-maria-2209) de 1770–1771 y 1812–1813 y de los matrimonios anteriores a 1852? Como referencias tengo un bautismo del 4 de julio de 1820 y una boda del 3 de febrero de 1844. ¿Hay índices de nombres o lagunas en esos libros? Para [El Salvador de Sobrado de Trives](https://www.diocesisastorga.es/parroquias/sobrado-de-trives-el-salvador-2001), ¿qué libros de bautismos cubren 1770–1771 y qué libros de matrimonios se conservan para 1771 y los años anteriores?
+>
+> Para ambas parroquias, ¿hay asientos de casados en libros mixtos o expedientes en *Varia* hacia 1771? ¿Existe un índice diocesano de expedientes matrimoniales para esos años que permita buscar a Benito Vega y Josefa Barrio?
+
+### El lugar de nacimiento de Cecilia Vázquez
+
+[![Abuelos maternos de Catalina Vega Alonso y anotaciones en la copia de su acta de nacimiento](catalina-1885-abuelos-maternos.jpg)](../mosquera.pdf#page=70)
+
+**Acta de Catalina, 1885, n.º 197.** El cuerpo del [asiento (PDF pp. 69–70, Anexos pp. 7–8)](../mosquera.pdf#page=69) da como naturales de Jares a Pedro Alonso y Cecilia Vázquez. Junto al «Jares» de Cecilia se lee «Edreira» en otra letra. En el margen aparecen Felipe Vázquez y Josefa López con «Edreira». La copia no permite fechar esas notas ni atribuirles valor de rectificación registral.
+
+En el [resumen de Albino (PDF p. 58, Libro p. 179)](../mosquera.pdf#page=58), Pedro y Cecilia son naturales de Jares y los padres de Cecilia, de Edreira. Comprobar primero el bautismo de **Sebastiana Alonso**, nacida el 28 de noviembre de 1847 según Albino (Jares, libro 2.º). Buscar después la boda de sus padres y el bautismo de Cecilia, hija de Felipe Vázquez y Josefa López, en Xares y Edreira. Anotar por separado la naturaleza y la vecindad de cada persona.
+
+**Libros de Edreira.** El [directorio de Astorga](https://www.diocesisastorga.es/parroquias/edreira-santa-maria-1404) usa «Edreira (Santa María)» y el [listado de la Xunta](https://ficheiros-web.xunta.gal/transparencia/normativa-tramitacion/facenda/FAC_orde_parroquias_gal.pdf#page=157) recoge «Hedreira (Santa Comba)», código `320831000`, en A Veiga. La [guía eclesiástica, PDF p. 90, p. impresa 43](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) da **1715** como primer año de bautismos, matrimonios y defunciones. En el Censo-Guía las tres series de [Santa María de Edreira](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=55883) abarcan **1852–1991** según sus XML. Las fichas describen [cuatro libros de bautismos](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=112974) ([XML](../catalogo/edreira-112974.xml)), [tres de casados](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=112975) ([XML](../catalogo/edreira-112975.xml)) y [tres de difuntos](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=113145) ([XML](../catalogo/edreira-113145.xml)).
+
+**Consulta sin enviar al [Archivo Diocesano de Astorga](https://www.diocesisastorga.es/guia-diocesana/archivo-diocesano)**
+
+> ¿Conservan en Astorga o en la parroquia los libros de Edreira (A Veiga) anteriores a 1852 que recoge la guía de 2001? Busco el bautismo de Cecilia Vázquez, hija de Felipe Vázquez y Josefa López, y su matrimonio con Pedro Alonso. ¿Qué signaturas e índices conviene consultar en Edreira y Jares para los años anteriores al nacimiento de su hija Sebastiana, el 28 de noviembre de 1847?
+
+### Las cuentas del priorato de Sobrado de Trives
+
+**Pedir primero C-55, n.º 3361.** El [catálogo de María Mercedes Buján Rodríguez, PDF p. 189, p. impresa 197](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=189) fecha el libro de cuentas en **1724–1835**. El [Censo-Guía](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=358742) describe un libro en la serie de cuentas de Sobrado (`ES.15078. /1.112`). Falta comprobar si conserva los años cercanos a 1771 y si los pagos se anotaron por persona o solo por cantidades.
+
+[![Ficha del catálogo de San Paio de Antealtares para el libro de cuentas de Sobrado, C-55, n.º 3361](sobrado-c55-3361.png)](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=189)
+
+**Si las cuentas no dan nombres**, revisar [C-57, PDF p. 192, p. impresa 200](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=192). El n.º **3427** recoge renteros de grano, el **3431** contiene foros y el **3432** trata de la cobranza de rentas del priorato. El catálogo no fecha esas tres entradas. El n.º **3430** enumera lugares de la jurisdicción y puede ayudar a identificar la aldea.
+
+Buscar a Benito Vega o de Vega y a Josefa Barrio o Barrios. Anotar año, folio, lugar, finca, titular y cualquier parentesco explícito. Si cambia el titular, cotejar el foro y las partidas parroquiales antes de atribuir una sucesión familiar. El [bautismo de 1820 (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg) solo vincula expresamente a Benito con Sobrado. Solo se han consultado los catálogos. Se desconoce si Benito o Josefa figuran en el libro.
+
+**Pleitos y deudas.** Al estudiar el cobro de las rentas en Sobrado, M. Concepción Burgo remite al [libro de pleitos A-18, fols. 48–52, en particular el 49 (PDF p. 11, revista p. 145, notas 25–26)](https://revistas.uned.es/index.php/ETFIV/article/download/3203/3061#page=11). Corresponde al [n.º 2334 del catálogo, PDF p. 143, p. impresa 151](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=143). En [C-56, PDF p. 191, p. impresa 199](https://monasteriosanpelayo.org/wp-content/uploads/2019/08/Cat%C3%A1logo-San-Paio-de-Antealtares.pdf#page=191), buscar a los colonos que debían rentas en 1834 (n.º 3409) y a los «cabezaleros» que debían dinero por rentas en 1835 (n.º 3410). Son documentos posteriores a la mención de Benito en 1820. Se desconoce si identifican a algún Vega.
+
+**Cuidado con el topónimo.** El n.º 3403 de C-56 menciona un prorrateo en Pedreira y Edreira en 1831–1833. [Burgo, PDF p. 8, revista p. 142](https://revistas.uned.es/index.php/ETFIV/article/download/3203/3061#page=8), indica que el dominio de Sobrado se extendía por 17 parroquias. La ficha no identifica el municipio. Antes de asociarla a [la familia de Cecilia Vázquez](#el-lugar-de-nacimiento-de-cecilia-vázquez), comprobar la parroquia y los linderos en la escritura.
+
+**Consulta sin enviar al [Archivo de San Paio de Antealtares](https://monasteriosanpelayo.org/index.php/archivo-historico/)** · `sanpelayo.archivo@gmail.com`
+
+> En el catálogo de María Mercedes Buján Rodríguez figura el libro de cuentas de Sobrado de Trives, C-55, n.º 3361 (1724–1835). ¿Conserva asientos con nombres de renteros entre 1760 y 1780? ¿De qué fechas son los documentos de C-57, números 3427, 3431 y 3432? Me interesan las signaturas actuales y las condiciones de consulta o reproducción de los folios de esos años.
+>
+> ¿Indica el prorrateo de C-56, n.º 3403, a qué parroquia pertenece Edreira? ¿Los números 3409 y 3410 identifican a los deudores por nombre y lugar?
+
+### Benito Vega y Josefa Barrio en el Catastro de Ensenada
+
+**Empezar por Sobrado para buscar a Benito.** La única pista directa sobre su vecindad procede del [bautismo de su nieto (PDF p. 72, Anexo p. 41)](xares-1820-bautismo.jpg). Queda por averiguar dónde vivía hacia 1760. Para Josefa conviene revisar ambas parroquias.
+
+El [mapa de Rubén Castro Redondo para 1753](https://8225fe6b-e8b0-47cc-af32-750b50451c9e.filesusr.com/ugd/12e791_986fb18229154753ae7f6112e9f56390.pdf) distingue las jurisdicciones de Sobrado de Trives y Pobra de Trives. Según el [Censo-Guía](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1438939) ([copia XML](../catalogo/simancas-1438939.xml)), los títulos de las comprobaciones conservan la adscripción histórica y los puntos de acceso usan la localidad actual.
+
+| Buscar en el título, provincia de Orense | Buscar en los puntos de acceso, provincia de Ourense |
+|---|---|
+| San Salvador de Sobrado, jurisdicción de Sobrado de Trives | [Sobrado, A Pobra de Trives](https://egu.xunta.gal/es/termo/169160/pobra-de-trives) |
+| Santa María de Jares, jurisdicción de El Bollo | [Xares, A Veiga](https://egu.xunta.gal/gl/termo/197469/veiga) |
+
+1. **Simancas, comprobaciones de 1760–1764.** Abrir la [serie de Galicia en PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/6087969) del [Archivo General de Simancas](https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/destacados/2019/comprobaciones-galicia.html). Revisar los libros de lo real de legos para localizar bienes y rentas y los de lo personal para identificar oficios e ingresos. Anotar lugar, folio, colindantes y cualquier parentesco explícito. Véase [Joaquín Pérez Melero, 2020, pp. 822 y 827](https://doi.org/10.24197/ihemc.40.2020.815-828). Faltan las signaturas de las dos feligresías y el cotejo de las imágenes.
+2. **Ourense, primera averiguación de 1751–1754.** Pedir las signaturas del [fondo Real Intendencia de Galicia, apartado 1.3.1, p. 2](https://arquivosdegalicia.xunta.gal/sites/default/files/documentos-paxinas/2013-09-20-Cadro_de_Clasificacixn-Galego_0.pdf#page=2) por el [catálogo provincial de 1989](https://arquivosdegalicia.xunta.gal/es/arquivo-provincial-ourense/publicaciones/el-catastro-de-ensenada-de-la-provincia-de-orense-catalogo). Los [libros personales de legos, *Fronda* 11, pp. 1–2](https://arquivosdegalicia.xunta.gal/sites/default/files/publicacion/documentos/fronda-11-libros_personais-catastro-de-ensenada.pdf#page=1) se ordenan por el **nombre de pila** del cabeza de casa. Revisar la B de Benito y la J de Josefa, después los hogares Vega y Barrio o Barrios de posibles padres. A veces constan el parentesco y el número de hijos sin sus nombres. Una omisión no descarta que vivieran allí.
+
+**Consulta sin enviar al [Archivo General de Simancas](https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/portada.html)** · `ags@cultura.gob.es`
+
+> ¿Podrían indicarme las signaturas y enlaces de PARES de las comprobaciones de la Única Contribución de San Salvador de Sobrado de Trives y Santa María de Jares (El Bollo), provincia de Orense, de 1760–1764? Me interesan los libros de lo real y de lo personal de legos. Si alguna feligresía figura agrupada con otra, ¿bajo qué título se consulta?
 
 ## La venta a FENOSA en Velle
 
