@@ -880,7 +880,6 @@
 2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
 2 CONC d. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).
 1 NOTE According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.
-2 SOUR @S18@
 1 FAMC @F21@
 1 FAMS @F23@
 1 SOUR @S1@
@@ -888,6 +887,7 @@
 1 SOUR @S1@
 2 PAGE PDF p. 33 (Book p. 154)
 1 SOUR @S4@
+1 SOUR @S18@
 1 SOUR @S1@
 2 PAGE PDF pp. 67-68 (Anexos pp. 5-6)
 1 SOUR @S10@
@@ -2415,13 +2415,12 @@
 2 SOUR @S17@
 2 SOUR @S18@
 1 NOTE A resident of Velle, identified by seixalbo (S18) as the officer who introduced Jesús Mosquera Seijo to the family selling A Batundeira. Albino gives no name.
-2 SOUR @S18@
-2 SOUR @S1@
-3 PAGE PDF p. 15 (Book p. 12)
 1 NOTE S17 reports employment in 1902 and farming in 1910. Check the municipal payroll for 1918–1920.
 1 FAMS @F70@
 1 SOUR @S17@
 1 SOUR @S18@
+1 SOUR @S1@
+2 PAGE PDF p. 15 (Book p. 12)
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -2989,5 +2988,5 @@
 0 @S18@ SOUR
 1 TITL Family testimony on the introduction at A Batundeira
 1 AUTH seixalbo
-1 NOTE Private correspondence. Identifies the unnamed officer in Albino’s account as the writer’s great-grandfather. Same informant as S3 and S17.
+1 NOTE Identifies Juan María Fernández Lorenzo as the unnamed officer in Albino’s account. Same researcher as S3 and S17.
 0 TRLR
