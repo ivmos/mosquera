@@ -456,16 +456,16 @@ Because **Catalina Vega Alonso** (1885–1963) is Iván's paternal great-grandmo
 
 ```mermaid
 flowchart TD
-    BVEGA["<b>Benito Vega</b> (Sobrado de Trives)<br/>m. Josefa Barrio"]
+    BVEGA["<b>Benito Vega</b> (resident of Sobrado de Trives)<br/>and <b>Josefa Barrio</b>"]
     PDIEG["<b>Pedro</b> & <b>Águeda Diéguez</b><br/><i>Xares</i>"]
     TPER["<b>Tirso Pérez</b> & <b>Dorotea Rodríguez</b>"]
     DALO["<b>Domingo Alonso</b> & <b>Sebastiana Fernández</b>"]
     FVAZ["<b>Felipe Vázquez</b> & <b>Josefa López</b><br/><i>Edreira, La Vega</i>"]
 
-    JAVEGA["<b>Juan Antonio Vega Barrio</b><br/>c. 1771 – 28 Nov 1852 (age 81) · Xares<br/>m. <b>Vicenta Fernández Diéguez</b><br/><i>Children: Juan Inocencio, Ramona, Mª Ángeles, Cayetana</i>"]
+    JAVEGA["<b>Juan Antonio Vega Barrio</b><br/>c. 1771 – 28 Nov 1852 (age 81) · Xares<br/>m. <b>Vicenta Fernández Diéguez</b><br/><i>Children: Juan Inocencio, Ramona, Mª Ángela, Cayetana</i>"]
 
     JIVEGA["<b>Juan Inocencio Vega Fernández</b><br/>1 Jul 1820 – bur. 22 Feb 1872 · Xares<br/>m. (1) 3 Feb 1844 <b>Teresa Pérez Rodríguez</b><br/><i>(2) Catalina Rodríguez → Constantino, Teresa</i>"]
-    PALO["<b>Pedro Alonso Fernández</b><br/>m. <b>Cecilia Vázquez López</b><br/><i>Xares</i>"]
+    PALO["<b>Pedro Alonso Fernández</b><br/>m. <b>Cecilia Vázquez López</b><br/><i>Pedro from Xares · Cecilia’s birthplace unverified</i>"]
 
     FVEGA["<b>Francisco Vega Pérez</b><br/>14 Oct 1846 – recorded in 1889 · Xares (La Carreira)<br/><i>Carpenter & possible sacristan of Xares (brother: Domingo)</i><br/>m. (2nd marriage) <b>Sebastiana Alonso Vázquez</b> (b. 28 Nov 1847)"]
 
@@ -480,20 +480,23 @@ flowchart TD
     JIVEGA --> FVEGA
     PALO --> FVEGA
     FVEGA --> CAT
-    JAVEGA --> YANEZ["<b>María Ángeles Vega Fernández</b> (c. 1813–1883)<br/>m. Jerónimo Yáñez"]
+    JAVEGA --> YANEZ["<b>María Ángela Vega Fernández</b> (c. 1813–1883)<br/>m. Jerónimo Yáñez"]
     YANEZ --> YV["Cayetana, Benita, Juliana,<br/>Antonio, Juan and Isidoro Yáñez Vega"]
 ```
 
 ### Three generations in the Xares registers
 
 - **Juan Antonio Vega Barrio** died on 28 November 1852 at five in the morning, aged 81. The priest recorded “cólico” and buried him on the 29th. The entry mentions a will made before **Manuel Lucas Martínez** of El Bollo (O Bolo) and names his son **Juan** as executor. This points to a notarial record predating the death. The will itself remains to be located (`PDF p. 75, Anexo p. 44`, third burial register, fol. 3v, and `PDF p. 59, Book p. 180`).
-- **Juan Inocencio Vega Fernández** was born on 1 July 1820 and baptised on the 4th. His godparents were D. José Lorenzo (priest; Albino transcribed the abbreviation “Prº” as “Pro”) and María Fernández. The entry gives only the first name of his maternal grandfather **Pedro**. It records Benito Vega as a resident of Sobrado de Trives (`PDF p. 72, Anexo p. 41`, second register, fol. 25, and `PDF p. 58, Book p. 179`).
+- **Birthplaces of Juan Antonio and Vicenta.** Their son Juan’s burial entry records residence in Xares. In their daughter María Ángela’s death record, “naturales y difuntos” appears to refer to both parents. [Start the search for their baptisms in Xares](../docs/evidencias/README.en.md#the-baptism-of-juan-antonio-vega). Their birthplaces remain unconfirmed (`PDF p. 74, Anexo p. 42` and `PDF p. 77, Anexo p. 46`).
+- **Juan Inocencio Vega Fernández** was born on 1 July 1820 and baptised on the 4th. His godparents were D. José Lorenzo (priest; Albino transcribed the abbreviation “Prº” as “Pro”) and María Fernández. The entry gives only the first name of his maternal grandfather **Pedro**. It records Benito Vega as a resident of Sobrado de Trives (`PDF p. 72, Anexo p. 41`, second register, fol. 25, and `PDF p. 58, Book p. 179`). The entry names Benito and Josefa Barrio as paternal grandparents. Juan Antonio’s burial entry omits his parents’ names (`PDF p. 75, Anexo p. 44`). Benito and Josefa’s marriage record remains to be found.
 - His marriage to **Teresa Pérez** is dated 3 February 1844 (second register, fol. 118v). The burial entry distinguishes **Domingo and Francisco** from this marriage and **Constantino and Teresa** from his second marriage to **Catalina Rodríguez**. A note says the priest later paid for the funeral (`PDF pp. 73–74, Anexos pp. 43 and 42`, in that order, and `PDF pp. 58–59, Book pp. 179–180`).
 - **Francisco Vega Pérez** and **Sebastiana Alonso Vázquez** had a house in La Carreira, on the square in Xares. Albino reports it was still standing in 2005. According to family testimony, Catalina’s half-sister Manuela stayed in Xares and had three children, María, Francisca and Francisco. María moved to Barcelona. Manuela’s parentage still needs documentation (`PDF pp. 13–14, 49, Book pp. 10–11, 170`).
 
 ### The Yáñez Vega family
 
-**María Ángeles Vega Fernández**, daughter of Juan Antonio and Vicenta, died at home in Xares at three in the afternoon on **22 July 1883**, aged 70. The record gives “hidropesía” (dropsy). On the 23rd her son **Isidoro**, a married farmer from Xares, reported her death in La Vega. The parish accounts date the burial to the same day, the 23rd. The civil record names her husband **Jerónimo Yáñez** and their six adult children, **Cayetana, Benita, Juliana, Antonio, Juan and Isidoro** (`PDF pp. 76–77, Anexos pp. 45–46`, civil register, section 3, vol. 15, fol. 14, no. 90, and `PDF pp. 54–55, Book pp. 175–176`).
+**María Ángela Vega Fernández**, daughter of Juan Antonio and Vicenta, died at home in Xares at three in the afternoon on **22 July 1883**, aged 70. The record gives “hidropesía” (dropsy). On the 23rd her son **Isidoro**, a married farmer from Xares, reported her death in La Vega. The parish accounts date the burial to the same day, the 23rd. The civil record names her husband **Jerónimo Yáñez** and their six adult children, **Cayetana, Benita, Juliana, Antonio, Juan and Isidoro** (`PDF pp. 76–77, Anexos pp. 45–46`, civil register, section 3, vol. 15, fol. 14, no. 90, and `PDF pp. 54–55, Book pp. 175–176`).
+
+The [margin and body of the entry](../docs/evidencias/README.en.md#maría-ángela-vega-fernández-in-1883) read “María Ángela”. Albino uses “María Ángeles” when transcribing the notebook and summarising the entry, and “María Ángela” when discussing her son Juan (`PDF pp. 54–55, 59, Book pp. 175–176, 180`). The second page of the entry reports a will made before witnesses. It remains unlocated (`PDF p. 77, Anexo p. 46`).
 
 The accounts record a funeral for Jerónimo on 28 April 1885. Albino interprets it as an anniversary service. **Benita** took over the lease of *Piedras quebradas* and also rented *Campo de Abajo*. Her brother **Antonio** rented a meadow. The identification of “tío Juan” as **Juan Yáñez Vega** remains open. His uncle Juan Inocencio had died before the 1880–1885 entries (`PDF pp. 53–56, 59, Book pp. 174–177, 180` and `PDF pp. 78–79, Anexos pp. 50–51`).
 
@@ -503,6 +506,7 @@ The accounts record a funeral for Jerónimo on 28 April 1885. Albino interprets 
 |---|---|---|
 | 12 Dec 1880 | Domingo leased *Corredoira* for five years from January 1881. Annual rent was three maquilas of rye. Francisco witnessed the agreement. | Start of the contract in `PDF p. 71, Anexo p. 22` and transcription in `PDF p. 51, Book p. 172`. |
 | 1886–1890 | Francisco leased *As Murias* for eight tegas of rye per year. The use clause explicitly mentions “su hermano Domingo” (his brother Domingo). | Transcription of fol. 109 and verso in `PDF p. 51, Book p. 172`. |
+| 12 May 1887 | The priest recorded a loan to Francisco mentioning Orense and a nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown. | [Transcription of notebook p. 63 verso, PDF p. 57, Book p. 178](../docs/evidencias/memorandum-p57.jpg). [Research lead in Ourense](../docs/evidencias/README.en.md#the-cousin-in-the-ourense-municipal-police). |
 | 1 Nov 1889 | Francisco signed a receipt for four tegas of rye, due back in August 1890. The receipt documents activity in 1889. | Reproduction of the signature and entry in `PDF p. 50, Book p. 171`, document 12. |
 
 Catalina’s birth registration identifies Francisco as a **carpenter**. Albino also suggests he was the **sacristan** because his name occurs in the accounts. The service began on 1 August 1876, but the identification is an inference (`PDF p. 69, Anexo p. 7` and `PDF pp. 52–53, 56, Book pp. 173–174, 177`).
@@ -535,7 +539,7 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 | 16 | **Inés González González birth year** | `seixalbo` profile header displays `12 Feb 1720` | `seixalbo`'s own verbatim parish baptism transcription (signed *D. Balthasar Soutullo*) explicitly reads *"En 21 de febrero de 724 [1724] ... nació el día 12 de dicho mes"* | Recorded as **12 February 1724** (bapt. 21 Feb 1724), matching the verbatim parish record. |
 | 17 | **Catalina’s parents** | `PDF p. 13, Book p. 10` gives “Alonso Álvarez” and ages 34 and 33. | The civil record gives those ages and names Cecilia Vázquez as grandmother (`PDF pp. 69–70, Anexos pp. 7–8`). The parish birth dates reported in `PDF p. 58, Book p. 179` imply ages 39 and 38. | Retain Alonso Vázquez and check both parish entries. |
 | 18 | **Juan Inocencio** | `PDF p. 59, Book p. 180` dates death to 22 Feb 1872. | `PDF p. 74, Anexo p. 42` dates burial and gives age 50. The baptism implies 51 (`PDF p. 72, Anexo p. 41`). | He died on or before the 22nd. |
-| 19 | **María and Ángela** | The 1852 list separates “María, Ángela” (`PDF p. 75, Anexo p. 44`). | The 1883 record establishes María Ángeles as a daughter of the same couple (`PDF pp. 76–77, Anexos pp. 45–46`). | Record the documented daughter. The possibility of another sister remains open. |
+| 19 | **María and Ángela** | The 1852 list separates “María, Ángela” (`PDF p. 75, Anexo p. 44`). | The margin and body of the 1883 record name María Ángela as a daughter of the same couple (`PDF pp. 76–77, Anexos pp. 45–46`). | Record the documented daughter. The possibility of another sister remains open. |
 | 20 | **Villar de Payo Muñiz** | The previous version attributes a grant to Rui Lorenzo de Villar in 1336 to Infante Felipe, son of Sancho IV. | The [Real Academia de la Historia](https://historia-hispanica.rah.es/biografias/15740-infante-don-felipe) dates Felipe’s death to 1327. His biography provides a chronological check. | The attribution and year conflict if 1336 is a CE date. Check the original charter for the grantor, date and dating system. |
 | 21 | **Bentraces** | The previous version dated the marriage of Pedro López de Mosquera Pimentel and Luisa Sarmiento de Meira, Nóvoa y Ulloa to the early 17th century. | The [second kinship table](../FAQ.en.md#2-what-is-the-exact-relationship-to-emilia-pardo-bazán-and-who-is-the-most-recent-common-ancestor) places the baptism of their presumed son Antonio in 1589, before that date. Both claims come from secondary reconstructions. | The baptism, Antonio’s parentage and the marriage date still need verification. |
 | 22 | **Francisco I de Toubes** | Previously assigned the Osmo baptism of 7 Aug 1572 and an age of 81. | Peña Vidal (Osmo II.A/H) doubts the identification because of the age at marriage in 1623 and Pedro’s succession in the charitable foundation. He proposes a younger namesake. | Retain the husband of María González de Riobó (previous variant “María Antonia”) with provisional parentage, no assigned baptism or age. |
@@ -544,6 +548,10 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
 | 25 | **Folio 92v** | Albino cites it for both 1764 and 1767 (`PDF p. 40, Book p. 161`). | Andrea’s “murió” annotation is undated. | Check both folios and Andrea’s age at death. |
 | 26 | **Agustín and Pablo** | The tree gave birth on the 20th and both baptisms on the 29th. | “Veinte y seis” appears twice (`PDF p. 81, Anexo p. 56`). | Both born on 26 May 1806. Pablo baptised on the 26th and Agustín on the 29th. |
 | 27 | **Andrés Mosquera** | Benita died in 1800. In 1820 he is called Francisca’s widower (`PDF p. 42, Book p. 163`). | The 1820 record also alternates María and Benita for the bride (`PDF p. 82, Anexo p. 57`). | Seek the Salamonde certificate before adding another wife or numbering the marriages. |
+| 28 | **Benito Vega** | Albino calls him a native of Trives (`PDF p. 59, Book p. 180`). | His [grandson’s baptism](../docs/evidencias/xares-1820-bautismo.jpg) says “de la vecindad de Sobrado” (`PDF p. 72, Anexo p. 41`, transcribed in `PDF p. 58, Book p. 179`). | Retain his residence. His birthplace remains open. |
+| 29 | **Xares marriages** | The [2001 guide](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) gives 1852 and the [Censo-Guía](../docs/catalogo/xares-113153.xml) gives 1621–1991. | The [marriage of Juan Vega and Teresa Pérez](../docs/evidencias/xares-1844-matrimonio.jpg) dates to 3 Feb 1844 (`PDF p. 73, Anexo p. 43`, `PDF pp. 58–59, Book pp. 179–180`). | Include years before 1852 when looking for María Ángela’s marriage. Check coverage volume by volume. |
+| 30 | **Barrio or Barrios** | The [summary](../docs/evidencias/las-p60.jpg) reads “Juan Antonio Vega Barrios” (`PDF p. 60, Book p. 181`). | His [son’s baptism](../docs/evidencias/xares-1820-bautismo.jpg) names him as Juan Antonio Vega and the paternal grandmother as Josefa Barrio (`PDF p. 72, Anexo p. 41` and `PDF pp. 58–59, Book pp. 179–180`). | Reconstruct the maternal surname as Barrio. Search for Barrios as well. |
+| 31 | **Cecilia Vázquez** | [Her granddaughter Catalina’s birth record](../docs/evidencias/catalina-1885-abuelos-maternos.jpg) reads “Jares” with “Edreira” added in another hand (`PDF p. 70, Anexo p. 8`). | Albino assigns Jares to Cecilia and Edreira to her parents, Felipe Vázquez and Josefa López (`PDF p. 58, Book p. 179`). | Retain Jares as the reported birthplace. Check [both parishes](../docs/evidencias/README.en.md#cecilia-vázquezs-birthplace) for Cecilia’s baptism. |
 
 ---
 
@@ -557,6 +565,14 @@ A direct audit of Albino Sanjuán Mosquera's narrative summaries (`Book pp. 168�
    - Add your mother's full name (**Paulo**), parents, marriage date, and any siblings, spouses, or children in your generation.
    - Add any descendants of your aunts and uncles (Mosquera López branches) if you want a broader family tree.
 2. **Parish research in Galicia**
+   - Look for **Domingo Vega** in the [1892 Xares parish census](../docs/evidencias/README.en.md#domingo-vegas-household-in-xares). Check household members against the marriage and baptism registers before assigning children to him.
+   - Check whether the [1824 and 1833 censuses](../docs/evidencias/README.en.md#xares-in-1824-and-1833) cover Santa María de Jares (Xares). Ask the researcher for references and check the dates of the O Bolo bundle before looking for the Vega and Alonso families.
+   - Look for [Juan Antonio Vega’s will](../docs/evidencias/README.en.md#the-will-of-juan-antonio-vega) in the protocol books of Manuel Lucas Martínez for 1852 and earlier years. Start with the Viana do Bolo district at the Arquivo Histórico Provincial de Ourense.
+   - Look for [María Ángela Vega Fernández’s baptism](../docs/evidencias/README.en.md#maría-ángela-vega-fernández-in-1883) in Xares, starting with July 1812 to July 1813. Check Valdeorras for any notarial recording of her will after 22 July 1883.
+   - Ask Astorga for the [1770–1771 baptism inventory](../docs/evidencias/README.en.md#the-baptism-of-juan-antonio-vega). Look for Juan Antonio, son of Benito Vega and Josefa Barrio, first in Xares and then in Sobrado de Trives. Include the variant Barrios.
+   - Look for a [possible marriage of Benito Vega and Josefa Barrio](../docs/evidencias/README.en.md#the-possible-marriage-of-benito-vega-and-josefa-barrio) from 1771 backwards. Check whether the entry names both sets of parents.
+   - To trace Benito before 1771, check the [Ensenada reassessment in Sobrado de Trives](../docs/evidencias/README.en.md#benito-vega-and-josefa-barrio-in-the-catastro-de-ensenada) and the [priory account book](../docs/evidencias/README.en.md#the-accounts-of-the-sobrado-de-trives-priory) (C-55, no. 3361, 1724–1835).
+   - Look for [Cecilia Vázquez’s baptism](../docs/evidencias/README.en.md#cecilia-vázquezs-birthplace) in Xares and Edreira. Her granddaughter’s birth record gives Jares and bears a note reading “Edreira” in another hand.
    - At the [Ourense Diocesan Historical Archive](https://obispadodeourense.com/guiadiocesana/archivohistorico/), compare the January 1764 and February 1767 baptisms in San Ciprián de Las (vol. 14.7.1, both attributed to fol. 92v). Check the 1789 marriage (fol. 158 according to Albino) and search for Joseph’s death from 1826 to 1850, then earlier if needed. Look for age, spouse and parents to distinguish possible brothers.
    - To locate Antonio Mosquera and Micaela Sobreira’s household in Piñeiro, seek the **libros personales y reales de legos** for San Cibrao de Las at the Arquivo Histórico Provincial de Ourense. The Respuestas Generales in PARES provide context. The [partial Álvarez index](https://alvarez.page/research/census/) places a candidate named Antonio Mosquera (2 Nov 1752, book 1576, `CAT1576-EL02`) in **Labego**. A link to Piñeiro remains unproven.
    - For Adrián Pérez Mosquera and Isabel García de Retorta, check Santa María de Cenlle and pre-1720 notarial records in Cenlle, Ribadavia and Carballiño. Albino’s Vilar de Rei books start in 1771 (`PDF p. 45, Book p. 166`). Peña Vidal (Osmo II.B) names an **Antonio Mosquera** as godfather to Constanza Vázquez de Toubes on 4 Apr 1574 in Osmo. Kinship is unknown.
