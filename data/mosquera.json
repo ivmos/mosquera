@@ -31,6 +31,7 @@
         "docs/evidencias/xares-1883-margen.jpg",
         "docs/evidencias/xares-1883-nombre.jpg",
         "docs/evidencias/xares-1883-filiacion.jpg",
+        "docs/evidencias/xares-1880-firma-francisco-vega.jpg",
         "docs/evidencias/las-p33.jpg",
         "docs/evidencias/las-p34.jpg",
         "docs/evidencias/las-p35.jpg",
@@ -44,6 +45,11 @@
         "docs/evidencias/las-p60.jpg",
         "docs/evidencias/las-anexo56.jpg",
         "docs/evidencias/las-anexo57.jpg",
+        "docs/evidencias/las-1720-boda-anexo60.jpg",
+        "docs/evidencias/las-1765-defuncion-anexo58.jpg",
+        "docs/evidencias/las-1769-funerales-anexo59.jpg",
+        "docs/evidencias/vilar-1771-catelina-anexo61.jpg",
+        "docs/evidencias/vilar-1779-nicolas-anexo63.jpg",
         "docs/evidencias/jesus-p12.jpg",
         "docs/evidencias/jesus-p14.jpg",
         "docs/evidencias/jesus-p32.jpg",
@@ -1100,7 +1106,7 @@
         "date": "1765-08-17",
         "place": "Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests attending.",
+      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried 17 Aug in the Capilla Mayor with 11 priests attending; two funeral services held 27 Oct 1765 (8 priests). Direct paleographic audit reads the priest's signature as 'Antonio Gómez y Losada' (not 'Gómez de Joga') and the 5th will witness as 'Francisco Castro' (not 'Prieto'). Original 1720 marriage folio (Anexo p. 60) is fol. 222 (Albino cited 220).",
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 48 (Book p. 169)",
@@ -1160,14 +1166,14 @@
       "generation": 1,
       "direct_line": true,
       "death": {
-        "date": "AFT 1720-05-08",
+        "date": "AFT 1720-05-15",
         "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
       },
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 86 (Anexo p. 60)"
       ],
-      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and marriage call her mother Rosa López."
+      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and 8 May 1720 marriage call her mother Rosa López. Direct reading of Anexo p. 60 (fol. 222) shows 'Rosa López' alive a week later on 15 May 1720 as witness to the marriage of Antonio Rodríguez and Mariana de Puga alongside newlyweds Antonio Pérez and Micaela Sobreira."
     },
     {
       "id": "I003",
@@ -1189,10 +1195,11 @@
         "date": "1801-03-28",
         "place": "Iglesia de San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v).",
+      "notes": "Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v). On 2 Oct 1765, on the same folio as his father's death entry (Anexo p. 58), 'Manuel Mosquera' of Piñeiro witnessed the will of neighbor Manuel Rivera.",
       "sources": [
         "PDF pp. 37-38 (Book pp. 158-159)",
-        "PDF p. 48 (Book p. 169)"
+        "PDF p. 48 (Book p. 169)",
+        "PDF p. 83 (Anexo p. 58)"
       ]
     },
     {
@@ -2238,12 +2245,13 @@
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
       "occupation": "Carpintero",
-      "notes": "Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890. On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.",
+      "notes": "Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. Signed 'Fran.co Vega' on 12 Dec 1880 on a parish lease settlement transferred on 1 Jan 1886 to Benita Yáñez Vega (Anexo p. 51). He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890. On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.",
       "sources": [
         "PDF pp. 13, 49-59 (Book pp. 10, 170-180)",
         "PDF p. 57 (Book p. 178), notebook p. 63 verso, transcribed by Albino",
         "PDF pp. 69-70 (Anexos pp. 7-8)",
-        "PDF p. 71 (Anexo p. 22)"
+        "PDF p. 71 (Anexo p. 22)",
+        "PDF p. 79 (Anexo p. 51)"
       ]
     },
     {
@@ -3910,8 +3918,8 @@
     },
     {
       "id": "VR03",
-      "name": "Carolina Mosquera Rodríguez",
-      "given_name": "Carolina",
+      "name": "Catelina Mosquera Rodríguez",
+      "given_name": "Catelina",
       "surname": "Mosquera Rodríguez",
       "sex": "F",
       "generation": 4,
@@ -3920,7 +3928,7 @@
         "date": "1771-11-27",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Three days old. Godparents Joseph and Carolina de Prado, siblings.",
+      "notes": "Three days old (fol. 2, signed by Manuel Benito Moreda y Puga). Both the margin and text clearly read 'Catelina' (18th-c. spelling of Catalina) for the child and godmother 'Catelina de Prado' (with her brother Joseph); Albino transcribed 'Carolina'.",
       "sources": [
         "PDF p. 45 (Book p. 166)",
         "PDF p. 85 (Anexo p. 61)"
@@ -3938,7 +3946,7 @@
         "date": "1774-03-13",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Three days old. Godfather Manuel Varela. Called Teresa in daughter Juana’s baptism.",
+      "notes": "Three days old. Original scan (Anexo p. 62) is Folio 5 recto (not 5v), officiated by D. Manuel de Beiga and signed by Manuel Benito Moreda y Puga; godfather D. Manuel Varela. Called Teresa in daughter Juana’s baptism.",
       "sources": [
         "PDF p. 46 (Book p. 167)",
         "PDF p. 87 (Anexo p. 62)",
@@ -3975,7 +3983,7 @@
         "date": "1779-09-21",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Three days old. Godfather Nicolás Rodríguez. The children’s baptisms name him as Nicolás Mosquera.",
+      "notes": "Three days old (fol. 14v). Direct paleographic reading of Anexo p. 63 reads the godfather as 'Nicolás Fr.z' (Nicolás Fernández, distinct from 'R.z' used for Rodríguez in the same entry; Albino read 'Nicolás Rodríguez'). The children’s baptisms name him as Nicolás Mosquera.",
       "sources": [
         "PDF p. 46 (Book p. 167)",
         "PDF p. 88 (Anexo p. 63)",

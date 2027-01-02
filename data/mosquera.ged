@@ -176,7 +176,8 @@
 1 BURI
 2 DATE 17 AUG 1765
 2 PLAC Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain
-1 NOTE Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests attending.
+1 NOTE Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests; two funeral se
+2 CONC rvices 27 Oct 1765 (8 priests). Paleographic audit: priest 'Antonio Gómez y Losada' (not 'de Joga'), 5th witness 'Francisco Castro' (not 'Prieto'); 1720 marriage is fol. 222.
 1 FAMC @F1@
 1 FAMS @F3@
 1 SOUR @S1@
@@ -212,9 +213,10 @@
 1 NAME Juana Rosa /López/
 1 SEX F
 1 DEAT
-2 DATE AFT 8 MAY 1720
+2 DATE AFT 15 MAY 1720
 2 PLAC Piñeiro, San Ciprián de Las, Ourense, Spain
-1 NOTE Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and marriage call her mother Rosa López.
+1 NOTE Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and 8 May 1720 marriage call her Rosa López; on 15 May 1720 (Anexo p. 60, fol. 222) she appears alive a
+2 CONC s marriage witness alongside Antonio Pérez and Micaela Sobreira.
 1 FAMS @F2@
 1 SOUR @S1@
 2 PAGE PDF p. 44 (Book p. 165)
@@ -232,11 +234,14 @@
 1 BURI
 2 DATE 28 MAR 1801
 2 PLAC Iglesia de San Ciprián de Las, Ourense, Spain
-1 NOTE Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v).
+1 NOTE Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v). On 2 Oct 1765 (Anexo p. 58), 'Manuel Mosquera' of Piñeiro witnessed neighbor Manuel R
+2 CONC ivera's will.
 1 FAMC @F3@
 1 FAMS @F14@
 1 SOUR @S1@
 2 PAGE PDF pp. 37-38 (Book pp. 158-159)
+1 SOUR @S1@
+2 PAGE PDF p. 83 (Anexo p. 58)
 0 @I8@ INDI
 1 NAME Francisca /González Toubes/
 1 SEX F
@@ -931,7 +936,8 @@
 2 DATE 14 OCT 1846
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
 1 OCCU Carpintero
-1 NOTE Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890.
+1 NOTE Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. Signed 'Fran.co Vega' on 12 Dec 1880 on a lease transferred 1 Jan 1886 to Benita Yáñez Vega
+2 CONC  (Anexo p. 51). He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890.
 1 NOTE On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.
 1 FAMC @F48@
 1 FAMS @F22@
@@ -941,6 +947,8 @@
 2 PAGE PDF p. 57 (Book p. 178), notebook p. 63 verso, transcribed by Albino
 1 SOUR @S1@
 2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+1 SOUR @S1@
+2 PAGE PDF p. 79 (Anexo p. 51)
 1 SOUR @S1@
 2 PAGE PDF p. 71 (Anexo p. 22)
 0 @I62@ INDI
@@ -1971,12 +1979,13 @@
 1 SOUR @S1@
 2 PAGE PDF p. 87 (Anexo p. 62)
 0 @I162@ INDI
-1 NAME Carolina /Mosquera Rodríguez/
+1 NAME Catelina /Mosquera Rodríguez/
 1 SEX F
 1 BAPM
 2 DATE 27 NOV 1771
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Three days old. Godparents Joseph and Carolina de Prado, siblings.
+1 NOTE Three days old (fol. 2). Both margin and text clearly read 'Catelina' (Catalina) for child and godmother 'Catelina de Prado' (with brother Joseph); Albino transcribed 'Caro
+2 CONC lina'.
 1 FAMC @F15@
 1 SOUR @S1@
 2 PAGE PDF p. 45 (Book p. 166)
@@ -1988,7 +1997,7 @@
 1 BAPM
 2 DATE 13 MAR 1774
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Three days old. Godfather Manuel Varela. Called Teresa in daughter Juana’s baptism.
+1 NOTE Three days old (fol. 5 recto, not 5v; officiated by D. Manuel de Beiga). Godfather D. Manuel Varela. Called Teresa in daughter Juana’s baptism.
 1 FAMC @F15@
 1 FAMS @F61@
 1 SOUR @S1@
@@ -2015,7 +2024,8 @@
 1 BAPM
 2 DATE 21 SEP 1779
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Three days old. Godfather Nicolás Rodríguez. The children’s baptisms name him as Nicolás Mosquera.
+1 NOTE Three days old (fol. 14v). Paleographic audit of Anexo p. 63 reads godfather 'Nicolás Fr.z' (Nicolás Fernández, not 'Rodríguez' as Albino read). Children's baptisms call him
+2 CONC  Nicolás Mosquera.
 1 FAMC @F15@
 1 FAMS @F63@
 1 SOUR @S1@

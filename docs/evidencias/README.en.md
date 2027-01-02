@@ -80,6 +80,11 @@ These excerpts come from [Albino’s book](../mosquera.pdf). The book pages cont
 | [PDF p. 81, Anexo p. 56](las-anexo56.jpg) | Folio 182v. “Veinte y seis de Mayo” appears for both the birth and Pablo’s emergency baptism. The priest Andrés González y Toubes of Alemparte dates the entry to the 29th. |
 | [PDF p. 42, Book p. 163](las-p42.jpg) | Albino cites Benita’s death in 1800 (fol. 431) and Juana Pérez’s declaration in 1803 (fol. 161v). He transcribes the 1820 marriage and flags conflicting names. |
 | [PDF p. 82, Anexo p. 57](las-anexo57.jpg) | On 30 Oct 1820 Andrés is described as “viudo de Francisca Fernández”. The bride’s name appears to include María, but “Benita” also occurs. Look for the certificate of freedom to marry mentioned in the entry, from Santa María de Salamonde. |
+| [PDF p. 86, Anexo p. 60](las-1720-boda-anexo60.jpg) | **Oldest original manuscript scan in the family archive (fol. 222, 8 May 1720).** Marriage of Antonio Mosquera (margin: *Ant.º Pérez*) and Micaela Sobreira, signed by **D. Balthasar Soutullo**; witnesses Carlos López and Rosa María Soutullo (of Beariz) and Blas García. In the next entry (**15 May 1720**), **Rosa López** (Micaela’s mother) appears alive as a witness alongside the newlyweds. |
+| [PDF p. 83, Anexo p. 58](las-1765-defuncion-anexo58.jpg) | **Death of Antonio Mosquera (16 Aug 1765).** Burial on 17 Aug in the *Capilla Mayor* (11 priests) and two memorial services on 27 Oct (8 priests). Signed by **Antonio Gómez y Losada** (not “Gómez de Joga”); fifth witness to the written will: **Francisco Castro** (not “Prieto”). In the immediately following entry (**2 Oct 1765**, Manuel Rivera), **Manuel Mosquera** serves as a witness in Piñeiro. |
+| [PDF p. 84, Anexo p. 59](las-1769-funerales-anexo59.jpg) | **Funeral of Micaela Sobreira (17 Jan 1769).** Celebrated in San Ciprián de Las with 7 priests (signed **Antonio Gómez y Losada**), noting she had been buried in **San Miguel de Villar de Rey**. |
+| [PDF p. 85, Anexo p. 61](vilar-1771-catelina-anexo61.jpg) | **Baptism of Catelina [Catalina] Mosquera Rodríguez (27 Nov 1771, Vilar de Rei, fol. 2).** Both margin and body read **“Catelina”** for the infant and her godmother Catelina de Prado (Albino transcribed “Carolina”; discrepancy 36). Signed by **Manuel Benito Moreda y Puga**. |
+| [PDF p. 88, Anexo p. 63](vilar-1779-nicolas-anexo63.jpg) | **Baptism of Nicolás Antonio Pérez Mosquera (21 Sep 1779, Vilar de Rei, fol. 14v).** Repeats the compound surname **Pérez Mosquera** for father and grandfather. The godfather reads **“Nicolás Fr.z” (Nicolás Fernández)**, distinct from the “R.z” abbreviation used for Rodríguez in the same entry (discrepancy 36). |
 
 ## Jesús Mosquera Seijo and service in Cuba
 
@@ -371,6 +376,8 @@ To locate [María Ángela’s](#maría-ángela-vega-fernández-in-1883) baptism 
 |---|---|
 | [![Baptism of Juan Inocencio naming his grandparents](xares-1820-bautismo.jpg)](xares-1820-bautismo.jpg) | [![Marriage of Juan Vega and Teresa Pérez](xares-1844-matrimonio.jpg)](xares-1844-matrimonio.jpg) |
 | [PDF p. 72, Anexo p. 41](../mosquera.pdf#page=72) · Baptisms, book 2, fol. 25 | [PDF p. 73, Anexo p. 43](../mosquera.pdf#page=73) · Marriages, book 2, fol. 118v |
+
+**Autograph signature of Francisco Vega Pérez (1880).** The Xares lease of *Campo de Abajo* ([PDF pp. 78–79, Anexos pp. 50–51](../mosquera.pdf#page=79)) preserves the original autograph signature **`Fran.co Vega`** as witness on 12 December 1880, followed by the transfer of the lease from 1 January 1886 to **Benita Yáñez Vega** (signed for her by Cosme Pérez, noting *As Pedras Quebradas*, fol. 94, and payments in 1886–1889): [see manuscript excerpt](xares-1880-firma-francisco-vega.jpg).
 
 The guide and the [Censo-Guía](../catalogo/xares-113152.xml) agree on 1583 for baptisms. It remains unclear whether the volume containing 1820 goes back to 1812–1813 or whether the preceding volume is needed. For marriages the guide gives 1852 and the [Censo-Guía](../catalogo/xares-113153.xml) gives 1621–1991. The 1844 copy establishes that earlier entries existed. The volume and any index of spouses remain to be located.
 
