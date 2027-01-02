@@ -144,7 +144,7 @@
         "notes": "Identifies Juan María Fernández Lorenzo as the unnamed officer in Albino’s account. Same researcher as S3 and S17."
       }
     ],
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "context_sources": [
       {
         "id": "S7",
@@ -598,6 +598,86 @@
             "file": "docs/catalogo/ahpo-602947.xml"
           }
         ]
+      },
+      {
+        "id": "S19",
+        "title": "Gaceta de Madrid (1857, 1922) y bibliografía sobre A Batundeira y Banca Romero",
+        "scope": "Historical context and official notices. Documents the 1857 disentailed foral rents of the Encomienda de la Batundeira (Order of Alcántara) and Granja de Velle, and the 1922 Ponferrada criminal edict on Pedro Romero y Hermanos. Does not yet link the 1857 rents to the 1920 sellers or verify individual Ourense bank accounts.",
+        "records": [
+          {
+            "date": "13/07/1857",
+            "page": "3",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1857-p3-batundeira.jpg"
+          },
+          {
+            "date": "27/04/1922",
+            "page": "Anexo 2, p. 375",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7",
+            "excerpt": "docs/evidencias/gaceta-1922-p375-romero.jpg"
+          },
+          {
+            "title": "Ramón Otero Pedrayo, Notas para la historia de la Encomienda de la Batundeira de la Orden de Alcántara en el contorno de Orense (Cuadernos de Estudios Gallegos, 16/49, 1961, pp. 255–257)",
+            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5460809"
+          },
+          {
+            "title": "Rodrigo Pousa Diéguez, El señorío de la Orden de Alcántara en Galicia: la encomienda de A Batundeira (siglos XV-XVIII) (Boletín Avriense, 46, 2016, pp. 203–225)",
+            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6621012"
+          }
+        ]
+      },
+      {
+        "id": "S20",
+        "title": "Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía de Archivos — Diócesis de Ourense y Tui-Vigo",
+        "scope": "Archival inventory and catalogue entries only. Establishes pre-1771 register start dates for San Miguel de Vilar de Rei (1663) versus Santa María de Cenlle (1852), San Martiño de Beariz (1650) and Santa Eugenia de Eiras (1607) in San Amaro, and the Fondo Curia collection in Tui-Vigo. Individual parish books and the 1763 Regodeigón case remain unchecked.",
+        "records": [
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 559 (Cenlle, Osmo, Vilar de Rei)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606",
+            "excerpt": "docs/evidencias/guia-2001-cenlle-p559.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 566 (San Amaro: Beariz, Eiras, Las, Navío, Salamonde)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=613",
+            "excerpt": "docs/evidencias/guia-2001-san-amaro-p566.png"
+          },
+          {
+            "title": "Archivo Diocesano de Ourense",
+            "reference": "ES.32054.AHDO",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1613142",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1613142",
+            "file": "docs/catalogo/ahdou-1613142.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de San Miguel, Villar de Rey (Cenlle-Xubín, Orense)",
+            "reference": "ES.32025. APSM/1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61779",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61779",
+            "file": "docs/catalogo/vilar-de-rei-61779.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de Santa Eugenia, Eiras (San Amaro, Orense)",
+            "reference": "ES.32074. APSE/1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62071",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=62071",
+            "file": "docs/catalogo/eiras-62071.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de Santa Marta, Velle, Orense",
+            "reference": "ES.32054. APSM/1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61601",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61601",
+            "file": "docs/catalogo/velle-61601.xml"
+          },
+          {
+            "title": "Archivo Histórico Diocesano de Tui-Vigo",
+            "reference": "ES.36055.AHDT-V/1",
+            "dates": "1565/1954",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=651411",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=651411",
+            "file": "docs/catalogo/tui-651411.xml"
+          }
+        ]
       }
     ]
   },
@@ -618,7 +698,7 @@
         "date": "BEF 1720-05-08",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino.",
+      "notes": "Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino. Albino inspected only Vilar de Rei vols. 14.17.2–14.17.4 starting in 1771 (PDF p. 45), leaving out vol. 14.17.1; the 2001 church archive guide (S20) dates Vilar de Rei baptisms to 1663 and marriages to 1667 (vs. 1852 for Santa María de Cenlle).",
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 47 (Book p. 168)",
@@ -1561,10 +1641,11 @@
         "date": "BEF 1921",
         "place": null
       },
-      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subsequent return and land purchase in 1920. Exact date and place of death unknown.",
+      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. Jesús's 1871 baptism places her from San Martín de Beariz (San Amaro), whereas Ramón's 1861 baptism and Jesús's 1871 civil record (PDF pp. 32, 67–68) describe Benita and her parents as natives of Eiras. Both parishes in San Amaro have 17th-century registers in the 2001 guide (S20). According to Albino both parents died before Ramón visited Cuba; exact date and place of death unknown.",
       "sources": [
         "PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)",
-        "PDF pp. 15, 49 (Book pp. 12, 170)"
+        "PDF pp. 15, 49 (Book pp. 12, 170)",
+        "PDF pp. 67–68 (Anexos pp. 5–6)"
       ]
     },
     {

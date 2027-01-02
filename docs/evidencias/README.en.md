@@ -232,6 +232,24 @@ According to Albino, **Florentina Cantón Caamaño** sold as heir to her daughte
 
 > Does Juan María Fernández Lorenzo, possibly listed as Juan Fernández Lorenzo, appear on the Guardia Municipal de Orense payroll or staff lists for 1918–1920? According to family information, he was born in Regoufe (Santa Marta de Velle) in 1870 and married Florinda Mosquera Álvarez. Could you provide the shelfmarks for his appointment or personnel file and the couple’s household entry in the 1910 As Lagoas population register, if they survive?
 
+### Banca Romero in the Gaceta de Madrid (1922)
+
+**Official corroboration of the collapse.** Albino recounts that his grandparents withdrew their savings from **Banca Romero** to buy A Batundeira in 1920 and that the bank failed shortly afterwards ([PDF pp. 15–16, Book pp. 12–13](eiras-p15.jpg)). In the [*Gaceta de Madrid*, no. 117, 27 April 1922, Annex no. 2, p. 375](https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7), the Examining Court of Ponferrada published an edict in **criminal case no. 45 of 1922 for fraudulent concealment of assets** (*alzamiento de bienes*) to the detriment of creditors of the Ponferrada branch of the banking house **“Pedro Romero y Hermanos”**, notifying creditors of their right to join the proceedings under article 109 of the Criminal Procedure Act.
+
+[![Ponferrada court edict on Pedro Romero y Hermanos, Gaceta de Madrid, 27 Apr 1922, Annex 2, p. 375](gaceta-1922-p375-romero.jpg)](https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7)
+
+**Ourense press in Galiciana.** Local historiography and press accounts distinguish between the **suspension of payments** (May 1921), the closure and run on the Calle Moratín headquarters (**18 November 1921**), and the arrest in Tangier and imprisonment in Ourense of its manager **Daniel Romero** (October–November 1922). Galiciana’s catalogue identifies the issues of *La Región* for those dates—for example [19 May 1921 (`NUM00000210259`)](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1921-05-19), [18–20 Nov 1921 (`NUM00000210414`–`NUM00000210416`)](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1921-11-18), and [28 Oct / 1 Nov 1922 (`NUM00000237139`, `NUM00000237141`)](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1922-11-01)—whose original pages remain to be checked.
+
+**Namesake ruled out for the sellers.** Between 1903 and 1929 the *Gaceta de Madrid* repeatedly lists a Treasury official in Orense named **César Pereira Munín** (e.g., [2 Feb 1908, p. 472](https://www.boe.es/datos/pdfs/BOE/1908/033/A00472-00473.pdf#page=1) and [8 Jun 1929, p. 1450](https://www.boe.es/datos/pdfs/BOE/1929/159/A01450-01456.pdf#page=1)). His second surname distinguishes him from **César Pereira Gayón**, father of Elvira Pereira Cantón in Albino’s account.
+
+### The Encomienda de la Batundeira in 1857
+
+**Foral rent auction in the Gaceta de Madrid.** [*Gaceta de Madrid*, no. 1651, 13 July 1857, pp. 2–3](https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2), published the schedule of disentailed rents in the judicial district of Orense for the 1856 harvest (dated 24 October 1856, with second-auction terms dated 3 July 1857). Under **“ENCOMIENDAS DE ÓRDENES MILITARES”** it explicitly lists **“ENCOMIENDA DE LA BATUNDEIRA ÓRDEN DE ALCÁNTARA”** with an annual estimated rent of **1,159.50 reales** (36 ferrados of wheat, 107 of rye, 12 ollas or 1.5 moyos of wine, and 80 reales in cash for a *foro*). A few lines above stands **“Granja de Velle”** (9,922 reales), the place name behind the *camino de la Granja* cited by Albino as the northern boundary of the family estate ([PDF p. 18, Book p. 15](velle-p18.jpg)).
+
+[![Granja de Velle and Encomienda de la Batundeira of the Order of Alcántara in the Gaceta de Madrid, 13 Jul 1857, p. 3](gaceta-1857-p3-batundeira.jpg)](https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2)
+
+**Historical bibliography (S19).** The Order of Alcántara’s lordship in Velle has been studied by Ramón Otero Pedrayo ([*Cuadernos de Estudios Gallegos*, vol. 16, no. 49, 1961, pp. 255–257](https://dialnet.unirioja.es/servlet/articulo?codigo=5460809)) and Rodrigo Pousa Diéguez ([*Boletín Avriense*, vol. 46, 2016, pp. 203–225](https://dialnet.unirioja.es/servlet/articulo?codigo=6621012)). Both full texts remain to be consulted, and the chain of title from the disentailed *encomienda* lands to the 1920 sellers still needs tracing.
+
 ## Domingo Vega’s household in Xares
 
 **Start with the 1892 parish census.** The Censo-Guía lists one book for Santa María de Xares (Jares) for that year. The book remains unchecked. It is unknown whether Domingo married or had children. The census may omit people who had already left.
@@ -490,6 +508,63 @@ In addition to the municipal archive, ask the Arquivo Histórico Provincial de O
 | [First edition MTN50](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&REQUEST=GetCapabilities) · [copy](batundeira-1944.jpg) | [Sheet 0188, Nogueira de Ramuín](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MTN50&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1944](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=MTN50&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
 | [Historical orthophotos](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&REQUEST=GetCapabilities) | [AMS, Series B](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1956–1957, 1 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=AMS_1956-1957&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
 | Annual PNOA | [PNOA 2023](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=PNOA2023&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [2023, 0.15 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2023&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=PNOA2023&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+
+## San Miguel de Vilar de Rei and Cenlle
+
+**The pre-1771 volume Albino did not inspect.** While investigating the parentage of **Adrián Pérez Mosquera** and **Isabel García de Retorta** (parents of Antonio, who married in 1720), Albino noted that he had inspected **volumes `14.17.2`, `14.17.3`, and `14.17.4`** of San Miguel de Vilar de Rey and that none contained entries before **1771** ([PDF p. 45, Book p. 166](vilar-p45.jpg)). That numbering leaves out **volume `14.17.1`**.
+
+[![Albino’s passage on volumes 14.17.2–14.17.4 of San Miguel de Vilar de Rey starting in 1771 (PDF p. 45, Book p. 166)](vilar-p45.jpg)](../mosquera.pdf#page=45)
+
+**What the 2001 church archive guide records (S20).** In the Diocese of Ourense table of the [*Guía de los Archivos de la Iglesia en España* (2001), PDF p. 606, printed p. 559](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606), **Vilar de Rei (Cenlle)** starts much earlier: **baptisms from `1663`**, confirmations `1670`, **marriages `1667`**, **deaths `1664`**, and **fabric accounts `1606`**. By contrast, **Santa María de Cenlle** only starts in **`1852`** for baptisms and marriages. This reverses the search priority: before checking Santa María de Cenlle, verify whether the 1663–1770 Vilar de Rei registers (volume `14.17.1` or equivalent) survive today at the **Archivo Histórico Diocesano de Ourense**.
+
+[![Entries for Cenlle, Osmo and Vilar de Rei (1663) in the Guía de los Archivos de la Iglesia en España, 2001, p. 559](guia-2001-cenlle-p559.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606)
+
+**Notarial records in the same archive.** The same guide ([PDF p. 601, printed p. 554](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=601)) and the [Censo-Guía (`ES.32054.AHDO`)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1613142) ([XML copy](../catalogo/ahdou-1613142.xml)) report that the AHDOU also holds 250 bundles of **notarial protocols (16th–20th centuries)**, inventoried by E. Bande Rodríguez and J. Carnicero Méndez-Aguirre (1996, 1415–1902). For the Censo-Guía parish entry for San Miguel de Villar de Rey (`ES.32025. APSM/1`, 1800, 1 bundle), see [id. 61779](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61779) ([XML copy](../catalogo/vilar-de-rei-61779.xml)).
+
+**Unsent enquiry for the [Ourense Diocesan Historical Archive](https://obispadodeourense.com/guiadiocesana/archivohistorico/)** · `archivohistorico@obispadodeourense.com`
+
+> Does the Diocesan Historical Archive hold volume 14.17.1 (or sacramental registers prior to 1771) of San Miguel de Vilar de Rei (Cenlle)? The *Guía de los Archivos de la Iglesia en España* (2001, p. 559) dates the start of its baptisms to 1663, marriages to 1667, and deaths to 1664. I am looking for the marriage and deaths of Adrián Pérez Mosquera and Isabel García de Retorta (both deceased before 8 May 1720) and the baptism of their son Antonio (Pérez) Mosquera García around 1690–1705. What shelfmarks do those books carry, and what pre-1720 notarial protocols survive for Cenlle or Vilar de Rei?
+
+## San Martiño de Beariz and Eiras (San Amaro)
+
+**Two reported places for the Seijo–Puga line.** The records reproduced by Albino alternate between **Santa Eugenia de Eiras** and neighbouring **San Martiño de Beariz** (both in the municipality of **San Amaro**, not the namesake municipality of Beariz in Terra de Montes):
+
+- **Baptism of Ramón (28 Feb 1861, Eiras, [PDF p. 32, Book p. 153](jesus-p32.jpg)):** Benita Seijo is listed as “de la misma vecindad [Eiras]” and her parents **José Seijo and María Puga** as “ambos difuntos y naturales del ya repetido Eiras” (both deceased and natives of Eiras).
+- **Baptism of Jesús (27 Jan 1871, Eiras, [PDF p. 32, Book p. 153](jesus-p32.jpg)):** Benita appears as “procedente de la inmediata de San Martín de Beariz” and her parents as “naturales de la misma” (ambiguous between Beariz and Eiras).
+- **Civil birth record of Jesús (28 Jan 1871, San Amaro, no. 9, [Anexo p. 5](jesus-anexo5.jpg) and [Anexo p. 6](jesus-anexo6.jpg)):** Benita is recorded as “natural y vecina del mismo lugar [Eiras]”, and **José Seijo** and **María de Puga** as natives and residents of Eiras, both deceased.
+
+[![Second page of Jesús Mosquera Seijo’s civil birth record (28 Jan 1871), recording José Seijo and María de Puga as natives and residents of Eiras, deceased (PDF p. 68, Anexo p. 6)](jesus-anexo6.jpg)](../mosquera.pdf#page=68)
+
+**Parish coverage in the 2001 guide (S20).** The San Amaro table ([PDF p. 613, printed p. 566](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=613)) and the other Ourense parishes linked to the tree show sacramental registers beginning in the 17th century (dates reflect series start years and do not rule out gaps):
+
+| Parish (municipality) | B | M | D | Catalogue reference |
+|---|---|---|---|---|
+| **Eiras** (San Amaro) | 1607 | 1607 | 1630 | *Guía* p. 566 · [Censo-Guía `ES.32074. APSE/1`](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62071) ([XML](../catalogo/eiras-62071.xml)) |
+| **Beariz** (San Amaro, San Martiño) | 1650 | 1650 | 1650 | *Guía* p. 566 (distinct from Santa María de Beariz) |
+| **Las** (San Amaro, San Cibrao) | 1667 | 1682 | 1666 | *Guía* p. 566 |
+| **Salamonde** (San Amaro) | 1652 | — | — | *Guía* p. 566 (lead for Andrés Mosquera’s 1820 freedom certificate) |
+| **Navío** (San Amaro) | 1806 | 1840 | 1808 | *Guía* p. 566 |
+| **Freás de Maside** (Punxín) | 1645 | 1708 | 1708 | *Guía* p. 565 ([PDF p. 612](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=612)) |
+| **Banga** (Carballiño) | 1676 | 1676 | 1676 | *Guía* p. 558 ([PDF p. 605](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=605)) |
+| **Osmo, San Miguel** (Cenlle) | 1714 | 1714 | 1714 | *Guía* p. 559 ([excerpt](guia-2001-cenlle-p559.png)) |
+| **Vilar de Paio Muñiz** (A Merca) | 1656 | 1655 | 1656 | *Guía* p. 561 ([PDF p. 608](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=608)) |
+| **Belle [Velle]** (Ourense) | 1604 | 1604 | 1604 | *Guía* p. 564 ([PDF p. 611](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=611)) · [Censo-Guía `ES.32054. APSM/1`](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61601) ([XML](../catalogo/velle-61601.xml)) |
+
+[![Entries for San Amaro (Beariz 1650, Eiras 1607, Las 1667) in the Guía de los Archivos de la Iglesia en España, 2001, p. 566](guia-2001-san-amaro-p566.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=613)
+
+**Unsent enquiry for the Ourense Diocesan Historical Archive** · `archivohistorico@obispadodeourense.com`
+
+> What are the shelfmarks for the 19th-century marriage and death registers of Santa Eugenia de Eiras and San Martiño de Beariz (both in the municipality of San Amaro)? I am looking for the marriage of Gabriel Mosquera López and Benita Seijo Puga (before 3 December 1850), Benita’s baptism, and the deaths and marriage of her parents, José Seijo and María de Puga (both deceased before 28 February 1861).
+
+## The 1763 Regodeigón case in Tui-Vigo
+
+**Why this file matters.** In [*La casa de Regodeigón, en tierras «do Ribeiro»* (pp. 408–409, note 4)](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) ([excerpt](regodeigon-p409.jpg)), Ernesto Iglesias Almeida cites a **1763** lawsuit in the **Fondo Curia of the Archivo Histórico Diocesano de Tui-Vigo** containing genealogical charts naming **Beatriz Sarmiento** as the wife of Alonso López de Baamonde, without naming her parents. Checking the original case file would show whether primary evidence supports the Cadórniga parentage proposed by `seixalbo` (discrepancy 24).
+
+**Archive details.** The Censo-Guía lists the general collection of the [Archivo Histórico Diocesano de Tui-Vigo](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=10832) (`ES.36055.AHDT-V/1`, [1565–1954](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=651411) · [XML copy](../catalogo/tui-651411.xml); Plaza de San Fernando s/n, 36700 Tui). The [*Guía de los Archivos de la Iglesia en España* (2001), PDF p. 929, printed p. 882](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=929), lists 383 folders of *Beneficios, Capellanías, Patrimonios, Pleitos* with summary dates `1787–1809` and 37 folders of *Protocolos* (`1753–1843`). Because the lawsuit cited by Iglesias Almeida dates to **1763**, its exact shelfmark within the Fondo Curia needs confirmation.
+
+**Unsent enquiry for the Archivo Histórico Diocesano de Tui-Vigo** · `archivo@diocesetuivigo.org`
+
+> I am looking in the Fondo Curia (`ES.36055.AHDT-V/1`) for the 1763 lawsuit concerning the Casa de Regodeigón cited by Ernesto Iglesias Almeida (*La casa de Regodeigón, en tierras «do Ribeiro»*, pp. 408–409, note 4), which contains genealogical charts mentioning Alonso López de Baamonde and Beatriz Sarmiento. Could you provide its current shelfmark and the conditions for consulting or obtaining copies of the folios containing the charts?
 
 ## Galicia and Cuba
 

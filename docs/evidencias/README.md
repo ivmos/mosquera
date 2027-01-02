@@ -232,6 +232,24 @@ Según Albino, **Florentina Cantón Caamaño** vendía como heredera de su hija 
 
 > ¿Figura Juan María Fernández Lorenzo, quizá como Juan Fernández Lorenzo, en las nóminas o plantillas de la Guardia Municipal de Orense entre 1918 y 1920? Según la información familiar, nació en Regoufe (Santa Marta de Velle) en 1870 y estaba casado con Florinda Mosquera Álvarez. ¿Podrían indicarme las signaturas de su nombramiento o expediente personal y de la hoja de este matrimonio en el padrón de As Lagoas de 1910, si se conservan?
 
+### La Banca Romero en la Gaceta de Madrid (1922)
+
+**Contraste oficial de la quiebra.** Albino relata que sus abuelos retiraron sus ahorros de la **Banca Romero** para comprar A Batundeira en 1920 y que poco después la entidad quebró ([PDF pp. 15–16, Libro pp. 12–13](eiras-p15.jpg)). En la [*Gaceta de Madrid*, n.º 117, 27 de abril de 1922, Anexo n.º 2, p. 375](https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7), el Juzgado de Instrucción de Ponferrada publicó un edicto en el **sumario n.º 45 de 1922 por alzamiento de bienes** en perjuicio de acreedores de la sucursal de la casa bancaria **«Pedro Romero y Hermanos»** en Ponferrada, emplazándolos conforme al artículo 109 de la Ley de Enjuiciamiento Criminal.
+
+[![Edicto del Juzgado de Instrucción de Ponferrada sobre Pedro Romero y Hermanos, Gaceta de Madrid, 27 abr 1922, Anexo 2, p. 375](gaceta-1922-p375-romero.jpg)](https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7)
+
+**Hemeroteca de Ourense en Galiciana.** La bibliografía y prensa local distinguen entre la **suspensión de pagos** (mayo de 1921), el cierre y pánico en la sede de la calle Moratín (**18 de noviembre de 1921**) y la detención en Tánger y posterior ingreso en prisión en Ourense de su gerente **Daniel Romero** (octubre–noviembre de 1922). El catálogo de Galiciana identifica los ejemplares de *La Región* de esas fechas —por ejemplo [19 may 1921 (`NUM00000210259`)](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1921-05-19), [18–20 nov 1921 (`NUM00000210414`–`NUM00000210416`)](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1921-11-18) y [28 oct / 1 nov 1922 (`NUM00000237139`, `NUM00000237141`)](https://datos-abertos.galiciana.gal/arpad-bibdix-lod/es/buscar/objetos-digitales?titulo=Regi%C3%B3n&faceta_date=1922-11-01)—, cuyas páginas originales quedan pendientes de cotejo.
+
+**Homónimo descartado para las vendedoras.** En los escalafones y declaraciones de haberes pasivos de la *Gaceta de Madrid* entre 1903 y 1929 aparece un funcionario de Hacienda en Orense llamado **César Pereira Munín** (por ejemplo, [2 feb 1908, p. 472](https://www.boe.es/datos/pdfs/BOE/1908/033/A00472-00473.pdf#page=1) y [8 jun 1929, p. 1450](https://www.boe.es/datos/pdfs/BOE/1929/159/A01450-01456.pdf#page=1)). El segundo apellido lo distingue de **César Pereira Gayón**, padre de Elvira Pereira Cantón según Albino.
+
+### La Encomienda de la Batundeira en 1857
+
+**Subasta de rentas forales en la Gaceta de Madrid.** El [número 1651 de la *Gaceta de Madrid*, 13 de julio de 1857, pp. 2–3](https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2), publicó el presupuesto de rentas desamortizadas del partido judicial de Orense por frutos de 1856 (fechado el 24 de octubre de 1856 y pliego de segunda subasta del 3 de julio de 1857). Bajo **«ENCOMIENDAS DE ÓRDENES MILITARES»** recoge expresamente la **«ENCOMIENDA DE LA BATUNDEIRA ÓRDEN DE ALCÁNTARA»** con una renta anual de **1.159,50 reales** (36 ferrados de trigo, 107 de centeno, 12 ollas o 1,5 moyos de vino y 80 reales en dinero por foro). Unas líneas más arriba figura la **«Granja de Velle»** (9.922 reales), topónimo ligado al *camino de la Granja* que Albino cita como lindero norte de la finca familiar ([PDF p. 18, Libro p. 15](velle-p18.jpg)).
+
+[![Granja de Velle y Encomienda de la Batundeira Orden de Alcántara en la Gaceta de Madrid, 13 jul 1857, p. 3](gaceta-1857-p3-batundeira.jpg)](https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2)
+
+**Bibliografía histórica (S19).** El señorío de la Orden de Alcántara en Velle ha sido estudiado por Ramón Otero Pedrayo ([*Cuadernos de Estudios Gallegos*, t. 16, n.º 49, 1961, pp. 255–257](https://dialnet.unirioja.es/servlet/articulo?codigo=5460809)) y por Rodrigo Pousa Diéguez ([*Boletín Avriense*, t. 46, 2016, pp. 203–225](https://dialnet.unirioja.es/servlet/articulo?codigo=6621012)). Queda pendiente consultar ambos textos completos y rastrear el paso de las tierras desamortizadas de la encomienda hasta las vendedoras de 1920.
+
 ## La familia de Domingo Vega en Xares
 
 **Empezar por el padrón parroquial de 1892.** El Censo-Guía describe un libro de Santa María de Xares (Jares) de ese año. Falta consultar el libro. Se desconoce si Domingo se casó o tuvo hijos. El padrón podría omitir a quienes ya se habían marchado.
@@ -490,6 +508,63 @@ Además del archivo municipal, preguntar en el Arquivo Histórico Provincial de 
 | [Primera edición MTN50](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&REQUEST=GetCapabilities) · [copia](batundeira-1944.jpg) | [Hoja 0188, Nogueira de Ramuín](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MTN50&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1944](https://www.ign.es/wms/primera-edicion-mtn?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=MTN50&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=MTN50&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
 | [Ortofotos históricas](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&REQUEST=GetCapabilities) | [AMS, serie B](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=AMS_1956-1957&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [1956–1957, 1 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=AMS_1956-1957&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=AMS_1956-1957&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
 | PNOA anual | [PNOA 2023](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=PNOA2023&STYLES=&SRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg) | [2023, 0,15 m](https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=PNOA2023&STYLES=&CRS=EPSG:25829&BBOX=594300,4689800,595500,4690800&WIDTH=1200&HEIGHT=1000&FORMAT=image/jpeg&QUERY_LAYERS=PNOA2023&I=600&J=500&INFO_FORMAT=text/plain&FEATURE_COUNT=15) |
+
+## San Miguel de Vilar de Rei y Cenlle
+
+**El tomo anterior a 1771 que Albino no revisó.** Al investigar la filiación de **Adrián Pérez Mosquera** e **Isabel García de Retorta** (padres de Antonio, casado en 1720), Albino anotó que había revisado los **tomos `14.17.2`, `14.17.3` y `14.17.4`** de San Miguel de Vilar de Rey y que ninguno era anterior a **1771** ([PDF p. 45, Libro p. 166](vilar-p45.jpg)). La numeración de esos volúmenes deja fuera el **tomo `14.17.1`**.
+
+[![Pasaje de Albino sobre los tomos 14.17.2–14.17.4 de San Miguel de Vilar de Rey desde 1771 (PDF p. 45, Libro p. 166)](vilar-p45.jpg)](../mosquera.pdf#page=45)
+
+**Lo que recoge la *Guía* de 2001 (S20).** En el cuadro de la Diócesis de Ourense de la [*Guía de los Archivos de la Iglesia en España* (2001), PDF p. 606, p. impresa 559](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606), **Vilar de Rei (Cenlle)** figura con fechas mucho más antiguas: **bautismos desde `1663`**, confirmaciones `1670`, **matrimonios `1667`**, **defunciones `1664`** y **fábrica `1606`**. En cambio, **Santa María de Cenlle** solo aparece desde **`1852`** en bautismos y matrimonios. Esto invierte la prioridad de búsqueda: antes de acudir a Santa María de Cenlle, conviene comprobar si los libros de Vilar de Rei de 1663–1770 (tomo `14.17.1` o equivalentes) se conservan hoy en el **Archivo Histórico Diocesano de Ourense**.
+
+[![Entradas de Cenlle, Osmo y Vilar de Rei (1663) en la Guía de los Archivos de la Iglesia en España, 2001, p. 559](guia-2001-cenlle-p559.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606)
+
+**Protocolos en el mismo archivo.** La misma guía ([PDF p. 601, p. impresa 554](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=601)) y el [Censo-Guía (`ES.32054.AHDO`)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1613142) ([copia XML](../catalogo/ahdou-1613142.xml)) indican que el AHDOU guarda también 250 legajos de **protocolos notariales (ss. XVI–XX)**, inventariados por E. Bande Rodríguez y J. Carnicero Méndez-Aguirre (1996, 1415–1902). Para la ficha parroquial del Censo-Guía de San Miguel de Villar de Rey (`ES.32025. APSM/1`, 1800, 1 legajo), véase [id. 61779](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61779) ([copia XML](../catalogo/vilar-de-rei-61779.xml)).
+
+**Consulta sin enviar al [Archivo Histórico Diocesano de Ourense](https://obispadodeourense.com/guiadiocesana/archivohistorico/)** · `archivohistorico@obispadodeourense.com`
+
+> ¿Se conserva en el Archivo Histórico Diocesano el tomo 14.17.1 (o libros sacramentales anteriores a 1771) de San Miguel de Vilar de Rei (Cenlle)? La *Guía de los Archivos de la Iglesia en España* (2001, p. 559) sitúa el inicio de sus bautismos en 1663, matrimonios en 1667 y defunciones en 1664. Busco el matrimonio y defunciones de Adrián Pérez Mosquera e Isabel García de Retorta (ambos difuntos antes del 8 de mayo de 1720) y el bautismo de su hijo Antonio (Pérez) Mosquera García hacia 1690–1705. ¿Qué signaturas tienen esos libros y qué protocolos anteriores a 1720 conservan para Cenlle o Vilar de Rei?
+
+## San Martiño de Beariz y Eiras (San Amaro)
+
+**Dos lugares declarados para la línea Seijo–Puga.** Las partidas reproducidas por Albino alternan entre **Santa Eugenia de Eiras** y la colindante **San Martiño de Beariz** (ambas en el municipio de **San Amaro**, no el municipio homónimo de Beariz en Terra de Montes):
+
+- **Bautismo de Ramón (28 feb 1861, Eiras, [PDF p. 32, Libro p. 153](jesus-p32.jpg)):** Benita Seijo consta «de la misma vecindad [Eiras]» y los abuelos maternos **José Seijo y María Puga** como *«ambos difuntos y naturales del ya repetido Eiras»*.
+- **Bautismo de Jesús (27 ene 1871, Eiras, [PDF p. 32, Libro p. 153](jesus-p32.jpg)):** Benita figura *«procedente de la inmediata de San Martín de Beariz»* y sus padres como *«naturales de la misma»*.
+- **Inscripción civil de Jesús (28 ene 1871, San Amaro, n.º 9, [Anexo p. 5](jesus-anexo5.jpg) y [Anexo p. 6](jesus-anexo6.jpg)):** Benita aparece como *«natural y vecina del mismo lugar [Eiras]»*, y **José Seijo** y **María de Puga** como *«naturales y vecinos de Eiras»*, ambos difuntos.
+
+[![Segunda página del acta civil de nacimiento de Jesús Mosquera Seijo (28 ene 1871), con José Seijo y María de Puga como naturales y vecinos de Eiras, difuntos (PDF p. 68, Anexo p. 6)](jesus-anexo6.jpg)](../mosquera.pdf#page=68)
+
+**Cobertura parroquial en la *Guía* de 2001 (S20).** La tabla de San Amaro ([PDF p. 613, p. impresa 566](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=613)) y el resto de parroquias vinculadas al árbol en la Diócesis de Ourense muestran fondos sacramentales desde el siglo XVII (las fechas indican el inicio de cada serie; no garantizan ausencia de lagunas):
+
+| Parroquia (municipio) | B | M | D | Referencia de catálogo |
+|---|---|---|---|---|
+| **Eiras** (San Amaro) | 1607 | 1607 | 1630 | *Guía* p. 566 · [Censo-Guía `ES.32074. APSE/1`](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62071) ([XML](../catalogo/eiras-62071.xml)) |
+| **Beariz** (San Amaro, San Martiño) | 1650 | 1650 | 1650 | *Guía* p. 566 (no confundir con Santa María de Beariz) |
+| **Las** (San Amaro, San Cibrao) | 1667 | 1682 | 1666 | *Guía* p. 566 |
+| **Salamonde** (San Amaro) | 1652 | — | — | *Guía* p. 566 (pista para la certificación de 1820 de Andrés Mosquera) |
+| **Navío** (San Amaro) | 1806 | 1840 | 1808 | *Guía* p. 566 |
+| **Freás de Maside** (Punxín) | 1645 | 1708 | 1708 | *Guía* p. 565 ([PDF p. 612](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=612)) |
+| **Banga** (Carballiño) | 1676 | 1676 | 1676 | *Guía* p. 558 ([PDF p. 605](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=605)) |
+| **Osmo, San Miguel** (Cenlle) | 1714 | 1714 | 1714 | *Guía* p. 559 ([recorte](guia-2001-cenlle-p559.png)) |
+| **Vilar de Paio Muñiz** (A Merca) | 1656 | 1655 | 1656 | *Guía* p. 561 ([PDF p. 608](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=608)) |
+| **Belle [Velle]** (Ourense) | 1604 | 1604 | 1604 | *Guía* p. 564 ([PDF p. 611](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=611)) · [Censo-Guía `ES.32054. APSM/1`](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61601) ([XML](../catalogo/velle-61601.xml)) |
+
+[![Entradas de San Amaro (Beariz 1650, Eiras 1607, Las 1667) en la Guía de los Archivos de la Iglesia en España, 2001, p. 566](guia-2001-san-amaro-p566.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=613)
+
+**Consulta sin enviar al Archivo Histórico Diocesano de Ourense** · `archivohistorico@obispadodeourense.com`
+
+> ¿Qué signaturas tienen los libros de matrimonios y defunciones del siglo XIX de Santa Eugenia de Eiras y de San Martiño de Beariz (ambas en el municipio de San Amaro)? Busco el matrimonio de Gabriel Mosquera López y Benita Seijo Puga (anterior al 3 de diciembre de 1850), el bautismo de Benita y las defunciones y matrimonio de sus padres, José Seijo y María de Puga (ambos difuntos antes del 28 de febrero de 1861).
+
+## El pleito de Regodeigón (1763) en Tui-Vigo
+
+**Por qué interesa este expediente.** En [*La casa de Regodeigón, en tierras «do Ribeiro»* (pp. 408–409, nota 4)](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) ([recorte](regodeigon-p409.jpg)), Ernesto Iglesias Almeida cita un pleito de **1763** en el **Fondo Curia del Archivo Histórico Diocesano de Tui-Vigo** con árboles genealógicos que nombran a **Beatriz Sarmiento** como esposa de Alonso López de Baamonde, sin identificar a sus padres. Cotejar el expediente original permitiría comprobar si existe base primaria para la filiación Cadórniga propuesta por `seixalbo` (discrepancia 24).
+
+**Datos de archivo.** El Censo-Guía recoge el fondo general del [Archivo Histórico Diocesano de Tui-Vigo](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=10832) (`ES.36055.AHDT-V/1`, [1565–1954](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=651411) · [copia XML](../catalogo/tui-651411.xml); Plaza de San Fernando s/n, 36700 Tui). La [*Guía de los Archivos de la Iglesia en España* (2001), PDF p. 929, p. impresa 882](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=929), enumera 383 carpetas de *Beneficios, Capellanías, Patrimonios, Pleitos* con fechas resumidas `1787–1809` y 37 carpetas de *Protocolos* (`1753–1843`). Dado que el pleito citado por Iglesias Almeida es de **1763**, conviene confirmar la signatura exacta dentro del Fondo Curia.
+
+**Consulta sin enviar al Archivo Histórico Diocesano de Tui-Vigo** · `archivo@diocesetuivigo.org`
+
+> Busco en el Fondo Curia (`ES.36055.AHDT-V/1`) el pleito de 1763 sobre la casa de Regodeigón citado por Ernesto Iglesias Almeida (*La casa de Regodeigón, en tierras «do Ribeiro»*, pp. 408–409, nota 4), que contiene árboles genealógicos con mención a Alonso López de Baamonde y Beatriz Sarmiento. ¿Podrían indicarme su signatura actual y las condiciones de consulta o reproducción de los folios con los árboles?
 
 ## Galicia y Cuba
 
