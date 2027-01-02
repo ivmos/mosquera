@@ -27,6 +27,7 @@
         "docs/evidencias/xares-1820-bautismo.jpg",
         "docs/evidencias/xares-1844-matrimonio.jpg",
         "docs/evidencias/xares-1872-vecindad.jpg",
+        "docs/evidencias/xares-1872-defuncion-anexo42.jpg",
         "docs/evidencias/xares-anexo44-detalle.png",
         "docs/evidencias/xares-1883-margen.jpg",
         "docs/evidencias/xares-1883-nombre.jpg",
@@ -50,6 +51,10 @@
         "docs/evidencias/las-1769-funerales-anexo59.jpg",
         "docs/evidencias/vilar-1771-catelina-anexo61.jpg",
         "docs/evidencias/vilar-1779-nicolas-anexo63.jpg",
+        "docs/evidencias/vilar-1810-1811-anexo64.jpg",
+        "docs/evidencias/vilar-1819-anexo65.jpg",
+        "docs/evidencias/ourense-1937-albino-sanjuan-anexo1.jpg",
+        "docs/evidencias/xares-1911-albino-sanjuan-anexo3.jpg",
         "docs/evidencias/jesus-p12.jpg",
         "docs/evidencias/jesus-p14.jpg",
         "docs/evidencias/jesus-p32.jpg",
@@ -1033,6 +1038,43 @@
             "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=935554",
             "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=935554",
             "file": "docs/catalogo/valladolid-935554.xml"
+          }
+        ]
+      },
+      {
+        "id": "S26",
+        "title": "Gaceta de Madrid (1852–1889) — Escribano Manuel Lucas Martínez (El Bollo) y demarcación notarial de Viana del Bollo y Valdeorras",
+        "scope": "Primary attestation of notary Manuel Lucas Martínez signing as 'El escribano del Bollo' under Viana del Bollo on 26 Dec 1851 (10 months before Juan Antonio Vega's death), plus the 1866–1889 notarial demarcation and archivist appointments tracing El Bollo protocols to Viana do Bolo and AHPOU (ES.32054.AHPO/8).",
+        "records": [
+          {
+            "date": "14/01/1852",
+            "page": "1",
+            "reference": "BOE-A-1852-236",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1852/6404/A00001-00002.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1852-p1-manuel-lucas.jpg"
+          },
+          {
+            "date": "31/12/1866",
+            "page": "3",
+            "reference": "BOE-A-1866-11268",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1866/365/A00001-00004.pdf#page=3",
+            "excerpt": "docs/evidencias/gaceta-1866-p3-bollo-vega.jpg"
+          },
+          {
+            "date": "28/02/1880",
+            "page": "540",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1880/059/A00540-00540.pdf#page=1"
+          },
+          {
+            "date": "09/07/1881",
+            "page": "74",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1881/190/A00074-00074.pdf#page=1"
+          },
+          {
+            "date": "08/06/1889",
+            "page": "739",
+            "reference": "BOE-A-1889-3704",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1889/159/A00737-00742.pdf#page=3"
           }
         ]
       }
@@ -2500,9 +2542,9 @@
         "place": "Ourense, Spain"
       },
       "occupation": "Maestro Nacional (national primary schoolteacher)",
-      "notes": "Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4644; national roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía (Orense) to Quión, Touro (La Coruña) in BOE 11 Sep 1946, p. 6850; listed at roll no. 31,333 in Lugo in BOE 6 Jun 1962, p. 7715 (same resolution as his son).",
+      "notes": "Civil birth record (La Vega, Vol. 44, fol. 153, no. 102, Anexo p. 3): born 15 Sep 1911 at 15:00 in Jares (Xares), son of Francisco Sanjuán (28, native of Jares) and Ana Rodríguez (30, native of Porto, Zamora); paternal grandmother Manuela (native of Humoso, Viana do Bolo) and maternal grandparents Francisco Rodríguez (deceased) and Francisca (natives of Porto). Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4644; national roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía (Orense) to Quión, Touro (La Coruña) in BOE 11 Sep 1946, p. 6850; listed at roll no. 31,333 in Lugo in BOE 6 Jun 1962, p. 7715 (same resolution as his son).",
       "sources": [
-        "PDF pp. 9, 28, 49 (Book pp. 6, 25, 170)",
+        "PDF pp. 9, 28, 49, 66 (Book pp. 6, 25, 170, Anexo p. 3)",
         "S21"
       ]
     },
@@ -2523,7 +2565,7 @@
         "place": "A Batundeira, Velle, Ourense, Spain"
       },
       "occupation": "Maestro Nacional (1958); Inspector Jefe de la Brigada de Policía Judicial (Ourense)",
-      "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Documented in BOE first as National Primary Schoolteacher (1958 Orense exam, roll no. 4,063, BOE 6 Jun 1962, p. 7711, same resolution as his father), then admitted to Escuela General de Policía (no. 74, BOE 12 Apr 1962, p. 4927) and appointed Subinspector of the Second Class, Cuerpo General de Policía (30 Nov / BOE 20 Dec 1962, p. 17998). Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
+      "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). Orense civil birth extract (Sec. 1, Vol. 107, fol. 280, Anexo p. 1, certified 2 Jan 1964) records birth 19 Jan 1937 in Orense. First cousin of Ramón Mosquera López. Documented in BOE first as National Primary Schoolteacher (1958 Orense exam, roll no. 4,063, BOE 6 Jun 1962, p. 7711, same resolution as his father), then admitted to Escuela General de Policía (no. 74, BOE 12 Apr 1962, p. 4927) and appointed Subinspector of the Second Class, Cuerpo General de Policía (30 Nov / BOE 20 Dec 1962, p. 17998). Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
       "sources": [
         "PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)",
         "S4 (deourense.com, laregion.es, boe.es)",
@@ -3357,7 +3399,7 @@
         "date": "1872-02-22",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "notes": "Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 records burial, age 50 (51 by baptism). Book p. 180 treats this as the death date. The priest later paid for the funeral.",
+      "notes": "Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 (Anexo p. 42) records burial, age 50 (51 by baptism), noting 'no hizo testamento ni se funeró por ser pobre', followed by parish priest D. Florencio Sanjuán y Alonso's signed footnote: 'Nota: Este funeral se hizo luego á expensas del Párroco'. Book p. 180 treats 22 Feb as the death date.",
       "sources": [
         "PDF p. 58 (Book p. 179)",
         "PDF p. 72 (Anexo p. 41)",
@@ -3403,7 +3445,7 @@
         "date": "1852-11-29",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "notes": "Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry cites a will before Manuel Lucas Martínez of O Bolo. His son Juan was executor. Will not yet located. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Juan Antonio Vega Barrios on Book p. 181. His son’s 1872 burial entry refers to local residence. His daughter’s 1883 death record appears to describe both parents as natives of Jares (Xares). Birthplace unconfirmed.",
+      "notes": "Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry (Anexo p. 44, margin 'cumplió el testam.to') cites a will before Manuel Lucas Martínez of O Bolo — officially attested as 'El escribano del Bollo' under Viana del Bollo on 26 Dec 1851 in Gaceta de Madrid 14 Jan 1852, p. 1 (BOE-A-1852-236, S26) — ordering 60 spoken and 5 votive masses; son Juan was executor. Will not yet located in Viana do Bolo protocols at AHPOU. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Juan Antonio Vega Barrios on Book p. 181. His son’s 1872 burial entry refers to local residence. His daughter’s 1883 death record appears to describe both parents as natives of Jares (Xares). Birthplace unconfirmed.",
       "sources": [
         "PDF p. 58 (Book p. 179)",
         "PDF p. 72 (Anexo p. 41)",
@@ -3411,7 +3453,8 @@
         "PDF p. 75 (Anexo p. 44)",
         "PDF p. 60 (Book p. 181)",
         "PDF p. 74 (Anexo p. 42)",
-        "PDF p. 77 (Anexo p. 46)"
+        "PDF p. 77 (Anexo p. 46)",
+        "S26"
       ]
     },
     {
@@ -4080,13 +4123,13 @@
     },
     {
       "id": "VR13",
-      "name": "María Monrero",
+      "name": "María Romero",
       "given_name": "María",
-      "surname": "Monrero",
+      "surname": "Romero",
       "sex": "F",
       "generation": 3,
       "direct_line": false,
-      "notes": "Reading of surname uncertain. Compare both grandsons’ baptisms.",
+      "notes": "Direct paleographic check of both grandsons' baptisms signed by two different priests (Anexo p. 64, 1811, D. Juan Benito Domínguez; Anexo p. 65, 1819, fol. 227, D. Manuel Santa María y Braña, matching 'Tomasa Romero' on the same folio) clearly reads 'María Romero' (previously read 'Monrero'; discrepancy 37).",
       "sources": [
         "PDF p. 89 (Anexo p. 64)",
         "PDF p. 90 (Anexo p. 65)"
@@ -4104,7 +4147,7 @@
         "date": "1811-01-27",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Six days old at baptism. Baptised by assistant priest D. Andrés González, who had not entered it into the parish register; recorded and signed on 8 May 1811 by D. Juan Benito Domínguez.",
+      "notes": "Six days old at baptism. Godparents: Josef Cobelo (mozo) and his wife Ángela Vázquez. Baptised by assistant priest D. Andrés González, who had not entered it into the parish register; recorded and signed on 8 May 1811 by D. Juan Benito Domínguez.",
       "sources": [
         "PDF p. 89 (Anexo p. 64)"
       ]
@@ -4125,7 +4168,7 @@
         "date": "1819-06-21",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Fol. 221. San Miguel de Villar de Rey is described as an annex of Santa María de Cenlle.",
+      "notes": "Fol. 227 (also read 221), signed by D. Manuel Santa María y Braña. Godparents: Luis Antonio Olibeyra [Oliveira] and his wife María Ángela Pérez. San Miguel de Villar de Rey is described as an annex of Santa María de Cenlle.",
       "sources": [
         "PDF p. 90 (Anexo p. 65)"
       ]
