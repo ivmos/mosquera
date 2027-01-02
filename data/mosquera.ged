@@ -1107,10 +1107,13 @@
 1 DEAT
 2 DATE 5 JAN 1975
 2 PLAC Ourense, Spain
-1 OCCU Maestro (schoolteacher)
+1 OCCU Maestro Nacional (national primary schoolteacher)
+1 NOTE Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4644; roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía (Orense) to Quión, T
+2 CONC ouro (La Coruña) in BOE 11 Sep 1946, p. 6850; listed at roll no. 31,333 in Lugo in BOE 6 Jun 1962, p. 7715 (same resolution as his son).
 1 FAMS @F25@
 1 SOUR @S1@
 2 PAGE PDF pp. 9, 28, 49 (Book pp. 6, 25, 170)
+1 SOUR @S21@
 0 @I74@ INDI
 1 NAME Albino /Sanjuán Mosquera/
 1 SEX M
@@ -1120,13 +1123,16 @@
 1 DEAT
 2 DATE 15 JUL 2022
 2 PLAC A Batundeira, Velle, Ourense, Spain
-1 OCCU Inspector Jefe de la Brigada de Policía Judicial (Ourense)
-1 NOTE Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Ca
-2 CONC rmen Velo Domínguez; daughter María Belén Sanjuán Velo.
+1 OCCU Maestro Nacional (1958); Inspector Jefe de la Brigada de Policía Judicial (Ourense)
+1 NOTE Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Documented in BOE first as National Primary Schoolteacher (1958 Orense exam, roll no.
+2 CONC  4,063, BOE 6 Jun 1962, p. 7711, same resolution as his father), then admitted to Escuela General de Policía (no. 74, BOE 12 Apr 1962, p. 4927) and appointed Subinspector of the Seco
+2 CONC nd Class, Cuerpo General de Policía (30 Nov / BOE 20 Dec 1962, p. 17998). Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Car
+2 CONC men Velo Domínguez; daughter María Belén Sanjuán Velo.
 1 FAMC @F25@
 1 SOUR @S1@
 2 PAGE PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)
 1 SOUR @S4@
+1 SOUR @S21@
 0 @I75@ INDI
 1 NAME María del Carmen /Sanjuán Mosquera/
 2 NICK Mary
@@ -3014,4 +3020,19 @@
 1 NOTE ES.32074. APSE/1 - docs/catalogo/eiras-62071.xml
 1 NOTE ES.32054. APSM/1 - docs/catalogo/velle-61601.xml
 1 NOTE ES.36055.AHDT-V/1 - docs/catalogo/tui-651411.xml
+0 @S21@ SOUR
+1 TITL Boletín Oficial del Estado (1942–1962) — Albino Sanjuán Rodríguez y Albino Sanjuán Mosquera
+1 NOTE Official BOE notices documenting Albino Sanjuán Rodríguez (1941–1962 teaching roll) and Albino Sanjuán Mosquera (1958 teaching roll and 1962 Cuerpo General de Policía appointment).
+1 NOTE BOE 29/06/1942 p. 4644 - https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9 - docs/evidencias/boe-1942-p4644-albino.jpg
+1 NOTE BOE 18/08/1944 p. 6272 - https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8
+1 NOTE BOE 11/09/1946 p. 6850 - https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5 - docs/evidencias/boe-1946-p6850-albino.jpg
+1 NOTE BOE-A-1962-7351 12/04/1962 p. 4927 - https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1 - docs/evidencias/boe-1962-p4927-albino.jpg
+1 NOTE BOE-A-1962-12154 06/06/1962 p. 7711 - https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4 - docs/evidencias/boe-1962-p7711-albino.jpg
+1 NOTE BOE-A-1962-12154 06/06/1962 p. 7715 - https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=8 - docs/evidencias/boe-1962-p7715-albino.jpg
+1 NOTE BOE-A-1962-25088 20/12/1962 p. 17998 - https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1 - docs/evidencias/boe-1962-p17998-albino.jpg
+0 @S22@ SOUR
+1 TITL Gazeta y Gaceta de Madrid (1800, 1861) — Contexto de Osmo (Toubes) y Santa Eugenia de Eiras
+1 NOTE Official gazette context only: 1800 retirement of Juan Manuel de Toubes y Acevedo (Osmo, Auditor decano of the Rota) and 1861 appointment of Benito Rivera Montero to Eiras.
+1 NOTE Gazeta de Madrid 05/08/1800 p. 708 - https://www.boe.es/datos/pdfs/BOE/1800/062/A00707-00709.pdf#page=2 - docs/evidencias/gazeta-1800-p708-toubes.jpg
+1 NOTE Gaceta de Madrid 17/12/1861 p. 1 (BOE-A-1861-10797) - https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1
 0 TRLR
