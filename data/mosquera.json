@@ -1099,6 +1099,87 @@
             "excerpt": "docs/evidencias/boe-1946-p27-catalina-vega.jpg"
           }
         ]
+      },
+      {
+        "id": "S28",
+        "title": "Censo-Guía (AHN, AHPOU), Gaceta de Madrid (1846–1923) y Parroquia de Velle (1936) — San Pedro de Rocas, Sobrado de Trives, Villar de Payo Muñiz y Velle",
+        "scope": "State archival fonds and official gazette context: AHN fonds for Monasterio de San Pedro de Rocas (1007–1486, covering the 1481 Batundeira lease cited in PDF p. 17), Celanova (0951–1821), Sobrado de Trives (1389) and Catedral de Ourense (1272–1510); AHPOU Monasterio de Oseira (1155–1836); Gaceta de Madrid notices for Villar de Payo Muñiz (1846, 1849, 1858 alongside Santa Marta de Velle and Buen Jesús del Ceboliño), Casa de Bentraces in Ribadavia (1902), Francisco Trabazos Mosquera in Velle (1902, kinship unproven), San Pedro de Rocas monument decree (1923), and exclusion of Oviedo namesake Servando Méndez García (1904); plus Seminario de Estudos Galegos monograph Parroquia de Velle (May 1936, p. 56) attesting a Pereira family at A Batundeira ca. 1672.",
+        "records": [
+          {
+            "title": "Monasterio de San Pedro de Rocas. Benedictinos — AHN (CLERO-SECULAR_REGULAR,Car.1565-1566; SIGIL-SELLO,C.13)",
+            "reference": "ES.28079.AHN/3.1.3.3.46//",
+            "dates": "1007/1486",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1001967",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1001967",
+            "file": "docs/catalogo/ahn-san-pedro-rocas-1001967.xml"
+          },
+          {
+            "title": "Monasterio de San Salvador de Celanova. Benedictinos — AHN",
+            "reference": "ES.28079.AHN/3.1.3.3.59//",
+            "dates": "0951/1821",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1001286",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1001286",
+            "file": "docs/catalogo/ahn-celanova-1001286.xml"
+          },
+          {
+            "title": "Iglesia de San Salvador de Sobrado de Tribes (Ourense) — AHN (CLERO-SECULAR_REGULAR,Car.1566,16)",
+            "reference": "ES.28079.AHN/3.2.2.62//",
+            "dates": "1389",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=954720",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=954720",
+            "file": "docs/catalogo/ahn-sobrado-trives-954720.xml"
+          },
+          {
+            "title": "Catedral de Ourense — AHN (CLERO-SECULAR_REGULAR,Car.1507,16-17)",
+            "reference": "ES.28079.AHN/3.2.1.23//",
+            "dates": "1272/1510",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955035",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955035",
+            "file": "docs/catalogo/ahn-catedral-ourense-955035.xml"
+          },
+          {
+            "title": "Monasterio de Santa María la Real de Oseira (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/133",
+            "dates": "1155/1836",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288797",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288797",
+            "file": "docs/catalogo/ahpo-oseira-288797.xml"
+          },
+          {
+            "date": "28/07/1846",
+            "page": "1",
+            "reference": "BOE-A-1846-3459",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1846/4335/A00001-00001.pdf#page=1"
+          },
+          {
+            "date": "07/10/1858",
+            "page": "3",
+            "reference": "BOE-A-1858-8455",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1858/280/A00003-00003.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1858-ourense-curatos.jpg"
+          },
+          {
+            "date": "26/06/1902",
+            "page": "1297–1301",
+            "reference": "BOE-A-1902-4836",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1902/177/A01297-01301.pdf#page=1"
+          },
+          {
+            "date": "23/09/1902",
+            "page": "1261–1262",
+            "reference": "BOE-A-1902-6881",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1902/266/A01261-01262.pdf#page=1"
+          },
+          {
+            "date": "26/09/1923",
+            "page": "1234",
+            "reference": "BOE-A-1923-6840",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1923/269/A01234-01234.pdf#page=1"
+          },
+          {
+            "title": "Florentino López Cuevillas, Vicente Fernández Hermida y Xoaquín Lorenzo Fernández, Parroquia de Velle (Seminario de Estudos Galegos, mayo de 1936; ed. facsímil Diputación de Ourense / Museo do Pobo Galego, 2005), pp. 3, 16, 26, 56"
+          }
+        ]
       }
     ]
   },
