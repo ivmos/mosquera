@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR MOSQUERA_REPO
 2 NAME Mosquera Family Tree Repository
-1 DATE 31 DEC 2026
+1 DATE 2 JAN 2027
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -49,7 +49,9 @@
 1 NOTE PDF p. 12 (Book p. 9) - docs/evidencias/jesus-p12.jpg
 1 NOTE PDF p. 14 (Book p. 11) - docs/evidencias/jesus-p14.jpg
 1 NOTE PDF p. 32 (Book p. 153) - docs/evidencias/jesus-p32.jpg
+1 NOTE PDF p. 45 (Book p. 166) - docs/evidencias/vilar-p45.jpg
 1 NOTE PDF p. 67 (Anexo p. 5) - docs/evidencias/jesus-anexo5.jpg
+1 NOTE PDF p. 68 (Anexo p. 6) - docs/evidencias/jesus-anexo6.jpg
 1 NOTE PDF p. 15 (Book p. 12) - docs/evidencias/eiras-p15.jpg
 1 NOTE PDF p. 13 (Book p. 10) - docs/evidencias/velle-p13.jpg
 1 NOTE PDF p. 17 (Book p. 14) - docs/evidencias/velle-p17.jpg
@@ -134,6 +136,8 @@
 2 DATE BEF 8 MAY 1720
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
 1 NOTE Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino.
+2 CONC  Albino inspected only Vilar de Rei vols. 14.17.2–14.17.4 starting in 1771 (PDF p. 45), leaving out vol. 14.17.1; the 2001 church archive guide (S20) dates Vilar de Rei baptisms to 1663
+2 CONC  and marriages to 1667 (vs. 1852 for Santa María de Cenlle).
 1 FAMS @F1@
 1 SOUR @S1@
 2 PAGE PDF p. 44 (Book p. 165)
@@ -172,7 +176,8 @@
 1 BURI
 2 DATE 17 AUG 1765
 2 PLAC Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain
-1 NOTE Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests attending.
+1 NOTE Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests; two funeral se
+2 CONC rvices 27 Oct 1765 (8 priests). Paleographic audit: priest 'Antonio Gómez y Losada' (not 'de Joga'), 5th witness 'Francisco Castro' (not 'Prieto'); 1720 marriage is fol. 220.
 1 FAMC @F1@
 1 FAMS @F3@
 1 SOUR @S1@
@@ -208,9 +213,10 @@
 1 NAME Juana Rosa /López/
 1 SEX F
 1 DEAT
-2 DATE AFT 8 MAY 1720
+2 DATE AFT 15 MAY 1720
 2 PLAC Piñeiro, San Ciprián de Las, Ourense, Spain
-1 NOTE Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and marriage call her mother Rosa López.
+1 NOTE Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and 8 May 1720 marriage call her Rosa López; on 15 May 1720 (Anexo p. 60, fol. 220) she appears alive a
+2 CONC s marriage witness alongside Antonio Pérez and Micaela Sobreira.
 1 FAMS @F2@
 1 SOUR @S1@
 2 PAGE PDF p. 44 (Book p. 165)
@@ -228,11 +234,14 @@
 1 BURI
 2 DATE 28 MAR 1801
 2 PLAC Iglesia de San Ciprián de Las, Ourense, Spain
-1 NOTE Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v).
+1 NOTE Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v). On 2 Oct 1765 (Anexo p. 58), 'Manuel Mosquera' of Piñeiro witnessed neighbor Manuel R
+2 CONC ivera's will.
 1 FAMC @F3@
 1 FAMS @F14@
 1 SOUR @S1@
 2 PAGE PDF pp. 37-38 (Book pp. 158-159)
+1 SOUR @S1@
+2 PAGE PDF p. 83 (Anexo p. 58)
 0 @I8@ INDI
 1 NAME Francisca /González Toubes/
 1 SEX F
@@ -749,18 +758,19 @@
 0 @I49@ INDI
 1 NAME Benita /Seijo Puga/
 1 SEX F
-1 BIRT
-2 PLAC San Martín de Beariz, San Amaro, Ourense, Spain
 1 DEAT
 2 DATE BEF 1921
-1 NOTE Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subseq
-2 CONC uent return and land purchase in 1920. Exact date and place of death unknown.
+1 NOTE Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. Birthplace unconfirmed between Eiras and San Martín de Beariz (San Amaro): Jesús's 1871 baptism says
+2 CONC  'procedente de la inmediata de San Martín de Beariz', Ramón's 1861 baptism gives 'de la misma vecindad [Eiras]' (parents natives of Eiras), and Jesús's 1871 civil record giv
+2 CONC es Eiras (PDF pp. 32, 67–68; S20). Both parents died before Ramón visited Cuba; exact death unknown.
 1 FAMC @F20@
 1 FAMS @F21@
 1 SOUR @S1@
 2 PAGE PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)
 1 SOUR @S1@
 2 PAGE PDF pp. 15, 49 (Book pp. 12, 170)
+1 SOUR @S1@
+2 PAGE PDF pp. 67–68 (Anexos pp. 5–6)
 0 @I50@ INDI
 1 NAME José /Seijo/
 1 SEX M
@@ -872,12 +882,13 @@
 2 PLAC Ourense, Spain
 1 BURI
 2 PLAC Panteón familiar, Velle, Ourense, Spain
-1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself "de la quinta del 70"
-2 CONC , went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, che
-2 CONC ck Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bo
-2 CONC ught Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús with
-2 CONC drew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albi
-2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
+1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan at 3 PM, San Amaro no. 9, declared and signed by father Gabriel Mosquera before judge D. Néstor 
+2 CONC José Tizón and witnesses D. Luis García Centeno and D. Urbano Figueroa Millán, Pbro., of San Félix de Navío) states 27 Jan at 10 PM. According to his daughter Jesusa, he called h
+2 CONC imself "de la quinta del 70", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. 
+2 CONC If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts 
+2 CONC that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 1
+2 CONC 5, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle
+2 CONC , Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
 2 CONC d. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).
 1 NOTE According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.
 1 FAMC @F21@
@@ -909,14 +920,17 @@
 2 PLAC Ourense, Spain
 1 BURI
 2 PLAC Panteón familiar, Velle, Ourense, Spain
-1 NOTE Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisc
-2 CONC o Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.
+1 NOTE Original civil birth record (La Vega, Vol. 27, fol. 45, no. 197, Anexo p. 7; declared 9 Dec by merchant Francisco González, 32, of Santa Cristina) states 6 Dec 1885 at 7 AM (
+2 CONC book p. 10 prints 13 Dec). Marginal note gives Orense death register ref: Sec. 3, Book 112, p. 483 (d. 21 Aug 1963). BOE Suppl. no. 26 (26 Jan 1946, p. 27, BOE-D-1946-1195, S27) 
+2 CONC lists lost ration card OR. 468,966 (3rd cat.) for Catalina Vega Alonso in Orense. Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba.
+2 CONC  Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares (children María, Francisca, Francisco).
 1 FAMC @F22@
 1 FAMS @F23@
 1 SOUR @S1@
 2 PAGE PDF pp. 13-15, 58 (Book pp. 10-12, 179)
 1 SOUR @S1@
 2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+1 SOUR @S27@
 0 @I61@ INDI
 1 NAME Francisco /Vega Pérez/
 1 SEX M
@@ -924,8 +938,11 @@
 2 DATE 14 OCT 1846
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
 1 OCCU Carpintero
-1 NOTE Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890.
-1 NOTE On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.
+1 NOTE Baptised in Xares (Book 2, fol. 96). Carpenter. Albino suggests he was the sacristan from 1 Aug 1876. Signed 'Fran.co Vega' on 12 Dec 1880 (Anexo p. 51) and 1 Nov 1889 (Doc. 
+2 CONC no. 12, PDF p. 50: 4 tegas of rye, repaying 4 tegas + 4 maquilas in Aug 1890). Paid 80 reales for 15 days of church/cemetery work in Dec 1880-Jan 1881 (Doc. no. 14, PDF p. 53). Le
+2 CONC ased As Murias from 1886 for 8 tegas/yr.
+1 NOTE On 12 May 1887 parish priest D. Florencio Sanjuán y Alonso (misread 'Monseo' on Book p. 172) recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino sugge
+2 CONC sts the nephew might have been Domingo’s son. His identity remains unknown.
 1 FAMC @F48@
 1 FAMS @F22@
 1 SOUR @S1@
@@ -934,6 +951,8 @@
 2 PAGE PDF p. 57 (Book p. 178), notebook p. 63 verso, transcribed by Albino
 1 SOUR @S1@
 2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+1 SOUR @S1@
+2 PAGE PDF p. 79 (Anexo p. 51)
 1 SOUR @S1@
 2 PAGE PDF p. 71 (Anexo p. 22)
 0 @I62@ INDI
@@ -1100,10 +1119,15 @@
 1 DEAT
 2 DATE 5 JAN 1975
 2 PLAC Ourense, Spain
-1 OCCU Maestro (schoolteacher)
+1 OCCU Maestro Nacional (national primary schoolteacher)
+1 NOTE Civil birth record (La Vega, Vol. 47, fol. 153, PDF p. 66, Anexo p. 3): b. 15 Sep 1911 in Jares (Xares), son of Francisco Sanjuán (28, Jares) & Ana Rodríguez (30, Porto, Zamor
+2 CONC a); pat. grandmother Manuela (Humoso, Viana do Bolo); mat. grandparents Francisco Rodríguez & Francisca (Porto). Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4
+2 CONC 644; roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía to Quión, Touro (BOE 11 Sep 1946, p. 6850); roll no. 31,333 in Lugo (BOE 6 Jun 1962
+2 CONC , p. 7715).
 1 FAMS @F25@
 1 SOUR @S1@
-2 PAGE PDF pp. 9, 28, 49 (Book pp. 6, 25, 170)
+2 PAGE PDF pp. 9, 28, 49, 66 (Book pp. 6, 25, 170, Anexo p. 3)
+1 SOUR @S21@
 0 @I74@ INDI
 1 NAME Albino /Sanjuán Mosquera/
 1 SEX M
@@ -1113,13 +1137,16 @@
 1 DEAT
 2 DATE 15 JUL 2022
 2 PLAC A Batundeira, Velle, Ourense, Spain
-1 OCCU Inspector Jefe de la Brigada de Policía Judicial (Ourense)
-1 NOTE Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Ca
-2 CONC rmen Velo Domínguez; daughter María Belén Sanjuán Velo.
+1 OCCU Maestro Nacional (1958); Inspector Jefe de la Brigada de Policía Judicial (Ourense)
+1 NOTE Author of 'Memorandum de Antecedentes Familiares' (2004). Orense civil birth extract (Sec. 1, Vol. 107, fol. 280, Anexo p. 1) records birth 19 Jan 1937 in Orense. First cousin 
+2 CONC of Ramón Mosquera López. Documented in BOE first as National Primary Schoolteacher (1958 Orense exam, roll no. 4,063, BOE 6 Jun 1962, p. 7711, same resolution as his father), then
+2 CONC  admitted to Escuela General de Policía (no. 74, BOE 12 Apr 1962, p. 4927) and appointed Subinspector of the Second Class, Cuerpo General de Policía (30 Nov / BOE 20 Dec 1962, p. 1
+2 CONC 7998). Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.
 1 FAMC @F25@
 1 SOUR @S1@
 2 PAGE PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)
 1 SOUR @S4@
+1 SOUR @S21@
 0 @I75@ INDI
 1 NAME María del Carmen /Sanjuán Mosquera/
 2 NICK Mary
@@ -1551,8 +1578,9 @@
 1 BURI
 2 DATE 22 FEB 1872
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
-1 NOTE Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 records burial, age 50 (51 by baptism)
-2 CONC . Book p. 180 treats this as the death date. The priest later paid for the funeral.
+1 NOTE Baptised by D. Pedro Domínguez, Pbro., vicar in Requejo; godparents D. José Lorenzo (priest; Albino read 'Prº' as 'Pro') and María Fernández. Entry dated 22 Feb 1872 (Book 3, 
+2 CONC fol. 89v, Anexo p. 42) records burial, age 50 (51 by baptism), noting 'no hizo testamento ni se funeró por ser pobre', with priest D. Florencio Sanjuán y Alonso's signed postscript
+2 CONC : 'Este funeral se hizo luego á expensas del Párroco'. Book p. 180 treats 22 Feb as death date.
 1 FAMC @F49@
 1 FAMS @F48@
 1 FAMS @F57@
@@ -1594,13 +1622,15 @@
 1 BURI
 2 DATE 29 NOV 1852
 2 PLAC Xares (Jares), A Veiga (La Vega), Ourense, Spain
-1 NOTE Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry cites a will before Manuel Lucas Martínez of O Bolo. His son Juan was executor. Will not yet locate
-2 CONC d. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Juan Antonio Vega Barrios on Book p. 181. His son’s 1872 burial entry refers to local residence. His daughter’s 1883 dea
-2 CONC th record appears to describe both parents as natives of Jares (Xares). Birthplace unconfirmed.
+1 NOTE Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry (Anexo p. 44, margin 'cumplió el testam.to') cites a will before Manuel Lucas Martíne
+2 CONC z of O Bolo — officially attested as 'El escribano del Bollo' under Viana del Bollo on 26 Dec 1851 in Gaceta 14 Jan 1852, p. 1 (BOE-A-1852-236, S26) — ordering 60 spoken and 5 voti
+2 CONC ve masses; son Juan was executor. Will not yet located at AHPOU. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Vega Barrios on Book p. 181. Birthplace unconfir
+2 CONC med.
 1 FAMC @F51@
 1 FAMS @F49@
 1 SOUR @S1@
 2 PAGE PDF p. 58 (Book p. 179)
+1 SOUR @S26@
 1 SOUR @S1@
 2 PAGE PDF p. 72 (Anexo p. 41)
 1 SOUR @S1@
@@ -1958,12 +1988,13 @@
 1 SOUR @S1@
 2 PAGE PDF p. 87 (Anexo p. 62)
 0 @I162@ INDI
-1 NAME Carolina /Mosquera Rodríguez/
+1 NAME Catelina /Mosquera Rodríguez/
 1 SEX F
 1 BAPM
 2 DATE 27 NOV 1771
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Three days old. Godparents Joseph and Carolina de Prado, siblings.
+1 NOTE Three days old (fol. 2). Both margin and text clearly read 'Catelina' (Catalina) for child and godmother 'Catelina de Prado' (with brother Joseph); Albino transcribed 'Caro
+2 CONC lina'.
 1 FAMC @F15@
 1 SOUR @S1@
 2 PAGE PDF p. 45 (Book p. 166)
@@ -1975,7 +2006,7 @@
 1 BAPM
 2 DATE 13 MAR 1774
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Three days old. Godfather Manuel Varela. Called Teresa in daughter Juana’s baptism.
+1 NOTE Three days old (fol. 5 recto, not 5v; officiated by D. Manuel de Beiga). Godfather D. Manuel Varela. Called Teresa in daughter Juana’s baptism.
 1 FAMC @F15@
 1 FAMS @F61@
 1 SOUR @S1@
@@ -2002,7 +2033,8 @@
 1 BAPM
 2 DATE 21 SEP 1779
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Three days old. Godfather Nicolás Rodríguez. The children’s baptisms name him as Nicolás Mosquera.
+1 NOTE Three days old (fol. 14v). Paleographic audit of Anexo p. 63 reads godfather 'Nicolás Fr.z' (Nicolás Fernández, not 'Rodríguez' as Albino read). Children's baptisms call him
+2 CONC  Nicolás Mosquera.
 1 FAMC @F15@
 1 FAMS @F63@
 1 SOUR @S1@
@@ -2071,9 +2103,10 @@
 1 SOUR @S1@
 2 PAGE PDF p. 90 (Anexo p. 65)
 0 @I172@ INDI
-1 NAME María /Monrero/
+1 NAME María /Romero/
 1 SEX F
-1 NOTE Reading of surname uncertain. Compare both grandsons’ baptisms.
+1 NOTE Paleographic audit of both grandsons' baptisms (Anexo p. 64, 1811; Anexo p. 65, 1819, fol. 227, matching 'Tomasa Romero' on same folio) confirms 'María Romero' (previously 'Mon
+2 CONC rero'; discrepancy 37).
 1 FAMS @F62@
 1 SOUR @S1@
 2 PAGE PDF p. 89 (Anexo p. 64)
@@ -2085,7 +2118,8 @@
 1 BAPM
 2 DATE 27 JAN 1811
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Six days old at baptism. Baptised by assistant priest D. Andrés González, who had not entered it into the parish register; recorded and signed on 8 May 1811 by D. Juan Benito Domínguez.
+1 NOTE Six days old at baptism. Godparents: Josef Cobelo (mozo) and Ángela Vázquez. Baptised by assistant priest D. Andrés González, who had not entered it; recorded and signed 8 May 
+2 CONC 1811 by D. Juan Benito Domínguez.
 1 FAMC @F63@
 1 SOUR @S1@
 2 PAGE PDF p. 89 (Anexo p. 64)
@@ -2098,7 +2132,8 @@
 1 BAPM
 2 DATE 21 JUN 1819
 2 PLAC San Miguel de Vilar de Rey, Cenlle, Ourense, Spain
-1 NOTE Fol. 221. San Miguel de Villar de Rey is described as an annex of Santa María de Cenlle.
+1 NOTE Fol. 227 (also read 221), signed by D. Manuel Santa María y Braña. Godparents: Luis Antonio Olibeyra [Oliveira] and María Ángela Pérez. San Miguel de Villar de Rey is described 
+2 CONC as an annex of Santa María de Cenlle.
 1 FAMC @F63@
 1 SOUR @S1@
 2 PAGE PDF p. 90 (Anexo p. 65)
@@ -2989,4 +3024,99 @@
 1 TITL Family testimony on the introduction at A Batundeira
 1 AUTH seixalbo
 1 NOTE Identifies Juan María Fernández Lorenzo as the unnamed officer in Albino’s account. Same researcher as S3 and S17.
+0 @S19@ SOUR
+1 TITL Gaceta de Madrid (1857, 1922) y bibliografía sobre A Batundeira y Banca Romero
+1 NOTE Historical context and official notices. Documents the 1857 disentailed foral rents of the Encomienda de la Batundeira (Order of Alcántara) and Granja de Velle, and the 1922 Ponferrada criminal edict on Pedro Romero y Hermanos.
+1 NOTE Gaceta de Madrid 13/07/1857 p. 3 - https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2 - docs/evidencias/gaceta-1857-p3-batundeira.jpg
+1 NOTE Gaceta de Madrid 27/04/1922 Anexo 2 p. 375 - https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7 - docs/evidencias/gaceta-1922-p375-romero.jpg
+1 NOTE Otero Pedrayo (1961) - https://dialnet.unirioja.es/servlet/articulo?codigo=5460809
+1 NOTE Pousa Diéguez (2016) - https://dialnet.unirioja.es/servlet/articulo?codigo=6621012
+0 @S20@ SOUR
+1 TITL Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía de Archivos — Diócesis de Ourense y Tui-Vigo
+1 NOTE Archival inventory and catalogue entries only. Establishes pre-1771 register start dates for San Miguel de Vilar de Rei (1663) vs. Santa María de Cenlle (1852), San Martiño de Beariz (
+2 CONC 1650) and Eiras (1607), and the Fondo Curia collection in Tui-Vigo.
+1 NOTE Guía 2001 p. 559 (Cenlle, Vilar de Rei) - docs/evidencias/guia-2001-cenlle-p559.png
+1 NOTE Guía 2001 p. 564 (Orense: Belle/Velle 1604, Ceboliño 1789, Seixalvo 1597) - docs/evidencias/guia-2001-ourense-velle-p611.png
+1 NOTE Guía 2001 p. 566 (San Amaro: Beariz, Eiras, Las) - docs/evidencias/guia-2001-san-amaro-p566.png
+1 NOTE ES.32054.AHDO - docs/catalogo/ahdou-1613142.xml
+1 NOTE ES.32025. APSM/1 - docs/catalogo/vilar-de-rei-61779.xml
+1 NOTE ES.32074. APSE/1 - docs/catalogo/eiras-62071.xml
+1 NOTE ES.32054. APSM/1 - docs/catalogo/velle-61601.xml
+1 NOTE ES.36055.AHDT-V/1 - docs/catalogo/tui-651411.xml
+0 @S21@ SOUR
+1 TITL Boletín Oficial del Estado (1942–1962) — Albino Sanjuán Rodríguez y Albino Sanjuán Mosquera
+1 NOTE Official BOE notices documenting Albino Sanjuán Rodríguez (1941–1962 teaching roll) and Albino Sanjuán Mosquera (1958 teaching roll and 1962 Cuerpo General de Policía appointment).
+1 NOTE BOE 29/06/1942 p. 4644 - https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9 - docs/evidencias/boe-1942-p4644-albino.jpg
+1 NOTE BOE-A-1944-1576 12/02/1944 p. 1276 - https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17
+1 NOTE BOE 18/08/1944 p. 6272 - https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8
+1 NOTE BOE 11/09/1946 p. 6850 - https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5 - docs/evidencias/boe-1946-p6850-albino.jpg
+1 NOTE BOE-A-1962-7351 12/04/1962 p. 4927 - https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1 - docs/evidencias/boe-1962-p4927-albino.jpg
+1 NOTE BOE-A-1962-12154 06/06/1962 p. 7711 - https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4 - docs/evidencias/boe-1962-p7711-albino.jpg
+1 NOTE BOE-A-1962-12154 06/06/1962 p. 7715 - https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=8 - docs/evidencias/boe-1962-p7715-albino.jpg
+1 NOTE BOE-A-1962-25088 20/12/1962 p. 17998 - https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1 - docs/evidencias/boe-1962-p17998-albino.jpg
+0 @S22@ SOUR
+1 TITL Gazeta y Gaceta de Madrid (1800–1865) — Osmo, Pazo de Dés, San Ciprián de Las y Eiras
+1 NOTE Official gazette context: Toubes (1800), Frey Francisco Gil de Taboada (1805, d. 19 Feb 1810) and Conde de Taboada (1816), San Ciprián de Las (1849, 1865) and Eiras (1861).
+1 NOTE Gazeta de Madrid 05/08/1800 p. 708 - https://www.boe.es/datos/pdfs/BOE/1800/062/A00707-00709.pdf#page=2 - docs/evidencias/gazeta-1800-p708-toubes.jpg
+1 NOTE Gazeta de Madrid 08/02/1805 p. 131 (BOE-A-1805-61) - https://www.boe.es/datos/pdfs/BOE/1805/012/A00131-00131.pdf#page=1 - docs/evidencias/gazeta-1805-p131-gil.jpg
+1 NOTE Gaceta de Madrid 09/03/1810 pp. 289-290 (BOE-A-1810-321) - https://www.boe.es/datos/pdfs/BOE/1810/068/A00289-00290.pdf#page=1 - docs/evidencias/gaceta-1810-p289-gil.jpg
+1 NOTE Gaceta de Madrid 08/06/1816 p. 608 (BOE-A-1816-395) - https://www.boe.es/datos/pdfs/BOE/1816/072/A00608-00608.pdf#page=1
+1 NOTE Gaceta de Madrid 12/03/1849 p. 1 (BOE-A-1849-1073) - https://www.boe.es/datos/pdfs/BOE/1849/5294/A00001-00002.pdf#page=1 - docs/evidencias/gaceta-1849-p1-las.jpg
+1 NOTE Gaceta de Madrid 17/12/1861 p. 1 (BOE-A-1861-10797) - https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1
+1 NOTE Gaceta de Madrid 26/04/1865 p. 4 (BOE-A-1865-3136) - https://www.boe.es/datos/pdfs/BOE/1865/116/A00003-00004.pdf#page=2 - docs/evidencias/gaceta-1865-p4-las.jpg
+0 @S23@ SOUR
+1 TITL Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía — Astorga, Lugo, Archivo Malvar y AHN
+1 NOTE Archival inventories: Astorga (Jares 1583, Edreira 1715, Sobrado 1677), Lugo (Soutolongo 1600 deposited at AHD Lugo), Archivo Malvar (Casa de Regodeigón) and AHN (Regodeigón 1550).
+1 NOTE Guía 2001 p. 43 (La Vega: Edreira, Jares, Meda) - docs/evidencias/guia-2001-astorga-veiga-p90.png
+1 NOTE Guía 2001 p. 46 (Puebla de Trives: Barrio, Sobrado) - docs/evidencias/guia-2001-astorga-trives-p93.png
+1 NOTE Guía 2001 p. 424 (Lalín: Sotolbongo) - docs/evidencias/guia-2001-lugo-lalin-p471.png
+1 NOTE ES.32083. APSM/1 (Xares) - docs/catalogo/xares-62245.xml
+1 NOTE ES.32063.AISS/1 (Sobrado de Trives) - docs/catalogo/sobrado-trives-61934.xml
+1 NOTE ES.36024.APSM/1 (Soutolongo, AHD Lugo) - docs/catalogo/soutolongo-63421.xml
+1 NOTE ES.36038.ACFI /1 (Subsistema Casa de Regodeigón, Archivo Malvar) - docs/catalogo/casa-regodeigon-1713898.xml
+1 NOTE ES.28079.AHN/3.2.2.684// (Regodeigón 1550, CLERO-SECULAR_REGULAR,Car.1560,15-16) - docs/catalogo/ahn-regodeigon-955038.xml
+0 @S24@ SOUR
+1 TITL Censo-Guía (AHPOU, AHN, Lugo) y Gaceta de Madrid (1896–1918) — Batundeira, solares históricos y Pereira Gayón
+1 NOTE Archival fonds and gazette context: Encomienda de la Batundeira (AHPOU 1537–1833), Laias, Bentraces, Santo Domingo de Ribadavia, Melón, Donsión, Marqués de Guimarey (1902) and Pereira Gayón (1896–1918).
+1 NOTE ES.32054.AHPO/155 (Encomienda de la Batundeira 1537–1833) - docs/catalogo/batundeira-288618.xml
+1 NOTE ES.32054.AHPO/175 (Laias, Santa Baia 1651–1726) - docs/catalogo/laias-288265.xml
+1 NOTE ES.32054.AHPO/97 (Pazo de Bentraces 1649–1786) - docs/catalogo/bentraces-286412.xml
+1 NOTE ES.32054.AHPO/139 (Convento de Santo Domingo de Ribadavia 1288–1834) - docs/catalogo/santo-domingo-ribadavia-709419.xml
+1 NOTE ES.28079.AHN/3.1.3.14.139// (Santo Domingo de Ribadavia 1393–1453) - docs/catalogo/ahn-santo-domingo-ribadavia-955039.xml
+1 NOTE ES.32054.AHPO/130 (Monasterio de Santa María de Melón 1113–1836) - docs/catalogo/melon-286411.xml
+1 NOTE ES.36024.APSMSE/1 (Donramiro y Donsión 1660–1967, Obispado de Lugo) - docs/catalogo/donsion-63465.xml
+1 NOTE Gaceta 24/12/1896 p. 1180 (BOE-A-1896-7447) - https://www.boe.es/datos/pdfs/BOE/1896/359/A01180-01180.pdf#page=1
+1 NOTE Gaceta 02/01/1897 p. 34 (BOE-A-1897-36) - https://www.boe.es/datos/pdfs/BOE/1897/002/A00034-00034.pdf#page=1
+1 NOTE Gaceta 12/01/1902 p. 163 (BOE-A-1902-372) - https://www.boe.es/datos/pdfs/BOE/1902/012/A00163-00164.pdf#page=1 - docs/evidencias/gaceta-1902-p163-guimarey.jpg
+1 NOTE Gaceta 16/12/1918 p. 998 (BOE-A-1918-7053) - https://www.boe.es/datos/pdfs/BOE/1918/350/A00996-00999.pdf#page=3 - docs/evidencias/gaceta-1918-p998-pereira.jpg
+0 @S25@ SOUR
+1 TITL Gaceta de Madrid (1865), BOE Salto de Velle (1964–1965) y Censo-Guía — Montederramo, San Clodio y Valladolid
+1 NOTE Historical context and archival fonds: 1865 Supreme Court anti-seigneurial ruling for Osmo, Navío and Cenlle; 6 remaining Salto de Velle BOE notices (Coles, Pereiro de Aguiar, La Peroja); Montederramo, San Clodio and Valladolid.
+1 NOTE Gaceta 14/04/1865 pp. 2-3 (BOE-A-1865-2828) - https://www.boe.es/datos/pdfs/BOE/1865/104/A00002-00003.pdf#page=1 - docs/evidencias/gaceta-1865-p2-osmo-navio.jpg
+1 NOTE BOE-A-1964-17643, 17838, 22417; BOE-A-1965-804, 5207, 7525 (Salto de Velle: Coles, Pereiro de Aguiar, La Peroja)
+1 NOTE ES.32054.AHPO/132 (Montederramo 1235–1835) - docs/catalogo/montederramo-288796.xml
+1 NOTE ES.28079.AHN/3.1.3.10.39// (Montederramo 1124–1821) - docs/catalogo/ahn-montederramo-955033.xml
+1 NOTE ES.32054.AHPO/134 (San Clodio 1218–1836) - docs/catalogo/san-clodio-288798.xml
+1 NOTE ES.28079.AHN/3.1.3.10.52// (San Clodio 1096–1835) - docs/catalogo/ahn-san-clodio-954719.xml
+1 NOTE ES.47186.ARCHV/11// (Chancillería de Valladolid 1395–1834) - docs/catalogo/valladolid-935554.xml
+0 @S26@ SOUR
+1 TITL Gaceta de Madrid (1852–1889) — Escribano Manuel Lucas Martínez (El Bollo) y demarcación notarial de Viana del Bollo y Valdeorras
+1 NOTE Attests Manuel Lucas Martínez as 'El escribano del Bollo' (26 Dec 1851) and traces El Bollo / Viana del Bollo notarial protocols (1866–1889) to AHPOU (ES.32054.AHPO/8).
+1 NOTE Gaceta 14/01/1852 p. 1 (BOE-A-1852-236) - https://www.boe.es/datos/pdfs/BOE/1852/6404/A00001-00002.pdf#page=1 - docs/evidencias/gaceta-1852-p1-manuel-lucas.jpg
+1 NOTE Gaceta 31/12/1866 p. 3 (BOE-A-1866-11268) - https://www.boe.es/datos/pdfs/BOE/1866/365/A00001-00004.pdf#page=3 - docs/evidencias/gaceta-1866-p3-bollo-vega.jpg
+1 NOTE Gaceta 28/02/1880 p. 540 & 09/07/1881 p. 74 (D. Urbano Vila Yáñez, Notario y Archivero de protocolos de Viana del Bollo); Gaceta 08/06/1889 p. 739 (BOE-A-1889-3704)
+0 @S27@ SOUR
+1 TITL Boletín Oficial del Estado (26 ene 1946) — Tarjeta de abastecimiento de Catalina Vega Alonso en Orense y homónimos descartados
+1 NOTE BOE Suppl. no. 26 (26 Jan 1946, p. 27, BOE-D-1946-1195) lists cancelled lost ration card OR. 468,966 (3rd cat.) for Catalina Vega Alonso in Orense; rules out namesakes.
+1 NOTE BOE-D-1946-1195 26/01/1946 p. 27 - https://www.boe.es/datos/pdfs/BOE/1946/026/D00001-00032.pdf#page=27 - docs/evidencias/boe-1946-p27-catalina-vega.jpg
+0 @S28@ SOUR
+1 TITL Censo-Guía (AHN, AHPOU), Gaceta de Madrid (1846–1923) y Parroquia de Velle (1936) — Rocas, Sobrado, VPM y Velle
+1 NOTE AHN San Pedro de Rocas (1007–1486), Celanova (0951–1821), Sobrado de Trives (1389), Catedral de Ourense (1272–1510); AHPOU Oseira (1155–1836); Gaceta (1846–1923); Parroquia de Velle (1936, p. 56: Pereira ca. 1672).
+1 NOTE ES.28079.AHN/3.1.3.3.46// (San Pedro de Rocas 1007–1486) - docs/catalogo/ahn-san-pedro-rocas-1001967.xml
+1 NOTE ES.28079.AHN/3.1.3.3.59// (Celanova 0951–1821) - docs/catalogo/ahn-celanova-1001286.xml
+1 NOTE ES.28079.AHN/3.2.2.62// (Sobrado de Trives 1389, Car.1566,16) - docs/catalogo/ahn-sobrado-trives-954720.xml
+1 NOTE ES.28079.AHN/3.2.1.23// (Catedral de Ourense 1272–1510) - docs/catalogo/ahn-catedral-ourense-955035.xml
+1 NOTE ES.32054.AHPO/133 (Oseira 1155–1836) - docs/catalogo/ahpo-oseira-288797.xml
+1 NOTE Gaceta 28/07/1846 p. 1 (BOE-A-1846-3459, Villar de Payo Muñiz) & 07/10/1858 p. 3 (BOE-A-1858-8455) - docs/evidencias/gaceta-1858-ourense-curatos.jpg
+1 NOTE Gaceta 26/06/1902 (BOE-A-1902-4836), 23/09/1902 (BOE-A-1902-6881), 26/09/1923 (BOE-A-1923-6840); excludes Servando Méndez García (BOE-A-1904-4754).
 0 TRLR

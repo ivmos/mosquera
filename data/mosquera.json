@@ -23,14 +23,19 @@
         "docs/evidencias/memorandum-p39.jpg",
         "docs/evidencias/memorandum-p49.jpg",
         "docs/evidencias/memorandum-p57.jpg",
+        "docs/evidencias/catalina-1885-nacimiento-anexo7.jpg",
         "docs/evidencias/catalina-1885-abuelos-maternos.jpg",
         "docs/evidencias/xares-1820-bautismo.jpg",
         "docs/evidencias/xares-1844-matrimonio.jpg",
         "docs/evidencias/xares-1872-vecindad.jpg",
+        "docs/evidencias/xares-1872-defuncion-anexo42.jpg",
         "docs/evidencias/xares-anexo44-detalle.png",
         "docs/evidencias/xares-1883-margen.jpg",
         "docs/evidencias/xares-1883-nombre.jpg",
         "docs/evidencias/xares-1883-filiacion.jpg",
+        "docs/evidencias/xares-1880-firma-francisco-vega.jpg",
+        "docs/evidencias/xares-1880-cuentas-doc14.jpg",
+        "docs/evidencias/xares-1889-recibo-doc12.jpg",
         "docs/evidencias/las-p33.jpg",
         "docs/evidencias/las-p34.jpg",
         "docs/evidencias/las-p35.jpg",
@@ -44,6 +49,15 @@
         "docs/evidencias/las-p60.jpg",
         "docs/evidencias/las-anexo56.jpg",
         "docs/evidencias/las-anexo57.jpg",
+        "docs/evidencias/las-1720-boda-anexo60.jpg",
+        "docs/evidencias/las-1765-defuncion-anexo58.jpg",
+        "docs/evidencias/las-1769-funerales-anexo59.jpg",
+        "docs/evidencias/vilar-1771-catelina-anexo61.jpg",
+        "docs/evidencias/vilar-1779-nicolas-anexo63.jpg",
+        "docs/evidencias/vilar-1810-1811-anexo64.jpg",
+        "docs/evidencias/vilar-1819-anexo65.jpg",
+        "docs/evidencias/ourense-1937-albino-sanjuan-anexo1.jpg",
+        "docs/evidencias/xares-1911-albino-sanjuan-anexo3.jpg",
         "docs/evidencias/jesus-p12.jpg",
         "docs/evidencias/jesus-p14.jpg",
         "docs/evidencias/jesus-p32.jpg",
@@ -144,7 +158,7 @@
         "notes": "Identifies Juan María Fernández Lorenzo as the unnamed officer in Albino’s account. Same researcher as S3 and S17."
       }
     ],
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "context_sources": [
       {
         "id": "S7",
@@ -598,6 +612,574 @@
             "file": "docs/catalogo/ahpo-602947.xml"
           }
         ]
+      },
+      {
+        "id": "S19",
+        "title": "Gaceta de Madrid (1857, 1922) y bibliografía sobre A Batundeira y Banca Romero",
+        "scope": "Historical context and official notices. Documents the 1857 disentailed foral rents of the Encomienda de la Batundeira (Order of Alcántara) and Granja de Velle, and the 1922 Ponferrada criminal edict on Pedro Romero y Hermanos. Does not yet link the 1857 rents to the 1920 sellers or verify individual Ourense bank accounts.",
+        "records": [
+          {
+            "date": "13/07/1857",
+            "page": "3",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1857/1651/A00002-00003.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1857-p3-batundeira.jpg"
+          },
+          {
+            "date": "27/04/1922",
+            "page": "Anexo 2, p. 375",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1922/117/D00369-00376.pdf#page=7",
+            "excerpt": "docs/evidencias/gaceta-1922-p375-romero.jpg"
+          },
+          {
+            "title": "Ramón Otero Pedrayo, Notas para la historia de la Encomienda de la Batundeira de la Orden de Alcántara en el contorno de Orense (Cuadernos de Estudios Gallegos, 16/49, 1961, pp. 255–257)",
+            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=5460809"
+          },
+          {
+            "title": "Rodrigo Pousa Diéguez, El señorío de la Orden de Alcántara en Galicia: la encomienda de A Batundeira (siglos XV-XVIII) (Boletín Avriense, 46, 2016, pp. 203–225)",
+            "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=6621012"
+          }
+        ]
+      },
+      {
+        "id": "S20",
+        "title": "Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía de Archivos — Diócesis de Ourense y Tui-Vigo",
+        "scope": "Archival inventory and catalogue entries only. Establishes pre-1771 register start dates for San Miguel de Vilar de Rei (1663) versus Santa María de Cenlle (1852), San Martiño de Beariz (1650) and Santa Eugenia de Eiras (1607) in San Amaro, and the Fondo Curia collection in Tui-Vigo. Individual parish books and the 1763 Regodeigón case remain unchecked.",
+        "records": [
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 559 (Cenlle, Osmo, Vilar de Rei)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606",
+            "excerpt": "docs/evidencias/guia-2001-cenlle-p559.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 564 (Orense: Belle/Velle 1604, Ceboliño 1789, Seixalvo 1597)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=611",
+            "excerpt": "docs/evidencias/guia-2001-ourense-velle-p611.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 566 (San Amaro: Beariz, Eiras, Las, Navío, Salamonde)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=613",
+            "excerpt": "docs/evidencias/guia-2001-san-amaro-p566.png"
+          },
+          {
+            "title": "Archivo Diocesano de Ourense",
+            "reference": "ES.32054.AHDO",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1613142",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1613142",
+            "file": "docs/catalogo/ahdou-1613142.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de San Miguel, Villar de Rey (Cenlle-Xubín, Orense)",
+            "reference": "ES.32025. APSM/1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61779",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61779",
+            "file": "docs/catalogo/vilar-de-rei-61779.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de Santa Eugenia, Eiras (San Amaro, Orense)",
+            "reference": "ES.32074. APSE/1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62071",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=62071",
+            "file": "docs/catalogo/eiras-62071.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de Santa Marta, Velle, Orense",
+            "reference": "ES.32054. APSM/1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61601",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61601",
+            "file": "docs/catalogo/velle-61601.xml"
+          },
+          {
+            "title": "Archivo Histórico Diocesano de Tui-Vigo",
+            "reference": "ES.36055.AHDT-V/1",
+            "dates": "1565/1954",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=651411",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=651411",
+            "file": "docs/catalogo/tui-651411.xml"
+          }
+        ]
+      },
+      {
+        "id": "S21",
+        "title": "Boletín Oficial del Estado (1942–1962) — Albino Sanjuán Rodríguez y Albino Sanjuán Mosquera",
+        "scope": "Official competitive-exam, teaching-roll and police-appointment records documenting the national teaching career of Albino Sanjuán Rodríguez (1941–1962) and the transition of his son Albino Sanjuán Mosquera from National Primary Schoolteacher (1958 exam) to Subinspector of the Second Class, Cuerpo General de Policía (1962).",
+        "records": [
+          {
+            "date": "29/06/1942",
+            "page": "4644",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9",
+            "excerpt": "docs/evidencias/boe-1942-p4644-albino.jpg"
+          },
+          {
+            "date": "12/02/1944",
+            "page": "1276",
+            "reference": "BOE-A-1944-1576",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17"
+          },
+          {
+            "date": "18/08/1944",
+            "page": "6272",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8"
+          },
+          {
+            "date": "11/09/1946",
+            "page": "6850",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5",
+            "excerpt": "docs/evidencias/boe-1946-p6850-albino.jpg"
+          },
+          {
+            "date": "12/04/1962",
+            "page": "4927",
+            "reference": "BOE-A-1962-7351",
+            "url": "https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1962-p4927-albino.jpg"
+          },
+          {
+            "date": "06/06/1962",
+            "page": "7711",
+            "reference": "BOE-A-1962-12154",
+            "url": "https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4",
+            "excerpt": "docs/evidencias/boe-1962-p7711-albino.jpg"
+          },
+          {
+            "date": "06/06/1962",
+            "page": "7715",
+            "reference": "BOE-A-1962-12154",
+            "url": "https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=8",
+            "excerpt": "docs/evidencias/boe-1962-p7715-albino.jpg"
+          },
+          {
+            "date": "20/12/1962",
+            "page": "17998",
+            "reference": "BOE-A-1962-25088",
+            "url": "https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1",
+            "excerpt": "docs/evidencias/boe-1962-p17998-albino.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S22",
+        "title": "Gazeta y Gaceta de Madrid (1800–1865) — Contexto de Osmo, Pazo de Dés (Gil de Taboada), San Ciprián de Las y Eiras",
+        "scope": "Official gazette context and collateral biographies: 1800 retirement of Juan Manuel de Toubes y Acevedo (Osmo); 1805 Navy Ministry appointment and 1810 necrology (d. 19 Feb 1810) of Frey Francisco Gil de Taboada y Lemos and 1816 retirement of Felipe Gil Taboada, Count of Taboada (Pazo de Dés); 1849 priest appointment and 1865 acquittal naming Fernández Mosquera residents in San Ciprián de Las (kinship unproven); and 1861 priest appointment of Benito Rivera Montero to Eiras.",
+        "records": [
+          {
+            "date": "05/08/1800",
+            "page": "708",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1800/062/A00707-00709.pdf#page=2",
+            "excerpt": "docs/evidencias/gazeta-1800-p708-toubes.jpg"
+          },
+          {
+            "date": "08/02/1805",
+            "page": "131",
+            "reference": "BOE-A-1805-61",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1805/012/A00131-00131.pdf#page=1",
+            "excerpt": "docs/evidencias/gazeta-1805-p131-gil.jpg"
+          },
+          {
+            "date": "09/03/1810",
+            "page": "289–290",
+            "reference": "BOE-A-1810-321",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1810/068/A00289-00290.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1810-p289-gil.jpg"
+          },
+          {
+            "date": "08/06/1816",
+            "page": "608",
+            "reference": "BOE-A-1816-395",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1816/072/A00608-00608.pdf#page=1"
+          },
+          {
+            "date": "12/03/1849",
+            "page": "1",
+            "reference": "BOE-A-1849-1073",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1849/5294/A00001-00002.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1849-p1-las.jpg"
+          },
+          {
+            "date": "17/12/1861",
+            "page": "1",
+            "reference": "BOE-A-1861-10797",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1"
+          },
+          {
+            "date": "26/04/1865",
+            "page": "4",
+            "reference": "BOE-A-1865-3136",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1865/116/A00003-00004.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1865-p4-las.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S23",
+        "title": "Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía de Archivos — Astorga, Lugo (Soutolongo), Archivo Malvar y AHN (Regodeigón)",
+        "scope": "Archival inventory and catalogue entries. Documents parish tables for Astorga (Jares 1583, Edreira 1715, Sobrado de Trives 1677) and Lugo (blank Sotolbongo entry vs. 2003 Censo-Guía deposit in AHD Lugo from 1600), plus primary Regodeigón holdings at Fundación Malvar (Subsistema Casa de Regodeigón) and Archivo Histórico Nacional (CLERO-SECULAR_REGULAR,Car.1560,15-16, 1550).",
+        "records": [
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Astorga, p. 43 (La Vega: Edreira, Jares, Meda)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90",
+            "excerpt": "docs/evidencias/guia-2001-astorga-veiga-p90.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Astorga, p. 46 (Puebla de Trives: Barrio, Sobrado de Trives)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93",
+            "excerpt": "docs/evidencias/guia-2001-astorga-trives-p93.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Lugo, p. 424 (Lalín: Sotolbongo)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=471",
+            "excerpt": "docs/evidencias/guia-2001-lugo-lalin-p471.png"
+          },
+          {
+            "title": "Archivo de la Iglesia de Santa María, Jares (La Vega / A Veiga, Orense)",
+            "reference": "ES.32083. APSM/1",
+            "dates": "1504",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62245",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=62245",
+            "file": "docs/catalogo/xares-62245.xml"
+          },
+          {
+            "title": "Archivo de la Iglesia de San Salvador, Sobrado (Puebla de Trives, Orense)",
+            "reference": "ES.32063.AISS/1",
+            "dates": "1649",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61934",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61934",
+            "file": "docs/catalogo/sobrado-trives-61934.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de Santa María, Soutolongo (Lalín) — D: Archivo Diocesano de Lugo",
+            "reference": "ES.36024.APSM/1",
+            "dates": "1600",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=63421",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=63421",
+            "file": "docs/catalogo/soutolongo-63421.xml"
+          },
+          {
+            "title": "Subsistema Casa de Regodeigón — Archivo Malvar / Fundación Malvar (Pontevedra)",
+            "reference": "ES.36038.ACFI /1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1713898",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1713898",
+            "file": "docs/catalogo/casa-regodeigon-1713898.xml"
+          },
+          {
+            "title": "Iglesia de San Cristóbal (Regodeigón, Ribadavia) — Archivo Histórico Nacional (CLERO-SECULAR_REGULAR,Car.1560,15-16)",
+            "reference": "ES.28079.AHN/3.2.2.684//",
+            "dates": "1550/1550",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955038",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955038",
+            "file": "docs/catalogo/ahn-regodeigon-955038.xml"
+          }
+        ]
+      },
+      {
+        "id": "S24",
+        "title": "Censo-Guía de Archivos (AHPOU, AHN, Lugo) y Gaceta de Madrid (1896–1918) — Encomienda de la Batundeira, solares históricos y entorno Pereira Gayón",
+        "scope": "Archival fonds descriptions and official gazette context: AHPOU fonds for Encomienda de la Batundeira (1537–1833), Laias (1651–1726), Pazo de Bentraces (1649–1786), Santo Domingo de Ribadavia (1288–1834) and Melón (1113–1836); AHN Santo Domingo de Ribadavia (1393–1453); Lugo diocese deposit for Donsión/Pazo de Bergazos (1660–1967); 1902 Gaceta succession of Marqués de Guimarey; and 1896–1918 Gaceta pension notices for the Ourense Pereira Gayón surname group (exact kinship to César Pereira Gayón unverified).",
+        "records": [
+          {
+            "title": "Encomienda de la Batundeira (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/155",
+            "dates": "1537/1833",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288618",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288618",
+            "file": "docs/catalogo/batundeira-288618.xml"
+          },
+          {
+            "title": "Laias, Santa Baia (Cenlle, Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/175",
+            "dates": "1651/1726",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288265",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288265",
+            "file": "docs/catalogo/laias-288265.xml"
+          },
+          {
+            "title": "Pazo de Bentraces — AHPOU",
+            "reference": "ES.32054.AHPO/97",
+            "dates": "1649/1786",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=286412",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=286412",
+            "file": "docs/catalogo/bentraces-286412.xml"
+          },
+          {
+            "title": "Convento de Santo Domingo de Ribadavia (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/139",
+            "dates": "1288/1834",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=709419",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=709419",
+            "file": "docs/catalogo/santo-domingo-ribadavia-709419.xml"
+          },
+          {
+            "title": "Convento de Santo Domingo de Ribadavia — AHN (CLERO-SECULAR_REGULAR,Car.1560,N.17; Car.1562,N.17)",
+            "reference": "ES.28079.AHN/3.1.3.14.139//",
+            "dates": "1393/1453",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955039",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955039",
+            "file": "docs/catalogo/ahn-santo-domingo-ribadavia-955039.xml"
+          },
+          {
+            "title": "Monasterio de Santa María de Melón (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/130",
+            "dates": "1113/1836",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=286411",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=286411",
+            "file": "docs/catalogo/melon-286411.xml"
+          },
+          {
+            "title": "Parroquias de Santa María, Donramiro y Santa Eulalia, Donsión (Lalín) — D: Obispado de Lugo",
+            "reference": "ES.36024.APSMSE/1",
+            "dates": "1660/1967",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=63465",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=63465",
+            "file": "docs/catalogo/donsion-63465.xml"
+          },
+          {
+            "date": "24/12/1896",
+            "page": "1180",
+            "reference": "BOE-A-1896-7447",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1896/359/A01180-01180.pdf#page=1"
+          },
+          {
+            "date": "02/01/1897",
+            "page": "34",
+            "reference": "BOE-A-1897-36",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1897/002/A00034-00034.pdf#page=1"
+          },
+          {
+            "date": "12/01/1902",
+            "page": "163",
+            "reference": "BOE-A-1902-372",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1902/012/A00163-00164.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1902-p163-guimarey.jpg"
+          },
+          {
+            "date": "16/12/1918",
+            "page": "998",
+            "reference": "BOE-A-1918-7053",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1918/350/A00996-00999.pdf#page=3",
+            "excerpt": "docs/evidencias/gaceta-1918-p998-pereira.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S25",
+        "title": "Gaceta de Madrid (1865), BOE Salto de Velle (1964–1965) y Censo-Guía — Montederramo, San Clodio y Chancillería de Valladolid",
+        "scope": "Historical context and archival catalogue entries: 1865 Supreme Court anti-seigneurial ruling for San Miguel de Osmo (Riobó), San Félix de Navío and Santa María de Cenlle against the Marqués de Camarasa / Conde de Ribadavia; remaining six 1964–1965 Salto de Velle BOE expropriation notices (Coles, Pereiro de Aguiar, La Peroja — completing the 12-notice audit with zero Mosquera Vega expropriations); and Censo-Guía fonds for Montederramo, San Clodio and Real Chancillería de Valladolid.",
+        "records": [
+          {
+            "date": "14/04/1865",
+            "page": "2–3",
+            "reference": "BOE-A-1865-2828",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1865/104/A00002-00003.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1865-p2-osmo-navio.jpg"
+          },
+          {
+            "date": "01/10/1964",
+            "page": "12887–12888",
+            "reference": "BOE-A-1964-17643",
+            "url": "https://www.boe.es/boe/dias/1964/10/01/pdfs/A12887-12888.pdf#page=1"
+          },
+          {
+            "date": "21/10/1964",
+            "page": "13732",
+            "reference": "BOE-A-1964-17838",
+            "url": "https://www.boe.es/boe/dias/1964/10/21/pdfs/A13732-13732.pdf#page=1"
+          },
+          {
+            "date": "04/12/1964",
+            "page": "16121",
+            "reference": "BOE-A-1964-22417",
+            "url": "https://www.boe.es/boe/dias/1964/12/04/pdfs/A16121-16121.pdf#page=1"
+          },
+          {
+            "date": "05/01/1965",
+            "page": "216–217",
+            "reference": "BOE-A-1965-804",
+            "url": "https://www.boe.es/boe/dias/1965/01/05/pdfs/A00216-00217.pdf#page=1"
+          },
+          {
+            "date": "15/03/1965",
+            "page": "3965",
+            "reference": "BOE-A-1965-5207",
+            "url": "https://www.boe.es/boe/dias/1965/03/15/pdfs/A03965-03965.pdf#page=1"
+          },
+          {
+            "date": "15/04/1965",
+            "page": "5594",
+            "reference": "BOE-A-1965-7525",
+            "url": "https://www.boe.es/boe/dias/1965/04/15/pdfs/A05594-05594.pdf#page=1"
+          },
+          {
+            "title": "Monasterio de Santa María de Montederramo (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/132",
+            "dates": "1235/1835",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288796",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288796",
+            "file": "docs/catalogo/montederramo-288796.xml"
+          },
+          {
+            "title": "Monasterio de Santa María de Montederramo — AHN",
+            "reference": "ES.28079.AHN/3.1.3.10.39//",
+            "dates": "1124/1821",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955033",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955033",
+            "file": "docs/catalogo/ahn-montederramo-955033.xml"
+          },
+          {
+            "title": "Monasterio de San Clodio del Ribeiro de Avia (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/134",
+            "dates": "1218/1836",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288798",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288798",
+            "file": "docs/catalogo/san-clodio-288798.xml"
+          },
+          {
+            "title": "Monasterio de Santa María de San Clodio do Ribeiro — AHN",
+            "reference": "ES.28079.AHN/3.1.3.10.52//",
+            "dates": "1096/1835",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=954719",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=954719",
+            "file": "docs/catalogo/ahn-san-clodio-954719.xml"
+          },
+          {
+            "title": "Real Audiencia y Chancillería de Valladolid",
+            "reference": "ES.47186.ARCHV/11//",
+            "dates": "1395/1834",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=935554",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=935554",
+            "file": "docs/catalogo/valladolid-935554.xml"
+          }
+        ]
+      },
+      {
+        "id": "S26",
+        "title": "Gaceta de Madrid (1852–1889) — Escribano Manuel Lucas Martínez (El Bollo) y demarcación notarial de Viana del Bollo y Valdeorras",
+        "scope": "Primary attestation of notary Manuel Lucas Martínez signing as 'El escribano del Bollo' under Viana del Bollo on 26 Dec 1851 (10 months before Juan Antonio Vega's death), plus the 1866–1889 notarial demarcation and archivist appointments tracing El Bollo protocols to Viana do Bolo and AHPOU (ES.32054.AHPO/8).",
+        "records": [
+          {
+            "date": "14/01/1852",
+            "page": "1",
+            "reference": "BOE-A-1852-236",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1852/6404/A00001-00002.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1852-p1-manuel-lucas.jpg"
+          },
+          {
+            "date": "31/12/1866",
+            "page": "3",
+            "reference": "BOE-A-1866-11268",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1866/365/A00001-00004.pdf#page=3",
+            "excerpt": "docs/evidencias/gaceta-1866-p3-bollo-vega.jpg"
+          },
+          {
+            "date": "28/02/1880",
+            "page": "540",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1880/059/A00540-00540.pdf#page=1"
+          },
+          {
+            "date": "09/07/1881",
+            "page": "74",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1881/190/A00074-00074.pdf#page=1"
+          },
+          {
+            "date": "08/06/1889",
+            "page": "739",
+            "reference": "BOE-A-1889-3704",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1889/159/A00737-00742.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "id": "S27",
+        "title": "Boletín Oficial del Estado (26 ene 1946) — Tarjeta de abastecimiento de Catalina Vega Alonso en Orense y homónimos descartados",
+        "scope": "Official postwar ration-card cancellation notice (BOE Suppl. no. 26, 26 Jan 1946, p. 27, BOE-D-1946-1195) listing Catalina Vega Alonso in Orense (Series OR., no. 468,966, 3rd category), plus excluded BOE/Gaceta namesakes for Catalina Vega Vea (1946), Gabriel Mosquera López of Santiso/Arzúa (1905–1906), Sebastián Mosquera Vega (1944), and Ramón Mosquera López (1898).",
+        "records": [
+          {
+            "date": "26/01/1946",
+            "page": "27",
+            "reference": "BOE-D-1946-1195",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1946/026/D00001-00032.pdf#page=27",
+            "excerpt": "docs/evidencias/boe-1946-p27-catalina-vega.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S28",
+        "title": "Censo-Guía (AHN, AHPOU), Gaceta de Madrid (1846–1923) y Parroquia de Velle (1936) — San Pedro de Rocas, Sobrado de Trives, Villar de Payo Muñiz y Velle",
+        "scope": "State archival fonds and official gazette context: AHN fonds for Monasterio de San Pedro de Rocas (1007–1486, covering the 1481 Batundeira lease cited in PDF p. 17), Celanova (0951–1821), Sobrado de Trives (1389) and Catedral de Ourense (1272–1510); AHPOU Monasterio de Oseira (1155–1836); Gaceta de Madrid notices for Villar de Payo Muñiz (1846, 1849, 1858 alongside Santa Marta de Velle and Buen Jesús del Ceboliño), Casa de Bentraces in Ribadavia (1902), Francisco Trabazos Mosquera in Velle (1902, kinship unproven), San Pedro de Rocas monument decree (1923), and exclusion of Oviedo namesake Servando Méndez García (1904); plus Seminario de Estudos Galegos monograph Parroquia de Velle (May 1936, p. 56) attesting a Pereira family at A Batundeira ca. 1672.",
+        "records": [
+          {
+            "title": "Monasterio de San Pedro de Rocas. Benedictinos — AHN (CLERO-SECULAR_REGULAR,Car.1565-1566; SIGIL-SELLO,C.13)",
+            "reference": "ES.28079.AHN/3.1.3.3.46//",
+            "dates": "1007/1486",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1001967",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1001967",
+            "file": "docs/catalogo/ahn-san-pedro-rocas-1001967.xml"
+          },
+          {
+            "title": "Monasterio de San Salvador de Celanova. Benedictinos — AHN",
+            "reference": "ES.28079.AHN/3.1.3.3.59//",
+            "dates": "0951/1821",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1001286",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1001286",
+            "file": "docs/catalogo/ahn-celanova-1001286.xml"
+          },
+          {
+            "title": "Iglesia de San Salvador de Sobrado de Tribes (Ourense) — AHN (CLERO-SECULAR_REGULAR,Car.1566,16)",
+            "reference": "ES.28079.AHN/3.2.2.62//",
+            "dates": "1389",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=954720",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=954720",
+            "file": "docs/catalogo/ahn-sobrado-trives-954720.xml"
+          },
+          {
+            "title": "Catedral de Ourense — AHN (CLERO-SECULAR_REGULAR,Car.1507,16-17)",
+            "reference": "ES.28079.AHN/3.2.1.23//",
+            "dates": "1272/1510",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955035",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955035",
+            "file": "docs/catalogo/ahn-catedral-ourense-955035.xml"
+          },
+          {
+            "title": "Monasterio de Santa María la Real de Oseira (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/133",
+            "dates": "1155/1836",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288797",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288797",
+            "file": "docs/catalogo/ahpo-oseira-288797.xml"
+          },
+          {
+            "date": "28/07/1846",
+            "page": "1",
+            "reference": "BOE-A-1846-3459",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1846/4335/A00001-00001.pdf#page=1"
+          },
+          {
+            "date": "07/10/1858",
+            "page": "3",
+            "reference": "BOE-A-1858-8455",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1858/280/A00003-00003.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1858-ourense-curatos.jpg"
+          },
+          {
+            "date": "26/06/1902",
+            "page": "1297–1301",
+            "reference": "BOE-A-1902-4836",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1902/177/A01297-01301.pdf#page=1"
+          },
+          {
+            "date": "23/09/1902",
+            "page": "1261–1262",
+            "reference": "BOE-A-1902-6881",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1902/266/A01261-01262.pdf#page=1"
+          },
+          {
+            "date": "26/09/1923",
+            "page": "1234",
+            "reference": "BOE-A-1923-6840",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1923/269/A01234-01234.pdf#page=1"
+          },
+          {
+            "title": "Florentino López Cuevillas, Vicente Fernández Hermida y Xoaquín Lorenzo Fernández, Parroquia de Velle (Seminario de Estudos Galegos, mayo de 1936; ed. facsímil Diputación de Ourense / Museo do Pobo Galego, 2005), pp. 3, 16, 26, 56"
+          }
+        ]
       }
     ]
   },
@@ -618,7 +1200,7 @@
         "date": "BEF 1720-05-08",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino.",
+      "notes": "Earliest documented paternal-line Mosquera ancestor. Recorded as 'Adrián Pérez Mosquera' in son Antonio's 1720 marriage record (Anexo p. 60); called 'Adrián Mosquera ¿Pérez?' by Albino. Albino inspected only Vilar de Rei vols. 14.17.2–14.17.4 starting in 1771 (PDF p. 45), leaving out vol. 14.17.1; the 2001 church archive guide (S20) dates Vilar de Rei baptisms to 1663 and marriages to 1667 (vs. 1852 for Santa María de Cenlle).",
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 47 (Book p. 168)",
@@ -669,7 +1251,7 @@
         "date": "1765-08-17",
         "place": "Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried with 11 priests attending.",
+      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried 17 Aug in the Capilla Mayor with 11 priests attending; two funeral services held 27 Oct 1765 (8 priests). Direct paleographic audit reads the priest's signature as 'Antonio Gómez y Losada' (not 'Gómez de Joga') and the 5th will witness as 'Francisco Castro' (not 'Prieto'). Original 1720 marriage folio (Anexo p. 60) is fol. 220.",
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 48 (Book p. 169)",
@@ -729,14 +1311,14 @@
       "generation": 1,
       "direct_line": true,
       "death": {
-        "date": "AFT 1720-05-08",
+        "date": "AFT 1720-05-15",
         "place": "Piñeiro, San Ciprián de Las, Ourense, Spain"
       },
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 86 (Anexo p. 60)"
       ],
-      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and marriage call her mother Rosa López."
+      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and 8 May 1720 marriage call her mother Rosa López. Direct reading of Anexo p. 60 (fol. 220) shows 'Rosa López' alive a week later on 15 May 1720 as marriage witness alongside newlyweds Antonio Pérez and Micaela Sobreira."
     },
     {
       "id": "I003",
@@ -758,10 +1340,11 @@
         "date": "1801-03-28",
         "place": "Iglesia de San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v).",
+      "notes": "Buried in the body of the church with 9 priests attending (Tomo 14.7.1, fol. 131-131v). On 2 Oct 1765, on the same folio as his father's death entry (Anexo p. 58), 'Manuel Mosquera' of Piñeiro witnessed the will of neighbor Manuel Rivera.",
       "sources": [
         "PDF pp. 37-38 (Book pp. 158-159)",
-        "PDF p. 48 (Book p. 169)"
+        "PDF p. 48 (Book p. 169)",
+        "PDF p. 83 (Anexo p. 58)"
       ]
     },
     {
@@ -1555,16 +2138,17 @@
       "direct_line": true,
       "birth": {
         "date": null,
-        "place": "San Martín de Beariz, San Amaro, Ourense, Spain"
+        "place": null
       },
       "death": {
         "date": "BEF 1921",
         "place": null
       },
-      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. According to Albino both parents died before Ramón visited Cuba. The upper bound follows from the subsequent return and land purchase in 1920. Exact date and place of death unknown.",
+      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. Birthplace unconfirmed between Santa Eugenia de Eiras and San Martín de Beariz (both in San Amaro): Jesús's 1871 baptism calls her 'procedente de la inmediata de San Martín de Beariz', Ramón's 1861 baptism lists her as 'de la misma vecindad [Eiras]' and her parents as natives of Eiras, and Jesús's 1871 civil record (PDF pp. 67–68) calls Benita and her parents natives and residents of Eiras. Both parishes have 17th-century registers in the 2001 guide (S20). According to Albino both parents died before Ramón visited Cuba; exact date and place of death unknown.",
       "sources": [
         "PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)",
-        "PDF pp. 15, 49 (Book pp. 12, 170)"
+        "PDF pp. 15, 49 (Book pp. 12, 170)",
+        "PDF pp. 67–68 (Anexos pp. 5–6)"
       ]
     },
     {
@@ -1752,7 +2336,7 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140). According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan at 3 PM, San Amaro no. 9, before judge D. Néstor José Tizón and secretary D. José Figueroa; declared and signed by father Gabriel Mosquera with witnesses D. Luis García Centeno and D. Urbano Figueroa Millán, Pbro., of San Félix de Navío) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140). According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
         "PDF p. 33 (Book p. 154)",
@@ -1787,10 +2371,11 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.",
+      "notes": "Original civil birth record (La Vega, Vol. 27, fol. 45, no. 197, Anexo p. 7; declared 9 Dec by merchant Francisco González, 32, of Santa Cristina) states 6 Dec 1885 at 7 AM (book p. 10 prints 13 Dec). Marginal note on Anexo p. 7 gives the exact Orense civil death register reference: Section 3, Book 112, page 483 (death 21 Aug 1963). BOE Suppl. no. 26 (26 Jan 1946, p. 27, BOE-D-1946-1195, S27) lists cancelled lost ration card OR. 468,966 (3rd cat.) for Catalina Vega Alonso in Orense. Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.",
       "sources": [
         "PDF pp. 13-15, 58 (Book pp. 10-12, 179)",
-        "PDF pp. 69-70 (Anexos pp. 7-8)"
+        "PDF pp. 69-70 (Anexos pp. 7-8)",
+        "S27"
       ]
     },
     {
@@ -1806,12 +2391,13 @@
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
       "occupation": "Carpintero",
-      "notes": "Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890. On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.",
+      "notes": "Baptised in Xares (Book 2, fol. 96). Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. Signed 'Fran.co Vega' on 12 Dec 1880 on a lease transferred 1 Jan 1886 to Benita Yáñez Vega (Anexo p. 51). Paid 80 reales for 15 days of church/cemetery work in Dec 1880–Jan 1881 (notebook p. 8v, Doc. no. 14, PDF p. 53; 29 Dec entry reads 20 reales, not '220 S', discrepancy 38). He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed receipt Doc. no. 12 (notebook p. 137, PDF p. 50) for four tegas, repaying four tegas and four maquilas in Aug 1890. On 12 May 1887 parish priest D. Florencio Sanjuán y Alonso (misread 'Monseo' on Book p. 172) recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.",
       "sources": [
         "PDF pp. 13, 49-59 (Book pp. 10, 170-180)",
         "PDF p. 57 (Book p. 178), notebook p. 63 verso, transcribed by Albino",
         "PDF pp. 69-70 (Anexos pp. 7-8)",
-        "PDF p. 71 (Anexo p. 22)"
+        "PDF p. 71 (Anexo p. 22)",
+        "PDF p. 79 (Anexo p. 51)"
       ]
     },
     {
@@ -2059,9 +2645,11 @@
         "date": "1975-01-05",
         "place": "Ourense, Spain"
       },
-      "occupation": "Maestro (schoolteacher)",
+      "occupation": "Maestro Nacional (national primary schoolteacher)",
+      "notes": "Civil birth record (La Vega, Vol. 47, fol. 153, PDF p. 66, Anexo p. 3): born 15 Sep 1911 at 15:00 in Jares (Xares), son of Francisco Sanjuán (28, native of Jares) and Ana Rodríguez (30, native of Porto, Zamora); paternal grandmother Manuela (native of Humoso, Viana do Bolo) and maternal grandparents Francisco Rodríguez (deceased) and Francisca (natives of Porto). Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4644; national roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía (Orense) to Quión, Touro (La Coruña) in BOE 11 Sep 1946, p. 6850; listed at roll no. 31,333 in Lugo in BOE 6 Jun 1962, p. 7715 (same resolution as his son).",
       "sources": [
-        "PDF pp. 9, 28, 49 (Book pp. 6, 25, 170)"
+        "PDF pp. 9, 28, 49, 66 (Book pp. 6, 25, 170, Anexo p. 3)",
+        "S21"
       ]
     },
     {
@@ -2080,11 +2668,12 @@
         "date": "2022-07-15",
         "place": "A Batundeira, Velle, Ourense, Spain"
       },
-      "occupation": "Inspector Jefe de la Brigada de Policía Judicial (Ourense)",
-      "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). First cousin of Ramón Mosquera López. Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
+      "occupation": "Maestro Nacional (1958); Inspector Jefe de la Brigada de Policía Judicial (Ourense)",
+      "notes": "Author of 'Memorandum de Antecedentes Familiares' (2004). Orense civil birth extract (Sec. 1, Vol. 107, fol. 280, Anexo p. 1, certified 2 Jan 1964) records birth 19 Jan 1937 in Orense. First cousin of Ramón Mosquera López. Documented in BOE first as National Primary Schoolteacher (1958 Orense exam, roll no. 4,063, BOE 6 Jun 1962, p. 7711, same resolution as his father), then admitted to Escuela General de Policía (no. 74, BOE 12 Apr 1962, p. 4927) and appointed Subinspector of the Second Class, Cuerpo General de Policía (30 Nov / BOE 20 Dec 1962, p. 17998). Died 15 Jul 2022 (exact 74th anniversary of grandfather Jesús Mosquera Seijo's death). Married María del Carmen Velo Domínguez; daughter María Belén Sanjuán Velo.",
       "sources": [
         "PDF pp. 1, 8, 49, 65 (Book pp. 1, 5, 170, Anexo p. 1)",
-        "S4 (deourense.com, laregion.es, boe.es)"
+        "S4 (deourense.com, laregion.es, boe.es)",
+        "S21"
       ]
     },
     {
@@ -2914,7 +3503,7 @@
         "date": "1872-02-22",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "notes": "Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 records burial, age 50 (51 by baptism). Book p. 180 treats this as the death date. The priest later paid for the funeral.",
+      "notes": "Baptised by D. Pedro Domínguez, Pbro., vicar in Requejo; godparents D. José Lorenzo (priest; Albino transcribed 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 (Book 3, fol. 89v, Anexo p. 42) records burial, age 50 (51 by baptism), noting 'no hizo testamento ni se funeró por ser pobre', followed by parish priest D. Florencio Sanjuán y Alonso's signed footnote: 'Nota: Este funeral se hizo luego á expensas del Párroco'. Book p. 180 treats 22 Feb as the death date.",
       "sources": [
         "PDF p. 58 (Book p. 179)",
         "PDF p. 72 (Anexo p. 41)",
@@ -2960,7 +3549,7 @@
         "date": "1852-11-29",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "notes": "Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry cites a will before Manuel Lucas Martínez of O Bolo. His son Juan was executor. Will not yet located. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Juan Antonio Vega Barrios on Book p. 181. His son’s 1872 burial entry refers to local residence. His daughter’s 1883 death record appears to describe both parents as natives of Jares (Xares). Birthplace unconfirmed.",
+      "notes": "Died at 5 a.m. of colic, aged 81 (birth 29 Nov 1770 to 28 Nov 1771 if exact). Burial entry (Anexo p. 44, margin 'cumplió el testam.to') cites a will before Manuel Lucas Martínez of O Bolo — officially attested as 'El escribano del Bollo' under Viana del Bollo on 26 Dec 1851 in Gaceta de Madrid 14 Jan 1852, p. 1 (BOE-A-1852-236, S26) — ordering 60 spoken and 5 votive masses; son Juan was executor. Will not yet located in Viana do Bolo protocols at AHPOU. Maternal surname Barrio inferred from Josefa Barrio. Albino writes Juan Antonio Vega Barrios on Book p. 181. His son’s 1872 burial entry refers to local residence. His daughter’s 1883 death record appears to describe both parents as natives of Jares (Xares). Birthplace unconfirmed.",
       "sources": [
         "PDF p. 58 (Book p. 179)",
         "PDF p. 72 (Anexo p. 41)",
@@ -2968,7 +3557,8 @@
         "PDF p. 75 (Anexo p. 44)",
         "PDF p. 60 (Book p. 181)",
         "PDF p. 74 (Anexo p. 42)",
-        "PDF p. 77 (Anexo p. 46)"
+        "PDF p. 77 (Anexo p. 46)",
+        "S26"
       ]
     },
     {
@@ -3475,8 +4065,8 @@
     },
     {
       "id": "VR03",
-      "name": "Carolina Mosquera Rodríguez",
-      "given_name": "Carolina",
+      "name": "Catelina Mosquera Rodríguez",
+      "given_name": "Catelina",
       "surname": "Mosquera Rodríguez",
       "sex": "F",
       "generation": 4,
@@ -3485,7 +4075,7 @@
         "date": "1771-11-27",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Three days old. Godparents Joseph and Carolina de Prado, siblings.",
+      "notes": "Three days old (fol. 2, signed by Manuel Benito Moreda y Puga). Both the margin and text clearly read 'Catelina' (18th-c. spelling of Catalina) for the child and godmother 'Catelina de Prado' (with her brother Joseph); Albino transcribed 'Carolina'.",
       "sources": [
         "PDF p. 45 (Book p. 166)",
         "PDF p. 85 (Anexo p. 61)"
@@ -3503,7 +4093,7 @@
         "date": "1774-03-13",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Three days old. Godfather Manuel Varela. Called Teresa in daughter Juana’s baptism.",
+      "notes": "Three days old. Original scan (Anexo p. 62) is Folio 5 recto (not 5v), officiated by D. Manuel de Beiga and signed by Manuel Benito Moreda y Puga; godfather D. Manuel Varela. Called Teresa in daughter Juana’s baptism.",
       "sources": [
         "PDF p. 46 (Book p. 167)",
         "PDF p. 87 (Anexo p. 62)",
@@ -3540,7 +4130,7 @@
         "date": "1779-09-21",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Three days old. Godfather Nicolás Rodríguez. The children’s baptisms name him as Nicolás Mosquera.",
+      "notes": "Three days old (fol. 14v). Direct paleographic reading of Anexo p. 63 reads the godfather as 'Nicolás Fr.z' (Nicolás Fernández, distinct from 'R.z' used for Rodríguez in the same entry; Albino read 'Nicolás Rodríguez'). The children’s baptisms name him as Nicolás Mosquera.",
       "sources": [
         "PDF p. 46 (Book p. 167)",
         "PDF p. 88 (Anexo p. 63)",
@@ -3637,13 +4227,13 @@
     },
     {
       "id": "VR13",
-      "name": "María Monrero",
+      "name": "María Romero",
       "given_name": "María",
-      "surname": "Monrero",
+      "surname": "Romero",
       "sex": "F",
       "generation": 3,
       "direct_line": false,
-      "notes": "Reading of surname uncertain. Compare both grandsons’ baptisms.",
+      "notes": "Direct paleographic check of both grandsons' baptisms signed by two different priests (Anexo p. 64, 1811, D. Juan Benito Domínguez; Anexo p. 65, 1819, fol. 227, D. Manuel Santa María y Braña, matching 'Tomasa Romero' on the same folio) clearly reads 'María Romero' (previously read 'Monrero'; discrepancy 37).",
       "sources": [
         "PDF p. 89 (Anexo p. 64)",
         "PDF p. 90 (Anexo p. 65)"
@@ -3661,7 +4251,7 @@
         "date": "1811-01-27",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Six days old at baptism. Baptised by assistant priest D. Andrés González, who had not entered it into the parish register; recorded and signed on 8 May 1811 by D. Juan Benito Domínguez.",
+      "notes": "Six days old at baptism. Godparents: Josef Cobelo (mozo) and his wife Ángela Vázquez. Baptised by assistant priest D. Andrés González, who had not entered it into the parish register; recorded and signed on 8 May 1811 by D. Juan Benito Domínguez.",
       "sources": [
         "PDF p. 89 (Anexo p. 64)"
       ]
@@ -3682,7 +4272,7 @@
         "date": "1819-06-21",
         "place": "San Miguel de Vilar de Rey, Cenlle, Ourense, Spain"
       },
-      "notes": "Fol. 221. San Miguel de Villar de Rey is described as an annex of Santa María de Cenlle.",
+      "notes": "Fol. 227 (also read 221), signed by D. Manuel Santa María y Braña. Godparents: Luis Antonio Olibeyra [Oliveira] and his wife María Ángela Pérez. San Miguel de Villar de Rey is described as an annex of Santa María de Cenlle.",
       "sources": [
         "PDF p. 90 (Anexo p. 65)"
       ]
