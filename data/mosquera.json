@@ -939,6 +939,96 @@
             "excerpt": "docs/evidencias/gaceta-1918-p998-pereira.jpg"
           }
         ]
+      },
+      {
+        "id": "S25",
+        "title": "Gaceta de Madrid (1865), BOE Salto de Velle (1964–1965) y Censo-Guía — Montederramo, San Clodio y Chancillería de Valladolid",
+        "scope": "Historical context and archival catalogue entries: 1865 Supreme Court anti-seigneurial ruling for San Miguel de Osmo (Riobó), San Félix de Navío and Santa María de Cenlle against the Marqués de Camarasa / Conde de Ribadavia; remaining six 1964–1965 Salto de Velle BOE expropriation notices (Coles, Pereiro de Aguiar, La Peroja — completing the 12-notice audit with zero Mosquera Vega expropriations); and Censo-Guía fonds for Montederramo, San Clodio and Real Chancillería de Valladolid.",
+        "records": [
+          {
+            "date": "14/04/1865",
+            "page": "2–3",
+            "reference": "BOE-A-1865-2828",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1865/104/A00002-00003.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1865-p2-osmo-navio.jpg"
+          },
+          {
+            "date": "01/10/1964",
+            "page": "12887–12888",
+            "reference": "BOE-A-1964-17643",
+            "url": "https://www.boe.es/boe/dias/1964/10/01/pdfs/A12887-12888.pdf#page=1"
+          },
+          {
+            "date": "21/10/1964",
+            "page": "13732",
+            "reference": "BOE-A-1964-17838",
+            "url": "https://www.boe.es/boe/dias/1964/10/21/pdfs/A13732-13732.pdf#page=1"
+          },
+          {
+            "date": "04/12/1964",
+            "page": "16121",
+            "reference": "BOE-A-1964-22417",
+            "url": "https://www.boe.es/boe/dias/1964/12/04/pdfs/A16121-16121.pdf#page=1"
+          },
+          {
+            "date": "05/01/1965",
+            "page": "216–217",
+            "reference": "BOE-A-1965-804",
+            "url": "https://www.boe.es/boe/dias/1965/01/05/pdfs/A00216-00217.pdf#page=1"
+          },
+          {
+            "date": "15/03/1965",
+            "page": "3965",
+            "reference": "BOE-A-1965-5207",
+            "url": "https://www.boe.es/boe/dias/1965/03/15/pdfs/A03965-03965.pdf#page=1"
+          },
+          {
+            "date": "15/04/1965",
+            "page": "5594",
+            "reference": "BOE-A-1965-7525",
+            "url": "https://www.boe.es/boe/dias/1965/04/15/pdfs/A05594-05594.pdf#page=1"
+          },
+          {
+            "title": "Monasterio de Santa María de Montederramo (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/132",
+            "dates": "1235/1835",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288796",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288796",
+            "file": "docs/catalogo/montederramo-288796.xml"
+          },
+          {
+            "title": "Monasterio de Santa María de Montederramo — AHN",
+            "reference": "ES.28079.AHN/3.1.3.10.39//",
+            "dates": "1124/1821",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955033",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955033",
+            "file": "docs/catalogo/ahn-montederramo-955033.xml"
+          },
+          {
+            "title": "Monasterio de San Clodio del Ribeiro de Avia (Ourense) — AHPOU",
+            "reference": "ES.32054.AHPO/134",
+            "dates": "1218/1836",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=288798",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=288798",
+            "file": "docs/catalogo/san-clodio-288798.xml"
+          },
+          {
+            "title": "Monasterio de Santa María de San Clodio do Ribeiro — AHN",
+            "reference": "ES.28079.AHN/3.1.3.10.52//",
+            "dates": "1096/1835",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=954719",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=954719",
+            "file": "docs/catalogo/ahn-san-clodio-954719.xml"
+          },
+          {
+            "title": "Real Audiencia y Chancillería de Valladolid",
+            "reference": "ES.47186.ARCHV/11//",
+            "dates": "1395/1834",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=935554",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=935554",
+            "file": "docs/catalogo/valladolid-935554.xml"
+          }
+        ]
       }
     ]
   },
