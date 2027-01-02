@@ -28,29 +28,6 @@ If her age was given in completed years, the calculated birth interval runs from
 
 All three images are visual transcripts rendered from the text published by *Esquelas de Galicia* (S4), rather than direct webpage screenshots. The entry numbers and original links allow direct comparison with the source.
 
-## Albino Sanjuán Rodríguez and Albino Sanjuán Mosquera in the BOE
-
-**Father and son in the same national schoolteachers’ resolution (6 June 1962).** Official notices in the *Boletín Oficial del Estado* (S21) document the teaching career of **Albino Sanjuán Rodríguez** (1911–1975, husband of Jesusa Mosquera Vega) and the dual career of his son **Albino Sanjuán Mosquera** (1937–2022, author of the *Memorandum*), first as a **National Primary Schoolteacher** (1958 examination) and from 1962 in the **Cuerpo General de Policía**.
-
-| Date and BOE | Excerpt | Person and official record |
-|---|---|---|
-| [29 Jun 1942, p. 4644](https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9) | [p. 4644](boe-1942-p4644-albino.jpg) | **Albino Sanjuán Rodríguez.** Order of 23 Jun 1942: passed at **no. 21** before the Orense Teachers’ Board (19 May 1941 competitive examination). |
-| [12 Feb 1944, p. 1276](https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17) | — | **Albino Sanjuán Rodríguez.** `BOE-A-1944-1576`: **no. 1,013** on the provisional national list of successful candidates from the 1941 examination. |
-| [18 Aug 1944, p. 6272](https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8) | — | **Albino Sanjuán Rodríguez.** **No. 1,015** on the final national list (Orense Board, no. 21, average score **9.85**). |
-| [11 Sep 1946, p. 6850](https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5) | [p. 6850](boe-1946-p6850-albino.jpg) | **Albino Sanjuán Rodríguez.** Roll no. 1,015 (1941 exam), transferring from **Junquera de Ambía (Orense)**, provisional posting to **U. de Quión, municipality of Touro (La Coruña)**. |
-| [12 Apr 1962, p. 4927](https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1) | [p. 4927](boe-1962-p4927-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-7351`: passed at **no. 74** (score 3.20, among 106 successful candidates) for admission to the **Escuela General de Policía** (Orders of 15 Mar 1961 and 3 Jan 1962). |
-| [6 Jun 1962, p. 7711](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [p. 7711](boe-1962-p7711-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-12154` (National Primary Teachers): promoted to 23,880 pesetas as **no. 4,063, 1958 examination, Orense** (vacancy of 1 Apr 1962). |
-| [6 Jun 1962, p. 7715](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=8) | [p. 7715](boe-1962-p7715-albino.jpg) | **Albino Sanjuán Rodríguez.** Same resolution (`BOE-A-1962-12154`): promoted to 27,600 pesetas as **no. 31,333, Lugo** (vacancy of 22 Apr 1962). |
-| [20 Dec 1962, p. 17998](https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1) | [p. 17998](boe-1962-p17998-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-25088` (Resolution of 30 Nov 1962): permanently appointed **Subinspector of the Second Class, Cuerpo General de Policía**, upon completing his studies at the Escuela General de Policía. |
-
-| National Teaching Roll (`BOE` 6 Jun 1962, p. 7711) | Police Appointment (`BOE` 20 Dec 1962, p. 17998) |
-|---|---|
-| [![Promotion of Albino Sanjuán Mosquera in the National Teaching Roll, BOE 6 Jun 1962](boe-1962-p7711-albino.jpg)](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [![Appointment of Albino Sanjuán Mosquera as Subinspector of the Second Class, Cuerpo General de Policía, BOE 20 Dec 1962](boe-1962-p17998-albino.jpg)](https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1) |
-
-**Civil birth records (Anexos pp. 1 and 3).** The family archive preserves the full civil birth entry of **Albino Sanjuán Rodríguez** in the **La Vega (A Veiga, Ourense)** civil register, Vol. 44, fol. 153, no. 102 ([PDF p. 66, Anexo p. 3](xares-1911-albino-sanjuan-anexo3.jpg): born **15 Sep 1911** at 15:00 in **Jares [Xares]**, son of Francisco Sanjuán, aged 28, native of Jares, and Ana Rodríguez, aged 30, native of **Porto, Zamora**; paternal grandmother Manuela, native of **Humoso, Viana do Bolo**, and maternal grandparents Francisco Rodríguez, deceased, and Francisca, natives of Porto), as well as the birth extract of **Albino Sanjuán Mosquera** in the **Orense** civil register, Sec. 1, Vol. 107, fol. 280 ([PDF p. 65, Anexo p. 1](ourense-1937-albino-sanjuan-anexo1.jpg): born **19 Jan 1937** in Orense, certified 2 Jan 1964).
-
-**Excluded namesake.** The draw of applicants to the Escuela Central de Policía published in the [*BOE* of 16 October 1943, p. 10041](https://www.boe.es/datos/pdfs/BOE/1943/289/A10015-10043.pdf#page=27) (`BOE-A-1943-9490`, no. 3,280) lists **Florencio Sanjuán Rodríguez**, a different individual from Albino Sanjuán Rodríguez.
-
 ## Family memoir excerpts
 
 The excerpts come from [Albino Sanjuán Mosquera’s *Memorandum de Antecedentes Familiares*](../mosquera.pdf) (S1). Each link opens the original wording. Albino’s transcriptions of parish entries are distinguished from family recollections.

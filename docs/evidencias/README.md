@@ -28,29 +28,6 @@ Si la edad se expresó en años cumplidos, el nacimiento queda entre el **24 de 
 
 Las tres imágenes son transcripciones visuales generadas a partir del texto publicado por *Esquelas de Galicia* (S4), no capturas directas de la web. Se conservan los números de ficha y los enlaces originales para poder cotejarlas.
 
-## Albino Sanjuán Rodríguez y Albino Sanjuán Mosquera en el BOE
-
-**Padre e hijo en la misma resolución del Magisterio Nacional (6 de junio de 1962).** Las disposiciones del *Boletín Oficial del Estado* (S21) documentan la carrera docente de **Albino Sanjuán Rodríguez** (1911–1975, esposo de Jesusa Mosquera Vega) y la doble trayectoria de su hijo **Albino Sanjuán Mosquera** (1937–2022, autor del *Memorandum*), primero como **Maestro Nacional** (oposición de 1958) y desde 1962 en el **Cuerpo General de Policía**.
-
-| Fecha y BOE | Recorte | Persona y dato oficial |
-|---|---|---|
-| [29 jun 1942, p. 4644](https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9) | [p. 4644](boe-1942-p4644-albino.jpg) | **Albino Sanjuán Rodríguez.** Orden de 23 jun 1942: aprobado con el **n.º 21** del Tribunal de Maestros de Orense (oposiciones convocadas el 19 may 1941). |
-| [12 feb 1944, p. 1276](https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17) | — | **Albino Sanjuán Rodríguez.** `BOE-A-1944-1576`: **n.º 1.013** en la lista general provisional de aprobados de la oposición de 1941. |
-| [18 ago 1944, p. 6272](https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8) | — | **Albino Sanjuán Rodríguez.** N.º **1.015** de la lista general definitiva nacional (Tribunal de Orense, n.º 21, puntuación media **9,85**). |
-| [11 sep 1946, p. 6850](https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5) | [p. 6850](boe-1946-p6850-albino.jpg) | **Albino Sanjuán Rodríguez.** Escalafón n.º 1.015 (oposición 1941), procedencia **Junquera de Ambía (Orense)**, destino provisional en **U. de Quión, Ayuntamiento de Touro (La Coruña)**. |
-| [12 abr 1962, p. 4927](https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1) | [p. 4927](boe-1962-p4927-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-7351`: aprobado con el **n.º 74** (3,20 puntos, entre 106 aprobados) para ingreso en la **Escuela General de Policía** (Órdenes de 15 mar 1961 y 3 ene 1962). |
-| [6 jun 1962, p. 7711](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [p. 7711](boe-1962-p7711-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-12154` (Magisterio Nacional): asciende a 23.880 pesetas con el **n.º 4.063, oposición 1958, Orense** (vacante del 1 abr 1962). |
-| [6 jun 1962, p. 7715](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=8) | [p. 7715](boe-1962-p7715-albino.jpg) | **Albino Sanjuán Rodríguez.** Misma resolución (`BOE-A-1962-12154`): asciende a 27.600 pesetas con el **n.º 31.333, Lugo** (vacante del 22 abr 1962). |
-| [20 dic 1962, p. 17998](https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1) | [p. 17998](boe-1962-p17998-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-25088` (Resolución de 30 nov 1962): nombrado con carácter definitivo **Subinspector de segunda clase del Cuerpo General de Policía** al concluir sus estudios en la Escuela General de Policía. |
-
-| Magisterio Nacional (`BOE` 6 jun 1962, p. 7711) | Nombramiento en Policía (`BOE` 20 dic 1962, p. 17998) |
-|---|---|
-| [![Ascenso de Albino Sanjuán Mosquera en el Magisterio Nacional, BOE 6 jun 1962](boe-1962-p7711-albino.jpg)](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [![Nombramiento de Albino Sanjuán Mosquera como Subinspector de 2.ª clase del Cuerpo General de Policía, BOE 20 dic 1962](boe-1962-p17998-albino.jpg)](https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1) |
-
-**Actas civiles de nacimiento (Anexos pp. 1 y 3).** El archivo familiar conserva la inscripción literal de nacimiento de **Albino Sanjuán Rodríguez** en el Registro Civil de **La Vega (A Veiga, Ourense)**, Tomo 44, fol. 153, n.º 102 ([PDF p. 66, Anexo p. 3](xares-1911-albino-sanjuan-anexo3.jpg): nacido el **15 sep 1911** a las 15:00 en **Jares [Xares]**, hijo de Francisco Sanjuán, 28 años, natural de Jares, y Ana Rodríguez, 30 años, natural de **Porto, Zamora**; nieto paterno de Manuela, natural de **Humoso, Viana do Bolo**, y materno de Francisco Rodríguez, difunto, y Francisca, naturales de Porto), así como el extracto de nacimiento de **Albino Sanjuán Mosquera** en el Registro Civil de **Orense**, Sec. 1.ª, Tomo 107, fol. 280 ([PDF p. 65, Anexo p. 1](ourense-1937-albino-sanjuan-anexo1.jpg): nacido el **19 ene 1937** en Orense, expedido el 2 ene 1964).
-
-**Homónimo descartado.** El sorteo de opositores a la Escuela Central de Policía publicado en el [*BOE* del 16 de octubre de 1943, p. 10041](https://www.boe.es/datos/pdfs/BOE/1943/289/A10015-10043.pdf#page=27) (`BOE-A-1943-9490`, n.º 3.280) nombra a **Florencio Sanjuán Rodríguez**, distinto de Albino Sanjuán Rodríguez.
-
 ## Pasajes del libro familiar
 
 Los recortes proceden del [*Memorandum de Antecedentes Familiares* de Albino Sanjuán Mosquera](../mosquera.pdf) (S1). Cada enlace abre el pasaje con su texto original. Las transcripciones de partidas que hizo Albino se distinguen de sus recuerdos familiares.
