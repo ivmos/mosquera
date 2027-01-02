@@ -35,7 +35,8 @@ Las tres imágenes son transcripciones visuales generadas a partir del texto pub
 | Fecha y BOE | Recorte | Persona y dato oficial |
 |---|---|---|
 | [29 jun 1942, p. 4644](https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9) | [p. 4644](boe-1942-p4644-albino.jpg) | **Albino Sanjuán Rodríguez.** Orden de 23 jun 1942: aprobado con el **n.º 21** del Tribunal de Maestros de Orense (oposiciones convocadas el 19 may 1941). |
-| [18 ago 1944, p. 6272](https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8) | — | **Albino Sanjuán Rodríguez.** N.º **1.015** de la lista general nacional (Tribunal de Orense, n.º 21, puntuación media **9,85**). |
+| [12 feb 1944, p. 1276](https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17) | — | **Albino Sanjuán Rodríguez.** `BOE-A-1944-1576`: **n.º 1.013** en la lista general provisional de aprobados de la oposición de 1941. |
+| [18 ago 1944, p. 6272](https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8) | — | **Albino Sanjuán Rodríguez.** N.º **1.015** de la lista general definitiva nacional (Tribunal de Orense, n.º 21, puntuación media **9,85**). |
 | [11 sep 1946, p. 6850](https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5) | [p. 6850](boe-1946-p6850-albino.jpg) | **Albino Sanjuán Rodríguez.** Escalafón n.º 1.015 (oposición 1941), procedencia **Junquera de Ambía (Orense)**, destino provisional en **U. de Quión, Ayuntamiento de Touro (La Coruña)**. |
 | [12 abr 1962, p. 4927](https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1) | [p. 4927](boe-1962-p4927-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-7351`: aprobado con el **n.º 74** (3,20 puntos, entre 106 aprobados) para ingreso en la **Escuela General de Policía** (Órdenes de 15 mar 1961 y 3 ene 1962). |
 | [6 jun 1962, p. 7711](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [p. 7711](boe-1962-p7711-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-12154` (Magisterio Nacional): asciende a 23.880 pesetas con el **n.º 4.063, oposición 1958, Orense** (vacante del 1 abr 1962). |
@@ -45,6 +46,8 @@ Las tres imágenes son transcripciones visuales generadas a partir del texto pub
 | Magisterio Nacional (`BOE` 6 jun 1962, p. 7711) | Nombramiento en Policía (`BOE` 20 dic 1962, p. 17998) |
 |---|---|
 | [![Ascenso de Albino Sanjuán Mosquera en el Magisterio Nacional, BOE 6 jun 1962](boe-1962-p7711-albino.jpg)](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [![Nombramiento de Albino Sanjuán Mosquera como Subinspector de 2.ª clase del Cuerpo General de Policía, BOE 20 dic 1962](boe-1962-p17998-albino.jpg)](https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1) |
+
+**Homónimo descartado.** El sorteo de opositores a la Escuela Central de Policía publicado en el [*BOE* del 16 de octubre de 1943, p. 10041](https://www.boe.es/datos/pdfs/BOE/1943/289/A10015-10043.pdf#page=27) (`BOE-A-1943-9490`, n.º 3.280) nombra a **Florencio Sanjuán Rodríguez**, distinto de Albino Sanjuán Rodríguez.
 
 ## Pasajes del libro familiar
 
@@ -381,7 +384,11 @@ El [índice de 1997, PDF p. 84, p. 37](https://www.uned.es/universidad/facultade
 | [Matrimonios](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109633) | `ES.32063.AISS/1.2` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109633) · [copia](../catalogo/sobrado-109633.xml) | 6 |
 | [Defunciones](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663878) | `ES.32063.AISS/1.4` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663878) · [copia](../catalogo/sobrado-663878.xml) | 7 |
 
-La [guía de 2001, PDF p. 93, p. 46](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) da otras fechas iniciales para Sobrado, 1677 para bautismos, 1696 para matrimonios y 1670 para defunciones. Los totales del Censo-Guía describen las series parroquiales, sin precisar cuántos volúmenes se conservan hoy en Astorga.
+La [guía de 2001, PDF p. 93, p. 46](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) da otras fechas iniciales para Sobrado, 1677 para bautismos, 1696 para matrimonios y 1670 para defunciones. Los totales del Censo-Guía describen las series parroquiales, sin precisar cuántos volúmenes se conservan hoy en Astorga. Las fichas generales de ambos fondos parroquiales en el Censo-Guía (S23) corresponden a [Santa María de Xares (`ES.32083. APSM/1`, desde 1504)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62245) ([XML](../catalogo/xares-62245.xml)) y [San Salvador de Sobrado (`ES.32063.AISS/1`, desde 1649)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61934) ([XML](../catalogo/sobrado-trives-61934.xml)).
+
+| La Vega (Jares 1583, Edreira 1715, Meda 1736) · *Guía* p. 43 | Puebla de Trives (Barrio 1625, Sobrado 1677) · *Guía* p. 46 |
+|---|---|
+| [![Entradas de La Vega incluyendo Jares y Edreira en la Guía de 2001, p. 43](guia-2001-astorga-veiga-p90.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) | [![Entradas de Puebla de Trives incluyendo Barrio y Sobrado de Trives en la Guía de 2001, p. 46](guia-2001-astorga-trives-p93.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) |
 
 ### El bautismo de Juan Antonio Vega
 
@@ -574,6 +581,18 @@ Además del archivo municipal, preguntar en el Arquivo Histórico Provincial de 
 
 > ¿Qué signaturas tienen los libros de matrimonios y defunciones del siglo XIX de Santa Eugenia de Eiras y de San Martiño de Beariz (ambas en el municipio de San Amaro)? Busco el matrimonio de Gabriel Mosquera López y Benita Seijo Puga (anterior al 3 de diciembre de 1850), el bautismo de Benita y las defunciones y matrimonio de sus padres, José Seijo y María de Puga (ambos difuntos antes del 28 de febrero de 1861).
 
+## Santa María de Soutolongo y Pazo de Dés (Lalín)
+
+**Contraste entre la *Guía* de 2001 y el Censo-Guía de 2003 (S23).** En el cuadro de la Diócesis de Lugo de la [*Guía de los Archivos de la Iglesia en España* (2001), PDF p. 471, p. impresa 424](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=471), la parroquia de **Santa María de Soutolongo** (impresa como *«Sotolbongo»*, Lalín — sede del **Pazo de Dés**, donde nacieron **Diego Oxea Sarmiento Vilamarín** en 1644 y **Francisca Villamarín Sarmiento**, casada allí el 30 jun 1700 con **Antonio de Toubes**) aparece con todas las columnas en blanco (`- - - - - -`). Esa omisión podría hacer pensar que los libros sacramentales se perdieron.
+
+[![Entrada de Sotolbongo (Soutolongo, Lalín) en blanco en la Guía de los Archivos de la Iglesia en España, 2001, p. 424](guia-2001-lugo-lalin-p471.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=471)
+
+Sin embargo, el [Censo-Guía del Ministerio de Cultura (2003, id. 63421)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=63421) (`ES.36024.APSM/1`, [copia XML](../catalogo/soutolongo-63421.xml)) cataloga expresamente el fondo **`ARCHIVO DE LA PARROQUIA DE SANTA MARÍA, SOTOLENGO|SOUTOLONGO (LALÍN)||D:ARCHIVO DIOCESANO DE LUGO`** con fecha inicial **`1600`**, confirmando su depósito (`D:`) en el **Archivo Histórico Diocesano de Lugo** (Plaza de Santa María, 1, 27001 Lugo · `archivo@diocesisdelugo.org`). Esto abre la vía primaria para contrastar la reconstrucción secundaria de Peña Vidal (2004) y `seixalbo` en las generaciones 2 y 3 (discrepancia 34).
+
+**Consulta sin enviar al Archivo Histórico Diocesano de Lugo** · `archivo@diocesisdelugo.org`
+
+> Según el Censo-Guía (`ES.36024.APSM/1`), el fondo de Santa María de Soutolongo (Lalín) figura depositado en ese archivo desde 1600. ¿Qué libros sacramentales de bautismos, matrimonios y defunciones de los siglos XVII y XVIII se conservan? Busco el bautismo de Diego Oxea Sarmiento Vilamarín (16 jul 1644), el matrimonio de Antonio de Toubes y Francisca Villamarín Sarmiento (30 jun 1700) y las defunciones de Diego Oxea y Luisa Mosquera Nóvoa Puga (Pazo de Dés). ¿Podrían indicarme las signaturas y el procedimiento de consulta o solicitud de copias?
+
 ## El pleito de Regodeigón (1763) en Tui-Vigo
 
 **Por qué interesa este expediente.** En [*La casa de Regodeigón, en tierras «do Ribeiro»* (pp. 408–409, nota 4)](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) ([recorte](regodeigon-p409.jpg)), Ernesto Iglesias Almeida cita un pleito de **1763** en el **Fondo Curia del Archivo Histórico Diocesano de Tui-Vigo** con árboles genealógicos que nombran a **Beatriz Sarmiento** como esposa de Alonso López de Baamonde, sin identificar a sus padres. Cotejar el expediente original permitiría comprobar si existe base primaria para la filiación Cadórniga propuesta por `seixalbo` (discrepancia 24).
@@ -583,6 +602,19 @@ Además del archivo municipal, preguntar en el Arquivo Histórico Provincial de 
 **Consulta sin enviar al Archivo Histórico Diocesano de Tui-Vigo** · `archivo@diocesetuivigo.org`
 
 > Busco en el Fondo Curia (`ES.36055.AHDT-V/1`) el pleito de 1763 sobre la casa de Regodeigón citado por Ernesto Iglesias Almeida (*La casa de Regodeigón, en tierras «do Ribeiro»*, pp. 408–409, nota 4), que contiene árboles genealógicos con mención a Alonso López de Baamonde y Beatriz Sarmiento. ¿Podrían indicarme su signatura actual y las condiciones de consulta o reproducción de los folios con los árboles?
+
+### Fondos de Regodeigón en el Archivo Malvar y el AHN
+
+Además del pleito de 1763 en Tui-Vigo, el Censo-Guía identifica **dos fondos primarios independientes** ligados directamente a **San Cristovo de Regodeigón (Ribadavia)** (S23):
+
+| Institución y fondo | Referencia y XML | Fechas y alcance |
+|---|---|---|
+| **Archivo Malvar / Fundación Malvar** (Pontevedra) · [Subsistema Casa de Regodeigón](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1713898) | `ES.36038.ACFI /1` · [copia XML](../catalogo/casa-regodeigon-1713898.xml) | Fondo patrimonial privado custodiado por la Asociación Cultural y de Fomento de la Investigación Julián Malvar / [Fundación Malvar](https://fundacionmalvar.org/arquivo/) (organizado por Ángel Arcay Barral en 2014). Agrupa, entre otras, las unidades arquivísticas de la **Casa de Regodeigón** y la **Casa da Touza**. |
+| **Archivo Histórico Nacional** (Madrid) · [Iglesia de San Cristóbal (Regodeigón, Ribadavia)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955038) | `ES.28079.AHN/3.2.2.684//` · [copia XML](../catalogo/ahn-regodeigon-955038.xml) | Signatura **`CLERO-SECULAR_REGULAR,Car.1560,15-16`** (año **1550**), contemporánea de **Vasco de Puga y Baamonde** y de la generación de la Casa de Regodeigón estudiada por Ernesto Iglesias Almeida ([*Porta da Aira*, n.º 10, 2004, pp. 407–418, Dialnet 2045309](https://dialnet.unirioja.es/servlet/articulo?codigo=2045309)). |
+
+**Consulta sin enviar al [Archivo de la Fundación Malvar](https://fundacionmalvar.org/arquivo/)**
+
+> ¿Conservan en el Subsistema Casa de Regodeigón (`ES.36038.ACFI /1`) o en el de la Casa da Touza testamentos, capitulaciones matrimoniales, apeos o árboles genealógicos de los siglos XVI–XVII referidos a Alonso López de Baamonde, Beatriz Sarmiento, Vasco de Puga y Baamonde o Juan López Mosquera Bahamonde y Puga? ¿Cómo se pueden consultar las fichas de descripción y solicitar reproducción?
 
 ## Galicia y Cuba
 
@@ -594,5 +626,10 @@ Además del archivo municipal, preguntar en el Arquivo Histórico Provincial de 
 | Ernesto Iglesias Almeida, [*La casa de Regodeigón, en tierras «do Ribeiro»*](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2), pp. 408–409, nota 4 (S9) · [Recorte de la p. 409](regodeigon-p409.jpg) | El estudio nombra a «Beatriz Sarmiento» como esposa de Alonso López de Baamonde. No identifica a sus padres. El pleito de 1763 es una pista para contrastar la filiación propuesta. |
 | *Gazeta de Madrid*, [n.º 62, 5 de agosto de 1800, p. 708](https://www.boe.es/datos/pdfs/BOE/1800/062/A00707-00709.pdf#page=2) (S22) · [Recorte](gazeta-1800-p708-toubes.jpg) | Jubilación de **D. Juan Manuel de Toubes y Acevedo** (n. 1729, Osmo, Cenlle; rama colateral de la Casa de Outeiro en Osmo, hijo de Pedro Manuel de Toubes y Salgado y María Josefa de Acevedo y Mosquera), Auditor decano del Tribunal de la Rota de la Nunciatura, con sueldo íntegro y honores de Ministro del Consejo Real. Contexto del linaje Toubes de Osmo; grado de parentesco pendiente de cotejo en Peña Vidal (2004). |
 | *Gaceta de Madrid*, [n.º 351, 17 de diciembre de 1861, p. 1](https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1) (`BOE-A-1861-10797`, S22) | Nombramiento real para el curato de **Santa Eugenia de Eiras** a favor de **D. Benito Rivera** (impreso «Robera») **Montero**, el párroco que bautizó a Jesús Mosquera Seijo el 27 de enero de 1871 ([PDF p. 32, Libro p. 153](jesus-p32.jpg)), tras el abadiato de D. Sebastián Sampaio. |
+| *Gazeta de Madrid*, [n.º 12, 8 de febrero de 1805, p. 131](https://www.boe.es/datos/pdfs/BOE/1805/012/A00131-00131.pdf#page=1) (`BOE-A-1805-61`, S22) · [Recorte](gazeta-1805-p131-gil.jpg) | Real Decreto de 6 feb 1805 encomendando el Despacho de los negocios de Marina al Director General de la Real Armada **D. Francisco Gil de Lemos** (Frey Francisco Gil de Taboada y Lemos, n. 1733 en el Pazo de Dés, Soutolongo; primo segundo de Francisca González Toubes). |
+| *Gaceta de Madrid*, [n.º 68, 9 de marzo de 1810, pp. 289–290](https://www.boe.es/datos/pdfs/BOE/1810/068/A00289-00290.pdf#page=1) (`BOE-A-1810-321`, S22) · [Recorte](gaceta-1810-p289-gil.jpg) | Necrología oficial de **D. Francisco Gil de Lemos**, fallecido en Madrid el **19 de febrero de 1810** a los 76 años cumplidos (corrige la fecha de 1809 repetida en biografías secundarias; discrepancia 35). Repasa su ingreso como guardiamarina en 1752, los virreinatos de Santa Fe (1788) y Lima, el Ministerio de Marina (1805–1808) y su encomienda de Portomarín. |
+| *Gaceta de Madrid*, [n.º 72, 8 de junio de 1816, p. 608](https://www.boe.es/datos/pdfs/BOE/1816/072/A00608-00608.pdf#page=1) (`BOE-A-1816-395`, S22) | Real Decreto de 29 may 1816 concediendo la jubilación a **D. Felipe Gil Taboada, Conde de Taboada**, en su plaza de fiscal del Consejo de las Órdenes y Real Junta Apostólica, con honores de ministro del Consejo de la Cámara (rama colateral del Pazo de Dés). |
+| *Gaceta de Madrid*, [n.º 5294, 12 de marzo de 1849, p. 1](https://www.boe.es/datos/pdfs/BOE/1849/5294/A00001-00002.pdf#page=1) (`BOE-A-1849-1073`, S22) · [Recorte](gaceta-1849-p1-las.jpg) | Nombramiento real para el beneficio curado de **San Ciprián de Las** (Obispado de Orense) a favor de **D. Ildefonso Godoy Rodríguez**, párroco titular durante la década de 1850 en la parroquia de origen de la rama Mosquera Sobreira. |
+| *Gaceta de Madrid*, [n.º 116, 26 de abril de 1865, p. 4](https://www.boe.es/datos/pdfs/BOE/1865/116/A00003-00004.pdf#page=2) (`BOE-A-1865-3136`, S22) · [Recorte](gaceta-1865-p4-las.jpg) | Edicto del Juzgado de primera instancia de Carballino (16 mar 1865) publicando sentencia absolutoria de la Real Audiencia (9 dic 1864) en causa contra **Ambrosio Fernández Mosquera** y **Domingo Fernández Mosquera**, *naturales y vecinos de San Ciprián de Las*. Acredita otros hogares *Mosquera* coetáneos en la misma parroquia; **sin parentesco probado** con la línea directa. |
 | *Gaceta Oficial de la República de Cuba*, 27 de febrero de 1919 · [p. 2230](../gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](../gaceta-oficial-cuba-1919-02-27_p2234.jpg) | Correos enumera cartas retenidas por dirección insuficiente o ausente. El n.º 732 dice «Mosquera Antonio». Falta el segundo apellido. |
 | *Gaceta*, 8 de marzo de 1919 · [p. 2878](../gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Volumen digital](https://archive.org/details/gacetaoficialdel1919cuba) | El edicto 3437 cita a Jesús Mosquera, vecino de La Ceiba. La causa 1117 de 1918 podría aclarar su identidad. Ninguna de las dos menciones se ha atribuido a la familia. |

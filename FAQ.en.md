@@ -108,7 +108,7 @@ Francisca González’s 1761 marriage record names her mother, **Doña Magdalena
 - **Common ancestors (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* and **Doña Luisa Mosquera Nóvoa Puga** *(d. >1699)*, Lords of **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - They were the parents of two sisters:
   1. **Francisca Villamarín Sarmiento** *(Iván's direct ancestor; m. 30 Jun 1700 in Soutolongo to Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(paternal Gen 3)* → ... → **Iván Mosquera Paulo**.
-  2. **Beatriz Sarmiento Villamarín y Mosquera** *(m. 1696 Francisco Gil Taboada, Pazo de Bergazos)* → **Diego Felipe Gil de Taboada** → **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 1809; 35th Viceroy of Peru, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy)* and his brother **Benito Gil de Taboada** *(1st Count of Taboada)*.
+  2. **Beatriz Sarmiento Villamarín y Mosquera** *(m. 1696 Francisco Gil Taboada, Pazo de Bergazos)* → **Diego Felipe Gil de Taboada** → **Frey Francisco Gil de Taboada y Lemos Villamarín** *(b. 24 Sep 1733 at Pazo de Dés – d. 19 Feb 1810, Madrid, [*Gaceta de Madrid*](docs/evidencias/README.en.md#galicia-and-cuba); 35th Viceroy of Peru, Viceroy of New Granada, Captain General of the Royal Spanish Navy, and Minister of the Navy)* and his brother **Benito Gil de Taboada** *(1st Count of Taboada)*.
 - The viceroy and **Francisca González Toubes** were **second cousins** according to these lines. Counting **3 generations to the viceroy and 10 to Iván** from the common couple makes them **2nd cousins, 7 times removed**.
 
 ---

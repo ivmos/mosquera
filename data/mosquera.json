@@ -691,6 +691,12 @@
             "excerpt": "docs/evidencias/boe-1942-p4644-albino.jpg"
           },
           {
+            "date": "12/02/1944",
+            "page": "1276",
+            "reference": "BOE-A-1944-1576",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17"
+          },
+          {
             "date": "18/08/1944",
             "page": "6272",
             "url": "https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8"
@@ -733,8 +739,8 @@
       },
       {
         "id": "S22",
-        "title": "Gazeta y Gaceta de Madrid (1800, 1861) — Contexto de Osmo (Toubes) y Santa Eugenia de Eiras",
-        "scope": "Official gazette context only. Documents the 1800 retirement of collateral Osmo Toubes jurist Juan Manuel de Toubes y Acevedo (Auditor decano of the Rota) and the 1861 appointment of parish priest Benito Rivera Montero to Santa Eugenia de Eiras.",
+        "title": "Gazeta y Gaceta de Madrid (1800–1865) — Contexto de Osmo, Pazo de Dés (Gil de Taboada), San Ciprián de Las y Eiras",
+        "scope": "Official gazette context and collateral biographies: 1800 retirement of Juan Manuel de Toubes y Acevedo (Osmo); 1805 Navy Ministry appointment and 1810 necrology (d. 19 Feb 1810) of Frey Francisco Gil de Taboada y Lemos and 1816 retirement of Felipe Gil Taboada, Count of Taboada (Pazo de Dés); 1849 priest appointment and 1865 acquittal naming Fernández Mosquera residents in San Ciprián de Las (kinship unproven); and 1861 priest appointment of Benito Rivera Montero to Eiras.",
         "records": [
           {
             "date": "05/08/1800",
@@ -743,10 +749,105 @@
             "excerpt": "docs/evidencias/gazeta-1800-p708-toubes.jpg"
           },
           {
+            "date": "08/02/1805",
+            "page": "131",
+            "reference": "BOE-A-1805-61",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1805/012/A00131-00131.pdf#page=1",
+            "excerpt": "docs/evidencias/gazeta-1805-p131-gil.jpg"
+          },
+          {
+            "date": "09/03/1810",
+            "page": "289–290",
+            "reference": "BOE-A-1810-321",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1810/068/A00289-00290.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1810-p289-gil.jpg"
+          },
+          {
+            "date": "08/06/1816",
+            "page": "608",
+            "reference": "BOE-A-1816-395",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1816/072/A00608-00608.pdf#page=1"
+          },
+          {
+            "date": "12/03/1849",
+            "page": "1",
+            "reference": "BOE-A-1849-1073",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1849/5294/A00001-00002.pdf#page=1",
+            "excerpt": "docs/evidencias/gaceta-1849-p1-las.jpg"
+          },
+          {
             "date": "17/12/1861",
             "page": "1",
             "reference": "BOE-A-1861-10797",
             "url": "https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1"
+          },
+          {
+            "date": "26/04/1865",
+            "page": "4",
+            "reference": "BOE-A-1865-3136",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1865/116/A00003-00004.pdf#page=2",
+            "excerpt": "docs/evidencias/gaceta-1865-p4-las.jpg"
+          }
+        ]
+      },
+      {
+        "id": "S23",
+        "title": "Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía de Archivos — Astorga, Lugo (Soutolongo), Archivo Malvar y AHN (Regodeigón)",
+        "scope": "Archival inventory and catalogue entries. Documents parish tables for Astorga (Jares 1583, Edreira 1715, Sobrado de Trives 1677) and Lugo (blank Sotolbongo entry vs. 2003 Censo-Guía deposit in AHD Lugo from 1600), plus primary Regodeigón holdings at Fundación Malvar (Subsistema Casa de Regodeigón) and Archivo Histórico Nacional (CLERO-SECULAR_REGULAR,Car.1560,15-16, 1550).",
+        "records": [
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Astorga, p. 43 (La Vega: Edreira, Jares, Meda)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90",
+            "excerpt": "docs/evidencias/guia-2001-astorga-veiga-p90.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Astorga, p. 46 (Puebla de Trives: Barrio, Sobrado de Trives)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93",
+            "excerpt": "docs/evidencias/guia-2001-astorga-trives-p93.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Lugo, p. 424 (Lalín: Sotolbongo)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=471",
+            "excerpt": "docs/evidencias/guia-2001-lugo-lalin-p471.png"
+          },
+          {
+            "title": "Archivo de la Iglesia de Santa María, Jares (La Vega / A Veiga, Orense)",
+            "reference": "ES.32083. APSM/1",
+            "dates": "1504",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62245",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=62245",
+            "file": "docs/catalogo/xares-62245.xml"
+          },
+          {
+            "title": "Archivo de la Iglesia de San Salvador, Sobrado (Puebla de Trives, Orense)",
+            "reference": "ES.32063.AISS/1",
+            "dates": "1649",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61934",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=61934",
+            "file": "docs/catalogo/sobrado-trives-61934.xml"
+          },
+          {
+            "title": "Archivo de la Parroquia de Santa María, Soutolongo (Lalín) — D: Archivo Diocesano de Lugo",
+            "reference": "ES.36024.APSM/1",
+            "dates": "1600",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=63421",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=63421",
+            "file": "docs/catalogo/soutolongo-63421.xml"
+          },
+          {
+            "title": "Subsistema Casa de Regodeigón — Archivo Malvar / Fundación Malvar (Pontevedra)",
+            "reference": "ES.36038.ACFI /1",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1713898",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=1713898",
+            "file": "docs/catalogo/casa-regodeigon-1713898.xml"
+          },
+          {
+            "title": "Iglesia de San Cristóbal (Regodeigón, Ribadavia) — Archivo Histórico Nacional (CLERO-SECULAR_REGULAR,Car.1560,15-16)",
+            "reference": "ES.28079.AHN/3.2.2.684//",
+            "dates": "1550/1550",
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955038",
+            "ead": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=955038",
+            "file": "docs/catalogo/ahn-regodeigon-955038.xml"
           }
         ]
       }

@@ -35,7 +35,8 @@ All three images are visual transcripts rendered from the text published by *Esq
 | Date and BOE | Excerpt | Person and official record |
 |---|---|---|
 | [29 Jun 1942, p. 4644](https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9) | [p. 4644](boe-1942-p4644-albino.jpg) | **Albino Sanjuán Rodríguez.** Order of 23 Jun 1942: passed at **no. 21** before the Orense Teachers’ Board (19 May 1941 competitive examination). |
-| [18 Aug 1944, p. 6272](https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8) | — | **Albino Sanjuán Rodríguez.** **No. 1,015** on the national list (Orense Board, no. 21, average score **9.85**). |
+| [12 Feb 1944, p. 1276](https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17) | — | **Albino Sanjuán Rodríguez.** `BOE-A-1944-1576`: **no. 1,013** on the provisional national list of successful candidates from the 1941 examination. |
+| [18 Aug 1944, p. 6272](https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8) | — | **Albino Sanjuán Rodríguez.** **No. 1,015** on the final national list (Orense Board, no. 21, average score **9.85**). |
 | [11 Sep 1946, p. 6850](https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5) | [p. 6850](boe-1946-p6850-albino.jpg) | **Albino Sanjuán Rodríguez.** Roll no. 1,015 (1941 exam), transferring from **Junquera de Ambía (Orense)**, provisional posting to **U. de Quión, municipality of Touro (La Coruña)**. |
 | [12 Apr 1962, p. 4927](https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1) | [p. 4927](boe-1962-p4927-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-7351`: passed at **no. 74** (score 3.20, among 106 successful candidates) for admission to the **Escuela General de Policía** (Orders of 15 Mar 1961 and 3 Jan 1962). |
 | [6 Jun 1962, p. 7711](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [p. 7711](boe-1962-p7711-albino.jpg) | **Albino Sanjuán Mosquera.** `BOE-A-1962-12154` (National Primary Teachers): promoted to 23,880 pesetas as **no. 4,063, 1958 examination, Orense** (vacancy of 1 Apr 1962). |
@@ -45,6 +46,8 @@ All three images are visual transcripts rendered from the text published by *Esq
 | National Teaching Roll (`BOE` 6 Jun 1962, p. 7711) | Police Appointment (`BOE` 20 Dec 1962, p. 17998) |
 |---|---|
 | [![Promotion of Albino Sanjuán Mosquera in the National Teaching Roll, BOE 6 Jun 1962](boe-1962-p7711-albino.jpg)](https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=4) | [![Appointment of Albino Sanjuán Mosquera as Subinspector of the Second Class, Cuerpo General de Policía, BOE 20 Dec 1962](boe-1962-p17998-albino.jpg)](https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1) |
+
+**Excluded namesake.** The draw of applicants to the Escuela Central de Policía published in the [*BOE* of 16 October 1943, p. 10041](https://www.boe.es/datos/pdfs/BOE/1943/289/A10015-10043.pdf#page=27) (`BOE-A-1943-9490`, no. 3,280) lists **Florencio Sanjuán Rodríguez**, a different individual from Albino Sanjuán Rodríguez.
 
 ## Family memoir excerpts
 
@@ -381,7 +384,11 @@ The [1997 index, PDF p. 84, printed p. 37](https://www.uned.es/universidad/facul
 | [Marriages](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=109633) | `ES.32063.AISS/1.2` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=109633) · [copy](../catalogo/sobrado-109633.xml) | 6 |
 | [Deaths](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=663878) | `ES.32063.AISS/1.4` | [1684–1991](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailXML.htm?id=663878) · [copy](../catalogo/sobrado-663878.xml) | 7 |
 
-The [2001 guide, PDF p. 93, printed p. 46](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) gives different starting dates for Sobrado, 1677 for baptisms, 1696 for marriages and 1670 for deaths. The Censo-Guía totals describe the parish series without specifying how many volumes Astorga holds today.
+The [2001 guide, PDF p. 93, printed p. 46](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) gives different starting dates for Sobrado, 1677 for baptisms, 1696 for marriages and 1670 for deaths. The Censo-Guía totals describe the parish series without specifying how many volumes Astorga holds today. The parent parish fonds records in the Censo-Guía (S23) are [Santa María de Xares (`ES.32083. APSM/1`, from 1504)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=62245) ([XML](../catalogo/xares-62245.xml)) and [San Salvador de Sobrado (`ES.32063.AISS/1`, from 1649)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=61934) ([XML](../catalogo/sobrado-trives-61934.xml)).
+
+| La Vega (Jares 1583, Edreira 1715, Meda 1736) · *Guía* p. 43 | Puebla de Trives (Barrio 1625, Sobrado 1677) · *Guía* p. 46 |
+|---|---|
+| [![La Vega entries including Jares and Edreira in the 2001 Guide, p. 43](guia-2001-astorga-veiga-p90.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=90) | [![Puebla de Trives entries including Barrio and Sobrado de Trives in the 2001 Guide, p. 46](guia-2001-astorga-trives-p93.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=93) |
 
 ### The baptism of Juan Antonio Vega
 
@@ -574,6 +581,18 @@ In addition to the municipal archive, ask the Arquivo Histórico Provincial de O
 
 > What are the shelfmarks for the 19th-century marriage and death registers of Santa Eugenia de Eiras and San Martiño de Beariz (both in the municipality of San Amaro)? I am looking for the marriage of Gabriel Mosquera López and Benita Seijo Puga (before 3 December 1850), Benita’s baptism, and the deaths and marriage of her parents, José Seijo and María de Puga (both deceased before 28 February 1861).
 
+## Santa María de Soutolongo and Pazo de Dés (Lalín)
+
+**Contrast between the 2001 Guide and the 2003 Censo-Guía (S23).** In the Diocese of Lugo table of the [*Guía de los Archivos de la Iglesia en España* (2001), PDF p. 471, printed p. 424](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=471), the parish of **Santa María de Soutolongo** (printed as “Sotolbongo”, Lalín — seat of **Pazo de Dés**, where **Diego Oxea Sarmiento Vilamarín** was born in 1644 and where **Francisca Villamarín Sarmiento** married **Antonio de Toubes** on 30 Jun 1700) appears with every column blank (`- - - - - -`). That omission could mislead researchers into thinking its sacramental books are lost.
+
+[![Blank entry for Sotolbongo (Soutolongo, Lalín) in the Guía de los Archivos de la Iglesia en España, 2001, p. 424](guia-2001-lugo-lalin-p471.png)](https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=471)
+
+However, the Ministry of Culture’s [Censo-Guía (2003, id. 63421)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=63421) (`ES.36024.APSM/1`, [XML copy](../catalogo/soutolongo-63421.xml)) explicitly catalogues the collection **`ARCHIVO DE LA PARROQUIA DE SANTA MARÍA, SOTOLENGO|SOUTOLONGO (LALÍN)||D:ARCHIVO DIOCESANO DE LUGO`** starting in **`1600`**, confirming its deposit (`D:`) at the **Archivo Histórico Diocesano de Lugo** (Plaza de Santa María, 1, 27001 Lugo · `archivo@diocesisdelugo.org`). This opens a primary path to verify the secondary reconstruction in Peña Vidal (2004) and `seixalbo` for generations 2 and 3 (discrepancy 34).
+
+**Unsent enquiry for the Archivo Histórico Diocesano de Lugo** · `archivo@diocesisdelugo.org`
+
+> According to the Censo-Guía (`ES.36024.APSM/1`), the parish records of Santa María de Soutolongo (Lalín) are deposited in your archive starting in 1600. Which 17th- and 18th-century baptism, marriage and burial registers survive? I am looking for the baptism of Diego Oxea Sarmiento Vilamarín (16 Jul 1644), the marriage of Antonio de Toubes and Francisca Villamarín Sarmiento (30 Jun 1700), and the burials of Diego Oxea and Luisa Mosquera Nóvoa Puga (Pazo de Dés). Could you provide the shelfmarks and instructions for consulting or requesting copies?
+
 ## The 1763 Regodeigón case in Tui-Vigo
 
 **Why this file matters.** In [*La casa de Regodeigón, en tierras «do Ribeiro»* (pp. 408–409, note 4)](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2) ([excerpt](regodeigon-p409.jpg)), Ernesto Iglesias Almeida cites a **1763** lawsuit in the **Fondo Curia of the Archivo Histórico Diocesano de Tui-Vigo** containing genealogical charts naming **Beatriz Sarmiento** as the wife of Alonso López de Baamonde, without naming her parents. Checking the original case file would show whether primary evidence supports the Cadórniga parentage proposed by `seixalbo` (discrepancy 24).
@@ -583,6 +602,19 @@ In addition to the municipal archive, ask the Arquivo Histórico Provincial de O
 **Unsent enquiry for the Archivo Histórico Diocesano de Tui-Vigo** · `archivo@diocesetuivigo.org`
 
 > I am looking in the Fondo Curia (`ES.36055.AHDT-V/1`) for the 1763 lawsuit concerning the Casa de Regodeigón cited by Ernesto Iglesias Almeida (*La casa de Regodeigón, en tierras «do Ribeiro»*, pp. 408–409, note 4), which contains genealogical charts mentioning Alonso López de Baamonde and Beatriz Sarmiento. Could you provide its current shelfmark and the conditions for consulting or obtaining copies of the folios containing the charts?
+
+### Regodeigón holdings at the Malvar Archive and the AHN
+
+Beyond the 1763 lawsuit in Tui-Vigo, the Censo-Guía identifies **two independent primary collections** directly tied to **San Cristovo de Regodeigón (Ribadavia)** (S23):
+
+| Institution and fonds | Reference and XML | Dates and scope |
+|---|---|---|
+| **Archivo Malvar / Fundación Malvar** (Pontevedra) · [Subsistema Casa de Regodeigón](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1713898) | `ES.36038.ACFI /1` · [XML copy](../catalogo/casa-regodeigon-1713898.xml) | Private noble estate archive curated by the Asociación Cultural y de Fomento de la Investigación Julián Malvar / [Fundación Malvar](https://fundacionmalvar.org/arquivo/) (arranged by archivist Ángel Arcay Barral in 2014). Aggregates, among others, the archival units of **Casa de Regodeigón** and **Casa da Touza**. |
+| **Archivo Histórico Nacional** (Madrid) · [Iglesia de San Cristóbal (Regodeigón, Ribadavia)](https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=955038) | `ES.28079.AHN/3.2.2.684//` · [XML copy](../catalogo/ahn-regodeigon-955038.xml) | Shelfmark **`CLERO-SECULAR_REGULAR,Car.1560,15-16`** (year **1550**), contemporary with **Vasco de Puga y Baamonde** and the Regodeigón generation studied by Ernesto Iglesias Almeida ([*Porta da Aira*, no. 10, 2004, pp. 407–418, Dialnet 2045309](https://dialnet.unirioja.es/servlet/articulo?codigo=2045309)). |
+
+**Unsent enquiry for the [Fundación Malvar Archive](https://fundacionmalvar.org/arquivo/)**
+
+> Do the Subsistema Casa de Regodeigón (`ES.36038.ACFI /1`) or the Casa da Touza fonds contain 16th–17th-century wills, marriage contracts, land surveys or genealogical charts mentioning Alonso López de Baamonde, Beatriz Sarmiento, Vasco de Puga y Baamonde or Juan López Mosquera Bahamonde y Puga? How can the descriptive entries be consulted and copies requested?
 
 ## Galicia and Cuba
 
@@ -594,5 +626,10 @@ In addition to the municipal archive, ask the Arquivo Histórico Provincial de O
 | Ernesto Iglesias Almeida, [*La casa de Regodeigón, en tierras «do Ribeiro»*](https://dialnet.unirioja.es/descarga/articulo/2045309.pdf#page=2), pp. 408–409, note 4 (S9) · [Excerpt from p. 409](regodeigon-p409.jpg) | The study names “Beatriz Sarmiento” as Alonso López de Baamonde’s wife. It does not identify her parents. The 1763 case is a lead for checking the proposed parentage. |
 | *Gazeta de Madrid*, [no. 62, 5 August 1800, p. 708](https://www.boe.es/datos/pdfs/BOE/1800/062/A00707-00709.pdf#page=2) (S22) · [Excerpt](gazeta-1800-p708-toubes.jpg) | Retirement granted to **D. Juan Manuel de Toubes y Acevedo** (b. 1729, Osmo, Cenlle; collateral branch of Casa de Outeiro in Osmo, son of Pedro Manuel de Toubes y Salgado and María Josefa de Acevedo y Mosquera), Senior Auditor (*Auditor decano*) of the Tribunal of the Rota of the Nunciature, retaining full salary and honours of Minister of the Royal Council. Context for the Osmo Toubes lineage; exact degree of kinship awaits checking in Peña Vidal (2004). |
 | *Gaceta de Madrid*, [no. 351, 17 December 1861, p. 1](https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1) (`BOE-A-1861-10797`, S22) | Royal appointment to the parish of **Santa Eugenia de Eiras** for **D. Benito Rivera** (printed “Robera”) **Montero**, the parish priest who baptised Jesús Mosquera Seijo on 27 January 1871 ([PDF p. 32, Book p. 153](jesus-p32.jpg)), succeeding D. Sebastián Sampaio. |
+| *Gazeta de Madrid*, [no. 12, 8 February 1805, p. 131](https://www.boe.es/datos/pdfs/BOE/1805/012/A00131-00131.pdf#page=1) (`BOE-A-1805-61`, S22) · [Excerpt](gazeta-1805-p131-gil.jpg) | Royal Decree of 6 Feb 1805 placing the Ministry of the Navy (*Despacho de los negocios de Marina*) under **D. Francisco Gil de Lemos** (Frey Francisco Gil de Taboada y Lemos, b. 1733 at Pazo de Dés, Soutolongo; second cousin of Francisca González Toubes). |
+| *Gaceta de Madrid*, [no. 68, 9 March 1810, pp. 289–290](https://www.boe.es/datos/pdfs/BOE/1810/068/A00289-00290.pdf#page=1) (`BOE-A-1810-321`, S22) · [Excerpt](gaceta-1810-p289-gil.jpg) | Official necrology of **D. Francisco Gil de Lemos**, who died in Madrid on **19 February 1810** at age 76 (correcting the 1809 date repeated in secondary biographies; discrepancy 35). Summarises his entry as midshipman in 1752, viceroyalties of Santa Fe (1788) and Lima, Ministry of the Navy (1805–1808) and commandery of Portomarín. |
+| *Gaceta de Madrid*, [no. 72, 8 June 1816, p. 608](https://www.boe.es/datos/pdfs/BOE/1816/072/A00608-00608.pdf#page=1) (`BOE-A-1816-395`, S22) | Royal Decree of 29 May 1816 granting retirement to **D. Felipe Gil Taboada, Count of Taboada**, from his post as fiscal of the Council of Military Orders and Royal Apostolic Board, with honours of minister of the Council of the Chamber (collateral Pazo de Dés branch). |
+| *Gaceta de Madrid*, [no. 5294, 12 March 1849, p. 1](https://www.boe.es/datos/pdfs/BOE/1849/5294/A00001-00002.pdf#page=1) (`BOE-A-1849-1073`, S22) · [Excerpt](gaceta-1849-p1-las.jpg) | Royal appointment to the curacy of **San Ciprián de Las** (Diocese of Orense) for **D. Ildefonso Godoy Rodríguez**, parish priest during the 1850s in the ancestral parish of the Mosquera Sobreira branch. |
+| *Gaceta de Madrid*, [no. 116, 26 April 1865, p. 4](https://www.boe.es/datos/pdfs/BOE/1865/116/A00003-00004.pdf#page=2) (`BOE-A-1865-3136`, S22) · [Excerpt](gaceta-1865-p4-las.jpg) | Carballino court edict (16 Mar 1865) publishing a Real Audiencia acquittal (9 Dec 1864) in criminal proceedings involving **Ambrosio Fernández Mosquera** and **Domingo Fernández Mosquera**, *natives and residents of San Ciprián de Las*. Documents contemporaneous *Mosquera* households in the same parish; **kinship unproven** with the direct line. |
 | *Gaceta Oficial de la República de Cuba*, 27 February 1919 · [p. 2230](../gaceta-oficial-cuba-1919-02-27_p2230.jpg) · [p. 2234](../gaceta-oficial-cuba-1919-02-27_p2234.jpg) | The post office lists letters held for insufficient or missing addresses. Entry 732 reads “Mosquera Antonio”. The second surname is missing. |
 | *Gaceta*, 8 March 1919 · [p. 2878](../gaceta-oficial-cuba-1919-03-08_p2878.jpg) · [Digital volume](https://archive.org/details/gacetaoficialdel1919cuba) | Notice 3437 summons Jesús Mosquera of La Ceiba. Case 1117 of 1918 might clarify his identity. Neither mention has been attributed to this family. |

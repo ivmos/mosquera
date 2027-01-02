@@ -108,7 +108,7 @@ El [estudio de Peña Vidal](https://www.academia.edu/84639813/A_LI%C3%91AXE_DOS_
 - **Antepasados comunes (c. 1666):** **Don Diego Oxea Sarmiento Vilamarín** *(1644–>1714)* y **Doña Luisa Mosquera Nóvoa Puga** *(† >1699)*, Señores de la **Casa/Pazo de Dés** (Santa María de Soutolongo, Lalín).
 - Fueron padres de dos hermanas:
   1. **Francisca Villamarín Sarmiento** *(antepasada directa de Iván; casó el 30 jun 1700 en Soutolongo con Antonio de Toubes)* → **Doña Magdalena de Toubes** → **Francisca González Toubes** *(Gen 3 paterna)* → ... → **Iván Mosquera Paulo**.
-  2. **Beatriz Sarmiento Villamarín y Mosquera** *(casó en 1696 con Francisco Gil Taboada, Pazo de Bergazos)* → **Diego Felipe Gil de Taboada** → **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 1809; 35.º Virrey del Perú, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina)* y su hermano **Benito Gil de Taboada** *(1.er Conde de Taboada)*.
+  2. **Beatriz Sarmiento Villamarín y Mosquera** *(casó en 1696 con Francisco Gil Taboada, Pazo de Bergazos)* → **Diego Felipe Gil de Taboada** → **Frey Francisco Gil de Taboada y Lemos Villamarín** *(nac. 24 sep 1733 en el Pazo de Dés – † 19 feb 1810, Madrid, [Gaceta de Madrid](docs/evidencias/README.md#galicia-y-cuba); 35.º Virrey del Perú, Virrey de Nueva Granada, Capitán General de la Real Armada y Ministro de Marina)* y su hermano **Benito Gil de Taboada** *(1.er Conde de Taboada)*.
 - El virrey y **Francisca González Toubes** eran **primos segundos** según estas líneas. Desde la pareja común se cuentan **3 generaciones hasta el virrey y 10 hasta Iván**, una diferencia de siete generaciones.
 
 ---

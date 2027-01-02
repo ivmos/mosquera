@@ -3024,6 +3024,7 @@
 1 TITL Boletín Oficial del Estado (1942–1962) — Albino Sanjuán Rodríguez y Albino Sanjuán Mosquera
 1 NOTE Official BOE notices documenting Albino Sanjuán Rodríguez (1941–1962 teaching roll) and Albino Sanjuán Mosquera (1958 teaching roll and 1962 Cuerpo General de Policía appointment).
 1 NOTE BOE 29/06/1942 p. 4644 - https://www.boe.es/datos/pdfs/BOE/1942/180/A04636-04653.pdf#page=9 - docs/evidencias/boe-1942-p4644-albino.jpg
+1 NOTE BOE-A-1944-1576 12/02/1944 p. 1276 - https://www.boe.es/datos/pdfs/BOE/1944/043/A01260-01276.pdf#page=17
 1 NOTE BOE 18/08/1944 p. 6272 - https://www.boe.es/datos/pdfs/BOE/1944/231/A06265-06274.pdf#page=8
 1 NOTE BOE 11/09/1946 p. 6850 - https://www.boe.es/datos/pdfs/BOE/1946/254/A06846-06851.pdf#page=5 - docs/evidencias/boe-1946-p6850-albino.jpg
 1 NOTE BOE-A-1962-7351 12/04/1962 p. 4927 - https://www.boe.es/boe/dias/1962/04/12/pdfs/A04927-04928.pdf#page=1 - docs/evidencias/boe-1962-p4927-albino.jpg
@@ -3031,8 +3032,24 @@
 1 NOTE BOE-A-1962-12154 06/06/1962 p. 7715 - https://www.boe.es/boe/dias/1962/06/06/pdfs/A07708-07717.pdf#page=8 - docs/evidencias/boe-1962-p7715-albino.jpg
 1 NOTE BOE-A-1962-25088 20/12/1962 p. 17998 - https://www.boe.es/boe/dias/1962/12/20/pdfs/A17998-17998.pdf#page=1 - docs/evidencias/boe-1962-p17998-albino.jpg
 0 @S22@ SOUR
-1 TITL Gazeta y Gaceta de Madrid (1800, 1861) — Contexto de Osmo (Toubes) y Santa Eugenia de Eiras
-1 NOTE Official gazette context only: 1800 retirement of Juan Manuel de Toubes y Acevedo (Osmo, Auditor decano of the Rota) and 1861 appointment of Benito Rivera Montero to Eiras.
+1 TITL Gazeta y Gaceta de Madrid (1800–1865) — Osmo, Pazo de Dés, San Ciprián de Las y Eiras
+1 NOTE Official gazette context: Toubes (1800), Frey Francisco Gil de Taboada (1805, d. 19 Feb 1810) and Conde de Taboada (1816), San Ciprián de Las (1849, 1865) and Eiras (1861).
 1 NOTE Gazeta de Madrid 05/08/1800 p. 708 - https://www.boe.es/datos/pdfs/BOE/1800/062/A00707-00709.pdf#page=2 - docs/evidencias/gazeta-1800-p708-toubes.jpg
+1 NOTE Gazeta de Madrid 08/02/1805 p. 131 (BOE-A-1805-61) - https://www.boe.es/datos/pdfs/BOE/1805/012/A00131-00131.pdf#page=1 - docs/evidencias/gazeta-1805-p131-gil.jpg
+1 NOTE Gaceta de Madrid 09/03/1810 pp. 289-290 (BOE-A-1810-321) - https://www.boe.es/datos/pdfs/BOE/1810/068/A00289-00290.pdf#page=1 - docs/evidencias/gaceta-1810-p289-gil.jpg
+1 NOTE Gaceta de Madrid 08/06/1816 p. 608 (BOE-A-1816-395) - https://www.boe.es/datos/pdfs/BOE/1816/072/A00608-00608.pdf#page=1
+1 NOTE Gaceta de Madrid 12/03/1849 p. 1 (BOE-A-1849-1073) - https://www.boe.es/datos/pdfs/BOE/1849/5294/A00001-00002.pdf#page=1 - docs/evidencias/gaceta-1849-p1-las.jpg
 1 NOTE Gaceta de Madrid 17/12/1861 p. 1 (BOE-A-1861-10797) - https://www.boe.es/datos/pdfs/BOE/1861/351/A00001-00001.pdf#page=1
+1 NOTE Gaceta de Madrid 26/04/1865 p. 4 (BOE-A-1865-3136) - https://www.boe.es/datos/pdfs/BOE/1865/116/A00003-00004.pdf#page=2 - docs/evidencias/gaceta-1865-p4-las.jpg
+0 @S23@ SOUR
+1 TITL Guía de los Archivos de la Iglesia en España (2001) y Censo-Guía — Astorga, Lugo, Archivo Malvar y AHN
+1 NOTE Archival inventories: Astorga (Jares 1583, Edreira 1715, Sobrado 1677), Lugo (Soutolongo 1600 deposited at AHD Lugo), Archivo Malvar (Casa de Regodeigón) and AHN (Regodeigón 1550).
+1 NOTE Guía 2001 p. 43 (La Vega: Edreira, Jares, Meda) - docs/evidencias/guia-2001-astorga-veiga-p90.png
+1 NOTE Guía 2001 p. 46 (Puebla de Trives: Barrio, Sobrado) - docs/evidencias/guia-2001-astorga-trives-p93.png
+1 NOTE Guía 2001 p. 424 (Lalín: Sotolbongo) - docs/evidencias/guia-2001-lugo-lalin-p471.png
+1 NOTE ES.32083. APSM/1 (Xares) - docs/catalogo/xares-62245.xml
+1 NOTE ES.32063.AISS/1 (Sobrado de Trives) - docs/catalogo/sobrado-trives-61934.xml
+1 NOTE ES.36024.APSM/1 (Soutolongo, AHD Lugo) - docs/catalogo/soutolongo-63421.xml
+1 NOTE ES.36038.ACFI /1 (Subsistema Casa de Regodeigón, Archivo Malvar) - docs/catalogo/casa-regodeigon-1713898.xml
+1 NOTE ES.28079.AHN/3.2.2.684// (Regodeigón 1550, CLERO-SECULAR_REGULAR,Car.1560,15-16) - docs/catalogo/ahn-regodeigon-955038.xml
 0 TRLR
