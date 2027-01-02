@@ -1251,7 +1251,7 @@
         "date": "1765-08-17",
         "place": "Capilla Mayor, Iglesia de San Ciprián de Las, Ourense, Spain"
       },
-      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried 17 Aug in the Capilla Mayor with 11 priests attending; two funeral services held 27 Oct 1765 (8 priests). Direct paleographic audit reads the priest's signature as 'Antonio Gómez y Losada' (not 'Gómez de Joga') and the 5th will witness as 'Francisco Castro' (not 'Prieto'). Original 1720 marriage folio (Anexo p. 60) is fol. 222 (Albino cited 220).",
+      "notes": "Original scan (Anexo p. 58) clearly reads 16 August 1765 (book p. 165 says 6-8-1765); independently confirmed by Geneanet 'seixalbo'. Buried 17 Aug in the Capilla Mayor with 11 priests attending; two funeral services held 27 Oct 1765 (8 priests). Direct paleographic audit reads the priest's signature as 'Antonio Gómez y Losada' (not 'Gómez de Joga') and the 5th will witness as 'Francisco Castro' (not 'Prieto'). Original 1720 marriage folio (Anexo p. 60) is fol. 220.",
       "sources": [
         "PDF p. 44 (Book p. 165)",
         "PDF p. 48 (Book p. 169)",
@@ -1318,7 +1318,7 @@
         "PDF p. 44 (Book p. 165)",
         "PDF p. 86 (Anexo p. 60)"
       ],
-      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and 8 May 1720 marriage call her mother Rosa López. Direct reading of Anexo p. 60 (fol. 222) shows 'Rosa López' alive a week later on 15 May 1720 as witness to the marriage of Antonio Rodríguez and Mariana de Puga alongside newlyweds Antonio Pérez and Micaela Sobreira."
+      "notes": "Manuel and Juana Rosa acted as godparents in 1697. Micaela’s baptism and 8 May 1720 marriage call her mother Rosa López. Direct reading of Anexo p. 60 (fol. 220) shows 'Rosa López' alive a week later on 15 May 1720 as marriage witness alongside newlyweds Antonio Pérez and Micaela Sobreira."
     },
     {
       "id": "I003",
@@ -2138,13 +2138,13 @@
       "direct_line": true,
       "birth": {
         "date": null,
-        "place": "San Martín de Beariz, San Amaro, Ourense, Spain"
+        "place": null
       },
       "death": {
         "date": "BEF 1921",
         "place": null
       },
-      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. Jesús's 1871 baptism places her from San Martín de Beariz (San Amaro), whereas Ramón's 1861 baptism and Jesús's 1871 civil record (PDF pp. 32, 67–68) describe Benita and her parents as natives of Eiras. Both parishes in San Amaro have 17th-century registers in the 2001 guide (S20). According to Albino both parents died before Ramón visited Cuba; exact date and place of death unknown.",
+      "notes": "Also recorded as Benita Seijo López. Parents: José Seijo & María de Puga. Birthplace unconfirmed between Santa Eugenia de Eiras and San Martín de Beariz (both in San Amaro): Jesús's 1871 baptism calls her 'procedente de la inmediata de San Martín de Beariz', Ramón's 1861 baptism lists her as 'de la misma vecindad [Eiras]' and her parents as natives of Eiras, and Jesús's 1871 civil record (PDF pp. 67–68) calls Benita and her parents natives and residents of Eiras. Both parishes have 17th-century registers in the 2001 guide (S20). According to Albino both parents died before Ramón visited Cuba; exact date and place of death unknown.",
       "sources": [
         "PDF pp. 12, 32, 48 (Book pp. 9, 153, 169)",
         "PDF pp. 15, 49 (Book pp. 12, 170)",
@@ -2646,7 +2646,7 @@
         "place": "Ourense, Spain"
       },
       "occupation": "Maestro Nacional (national primary schoolteacher)",
-      "notes": "Civil birth record (La Vega, Vol. 44, fol. 153, no. 102, Anexo p. 3): born 15 Sep 1911 at 15:00 in Jares (Xares), son of Francisco Sanjuán (28, native of Jares) and Ana Rodríguez (30, native of Porto, Zamora); paternal grandmother Manuela (native of Humoso, Viana do Bolo) and maternal grandparents Francisco Rodríguez (deceased) and Francisca (natives of Porto). Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4644; national roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía (Orense) to Quión, Touro (La Coruña) in BOE 11 Sep 1946, p. 6850; listed at roll no. 31,333 in Lugo in BOE 6 Jun 1962, p. 7715 (same resolution as his son).",
+      "notes": "Civil birth record (La Vega, Vol. 47, fol. 153, PDF p. 66, Anexo p. 3): born 15 Sep 1911 at 15:00 in Jares (Xares), son of Francisco Sanjuán (28, native of Jares) and Ana Rodríguez (30, native of Porto, Zamora); paternal grandmother Manuela (native of Humoso, Viana do Bolo) and maternal grandparents Francisco Rodríguez (deceased) and Francisca (natives of Porto). Passed 1941 Orense teaching exam at no. 21 (BOE 29 Jun 1942, p. 4644; national roll no. 1,015, score 9.85, BOE 18 Aug 1944, p. 6272). Transferred from Junquera de Ambía (Orense) to Quión, Touro (La Coruña) in BOE 11 Sep 1946, p. 6850; listed at roll no. 31,333 in Lugo in BOE 6 Jun 1962, p. 7715 (same resolution as his son).",
       "sources": [
         "PDF pp. 9, 28, 49, 66 (Book pp. 6, 25, 170, Anexo p. 3)",
         "S21"
