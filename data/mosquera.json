@@ -34,6 +34,8 @@
         "docs/evidencias/xares-1883-nombre.jpg",
         "docs/evidencias/xares-1883-filiacion.jpg",
         "docs/evidencias/xares-1880-firma-francisco-vega.jpg",
+        "docs/evidencias/xares-1880-cuentas-doc14.jpg",
+        "docs/evidencias/xares-1889-recibo-doc12.jpg",
         "docs/evidencias/las-p33.jpg",
         "docs/evidencias/las-p34.jpg",
         "docs/evidencias/las-p35.jpg",
@@ -647,6 +649,11 @@
             "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 559 (Cenlle, Osmo, Vilar de Rei)",
             "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=606",
             "excerpt": "docs/evidencias/guia-2001-cenlle-p559.png"
+          },
+          {
+            "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 564 (Orense: Belle/Velle 1604, Ceboliño 1789, Seixalvo 1597)",
+            "url": "https://www.uned.es/universidad/facultades/dam/jcr%3A228e7d6a-8d7e-4d4b-8755-430675069ad1/archivosiglesia.pdf#page=611",
+            "excerpt": "docs/evidencias/guia-2001-ourense-velle-p611.png"
           },
           {
             "title": "Guía de los Archivos de la Iglesia en España (2001), Diócesis de Ourense, p. 566 (San Amaro: Beariz, Eiras, Las, Navío, Salamonde)",
@@ -2303,7 +2310,7 @@
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
       "occupation": "Carpintero",
-      "notes": "Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. Signed 'Fran.co Vega' on 12 Dec 1880 on a parish lease settlement transferred on 1 Jan 1886 to Benita Yáñez Vega (Anexo p. 51). He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed for four tegas, due back in Aug 1890. On 12 May 1887 the priest recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.",
+      "notes": "Baptised in Xares (Book 2, fol. 96). Carpenter. Albino suggests he was the sacristan who began service on 1 Aug 1876. Signed 'Fran.co Vega' on 12 Dec 1880 on a lease transferred 1 Jan 1886 to Benita Yáñez Vega (Anexo p. 51). Paid 80 reales for 15 days of church/cemetery work in Dec 1880–Jan 1881 (notebook p. 8v, Doc. no. 14, PDF p. 53; 29 Dec entry reads 20 reales, not '220 S', discrepancy 38). He leased As Murias from 1886 for eight tegas of rye a year. On 1 Nov 1889 he signed receipt Doc. no. 12 (notebook p. 137, PDF p. 50) for four tegas, repaying four tegas and four maquilas in Aug 1890. On 12 May 1887 parish priest D. Florencio Sanjuán y Alonso (misread 'Monseo' on Book p. 172) recorded a loan to Francisco mentioning Orense and an unnamed nephew. Albino suggests the nephew might have been Domingo’s son. His identity remains unknown.",
       "sources": [
         "PDF pp. 13, 49-59 (Book pp. 10, 170-180)",
         "PDF p. 57 (Book p. 178), notebook p. 63 verso, transcribed by Albino",
@@ -3415,7 +3422,7 @@
         "date": "1872-02-22",
         "place": "Xares (Jares), A Veiga (La Vega), Ourense, Spain"
       },
-      "notes": "Godparents D. José Lorenzo (priest; Albino transcribed the abbreviation 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 (Anexo p. 42) records burial, age 50 (51 by baptism), noting 'no hizo testamento ni se funeró por ser pobre', followed by parish priest D. Florencio Sanjuán y Alonso's signed footnote: 'Nota: Este funeral se hizo luego á expensas del Párroco'. Book p. 180 treats 22 Feb as the death date.",
+      "notes": "Baptised by D. Pedro Domínguez, Pbro., vicar in Requejo; godparents D. José Lorenzo (priest; Albino transcribed 'Prº' as 'Pro') and María Fernández. The entry dated 22 Feb 1872 (Book 3, fol. 89v, Anexo p. 42) records burial, age 50 (51 by baptism), noting 'no hizo testamento ni se funeró por ser pobre', followed by parish priest D. Florencio Sanjuán y Alonso's signed footnote: 'Nota: Este funeral se hizo luego á expensas del Párroco'. Book p. 180 treats 22 Feb as the death date.",
       "sources": [
         "PDF p. 58 (Book p. 179)",
         "PDF p. 72 (Anexo p. 41)",
