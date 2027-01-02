@@ -23,6 +23,7 @@
         "docs/evidencias/memorandum-p39.jpg",
         "docs/evidencias/memorandum-p49.jpg",
         "docs/evidencias/memorandum-p57.jpg",
+        "docs/evidencias/catalina-1885-nacimiento-anexo7.jpg",
         "docs/evidencias/catalina-1885-abuelos-maternos.jpg",
         "docs/evidencias/xares-1820-bautismo.jpg",
         "docs/evidencias/xares-1844-matrimonio.jpg",
@@ -1075,6 +1076,20 @@
             "page": "739",
             "reference": "BOE-A-1889-3704",
             "url": "https://www.boe.es/datos/pdfs/BOE/1889/159/A00737-00742.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "id": "S27",
+        "title": "Boletín Oficial del Estado (26 ene 1946) — Tarjeta de abastecimiento de Catalina Vega Alonso en Orense y homónimos descartados",
+        "scope": "Official postwar ration-card cancellation notice (BOE Suppl. no. 26, 26 Jan 1946, p. 27, BOE-D-1946-1195) listing Catalina Vega Alonso in Orense (Series OR., no. 468,966, 3rd category), plus excluded BOE/Gaceta namesakes for Catalina Vega Vea (1946), Gabriel Mosquera López of Santiso/Arzúa (1905–1906), Sebastián Mosquera Vega (1944), and Ramón Mosquera López (1898).",
+        "records": [
+          {
+            "date": "26/01/1946",
+            "page": "27",
+            "reference": "BOE-D-1946-1195",
+            "url": "https://www.boe.es/datos/pdfs/BOE/1946/026/D00001-00032.pdf#page=27",
+            "excerpt": "docs/evidencias/boe-1946-p27-catalina-vega.jpg"
           }
         ]
       }
@@ -2233,7 +2248,7 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140). According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.",
+      "notes": "Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan at 3 PM, San Amaro no. 9, before judge D. Néstor José Tizón and secretary D. José Figueroa; declared and signed by father Gabriel Mosquera with witnesses D. Luis García Centeno and D. Urbano Figueroa Millán, Pbro., of San Félix de Navío) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself \"de la quinta del 70\", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been located. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140). According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.",
       "sources": [
         "PDF pp. 12, 14-18, 32, 49 (Book pp. 9, 11-15, 153, 170)",
         "PDF p. 33 (Book p. 154)",
@@ -2268,10 +2283,11 @@
         "date": null,
         "place": "Panteón familiar, Velle, Ourense, Spain"
       },
-      "notes": "Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.",
+      "notes": "Original civil birth record (La Vega, Vol. 27, fol. 45, no. 197, Anexo p. 7; declared 9 Dec by merchant Francisco González, 32, of Santa Cristina) states 6 Dec 1885 at 7 AM (book p. 10 prints 13 Dec). Marginal note on Anexo p. 7 gives the exact Orense civil death register reference: Section 3, Book 112, page 483 (death 21 Aug 1963). BOE Suppl. no. 26 (26 Jan 1946, p. 27, BOE-D-1946-1195, S27) lists cancelled lost ration card OR. 468,966 (3rd cat.) for Catalina Vega Alonso in Orense. Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.",
       "sources": [
         "PDF pp. 13-15, 58 (Book pp. 10-12, 179)",
-        "PDF pp. 69-70 (Anexos pp. 7-8)"
+        "PDF pp. 69-70 (Anexos pp. 7-8)",
+        "S27"
       ]
     },
     {

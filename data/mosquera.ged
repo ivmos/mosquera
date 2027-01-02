@@ -884,12 +884,13 @@
 2 PLAC Ourense, Spain
 1 BURI
 2 PLAC Panteón familiar, Velle, Ourense, Spain
-1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan) states 27 Jan at 10 PM. According to his daughter Jesusa, he called himself "de la quinta del 70"
-2 CONC , went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. If listed in San Amaro, che
-2 CONC ck Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts that Jesús and Catalina bo
-2 CONC ught Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 15, Book p. 12. Jesús with
-2 CONC drew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle, Ourense) in 1920. Albi
-2 CONC no says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
+1 NOTE Parish baptism (27 Jan) indicates birth on 26 Jan; civil birth record (28 Jan at 3 PM, San Amaro no. 9, declared and signed by father Gabriel Mosquera before judge D. Néstor 
+2 CONC José Tizón and witnesses D. Luis García Centeno and D. Urbano Figueroa Millán, Pbro., of San Félix de Navío) states 27 Jan at 10 PM. According to his daughter Jesusa, he called h
+2 CONC imself "de la quinta del 70", went to Cuba as a soldier and stayed there after the war and his service to raise cattle and produce milk. His birth year points to the 1890 intake. 
+2 CONC If listed in San Amaro, check Vigo zone 36 and subsequent files under Ribadavia zone 59 (S10). No individual enlistment, unit, sailing or discharge date verified. Albino recounts 
+2 CONC that Jesús and Catalina bought Café Hornos in Santiago de Cuba (PDF pp. 14-15, Book pp. 11-12). He names four children (PDF p. 49, Book p. 170) despite mentioning five on PDF p. 1
+2 CONC 5, Book p. 12. Jesús withdrew funds from Banca Romero before its Nov 1921 collapse and bought Finca de la Batundeira (former medieval Encomienda of the Order of Alcántara in Velle
+2 CONC , Ourense) in 1920. Albino says that before returning from Cuba Jesús sent his brother Emilio a power of attorney to sell inherited land in Eiras. Neither document has been locate
 2 CONC d. The San Amaro draft books listed in S12 cover 1924-1990. Check the military copy of the 1890 draw list and the personal record for a matching number (S10, arts. 134, 139-140).
 1 NOTE According to seixalbo (S18), Juan María Fernández Lorenzo, husband of Jesús’s first cousin Florinda Mosquera Álvarez, introduced Jesús to the family selling A Batundeira.
 1 FAMC @F21@
@@ -921,14 +922,17 @@
 2 PLAC Ourense, Spain
 1 BURI
 2 PLAC Panteón familiar, Velle, Ourense, Spain
-1 NOTE Original civil birth record (Anexo p. 7) states 6 Dec 1885 (book p. 10 prints 13 Dec). Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba. Parents: Francisc
-2 CONC o Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares. Her children were María (moved to Barcelona), Francisca and Francisco.
+1 NOTE Original civil birth record (La Vega, Vol. 27, fol. 45, no. 197, Anexo p. 7; declared 9 Dec by merchant Francisco González, 32, of Santa Cristina) states 6 Dec 1885 at 7 AM (
+2 CONC book p. 10 prints 13 Dec). Marginal note gives Orense death register ref: Sec. 3, Book 112, p. 483 (d. 21 Aug 1963). BOE Suppl. no. 26 (26 Jan 1946, p. 27, BOE-D-1946-1195, S27) 
+2 CONC lists lost ration card OR. 468,966 (3rd cat.) for Catalina Vega Alonso in Orense. Emigrated to Cuba with uncle and siblings Juan & Francisca; married Jesús Mosquera Seijo in Cuba.
+2 CONC  Parents: Francisco Vega Pérez (b. 1846) & Sebastiana Alonso Vázquez (b. 1847). Family testimony places half-sister Manuela in Xares (children María, Francisca, Francisco).
 1 FAMC @F22@
 1 FAMS @F23@
 1 SOUR @S1@
 2 PAGE PDF pp. 13-15, 58 (Book pp. 10-12, 179)
 1 SOUR @S1@
 2 PAGE PDF pp. 69-70 (Anexos pp. 7-8)
+1 SOUR @S27@
 0 @I61@ INDI
 1 NAME Francisco /Vega Pérez/
 1 SEX M
@@ -3100,4 +3104,8 @@
 1 NOTE Gaceta 14/01/1852 p. 1 (BOE-A-1852-236) - https://www.boe.es/datos/pdfs/BOE/1852/6404/A00001-00002.pdf#page=1 - docs/evidencias/gaceta-1852-p1-manuel-lucas.jpg
 1 NOTE Gaceta 31/12/1866 p. 3 (BOE-A-1866-11268) - https://www.boe.es/datos/pdfs/BOE/1866/365/A00001-00004.pdf#page=3 - docs/evidencias/gaceta-1866-p3-bollo-vega.jpg
 1 NOTE Gaceta 28/02/1880 p. 540 & 09/07/1881 p. 74 (D. Urbano Vila Yáñez, Notario y Archivero de protocolos de Viana del Bollo); Gaceta 08/06/1889 p. 739 (BOE-A-1889-3704)
+0 @S27@ SOUR
+1 TITL Boletín Oficial del Estado (26 ene 1946) — Tarjeta de abastecimiento de Catalina Vega Alonso en Orense y homónimos descartados
+1 NOTE BOE Suppl. no. 26 (26 Jan 1946, p. 27, BOE-D-1946-1195) lists cancelled lost ration card OR. 468,966 (3rd cat.) for Catalina Vega Alonso in Orense; rules out namesakes.
+1 NOTE BOE-D-1946-1195 26/01/1946 p. 27 - https://www.boe.es/datos/pdfs/BOE/1946/026/D00001-00032.pdf#page=27 - docs/evidencias/boe-1946-p27-catalina-vega.jpg
 0 TRLR
